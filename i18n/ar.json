@@ -516,6 +516,18 @@
 [
 "^No independently verified live figure for (.+) yet this cycle — showing citywide benchmarks above plus the baseline PSF range below\\. Ask AmirReza to confirm the latest comparable sales for this specific project before relying on the exact verdict\\.$",
 "لا يوجد بعد رقم موثّق بشكل مستقل لمنطقة $1 في هذه الدورة — تظهر أعلاه متوسطات دبي كلها وأدناه النطاق الأساسي لسعر القدم المربعة. اطلب من أمير رضا تأكيد آخر الصفقات المشابهة لهذا المشروع قبل الاعتماد على النتيجة."
+],
+[
+"^([+-]?[\\d.]+(?:–[\\d.]+)?%\\+?) \\((\\d+)yr\\)$",
+"$1 ($2 سنوات)"
+],
+[
+"^([+-]?[\\d.]+(?:–[\\d.]+)?%\\+?) projected$",
+"$1 (متوقع)"
+],
+[
+"^Data: (.+) · updated (.+)$",
+"البيانات: $1 · آخر تحديث $2"
 ]
 ],
 "dyn": {

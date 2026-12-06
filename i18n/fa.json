@@ -516,6 +516,18 @@
 [
 "^No independently verified live figure for (.+) yet this cycle — showing citywide benchmarks above plus the baseline PSF range below\\. Ask AmirReza to confirm the latest comparable sales for this specific project before relying on the exact verdict\\.$",
 "برای $1 هنوز در این دوره رقم تأییدشده‌ی مستقلی نداریم — بالا میانگین کل دبی و پایین محدوده‌ی پایه‌ی قیمت هر فوت مربع آمده است. قبل از تکیه بر این نتیجه، از امیررضا بخواهید آخرین معاملات مشابه همین پروژه را تأیید کند."
+],
+[
+"^([+-]?[\\d.]+(?:–[\\d.]+)?%\\+?) \\((\\d+)yr\\)$",
+"$1 ($2 سال)"
+],
+[
+"^([+-]?[\\d.]+(?:–[\\d.]+)?%\\+?) projected$",
+"$1 (پیش‌بینی)"
+],
+[
+"^Data: (.+) · updated (.+)$",
+"داده‌ها: $1 · به‌روزرسانی $2"
 ]
 ],
 "dyn": {
