@@ -141,7 +141,7 @@ async function fetchLiveData() {
 
   // Launch 3: Palm Central Private Residences — Frond D, Palm Jebel Ali (Nakheel) — pcfSelect(...)
   // Two plans: 70/30 for 1BR/2BR/2BR+Maid, 60/40 for 3BR and up. Reservation AED 100K, cash or
-  // manager's cheque to Nakheel only (no bank transfer). Closes Mon 7 Dec 2026 23:59 Dubai.
+  // manager's cheque to Nakheel only (no bank transfer). Closes Fri 11 Dec 2026 23:59 Dubai (extended to match Frond J).
   const palmCentralUnits = [];
   const pcfRegex = /pcfSelect\('(\w+)','([^']+)','([\d,]+)','([\d,]+)','([^']+)'\)/g;
   while ((m = pcfRegex.exec(html)) !== null) {
@@ -152,12 +152,12 @@ async function fetchLiveData() {
       plan: m[5]
     });
   }
-  const PCF_DEADLINE = Date.parse('2026-12-07T23:59:59+04:00');
+  const PCF_DEADLINE = Date.parse('2026-12-11T23:59:59+04:00');
   const pcfOpen = Date.now() <= PCF_DEADLINE;
 
   // Launch 4: The Beach Collection — Frond J beach villas, Palm Jebel Ali (Nakheel) — pjfSelect(...)
   // 15 standalone 5/6-bedroom villas, one 70/30 plan. Reservation AED 150,000 per villa by MANAGER'S
-  // CHEQUE ONLY. Closes Fri 11 Dec 2026 23:59 Dubai (4 days after Palm Central). Added 2026-11-27.
+  // CHEQUE ONLY. Closes Fri 11 Dec 2026 23:59 Dubai (same day as Palm Central Frond D). Added 2026-11-27.
   const frondJVillas = [];
   const pjfRegex = /pjfSelect\('(\w+)','([^']+)','([\d,]+)','([\d,]+)','([^']+)'\)/g;
   while ((m = pjfRegex.exec(html)) !== null) {
@@ -199,7 +199,7 @@ async function fetchLiveData() {
 function buildSystemPrompt(liveData) {
   const openLaunches = liveData.launches.filter(l => l.units.length);
   const launchBlock = !openLaunches.length
-    ? `NO LAUNCH IS OPEN FOR REGISTRATION RIGHT NOW. The previous launches (including Palm Central Frond D — which closed on 7 December 2026 — The Beach Collection Frond J villas — which closed on 11 December 2026 — Palm Jebel Ali Frond F, Raw District II and Arancia Yards) are closed. The site's Launches section shows no open registration. AmirReza is deliberately keeping the next project secret — do NOT guess or hint at its name, location, developer, price, or whether it is residential or commercial. If a visitor asks about launches, build curiosity, say details go to the list first, and invite them to join the Telegram channel (t.me/amirrez_realtor) or message AmirReza on WhatsApp for early access; you may also offer to note their interest with submit_qualified_lead once you have name, email and WhatsApp.`
+    ? `NO LAUNCH IS OPEN FOR REGISTRATION RIGHT NOW. The previous launches (including Palm Central Frond D — which closed on 11 December 2026 — The Beach Collection Frond J villas — which closed on 11 December 2026 — Palm Jebel Ali Frond F, Raw District II and Arancia Yards) are closed. The site's Launches section shows no open registration. AmirReza is deliberately keeping the next project secret — do NOT guess or hint at its name, location, developer, price, or whether it is residential or commercial. If a visitor asks about launches, build curiosity, say details go to the list first, and invite them to join the Telegram channel (t.me/amirrez_realtor) or message AmirReza on WhatsApp for early access; you may also offer to note their interest with submit_qualified_lead once you have name, email and WhatsApp.`
     : openLaunches.map(l => {
     const lines = l.units.map(u => `  - ${u.type}: from AED ${u.priceAED.toLocaleString()} | reservation/EOI: AED ${u.eoiAED.toLocaleString()} (cash or manager's cheque) | ${u.plan}`).join('\n');
     return `${l.name}:\n${lines}`;

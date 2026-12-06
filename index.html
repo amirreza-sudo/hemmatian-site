@@ -1199,7 +1199,7 @@ document.getElementById('lf-ok').style.display='block';
 <section id="launches" style="display:block;min-height:auto;background:#050505;position:relative;overflow:hidden">
 <!-- ============================================================
      LAUNCH: Palm Central Private Residences — Frond D, Palm Jebel Ali (Nakheel)
-     Added 2026-11-24. Reservations close Mon 7 Dec 2026, 23:59 Dubai time.
+     Added 2026-11-24. Reservations close Fri 11 Dec 2026 (extended to match the Frond J villas), 23:59 Dubai time.
      All figures from Nakheel's official factsheet / price list / project briefing.
      The AI assistant (netlify/functions/dxb-agent.js) reads the pcfSelect(...) calls
      in the price table below — keep that exact argument format if prices change.
@@ -1407,7 +1407,7 @@ body.fa #pz-rv .rv-box,body.ar #pz-rv .rv-box{font-family:var(--R),Vazirmatn,Tah
             <div><b id="pz-m">--</b><span data-pcf="mm">Min</span></div>
             <div><b id="pz-s">--</b><span data-pcf="ss">Sec</span></div>
           </div>
-          <div class="pz-cdd" data-pcf="cdd">Monday 7 December · 11:59 PM Dubai time</div>
+          <div class="pz-cdd" data-pcf="cdd">Friday 11 December · 11:59 PM Dubai time</div>
         </div>
         <div class="pz-closed" id="pz-closed" data-pcf="closed">Reservations for this launch are now closed</div>
       </div>
@@ -1646,7 +1646,7 @@ body.fa #pz-rv .rv-box,body.ar #pz-rv .rv-box{font-family:var(--R),Vazirmatn,Tah
               <option value="evening" data-pcf="o-eve">Evening (5–9 PM)</option>
             </select></div>
         </div>
-        <div style="color:#888;font-size:12px;margin-top:6px;line-height:1.6" data-pcf="call-h">Latest date: Monday 7 December. AmirReza will call you to confirm the exact time and place for that day.</div>
+        <div style="color:#888;font-size:12px;margin-top:6px;line-height:1.6" data-pcf="call-h">Latest date: Friday 11 December. AmirReza will call you to confirm the exact time and place for that day.</div>
         <label for="pz-notes"><span data-pcf="l-notes">Anything else?</span> <span class="opt" data-pcf="opt">(optional)</span></label>
         <textarea id="pz-notes" rows="2"></textarea>
         <label class="rv-ack"><input type="checkbox" id="pz-ack"><span data-pcf="ack">I understand that this request holds my place in the queue. The unit is confirmed only after AmirReza confirms availability and the AED 100,000 reservation amount is received.</span></label>
@@ -1670,8 +1670,8 @@ body.fa #pz-rv .rv-box,body.ar #pz-rv .rv-box{font-family:var(--R),Vazirmatn,Tah
 
 <script>
 (function(){
-var DEADLINE=new Date('2026-12-07T23:59:59+04:00').getTime();
-var LATEST_DELIVERY='2026-12-07';
+var DEADLINE=new Date('2026-12-11T23:59:59+04:00').getTime();
+var LATEST_DELIVERY='2026-12-11';
 var WA_MAIN='971542347774', WA_FA='971508077876';
 var IMG='/img/palm-central-d/';
 
@@ -1705,7 +1705,7 @@ var T={
 en:{
 badge:'New Launch · Nakheel',sub:'Private Residences',loc:'Frond D · Palm Jebel Ali',
 lead:'216 beachfront residences across three buildings at the centre of Palm Jebel Ali — 1 to 5 bedrooms, townhouses and penthouses, with a private beach and an infinity pool overlooking the cove.',
-cdl:'Reservations close in',dd:'Days',hh:'Hours',mm:'Min',ss:'Sec',cdd:'Monday 7 December · 11:59 PM Dubai time',closed:'Reservations for this launch are now closed',
+cdl:'Reservations close in',dd:'Days',hh:'Hours',mm:'Min',ss:'Sec',cdd:'Friday 11 December · 11:59 PM Dubai time',closed:'Reservations for this launch are now closed',
 'b-rsv':'Reserve a Unit','b-prc':'Prices & Payment Plan',
 f1:'Starting price',f2:'Residences · 3 buildings',f3:'Down payment on booking',f4:'Estimated completion',f5:'Reservation amount',f6b:'Golden Visa',f6:'Every unit qualifies (AED 2M+)',
 'g-h':'A calm called home','g-hint':'Tap any image to view it full size.',
@@ -1731,10 +1731,10 @@ from:'from','e-unit':'Please choose a unit type.',next:'Next →',back:'← Back
 'l-meth':'How will you pay?','m-cash':'Cash (AED 100,000)','m-chq':"Manager's cheque payable to Nakheel",
 'l-who':'Who will deliver it in Dubai?','w-self':'Myself — I will be in Dubai','w-exch':'My exchange house (sarraf)','w-rep':'A representative on my behalf','l-whon':'Exchange house / representative — name & phone',
 'l-where':'Where in Dubai should we receive it?','o-sel':'— Select —','o-nak':'Nakheel Sales Centre','o-off':"AmirReza's office",'o-exc':"The exchange house's office in Dubai",'o-oth':'Another location (enter address)','l-addr':'Address / location details',
-'l-date':'Delivery date','l-time':'Preferred time','o-mor':'Morning (9–12)','o-aft':'Afternoon (12–5 PM)','o-eve':'Evening (5–9 PM)','date-h':'Latest date: Monday 7 December.','l-notes':'Anything else?',opt:'(optional)',
+'l-date':'Delivery date','l-time':'Preferred time','o-mor':'Morning (9–12)','o-aft':'Afternoon (12–5 PM)','o-eve':'Evening (5–9 PM)','date-h':'Latest date: Friday 11 December.','l-notes':'Anything else?',opt:'(optional)',
 ack:'I understand that this request holds my place in the queue. The unit is confirmed only after AmirReza confirms availability and the AED 100,000 reservation amount is received. The final price depends on the building, floor, view and availability.',
 submit:'Submit Reservation',sending:'Sending…',
-'e-req':'Please fill in all required fields.','e-mail':'Please enter a valid email address.','e-ph':'Please enter a valid WhatsApp number.','e-file':'File is too large — maximum 3 MB.','e-date':'Please choose a date between today and Monday 7 December.','e-ack':'Please tick the confirmation box.','e-net':"We couldn't send your request. Please send it to AmirReza on WhatsApp using the button below — your details are already filled in.",
+'e-req':'Please fill in all required fields.','e-mail':'Please enter a valid email address.','e-ph':'Please enter a valid WhatsApp number.','e-file':'File is too large — maximum 3 MB.','e-date':'Please choose a date between today and Friday 11 December.','e-ack':'Please tick the confirmation box.','e-net':"We couldn't send your request. Please send it to AmirReza on WhatsApp using the button below — your details are already filled in.",
 'ok-h':'Reservation request received','ok-ref':'Your reference','ok-p':'AmirReza will contact you on WhatsApp shortly to confirm your unit, the meeting point and the exact cheque payee.','ok-wa':'Message AmirReza on WhatsApp','fail-h':'Almost there',
 's-unit':'Unit','s-price':'Starting price','s-plan':'Payment plan','s-rsv':'Reservation amount','s-name':'Name','s-email':'Email','s-wa':'WhatsApp','s-nat':'Nationality / residence','s-id':'ID copy','s-meth':'Payment','s-who':'Delivered by','s-where':'Location','s-when':'Date & time','s-notes':'Notes',yes:'Attached',no:'Not attached',
 mon:['January','February','March','April','May','June','July','August','September','October','November','December'],
@@ -1743,7 +1743,7 @@ g1:'Palm Central — Frond D, Palm Jebel Ali',g2:'Infinity pool overlooking the 
 fa:{
 badge:'لانچ جدید · نخیل',sub:'رزیدنس‌های خصوصی',loc:'فروند D · پالم جبل علی',
 lead:'۲۱۶ واحد ساحلی در سه ساختمان، در قلب پالم جبل علی — از یک تا پنج خوابه، تاون‌هاوس و پنت‌هاوس، با ساحل اختصاصی و استخر اینفینیتی رو به خلیج.',
-cdl:'زمان باقی‌مانده تا پایان رزرو',dd:'روز',hh:'ساعت',mm:'دقیقه',ss:'ثانیه',cdd:'دوشنبه ۷ دسامبر (۱۶ آذر) · ساعت ۲۳:۵۹ به وقت دبی',closed:'مهلت رزرو این لانچ به پایان رسیده است',
+cdl:'زمان باقی‌مانده تا پایان رزرو',dd:'روز',hh:'ساعت',mm:'دقیقه',ss:'ثانیه',cdd:'جمعه ۱۱ دسامبر (۲۰ آذر) · ساعت ۲۳:۵۹ به وقت دبی',closed:'مهلت رزرو این لانچ به پایان رسیده است',
 'b-rsv':'رزرو واحد','b-prc':'قیمت‌ها و شرایط پرداخت',
 f1:'شروع قیمت',f2:'واحد · ۳ ساختمان',f3:'پیش‌پرداخت هنگام خرید',f4:'تحویل تخمینی',f5:'مبلغ رزرو',f6b:'ویزای طلایی',f6:'همه واحدها واجد شرایط (بالای ۲ میلیون درهم)',
 'g-h':'آرامشی به نام خانه','g-hint':'برای دیدن هر تصویر در اندازه کامل، روی آن بزنید.',
@@ -1769,10 +1769,10 @@ from:'از','e-unit':'لطفاً نوع واحد را انتخاب کنید.',ne
 'l-meth':'روش پرداخت','m-cash':'نقد (۱۰۰٬۰۰۰ درهم)','m-chq':'منیجر چک به نام نخیل',
 'l-who':'چه کسی مبلغ را در دبی تحویل می‌دهد؟','w-self':'خودم — در دبی هستم','w-exch':'از طریق صرافی','w-rep':'نماینده من','l-whon':'نام و شماره تماس صرافی / نماینده',
 'l-where':'مبلغ را کجای دبی تحویل بگیریم؟','o-sel':'— انتخاب کنید —','o-nak':'دفتر فروش نخیل','o-off':'دفتر امیررضا','o-exc':'دفتر صرافی در دبی','o-oth':'مکان دیگر (آدرس را وارد کنید)','l-addr':'آدرس / توضیحات مکان',
-'l-date':'تاریخ تحویل','l-time':'زمان مناسب','o-mor':'صبح (۹ تا ۱۲)','o-aft':'بعدازظهر (۱۲ تا ۱۷)','o-eve':'عصر (۱۷ تا ۲۱)','date-h':'آخرین مهلت: دوشنبه ۷ دسامبر (۱۶ آذر).','l-notes':'توضیحات دیگر',opt:'(اختیاری)',
+'l-date':'تاریخ تحویل','l-time':'زمان مناسب','o-mor':'صبح (۹ تا ۱۲)','o-aft':'بعدازظهر (۱۲ تا ۱۷)','o-eve':'عصر (۱۷ تا ۲۱)','date-h':'آخرین مهلت: جمعه ۱۱ دسامبر (۲۰ آذر).','l-notes':'توضیحات دیگر',opt:'(اختیاری)',
 ack:'می‌دانم که این درخواست، جای من را در صف رزرو نگه می‌دارد. واحد فقط پس از تأیید موجودی توسط امیررضا و دریافت مبلغ ۱۰۰٬۰۰۰ درهم رزرو قطعی می‌شود. قیمت نهایی به ساختمان، طبقه، ویو و موجودی بستگی دارد.',
 submit:'ثبت رزرو',sending:'در حال ارسال…',
-'e-req':'لطفاً همه فیلدهای ضروری را پر کنید.','e-mail':'لطفاً یک ایمیل معتبر وارد کنید.','e-ph':'لطفاً یک شماره واتساپ معتبر وارد کنید.','e-file':'حجم فایل زیاد است — حداکثر ۳ مگابایت.','e-date':'لطفاً تاریخی بین امروز تا دوشنبه ۷ دسامبر انتخاب کنید.','e-ack':'لطفاً گزینه تأیید را علامت بزنید.','e-net':'ارسال درخواست انجام نشد. لطفاً با دکمه زیر آن را در واتساپ برای امیررضا بفرستید — اطلاعات شما از قبل در پیام نوشته شده است.',
+'e-req':'لطفاً همه فیلدهای ضروری را پر کنید.','e-mail':'لطفاً یک ایمیل معتبر وارد کنید.','e-ph':'لطفاً یک شماره واتساپ معتبر وارد کنید.','e-file':'حجم فایل زیاد است — حداکثر ۳ مگابایت.','e-date':'لطفاً تاریخی بین امروز تا جمعه ۱۱ دسامبر انتخاب کنید.','e-ack':'لطفاً گزینه تأیید را علامت بزنید.','e-net':'ارسال درخواست انجام نشد. لطفاً با دکمه زیر آن را در واتساپ برای امیررضا بفرستید — اطلاعات شما از قبل در پیام نوشته شده است.',
 'ok-h':'درخواست رزرو شما ثبت شد','ok-ref':'کد پیگیری شما','ok-p':'امیررضا به‌زودی در واتساپ با شما تماس می‌گیرد تا واحد، محل تحویل و نام دقیق ذی‌نفع چک را تأیید کند.','ok-wa':'پیام در واتساپ به امیررضا','fail-h':'یک قدم مانده',
 's-unit':'واحد','s-price':'شروع قیمت','s-plan':'طرح پرداخت','s-rsv':'مبلغ رزرو','s-name':'نام','s-email':'ایمیل','s-wa':'واتساپ','s-nat':'ملیت / اقامت','s-id':'مدرک شناسایی','s-meth':'روش پرداخت','s-who':'تحویل‌دهنده','s-where':'محل تحویل','s-when':'تاریخ و زمان','s-notes':'توضیحات',yes:'پیوست شد',no:'پیوست نشده',
 mon:['ژانویه','فوریه','مارس','آوریل','مه','ژوئن','ژوئیه','اوت','سپتامبر','اکتبر','نوامبر','دسامبر'],
@@ -1781,7 +1781,7 @@ g1:'پالم سنترال — فروند D، پالم جبل علی',g2:'است�
 ar:{
 badge:'إطلاق جديد · نخيل',sub:'مساكن خاصة',loc:'الفرع D · نخلة جبل علي',
 lead:'216 مسكناً على الشاطئ في ثلاثة مبانٍ في قلب نخلة جبل علي — من غرفة نوم واحدة إلى خمس غرف، وتاون هاوس وبنتهاوس، مع شاطئ خاص ومسبح لا متناهٍ يطل على الخليج.',
-cdl:'ينتهي الحجز خلال',dd:'يوم',hh:'ساعة',mm:'دقيقة',ss:'ثانية',cdd:'الاثنين 7 ديسمبر · 11:59 مساءً بتوقيت دبي',closed:'انتهت فترة الحجز لهذا الإطلاق',
+cdl:'ينتهي الحجز خلال',dd:'يوم',hh:'ساعة',mm:'دقيقة',ss:'ثانية',cdd:'الجمعة 11 ديسمبر · 11:59 مساءً بتوقيت دبي',closed:'انتهت فترة الحجز لهذا الإطلاق',
 'b-rsv':'احجز وحدتك','b-prc':'الأسعار وخطة الدفع',
 f1:'السعر يبدأ من',f2:'وحدة · 3 مبانٍ',f3:'دفعة أولى عند الحجز',f4:'الإنجاز المتوقع',f5:'مبلغ الحجز',f6b:'الإقامة الذهبية',f6:'جميع الوحدات مؤهلة (2 مليون درهم+)',
 'g-h':'هدوء اسمه البيت','g-hint':'اضغط على أي صورة لعرضها بالحجم الكامل.',
@@ -1807,10 +1807,10 @@ from:'من','e-unit':'يرجى اختيار نوع الوحدة.',next:'التا
 'l-meth':'طريقة الدفع','m-cash':'نقداً (100,000 درهم)','m-chq':'شيك مصرفي باسم نخيل',
 'l-who':'من سيسلّم المبلغ في دبي؟','w-self':'أنا بنفسي — سأكون في دبي','w-exch':'عن طريق شركة الصرافة','w-rep':'ممثل ينوب عني','l-whon':'اسم ورقم هاتف الصرافة / الممثل',
 'l-where':'أين نستلم المبلغ في دبي؟','o-sel':'— اختر —','o-nak':'مركز مبيعات نخيل','o-off':'مكتب أمير رضا','o-exc':'مكتب الصرافة في دبي','o-oth':'موقع آخر (أدخل العنوان)','l-addr':'العنوان / تفاصيل الموقع',
-'l-date':'تاريخ التسليم','l-time':'الوقت المفضل','o-mor':'صباحاً (9–12)','o-aft':'بعد الظهر (12–5)','o-eve':'مساءً (5–9)','date-h':'آخر موعد: الاثنين 7 ديسمبر.','l-notes':'ملاحظات أخرى',opt:'(اختياري)',
+'l-date':'تاريخ التسليم','l-time':'الوقت المفضل','o-mor':'صباحاً (9–12)','o-aft':'بعد الظهر (12–5)','o-eve':'مساءً (5–9)','date-h':'آخر موعد: الجمعة 11 ديسمبر.','l-notes':'ملاحظات أخرى',opt:'(اختياري)',
 ack:'أفهم أن هذا الطلب يحجز مكاني في قائمة الانتظار، وأن الوحدة لا تُثبَّت إلا بعد تأكيد أمير رضا لتوفرها واستلام مبلغ الحجز 100,000 درهم. يعتمد السعر النهائي على المبنى والطابق والإطلالة والتوفر.',
 submit:'إرسال الحجز',sending:'جارٍ الإرسال…',
-'e-req':'يرجى تعبئة جميع الحقول المطلوبة.','e-mail':'يرجى إدخال بريد إلكتروني صحيح.','e-ph':'يرجى إدخال رقم واتساب صحيح.','e-file':'حجم الملف كبير — الحد الأقصى 3 ميغابايت.','e-date':'يرجى اختيار تاريخ بين اليوم والاثنين 7 ديسمبر.','e-ack':'يرجى وضع علامة على مربع التأكيد.','e-net':'تعذّر إرسال طلبك. يرجى إرساله إلى أمير رضا عبر واتساب باستخدام الزر أدناه — بياناتك مكتوبة مسبقاً في الرسالة.',
+'e-req':'يرجى تعبئة جميع الحقول المطلوبة.','e-mail':'يرجى إدخال بريد إلكتروني صحيح.','e-ph':'يرجى إدخال رقم واتساب صحيح.','e-file':'حجم الملف كبير — الحد الأقصى 3 ميغابايت.','e-date':'يرجى اختيار تاريخ بين اليوم والجمعة 11 ديسمبر.','e-ack':'يرجى وضع علامة على مربع التأكيد.','e-net':'تعذّر إرسال طلبك. يرجى إرساله إلى أمير رضا عبر واتساب باستخدام الزر أدناه — بياناتك مكتوبة مسبقاً في الرسالة.',
 'ok-h':'تم استلام طلب الحجز','ok-ref':'رقمك المرجعي','ok-p':'سيتواصل معك أمير رضا قريباً عبر واتساب لتأكيد الوحدة ومكان التسليم واسم المستفيد الدقيق للشيك.','ok-wa':'راسل أمير رضا على واتساب','fail-h':'خطوة أخيرة',
 's-unit':'الوحدة','s-price':'السعر يبدأ من','s-plan':'خطة الدفع','s-rsv':'مبلغ الحجز','s-name':'الاسم','s-email':'البريد الإلكتروني','s-wa':'واتساب','s-nat':'الجنسية / الإقامة','s-id':'نسخة الهوية','s-meth':'طريقة الدفع','s-who':'المسلِّم','s-where':'المكان','s-when':'التاريخ والوقت','s-notes':'ملاحظات',yes:'مرفقة',no:'غير مرفقة',
 mon:['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],
@@ -1928,7 +1928,7 @@ en:{st1:'Step 1 of 5 · Choose your unit',st2:'Step 2 of 5 · Your details',st3:
  'd-pass':'Passport (photo page)','d-id':'ID card (Emirates ID or national ID card)','d-fmt':'Photo or scan · JPG, PNG or PDF',
  'e-docs':'Please upload your passport or your ID card.','e-ftype':'Please upload a JPG, PNG or PDF file.','e-fbig':'This file is too large. Please upload a smaller photo or a PDF under 1.8 MB.','proc':'Processing…',
  'pay-info':"<b>Reservation amount: AED 100,000.</b><br>Paid only in <b>cash</b> or by <b>manager's cheque payable to Nakheel</b>. Tell us which day and time suits you, and AmirReza will call you to arrange the handover.",
- 'l-date2':'Which day can you deliver it?','call-h':'Latest date: Monday 7 December. AmirReza will call you to confirm the exact time and place for that day.',
+ 'l-date2':'Which day can you deliver it?','call-h':'Latest date: Friday 11 December. AmirReza will call you to confirm the exact time and place for that day.',
  ack:'I understand that this request holds my place in the queue. The unit is confirmed only after AmirReza confirms availability and the AED 100,000 reservation amount is received.',
  'e-ack':'Please tick the confirmation box.','ok-p':'AmirReza will call you to confirm your unit and arrange the day and place to receive the AED 100,000.'},
 fa:{st1:'مرحله ۱ از ۵ · انتخاب واحد',st2:'مرحله ۲ از ۵ · اطلاعات شما',st3:'مرحله ۳ از ۵ · اقساط',st4:'مرحله ۴ از ۵ · پاسپورت یا کارت شناسایی',st5:'مرحله ۵ از ۵ · زمان تحویل مبلغ رزرو',st6:'ثبت شد',
@@ -1939,7 +1939,7 @@ fa:{st1:'مرحله ۱ از ۵ · انتخاب واحد',st2:'مرحله ۲ از
  'd-pass':'پاسپورت (صفحه عکس‌دار)','d-id':'کارت شناسایی (امارات آیدی یا کارت ملی)','d-fmt':'عکس یا اسکن · JPG، PNG یا PDF',
  'e-docs':'لطفاً پاسپورت یا کارت شناسایی خود را آپلود کنید.','e-ftype':'لطفاً فایل JPG، PNG یا PDF آپلود کنید.','e-fbig':'حجم فایل زیاد است. لطفاً عکس کوچک‌تر یا PDF زیر ۱٫۸ مگابایت آپلود کنید.','proc':'در حال پردازش…',
  'pay-info':'<b>مبلغ رزرو: ۱۰۰٬۰۰۰ درهم.</b><br>فقط به صورت <b>نقد (کش)</b> یا <b>منیجر چک به نام شرکت نخیل</b>. روز و ساعتی که برایتان مناسب است را مشخص کنید؛ امیررضا با شما تماس می‌گیرد و قرار تحویل را هماهنگ می‌کند.',
- 'l-date2':'چه روزی می‌توانید مبلغ را تحویل دهید؟','call-h':'آخرین مهلت: دوشنبه ۷ دسامبر (۱۶ آذر). امیررضا با شما تماس می‌گیرد تا ساعت و محل دقیق همان روز را هماهنگ کند.',
+ 'l-date2':'چه روزی می‌توانید مبلغ را تحویل دهید؟','call-h':'آخرین مهلت: جمعه ۱۱ دسامبر (۲۰ آذر). امیررضا با شما تماس می‌گیرد تا ساعت و محل دقیق همان روز را هماهنگ کند.',
  ack:'می‌دانم که این درخواست، جای من را در صف رزرو نگه می‌دارد. واحد فقط پس از تأیید موجودی توسط امیررضا و دریافت مبلغ ۱۰۰٬۰۰۰ درهم رزرو قطعی می‌شود.',
  'e-ack':'لطفاً گزینه تأیید را علامت بزنید.','ok-p':'امیررضا با شما تماس می‌گیرد تا واحد را تأیید کند و روز و محل تحویل ۱۰۰٬۰۰۰ درهم را هماهنگ کند.'},
 ar:{st1:'الخطوة 1 من 5 · اختر وحدتك',st2:'الخطوة 2 من 5 · بياناتك',st3:'الخطوة 3 من 5 · خطة الدفع',st4:'الخطوة 4 من 5 · جواز السفر أو الهوية',st5:'الخطوة 5 من 5 · موعد تسليم مبلغ الحجز',st6:'تم',
@@ -1950,7 +1950,7 @@ ar:{st1:'الخطوة 1 من 5 · اختر وحدتك',st2:'الخطوة 2 من 
  'd-pass':'جواز السفر (صفحة الصورة)','d-id':'بطاقة الهوية (الهوية الإماراتية أو الهوية الوطنية)','d-fmt':'صورة أو مسح ضوئي · JPG أو PNG أو PDF',
  'e-docs':'يرجى تحميل جواز السفر أو بطاقة الهوية.','e-ftype':'يرجى تحميل ملف JPG أو PNG أو PDF.','e-fbig':'حجم الملف كبير. يرجى تحميل صورة أصغر أو ملف PDF أقل من 1.8 ميغابايت.','proc':'جارٍ المعالجة…',
  'pay-info':'<b>مبلغ الحجز: 100,000 درهم.</b><br>يُدفع فقط <b>نقداً</b> أو <b>بشيك مصرفي (مانجر شيك) باسم نخيل</b>. أخبرنا باليوم والوقت المناسبين لك، وسيتصل بك أمير رضا لترتيب التسليم.',
- 'l-date2':'في أي يوم يمكنك تسليم المبلغ؟','call-h':'آخر موعد: الاثنين 7 ديسمبر. سيتصل بك أمير رضا لتأكيد الوقت والمكان بالتحديد في ذلك اليوم.',
+ 'l-date2':'في أي يوم يمكنك تسليم المبلغ؟','call-h':'آخر موعد: الجمعة 11 ديسمبر. سيتصل بك أمير رضا لتأكيد الوقت والمكان بالتحديد في ذلك اليوم.',
  ack:'أفهم أن هذا الطلب يحجز مكاني في قائمة الانتظار، وأن الوحدة لا تُثبَّت إلا بعد تأكيد أمير رضا لتوفرها واستلام مبلغ الحجز 100,000 درهم.',
  'e-ack':'يرجى وضع علامة على مربع التأكيد.','ok-p':'سيتصل بك أمير رضا لتأكيد الوحدة وترتيب يوم ومكان استلام مبلغ 100,000 درهم.'}
 };
@@ -2659,7 +2659,7 @@ body.fa #pjf .pj-only,body.ar #pjf .pj-only{letter-spacing:0;font-size:14px}
 
 <script>
 (function(){
-/* The Beach Collection — Frond J beach villas (Nakheel). Closes 4 days after Palm Central. */
+/* The Beach Collection — Frond J beach villas (Nakheel). Closes on the same day as Palm Central Frond D. */
 var DEADLINE=new Date('2026-12-11T23:59:59+04:00').getTime();
 var LATEST_DELIVERY='2026-12-11';
 var WA_MAIN='971542347774', WA_FA='971508077876';
