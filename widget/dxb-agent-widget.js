@@ -9,7 +9,8 @@
     ar: { code: 'ar-AE', label: 'العربية', placeholder: 'اكتب رسالتك أو اضغط على الميكروفون...' },
     en: { code: 'en-US', label: 'English', placeholder: 'Type a message or tap the mic...' }
   };
-  let currentLang = 'en';
+  // Start in the page's language (/fa/ and /ar/ pages set <html lang>).
+  let currentLang = (function(){ var l=(document.documentElement.lang||'en').slice(0,2); return LANGS[l] ? l : 'en'; })();
   let history = [];
   let recognizing = false;
 
@@ -118,7 +119,9 @@
     textEl.placeholder = LANGS[currentLang].placeholder;
     textEl.dir = currentLang === 'en' ? 'ltr' : 'rtl';
   });
+  if (langSelect) langSelect.value = currentLang;
   textEl.placeholder = LANGS[currentLang].placeholder;
+  textEl.dir = currentLang === 'en' ? 'ltr' : 'rtl';
 
   function addMsg(role, text) {
     const div = document.createElement('div');

@@ -1,0 +1,6 @@
+# Builds the Farsi (/fa/) and Arabic (/ar/) pages from index.html on every deploy.
+# index.html stays the only file to edit; see scripts/build-i18n.mjs.
+[build]
+  publish = "."
+  command = "node scripts/build-i18n.mjs"
+  functions = "netlify/functions"

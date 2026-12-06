@@ -3,7 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AmirReza Hemmatian | Dubai Real Estate Expert</title>
+<title>Dubai Real Estate Broker — Buy Property in Dubai | AmirReza Hemmatian</title>
+<meta name="description" content="Licensed, DLD-certified Dubai real estate broker. New launches, Golden Visa property from AED 2M, a free Price Checker and a free 15-minute investment consultation — in English, Farsi and Arabic.">
+<link rel="canonical" href="https://dxbpropertyexpert.com/">
+<link rel="alternate" hreflang="en" href="https://dxbpropertyexpert.com/">
+<link rel="alternate" hreflang="fa" href="https://dxbpropertyexpert.com/fa/">
+<link rel="alternate" hreflang="ar" href="https://dxbpropertyexpert.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://dxbpropertyexpert.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DXB Property Expert">
+<meta property="og:title" content="Dubai Real Estate Broker — Buy Property in Dubai | AmirReza Hemmatian">
+<meta property="og:description" content="New launches, Golden Visa property, a free Price Checker and a free investment consultation with licensed Dubai broker AmirReza Hemmatian.">
+<meta property="og:url" content="https://dxbpropertyexpert.com/">
+<meta property="og:image" content="https://dxbpropertyexpert.com/broker.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"AmirReza Hemmatian — DXB Property Expert","url":"https://dxbpropertyexpert.com/","image":"https://dxbpropertyexpert.com/broker.jpg","telephone":"+971542347774","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"areaServed":{"@type":"City","name":"Dubai"},"knowsLanguage":["en","fa","ar"],"sameAs":["https://www.instagram.com/amirreza_realtor","https://www.instagram.com/amirreza.hemmatian","https://t.me/amirrez_realtor"]}</script>
 <meta name="description" content="Licensed Dubai real estate broker. Invest in Dubai — 0% tax, 6-13% yield, Golden Visa from AED 2M. Working with investors from Europe, GCC, Americas, Africa, Iran, Russia, India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -4468,7 +4483,15 @@ Analyse Price — 4-Source Check
 <script>
 function tLang(){document.getElementById('lw').classList.toggle('open')}
 document.addEventListener('click',e=>{if(!document.getElementById('lw').contains(e.target))document.getElementById('lw').classList.remove('open')})
+/* Each language has its own address: / (English), /fa/ (Farsi), /ar/ (Arabic).
+   The /fa/ and /ar/ pages are built from this file by scripts/build-i18n.mjs on every deploy.
+   Choosing a language opens that language's page; applyLang() then switches the dynamic parts. */
 function setLang(l){
+var cur=window.SITE_LANG||'en';
+if(l===cur){document.getElementById('lw').classList.remove('open');return;}
+location.href=(l==='en'?'/':'/'+l+'/')+location.hash;
+}
+function applyLang(l){
 document.body.className=l==='en'?'':l;
 document.documentElement.lang=l;
 document.body.dir=(l==='fa'||l==='ar')?'rtl':'ltr';
@@ -4479,7 +4502,7 @@ if((l==='en'&&o.textContent.includes('EN'))||(l==='fa'&&o.textContent.includes('
 o.classList.add('active');
 });
 document.getElementById('lw').classList.remove('open');
-if(l==='en'){window.location.reload();return;}
+if(l==='en')return;
 const T={
 fa:{
 'h-ey':'\u0645\u0634\u0627\u0648\u0631 \u0631\u0633\u0645\u06cc \u0627\u0645\u0644\u0627\u06a9 \u062f\u0628\u06cc \xb7 \u06af\u0648\u0627\u0647\u06cc DLD',
@@ -4622,6 +4645,7 @@ if(el)el.placeholder=val;
 }
 }
 }
+if(window.SITE_LANG&&window.SITE_LANG!=='en')applyLang(window.SITE_LANG);
 function tog(id,btn){document.getElementById(id).classList.toggle('open');btn.classList.toggle('open')}
 // CALCULATOR — AED/USD: 3.65 fixed peg (20yr stable)
 const AED_USD=1/3.65, AED_TMN=82300; // open market, bonbast.com — updated 2026-12-03
