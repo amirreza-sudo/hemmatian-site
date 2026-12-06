@@ -128,7 +128,6 @@
 "Get Yield Analysis →": "احصل على تحليل العائد ←",
 "Where to Invest": "أين تستثمر",
 "in Dubai.": "في دبي.",
-"28 key areas with yield, price per sqft and capital appreciation.": "28 منطقة رئيسية مع العائد وسعر القدم المربعة ونمو قيمة العقار.",
 "BRAND NEW": "جديد",
 "marks the most exciting upcoming communities.": "تشير إلى أبرز المجتمعات القادمة.",
 "Affordable": "اقتصادي",
@@ -457,7 +456,8 @@
 "Telegram": "تيليغرام",
 "Mar 2030": "مارس 2030",
 "AED": "درهم",
-"USD": "دولار"
+"USD": "دولار",
+"29 key areas with yield, price per sqft and capital appreciation.": "29 منطقة رئيسية مع العائد وسعر القدم المربعة ونمو قيمة العقار."
 },
 "attr": {
 "Your name": "اسمك",
@@ -472,7 +472,9 @@
 "Dubai Luxury Villa": "فيلا فاخرة في دبي",
 "Buy": "شراء",
 "Sell": "بيع",
-"e.g. Downtown Dubai, JVC": "مثال: داون تاون دبي، JVC"
+"e.g. Downtown Dubai, JVC": "مثال: داون تاون دبي، JVC",
+"Previous areas": "المناطق السابقة",
+"Next areas": "المناطق التالية"
 },
 "patterns": [
 [

@@ -128,7 +128,6 @@
 "Get Yield Analysis →": "دریافت تحلیل بازده ←",
 "Where to Invest": "کجا سرمایه‌گذاری کنیم",
 "in Dubai.": "در دبی.",
-"28 key areas with yield, price per sqft and capital appreciation.": "۲۸ منطقه‌ی اصلی با بازده اجاره، قیمت هر فوت مربع و رشد ارزش ملک.",
 "BRAND NEW": "جدید",
 "marks the most exciting upcoming communities.": "یعنی از جذاب‌ترین مناطق در حال ساخت.",
 "Affordable": "اقتصادی",
@@ -457,7 +456,8 @@
 "Telegram": "تلگرام",
 "Mar 2030": "مارس ۲۰۳۰",
 "AED": "درهم",
-"USD": "دلار"
+"USD": "دلار",
+"29 key areas with yield, price per sqft and capital appreciation.": "۲۹ منطقه‌ی اصلی با بازده اجاره، قیمت هر فوت مربع و رشد ارزش ملک."
 },
 "attr": {
 "Your name": "نام شما",
@@ -472,7 +472,9 @@
 "Dubai Luxury Villa": "ویلای لوکس در دبی",
 "Buy": "خرید",
 "Sell": "فروش",
-"e.g. Downtown Dubai, JVC": "مثلاً داون‌تاون دبی، JVC"
+"e.g. Downtown Dubai, JVC": "مثلاً داون‌تاون دبی، JVC",
+"Previous areas": "مناطق قبلی",
+"Next areas": "مناطق بعدی"
 },
 "patterns": [
 [
