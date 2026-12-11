@@ -519,6 +519,54 @@
 "برای $1 هنوز در این دوره رقم تأییدشده‌ی مستقلی نداریم — بالا میانگین کل دبی و پایین محدوده‌ی پایه‌ی قیمت هر فوت مربع آمده است. قبل از تکیه بر این نتیجه، از امیررضا بخواهید آخرین معاملات مشابه همین پروژه را تأیید کند."
 ],
 [
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Jan (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 ژانویه $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Feb (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 فوریه $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Mar (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 مارس $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Apr (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 آوریل $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) May (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 مه $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Jun (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 ژوئن $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Jul (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 ژوئیه $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Aug (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 اوت $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Sep (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 سپتامبر $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Oct (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 اکتبر $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Nov (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 نوامبر $2"
+],
+[
+"^Data: Property Monitor \\(DLD transactions\\) (?:&amp;|&) Property Finder · updated (\\d{1,2}) Dec (\\d{4})$",
+"داده‌ها: Property Monitor (معاملات ثبت‌شده در DLD) و Property Finder · به‌روزرسانی $1 دسامبر $2"
+],
+[
 "^Data: (.+) · updated (.+)$",
 "داده‌ها: $1 · به‌روزرسانی $2"
 ]
