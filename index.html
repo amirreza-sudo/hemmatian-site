@@ -1034,27 +1034,37 @@ padding-right:36px!important;
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="apple-touch-startup-image" href="/icon-512.png">
 <!-- ============================================================
-     META PIXEL — added 2026-12-12 (Pixel ID 935821579525864)
-     • Base code below is Meta's official snippet, unchanged, wrapped in
-       dxbLoadPixel() so it only runs once and only after consent where needed.
-     • Consent: visitors whose browser time zone is in Europe (EU/EEA/UK/CH and
-       neighbours) get a small cookie notice first; the Pixel loads only if they
-       click "Accept". Everyone else: Pixel loads on page load. Choice is kept in
-       localStorage key "dxb_cookie_consent".
-     • Events: PageView (base code) · ViewContent (launch sections in view, area
-       detail opened) · Contact (WhatsApp / phone / email / Telegram link clicks)
-     · Lead (form successfully saved by /.netlify/functions/submit-lead, once per
-       form per visit) · Search (Price Checker run, resale buy search).
-     • No personal data (name, email, phone, ID, free text) is ever sent to Meta.
+     META PIXEL — Pixel ID 935821579525864 (added 2026-12-12, consent-first 2026-12-12)
+     • Consent-first for ALL visitors: nothing is loaded from Meta and no request
+       is sent until the visitor clicks "Accept" in the cookie notice.
+       Choice kept in localStorage "dxb_cookie_consent" (granted / denied).
+     • "Cookie Settings" link in the footer (#dxb-cc-link) reopens the notice;
+       withdrawing revokes the Pixel, deletes the _fbp/_fbc cookies and reloads.
+     • autoConfig is off (no automatic button/metadata collection). Personal-data
+       query parameters (email, phone, name…) are stripped from the URL before the
+       Pixel loads. Event parameters never contain personal data.
+     • Events: PageView · ViewContent (launch sections, area details) · Contact
+       (WhatsApp/phone/email/Telegram clicks) · Lead (successful submit-lead, once
+       per form per visit) · Search (Price Checker, resale buy search).
      ============================================================ -->
 <script>
 (function(){
 if(window.__dxbPixelSetup)return; window.__dxbPixelSetup=true;
 var PIXEL_ID='935821579525864', CK='dxb_cookie_consent', loaded=false;
 
+/* remove personal-data query parameters from the address before the Pixel reads it */
+function cleanUrl(){
+ try{
+  var u=new URL(location.href), bad=/^(e?-?mail|email_address|phone|tel|mobile|whatsapp|wa|name|first_?name|last_?name|full_?name|fname|lname|passport|emirates_?id|dob|address)$/i, ch=false;
+  Array.from(u.searchParams.keys()).forEach(function(k){if(bad.test(k)){u.searchParams.delete(k);ch=true;}});
+  if(ch&&history.replaceState)history.replaceState(history.state,'',u.pathname+(u.searchParams.toString()?'?'+u.searchParams.toString():'')+u.hash);
+ }catch(e){}
+}
+
 function dxbLoadPixel(){
  if(loaded)return; loaded=true;
- /* <!-- Meta Pixel Code --> */
+ cleanUrl();
+ /* <!-- Meta Pixel Code --> (official base code; no-JS image fallback intentionally removed) */
  !function(f,b,e,v,n,t,s)
  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -1063,44 +1073,60 @@ function dxbLoadPixel(){
  t.src=v;s=b.getElementsByTagName(e)[0];
  s.parentNode.insertBefore(t,s)}(window, document,'script',
  'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('set', 'autoConfig', false, '935821579525864');
  fbq('init', '935821579525864');
  fbq('track', 'PageView');
  /* <!-- End Meta Pixel Code --> */
 }
 
-/* ---- consent (Europe only) ---- */
+/* ---- consent ---- */
 function getC(){try{return localStorage.getItem(CK)||'';}catch(e){return '';}}
 function setC(v){try{localStorage.setItem(CK,v);}catch(e){}}
-function needsConsent(){
- var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
- if(!tz)return false;
- return /^Europe\//.test(tz)||/^(Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Arctic\/Longyearbyen|Indian\/(Reunion|Mayotte)|America\/(Guadeloupe|Martinique|Cayenne))$/.test(tz);
+function delFbCookies(){
+ var host=location.hostname, parts=host.split('.'), doms=['',host,'.'+host];
+ if(parts.length>2)doms.push('.'+parts.slice(-2).join('.'));
+ ['_fbp','_fbc'].forEach(function(n){doms.forEach(function(d){
+  document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'+(d?'; domain='+d:'');});});
+}
+function withdraw(){
+ setC('denied');
+ if(loaded){try{window.fbq('consent','revoke');}catch(e){} delFbCookies(); location.reload();}
+ else delFbCookies();
 }
 function banner(){
- var lang=(document.documentElement.lang||'en').slice(0,2);
+ var old=document.getElementById('dxb-cc'); if(old)old.remove();
+ var lang=(document.documentElement.lang||'en').slice(0,2), cur=getC();
  var T={
-  en:['We use cookies (Meta Pixel) to measure visits and improve our ads. No data is shared unless you accept.','Accept','Decline'],
-  fa:['ما برای اندازه‌گیری بازدیدها و بهبود تبلیغات از کوکی (Meta Pixel) استفاده می‌کنیم. تا وقتی موافقت نکنید، هیچ داده‌ای ارسال نمی‌شود.','موافقم','نه، ممنون'],
-  ar:['نستخدم ملفات تعريف الارتباط (Meta Pixel) لقياس الزيارات وتحسين إعلاناتنا. لا تتم مشاركة أي بيانات ما لم توافق.','موافق','رفض']
- }[lang]||null; if(!T)T=['We use cookies (Meta Pixel) to measure visits and improve our ads. No data is shared unless you accept.','Accept','Decline'];
+  en:['We use cookies (Meta Pixel) to measure visits and improve our ads. Nothing is sent to Meta unless you accept. You can change this anytime via “Cookie Settings” at the bottom of the page.','Accept','Decline','Currently: accepted','Currently: declined'],
+  fa:['ما برای اندازه‌گیری بازدیدها و بهبود تبلیغات از کوکی (Meta Pixel) استفاده می‌کنیم. تا وقتی موافقت نکنید، هیچ داده‌ای به Meta ارسال نمی‌شود. هر زمان بخواهید می‌توانید از «تنظیمات کوکی» پایین صفحه نظرتان را تغییر دهید.','موافقم','نه، ممنون','وضعیت فعلی: موافقت شده','وضعیت فعلی: رد شده'],
+  ar:['نستخدم ملفات تعريف الارتباط (Meta Pixel) لقياس الزيارات وتحسين إعلاناتنا. لا يُرسل أي شيء إلى Meta ما لم توافق. يمكنك تغيير ذلك في أي وقت من «إعدادات ملفات تعريف الارتباط» أسفل الصفحة.','موافق','رفض','الحالة الحالية: موافق','الحالة الحالية: مرفوض']
+ }[lang]; if(!T)T=['We use cookies (Meta Pixel) to measure visits and improve our ads. Nothing is sent to Meta unless you accept. You can change this anytime via “Cookie Settings” at the bottom of the page.','Accept','Decline','Currently: accepted','Currently: declined'];
  var rtl=(lang==='fa'||lang==='ar');
  var d=document.createElement('div');
- d.id='dxb-cc'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookie consent');
- d.setAttribute('dir',rtl?'rtl':'ltr');
- d.style.cssText='position:fixed;left:16px;bottom:16px;z-index:9990;max-width:420px;background:#111;color:#f3f1ec;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:14px 16px;font-size:13px;line-height:1.55;box-shadow:0 8px 30px rgba(0,0,0,.5);font-family:'+(rtl?"'Vazirmatn',Tahoma,sans-serif":"'DM Sans',sans-serif");
+ d.id='dxb-cc'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookie consent'); d.setAttribute('dir',rtl?'rtl':'ltr');
+ d.style.cssText='position:fixed;left:16px;bottom:16px;z-index:9990;max-width:min(420px,calc(100vw - 104px));background:#111;color:#f3f1ec;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:14px 16px;font-size:13px;line-height:1.55;box-shadow:0 8px 30px rgba(0,0,0,.5);font-family:'+(rtl?"'Vazirmatn',Tahoma,sans-serif":"'DM Sans',sans-serif");
  var p=document.createElement('div'); p.textContent=T[0]; p.style.marginBottom='10px';
+ d.appendChild(p);
+ if(cur){var st=document.createElement('div');st.textContent=cur==='granted'?T[3]:T[4];st.style.cssText='font-size:11.5px;color:rgba(243,241,236,.55);margin-bottom:10px';d.appendChild(st);}
  var a=document.createElement('button'); a.type='button'; a.textContent=T[1];
  a.style.cssText='background:#5a7a3a;color:#fff;border:0;border-radius:6px;padding:7px 16px;font:inherit;cursor:pointer;margin-inline-end:8px';
  var n=document.createElement('button'); n.type='button'; n.textContent=T[2];
  n.style.cssText='background:transparent;color:rgba(243,241,236,.7);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:7px 14px;font:inherit;cursor:pointer';
  a.onclick=function(){setC('granted');d.remove();dxbLoadPixel();};
- n.onclick=function(){setC('denied');d.remove();};
- d.appendChild(p);d.appendChild(a);d.appendChild(n);
+ n.onclick=function(){d.remove();withdraw();};
+ d.appendChild(a);d.appendChild(n);
+ if(!document.getElementById('dxb-cc-css')){var cs=document.createElement('style');cs.id='dxb-cc-css';
+  cs.textContent='@media(max-width:700px){#dxb-cc{left:12px!important;right:12px!important;max-width:none!important;bottom:calc(84px + env(safe-area-inset-bottom))!important;z-index:2147483001!important;font-size:12.5px!important}}';
+  document.head.appendChild(cs);}
  document.body.appendChild(d);
 }
-var c=getC();
-if(c==='granted'||(!c&&!needsConsent())) dxbLoadPixel();
-else if(!c) document.addEventListener('DOMContentLoaded',banner);
+window.dxbCookieSettings=banner;
+if(getC()==='granted') dxbLoadPixel();
+document.addEventListener('DOMContentLoaded',function(){
+ if(!getC()) banner();
+ var l=document.getElementById('dxb-cc-link');
+ if(l) l.addEventListener('click',function(e){e.preventDefault();banner();});
+});
 
 /* ---- event helper: only when the Pixel is loaded, no personal data ---- */
 var recent={};
@@ -1198,9 +1224,6 @@ document.addEventListener('DOMContentLoaded',function(){
 });
 })();
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=935821579525864&ev=PageView&noscript=1"
-/></noscript>
 <!-- End Meta Pixel -->
 </head>
 <body>
@@ -4656,7 +4679,7 @@ Analyse Price — 4-Source Check
 </div>
 </div>
 </div>
-<div class="ft-bar">© 2026 AmirReza Hemmatian · Dubai Real Estate Expert · DLD Certified · dxbpropertyexpert.com</div>
+<div class="ft-bar">© 2026 AmirReza Hemmatian · Dubai Real Estate Expert · DLD Certified · dxbpropertyexpert.com <a id="dxb-cc-link" href="#cookie-settings" style="color:inherit;text-decoration:underline;text-underline-offset:2px;margin-inline-start:10px">Cookie Settings</a></div>
 </footer>
 <div class="mob">
 <a href="tel:+971542347774" style="background:var(--bg3);color:var(--w);border:1px solid var(--line)"><svg style="width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;flex-shrink:0" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12 19.79 19.79 0 01.21 3.38a2 2 0 012-2.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.49a16 16 0 006.61 6.61l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> Call</a>  <a href="https://t.me/amirrez_realtor" target="_blank" style="background:rgba(0,136,204,.3);color:#fff"><svg style="width:14px;height:14px;fill:currentColor;flex-shrink:0" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-2.012 9.483c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.875.738z"/></svg> TG</a>
