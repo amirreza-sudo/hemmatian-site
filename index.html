@@ -1033,6 +1033,175 @@ padding-right:36px!important;
 <meta name="apple-mobile-web-app-title" content="DXB Property">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="apple-touch-startup-image" href="/icon-512.png">
+<!-- ============================================================
+     META PIXEL — added 2026-12-12 (Pixel ID 935821579525864)
+     • Base code below is Meta's official snippet, unchanged, wrapped in
+       dxbLoadPixel() so it only runs once and only after consent where needed.
+     • Consent: visitors whose browser time zone is in Europe (EU/EEA/UK/CH and
+       neighbours) get a small cookie notice first; the Pixel loads only if they
+       click "Accept". Everyone else: Pixel loads on page load. Choice is kept in
+       localStorage key "dxb_cookie_consent".
+     • Events: PageView (base code) · ViewContent (launch sections in view, area
+       detail opened) · Contact (WhatsApp / phone / email / Telegram link clicks)
+     · Lead (form successfully saved by /.netlify/functions/submit-lead, once per
+       form per visit) · Search (Price Checker run, resale buy search).
+     • No personal data (name, email, phone, ID, free text) is ever sent to Meta.
+     ============================================================ -->
+<script>
+(function(){
+if(window.__dxbPixelSetup)return; window.__dxbPixelSetup=true;
+var PIXEL_ID='935821579525864', CK='dxb_cookie_consent', loaded=false;
+
+function dxbLoadPixel(){
+ if(loaded)return; loaded=true;
+ /* <!-- Meta Pixel Code --> */
+ !function(f,b,e,v,n,t,s)
+ {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+ if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+ n.queue=[];t=b.createElement(e);t.async=!0;
+ t.src=v;s=b.getElementsByTagName(e)[0];
+ s.parentNode.insertBefore(t,s)}(window, document,'script',
+ 'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '935821579525864');
+ fbq('track', 'PageView');
+ /* <!-- End Meta Pixel Code --> */
+}
+
+/* ---- consent (Europe only) ---- */
+function getC(){try{return localStorage.getItem(CK)||'';}catch(e){return '';}}
+function setC(v){try{localStorage.setItem(CK,v);}catch(e){}}
+function needsConsent(){
+ var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+ if(!tz)return false;
+ return /^Europe\//.test(tz)||/^(Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Arctic\/Longyearbyen|Indian\/(Reunion|Mayotte)|America\/(Guadeloupe|Martinique|Cayenne))$/.test(tz);
+}
+function banner(){
+ var lang=(document.documentElement.lang||'en').slice(0,2);
+ var T={
+  en:['We use cookies (Meta Pixel) to measure visits and improve our ads. No data is shared unless you accept.','Accept','Decline'],
+  fa:['ما برای اندازه‌گیری بازدیدها و بهبود تبلیغات از کوکی (Meta Pixel) استفاده می‌کنیم. تا وقتی موافقت نکنید، هیچ داده‌ای ارسال نمی‌شود.','موافقم','نه، ممنون'],
+  ar:['نستخدم ملفات تعريف الارتباط (Meta Pixel) لقياس الزيارات وتحسين إعلاناتنا. لا تتم مشاركة أي بيانات ما لم توافق.','موافق','رفض']
+ }[lang]||null; if(!T)T=['We use cookies (Meta Pixel) to measure visits and improve our ads. No data is shared unless you accept.','Accept','Decline'];
+ var rtl=(lang==='fa'||lang==='ar');
+ var d=document.createElement('div');
+ d.id='dxb-cc'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookie consent');
+ d.setAttribute('dir',rtl?'rtl':'ltr');
+ d.style.cssText='position:fixed;left:16px;bottom:16px;z-index:9990;max-width:420px;background:#111;color:#f3f1ec;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:14px 16px;font-size:13px;line-height:1.55;box-shadow:0 8px 30px rgba(0,0,0,.5);font-family:'+(rtl?"'Vazirmatn',Tahoma,sans-serif":"'DM Sans',sans-serif");
+ var p=document.createElement('div'); p.textContent=T[0]; p.style.marginBottom='10px';
+ var a=document.createElement('button'); a.type='button'; a.textContent=T[1];
+ a.style.cssText='background:#5a7a3a;color:#fff;border:0;border-radius:6px;padding:7px 16px;font:inherit;cursor:pointer;margin-inline-end:8px';
+ var n=document.createElement('button'); n.type='button'; n.textContent=T[2];
+ n.style.cssText='background:transparent;color:rgba(243,241,236,.7);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:7px 14px;font:inherit;cursor:pointer';
+ a.onclick=function(){setC('granted');d.remove();dxbLoadPixel();};
+ n.onclick=function(){setC('denied');d.remove();};
+ d.appendChild(p);d.appendChild(a);d.appendChild(n);
+ document.body.appendChild(d);
+}
+var c=getC();
+if(c==='granted'||(!c&&!needsConsent())) dxbLoadPixel();
+else if(!c) document.addEventListener('DOMContentLoaded',banner);
+
+/* ---- event helper: only when the Pixel is loaded, no personal data ---- */
+var recent={};
+function track(ev,params,key,ms){
+ if(!loaded||typeof window.fbq!=='function')return;
+ key=key||ev; var now=Date.now();
+ if(recent[key]&&now-recent[key]<(ms||1500))return; /* duplicate click / double fire */
+ recent[key]=now;
+ params=params||{}; params.site_lang=(document.documentElement.lang||'en').slice(0,2);
+ try{window.fbq('track',ev,params,{eventID:ev+'-'+now+'-'+Math.random().toString(36).slice(2,8)});}catch(e){}
+}
+function once(k){try{if(sessionStorage.getItem(k))return false;sessionStorage.setItem(k,'1');}catch(e){}return true;}
+window.dxbTrack=track;
+
+/* ---- Lead: successful submit-lead calls (all site forms go through it) ---- */
+if(window.fetch&&!window.fetch.__dxbWrapped){
+ var _f=window.fetch;
+ var wf=function(input,init){
+  var p=_f.apply(this,arguments);
+  try{
+   var url=typeof input==='string'?input:(input&&input.url)||'';
+   if(url.indexOf('/.netlify/functions/submit-lead')!==-1&&init&&typeof init.body==='string'){
+    var b={};try{b=JSON.parse(init.body)||{};}catch(e){}
+    var src=String(b.source||'website');
+    var role=String(b.role||'');
+    if(src!=='PRICE_CHECK'){ /* PRICE_CHECK = a registered visitor re-running the checker: a Search, not a new lead */
+     p.then(function(r){
+      if(r&&r.ok&&once('dxb_lead_'+src)) track('Lead',{content_name:src,content_category:role||'lead'},'Lead-'+src,5000);
+     }).catch(function(){});
+    }
+   }
+  }catch(e){}
+  return p;
+ };
+ wf.__dxbWrapped=true; window.fetch=wf;
+}
+
+document.addEventListener('DOMContentLoaded',function(){
+ /* ---- Contact: WhatsApp / phone / email / Telegram clicks ---- */
+ document.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest?e.target.closest('a[href]'):null; if(!a)return;
+  var h=a.getAttribute('href')||'', type='';
+  if(/^(https?:)?\/\/(wa\.me|api\.whatsapp\.com|chat\.whatsapp\.com|web\.whatsapp\.com)|^whatsapp:/i.test(h))type='WhatsApp';
+  else if(/^tel:/i.test(h))type='Phone';
+  else if(/^mailto:/i.test(h))type='Email';
+  else if(/^(https?:)?\/\/(t\.me|telegram\.me)\//i.test(h))type='Telegram';
+  if(type) track('Contact',{content_name:type},'Contact-'+type,2000);
+ },true);
+
+ /* ---- ViewContent: launch project sections seen on screen ---- */
+ var launches=[['pcf','Palm Central Frond D (Nakheel)'],['pjf','The Beach Collection Frond J (Nakheel)']];
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){
+   if(en.isIntersecting){var id=en.target.id,nm=en.target.getAttribute('data-px-name');
+    io.unobserve(en.target);
+    track('ViewContent',{content_name:nm,content_ids:[id],content_type:'product',content_category:'launch'},'VC-'+id,600000);}
+  });},{threshold:0.25});
+  launches.forEach(function(l){var el=document.getElementById(l[0]);if(el){el.setAttribute('data-px-name',l[1]);io.observe(el);}});
+ }
+
+ /* ---- ViewContent: area detail opened ---- */
+ if(typeof window.asOpen==='function'){
+  var _ao=window.asOpen;
+  window.asOpen=function(i){
+   var r=_ao.apply(this,arguments);
+   try{var it=document.querySelectorAll('#areas .as-item')[i];
+    var nm=it?((it.querySelector('.as-name')||{}).textContent||'').trim():'';
+    var slug=nm?nm.toLowerCase().replace(/\s+/g,'-'):'area-'+i;
+    track('ViewContent',{content_name:nm||slug,content_ids:[slug],content_type:'product',content_category:'area'},'VC-area-'+slug,600000);
+   }catch(e){}
+   return r;
+  };
+ }
+
+ /* ---- Search: Price Checker run and resale buy search ---- */
+ function val(id){var el=document.getElementById(id);return el?String(el.value||'').trim():'';}
+ function shown(id){var el=document.getElementById(id);return !!(el&&el.style.display==='block');}
+ if(typeof window.runPriceCheck==='function'){
+  var _rp=window.runPriceCheck;
+  window.runPriceCheck=function(){
+   var r=_rp.apply(this,arguments);
+   try{if(shown('pc-loading')){var area=val('pc-area')==='Other'?'Other':val('pc-area');
+    track('Search',{search_string:[val('pc-beds'),val('pc-type'),area].filter(Boolean).join(' | '),content_category:'price_checker'},'Search-pc',3000);}}catch(e){}
+   return r;
+  };
+ }
+ if(typeof window.buySearch==='function'){
+  var _bs=window.buySearch;
+  window.buySearch=function(){
+   var r=_bs.apply(this,arguments);
+   try{if(shown('bs3'))track('Search',{search_string:[val('bbeds'),val('btype')].filter(Boolean).join(' | ')||'any',content_category:'resale_buy'},'Search-buy',3000);}catch(e){}
+   return r;
+  };
+ }
+});
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=935821579525864&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 <nav>
