@@ -447,7 +447,11 @@
 "USD": "دلار",
 "29 key areas with yield, price per sqft and capital appreciation.": "۲۹ منطقه‌ی اصلی با بازده اجاره، قیمت هر فوت مربع و رشد ارزش ملک.",
 "<30s": "کمتر از ۳۰ ثانیه",
-"Projected growth": "رشد پیش‌بینی‌شده"
+"Projected growth": "رشد پیش‌بینی‌شده",
+"3-yr growth": "رشد ۳ ساله",
+"1.5-yr growth": "رشد ۱.۵ ساله",
+"2.5-yr growth": "رشد ۲.۵ ساله",
+"Growth": "رشد"
 },
 "attr": {
 "Your name": "نام شما",

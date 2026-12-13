@@ -447,7 +447,11 @@
 "USD": "دولار",
 "29 key areas with yield, price per sqft and capital appreciation.": "29 منطقة رئيسية مع العائد وسعر القدم المربعة ونمو قيمة العقار.",
 "<30s": "أقل من 30 ثانية",
-"Projected growth": "النمو المتوقع"
+"Projected growth": "النمو المتوقع",
+"3-yr growth": "نمو 3 سنوات",
+"1.5-yr growth": "نمو 1.5 سنة",
+"2.5-yr growth": "نمو 2.5 سنة",
+"Growth": "النمو"
 },
 "attr": {
 "Your name": "اسمك",
