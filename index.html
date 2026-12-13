@@ -1035,8 +1035,9 @@ padding-right:36px!important;
 <link rel="apple-touch-startup-image" href="/icon-512.png">
 <!-- ============================================================
      META PIXEL — Pixel ID 935821579525864 (added 2026-12-12, consent-first 2026-12-12)
-     • Consent-first for ALL visitors: nothing is loaded from Meta and no request
-       is sent until the visitor clicks "Accept" in the cookie notice.
+     • Cookie notice only for visitors from EU/EEA, UK, Switzerland (country from
+       /.netlify/functions/geo, browser time zone as backup). For them nothing is
+       loaded from Meta until they click "Accept". Other visitors: no pop-up.
        Choice kept in localStorage "dxb_cookie_consent" (granted / denied).
      • "Cookie Settings" link in the footer (#dxb-cc-link) reopens the notice;
        withdrawing revokes the Pixel, deletes the _fbp/_fbc cookies and reloads.
@@ -1121,9 +1122,36 @@ function banner(){
  document.body.appendChild(d);
 }
 window.dxbCookieSettings=banner;
-if(getC()==='granted') dxbLoadPixel();
+/* Notice only where the law requires opt-in consent: EU/EEA, UK, Switzerland
+   (+ EU outermost regions). Country comes from /.netlify/functions/geo; the browser
+   time zone is used as a backup. Everyone else: Pixel loads with no pop-up. */
+var EU=/^(AT|BE|BG|HR|CY|CZ|DK|EE|FI|FR|DE|GR|HU|IE|IT|LV|LT|LU|MT|NL|PL|PT|RO|SK|SI|ES|SE|IS|LI|NO|GB|UK|CH|GF|GP|MQ|RE|YT|MF|AX)$/;
+function tzEurope(){
+ var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+ return /^Europe\//.test(tz)||/^(Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Arctic\/Longyearbyen|Indian\/(Reunion|Mayotte)|America\/(Guadeloupe|Martinique|Cayenne))$/.test(tz);
+}
+var needBanner=false, decided=false, domReady=false;
+function decide(isEU){
+ if(decided)return; decided=true;
+ if(isEU){needBanner=true; if(domReady)banner();}
+ else dxbLoadPixel();
+}
+var c0=getC();
+if(c0==='granted') dxbLoadPixel();
+else if(!c0){
+ if(tzEurope()) decide(true);
+ else{
+  var done=false, t=setTimeout(function(){if(!done){done=true;decide(false);}},15000); /* only if the country check never answers */
+  try{
+   fetch('/.netlify/functions/geo',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
+    if(done)return; done=true; clearTimeout(t); decide(EU.test(String(j&&j.country||'').toUpperCase()));
+   }).catch(function(){if(!done){done=true;clearTimeout(t);decide(false);}});
+  }catch(e){if(!done){done=true;clearTimeout(t);decide(false);}}
+ }
+}
 document.addEventListener('DOMContentLoaded',function(){
- if(!getC()) banner();
+ domReady=true;
+ if(needBanner&&!getC()) banner();
  var l=document.getElementById('dxb-cc-link');
  if(l) l.addEventListener('click',function(e){e.preventDefault();banner();});
 });
