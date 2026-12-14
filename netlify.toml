@@ -4,3 +4,15 @@
   publish = "."
   command = "node scripts/build-i18n.mjs"
   functions = "netlify/functions"
+
+# Image folders that Google found in the page's scripts and reported as 404 (Search Console, Dec 2026).
+# They are not pages: send them to the launches section of the home page.
+[[redirects]]
+  from = "/img/palm-central-d/"
+  to = "/#launches"
+  status = 301
+
+[[redirects]]
+  from = "/img/palm-jebel-ali-frond-j/"
+  to = "/#launches"
+  status = 301

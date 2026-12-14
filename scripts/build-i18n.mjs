@@ -28,6 +28,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import vm from 'node:vm';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://dxbpropertyexpert.com';
@@ -152,6 +153,50 @@ const jsonld = lang => JSON.stringify({
   sameAs: ['https://www.instagram.com/amirreza_realtor', 'https://www.instagram.com/amirreza.hemmatian', 'https://t.me/amirrez_realtor'],
 });
 
+// Launch sections keep their own EN/FA/AR texts in a `var T={…}` block and switch them with JS.
+// Pre-fill those texts at build time too, so Google (which may not run the script) reads the
+// Farsi / Arabic page in its own language. The runtime switch still runs and sets the same text.
+function objAt(start) {            // evaluates the object literal that starts at src[start] === '{'
+  let i = start, d = 0, q = null;
+  for (; i < src.length; i++) {
+    const c = src[i];
+    if (q) { if (c === '\\') { i++; continue; } if (c === q) q = null; continue; }
+    if (c === '"' || c === "'" || c === '`') { q = c; continue; }
+    if (c === '{') d++; else if (c === '}') { d--; if (d === 0) break; }
+  }
+  return vm.runInNewContext('(' + src.slice(start, i + 1) + ')');
+}
+function launchDict(attr) {
+  const use = src.indexOf(`querySelectorAll('[data-${attr}]')`);
+  if (use < 0) return null;
+  const start = src.lastIndexOf('var T={', use);
+  if (start < 0) return null;
+  try {
+    const T = objAt(start + 6);
+    // extra texts (reservation wizard) kept in a second block `var T2={…}` after T
+    const t2 = src.indexOf('var T2={', start);
+    if (t2 > 0 && t2 < use + 20000) {
+      const T2 = objAt(t2 + 7);
+      for (const l of Object.keys(T2)) T[l] = Object.assign({}, T[l] || {}, T2[l]);
+    }
+    return T;
+  } catch (e) { console.warn(`launch dict ${attr}: ${e.message}`); return null; }
+}
+const LAUNCH = { pcf: launchDict('pcf'), pjf: launchDict('pjf') };
+function prefillLaunches(html, lang) {
+  let n = 0;
+  for (const [attr, T] of Object.entries(LAUNCH)) {
+    if (!T || !T[lang]) continue;
+    const re = new RegExp(`(<(\\w+)\\b[^>]*\\sdata-${attr}="([^"]+)"[^>]*>)([\\s\\S]*?)(</\\2>)`, 'g');
+    html = html.replace(re, (all, open, tag, key, inner, close) => {
+      const v = T[lang][key];
+      if (typeof v !== 'string' || new RegExp(`<${tag}\\b`, 'i').test(inner)) return all;
+      n++; return open + v + close;
+    });
+  }
+  return { html, n };
+}
+
 let total = 0;
 for (const lang of LANGS) {
   const dict = JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', `${lang}.json`), 'utf8'));
@@ -159,7 +204,8 @@ for (const lang of LANGS) {
   let html = src;
   const head = html.slice(0, html.indexOf('</head>'));
   let body = html.slice(html.indexOf('</head>'));
-  body = translateHtml(body, dict, missing);
+  const pre = prefillLaunches(body, lang);
+  body = translateHtml(pre.html, dict, missing);
 
   let h = head
     .replace(/<html[^>]*>/i, `<html lang="${lang}" dir="rtl">`)
