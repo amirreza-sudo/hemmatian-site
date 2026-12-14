@@ -147,8 +147,11 @@
     }
   }
 
-  async function sendMessage(text) {
+  // viaVoice=true only when the visitor spoke through the mic: then the reply
+  // is also read aloud. Typed messages always get a text-only reply.
+  async function sendMessage(text, viaVoice) {
     if (!text.trim()) return;
+    stopSpeaking();
     addMsg('user', text);
     textEl.value = '';
     history.push({ role: 'user', content: text });
@@ -179,12 +182,12 @@
     const reply = data.reply || (currentLang === 'fa' ? 'مشکلی پیش اومد، لطفا دوباره امتحان کنید.' : 'Something went wrong, please try again.');
     addMsg('bot', reply);
     history.push({ role: 'assistant', content: reply });
-    speak(reply);
+    if (viaVoice === true) speak(reply);
   }
 
-  sendBtn.addEventListener('click', () => sendMessage(textEl.value));
+  sendBtn.addEventListener('click', () => sendMessage(textEl.value, false));
   textEl.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMessage(textEl.value); }
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMessage(textEl.value, false); }
   });
 
   // ── Voice input (Web Speech API) ───────────────────────
@@ -235,7 +238,7 @@
 
     recognizer.onresult = (e) => {
       const transcript = e.results[0][0].transcript;
-      sendMessage(transcript);
+      sendMessage(transcript, true);
     };
     recognizer.onend = () => { recognizing = false; micBtn.classList.remove('rec'); };
     recognizer.onerror = (e) => {
@@ -246,6 +249,7 @@
 
     micBtn.addEventListener('click', async () => {
       if (recognizing) { recognizer.stop(); return; }
+      stopSpeaking();
       const perm = await ensureMicPermission();
       if (!perm.ok) {
         addMsg('bot', micErrorMessage(perm.reason));
@@ -267,8 +271,16 @@
   }
 
   // ── Voice output (TTS) ──────────────────────────────────
+  function stopSpeaking() {
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+  }
+  // Typing in the box, or closing the chat, silences any reply being read aloud.
+  textEl.addEventListener('input', stopSpeaking);
+  btn.addEventListener('click', () => { if (!panel.classList.contains('open')) stopSpeaking(); });
+
   function speak(text) {
     if (!window.speechSynthesis) return;
+    stopSpeaking();
     const utter = new SpeechSynthesisUtterance(text);
     utter.lang = LANGS[currentLang].code;
     window.speechSynthesis.speak(utter);
