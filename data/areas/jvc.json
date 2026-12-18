@@ -1,0 +1,89 @@
+{
+  "slug": "jvc",
+  "image": "/img/areas/jvc.jpg",
+  "asOf": "2026-12-18",
+  "kpi": { "yield": "7.5%", "psf": "AED 1,233", "growth3y": "+31.4%", "deals12m": "10,037" },
+  "priceBars": [["2023-11", 938], ["2025-11", 1310, "approx"], ["2026-11", 1233]],
+  "offplan": [
+    { "n": "Serenz by Danube", "dev": "Danube Properties", "c": 86, "beds": [0, 2], "p": "929K – 2.49M", "f": "2,433", "h": "2029-12",
+      "pp": { "en": "10% down · 59% during construction · 1% on handover · 30% after handover (1% monthly plan)",
+              "fa": "۱۰٪ پیش‌پرداخت · ۵۹٪ حین ساخت · ۱٪ تحویل · ۳۰٪ بعد از تحویل (طرح ۱٪ ماهانه)",
+              "ar": "10% دفعة أولى · 59% أثناء البناء · 1% عند التسليم · 30% بعد التسليم (خطة 1% شهرياً)" } },
+    { "n": "Oxford Cove", "dev": "Iman Developers", "c": 35, "beds": [0, 2], "p": "656K – 2.20M", "f": "1,633", "h": "2029-03",
+      "pp": { "en": "20% down · 30% during construction · 50% on handover",
+              "fa": "۲۰٪ پیش‌پرداخت · ۳۰٪ حین ساخت · ۵۰٪ هنگام تحویل",
+              "ar": "20% دفعة أولى · 30% أثناء البناء · 50% عند التسليم" } },
+    { "n": "Stax Towers", "dev": "Pasha One Development", "c": 16, "beds": [0, 2], "p": "730K – 2.13M", "f": "1,506", "h": "2028-03",
+      "pp": { "en": "Includes a post-handover payment plan",
+              "fa": "همراه با طرح پرداخت بعد از تحویل",
+              "ar": "تشمل خطة دفع بعد التسليم" } },
+    { "n": "Binghatti Etherea", "dev": "Binghatti Developers", "c": 13, "beds": [0, 2], "p": "765K – 1.77M", "f": "2,004", "h": "2027-12",
+      "pp": { "en": "50% during construction · 50% on handover",
+              "fa": "۵۰٪ حین ساخت · ۵۰٪ هنگام تحویل",
+              "ar": "50% أثناء البناء · 50% عند التسليم" } }
+  ],
+  "ready": [
+    { "n": "AB Cavalier", "c": 8, "beds": [0, 1], "p": "471K – 1.13M", "f": "1,314" },
+    { "n": "Bloom Towers", "c": 6, "beds": [0, 2], "p": "515K – 1.53M", "f": "1,298" },
+    { "n": "Helvetia Residences", "c": 6, "beds": [0, 3], "p": "801K – 1.85M", "f": "1,254" },
+    { "n": "Emirates Gardens 2", "c": 5, "beds": [0, 1], "p": "415K – 970K", "f": "939" }
+  ],
+  "topPeriod": { "from": "2026-11-23", "to": "2026-12-16" },
+  "rents": [
+    ["studio", 45395, 43160, 8894],
+    ["1br", 67099, 62395, 17254],
+    ["2br", 96840, 88284, 4876],
+    ["3br", 130000, 123500, 554],
+    ["villa", 171247, 174250, 1028]
+  ],
+  "rentMonth": "2026-11",
+  "facts": { "median": "AED 1.03M", "districts": { "en": "Districts 10 and 11", "fa": "دیستریکت ۱۰ و ۱۱", "ar": "الحيّان 10 و11" } },
+  "compare": { "downtown": "5.4%", "hills": "5.9%" },
+  "text": {
+    "en": {
+      "name": "Jumeirah Village Circle (JVC)",
+      "short": "JVC",
+      "title": "Buy & Rent in JVC Dubai | Prices, 7.5% Yield, Rents & Top Projects | AmirReza Hemmatian",
+      "desc": "JVC Dubai property guide updated from DLD data: price per sq ft, 7.5% rental yield, average rents for studios to villas, and this month's best-selling off-plan and ready projects.",
+      "h1": "Buy & rent in <em>Jumeirah Village Circle (JVC)</em>",
+      "intro": "Dubai's most traded apartment community, with high rental yields and entry prices below the central districts. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+      "about": "A circular community between Al Khail Road and Sheikh Mohammed Bin Zayed Road, made up mostly of studio to two-bedroom apartments plus a set of townhouses and villas. It is a first choice for rental investors, with a higher yield than Downtown ({downtown}) and Dubai Hills ({hills}).",
+      "faq": [
+        ["Can foreigners buy property in JVC?", "Yes. JVC is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."],
+        ["How much is rent for a one-bedroom in JVC?", "New one-bedroom leases registered in November 2026 had a median of about AED 67,000 a year; studios about AED 45,000 and two-bedrooms about AED 97,000."],
+        ["Off-plan or ready in JVC?", "Off-plan starts with a 10–20% down payment and instalments; a ready unit earns rent from day one. Most JVC sales this month were off-plan."],
+        ["Does buying in JVC qualify for a Golden Visa?", "The property Golden Visa needs a value of at least AED 2 million. A JVC townhouse, or several apartments together, can reach it."]
+      ]
+    },
+    "fa": {
+      "name": "جی‌وی‌سی (JVC)",
+      "short": "جی‌وی‌سی",
+      "title": "خرید و اجاره در JVC دبی | قیمت، بازده ۷٫۵٪، اجاره و پروژه‌های پرفروش | امیررضا همتیان",
+      "desc": "راهنمای ملک در جی‌وی‌سی دبی با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۷٫۵٪، میانگین اجاره از استودیو تا ویلا و پرفروش‌ترین پروژه‌های آف‌پلن و آماده‌ی این ماه.",
+      "h1": "خرید و اجاره در <em>جی‌وی‌سی (JVC)</em> دبی",
+      "intro": "پرمعامله‌ترین منطقه‌ی آپارتمانی دبی، با بازده اجاره‌ی بالا و قیمت ورود پایین‌تر از مناطق مرکزی. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+      "about": "شهرکی دایره‌ای بین بزرگراه الخیل و شیخ محمد بن زاید؛ بیشتر آپارتمان استودیو تا دوخوابه و تعدادی تاون‌هاوس و ویلا. انتخاب اول سرمایه‌گذاران اجاره‌ای، با بازده بالاتر از داون‌تاون ({downtown}) و دبی هیلز ({hills}).",
+      "faq": [
+        ["ایرانی‌ها و خارجی‌ها می‌توانند در جی‌وی‌سی ملک بخرند؟", "بله. جی‌وی‌سی منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."],
+        ["اجاره‌ی یک آپارتمان یک‌خوابه در جی‌وی‌سی چقدر است؟", "میانه‌ی قراردادهای جدید در نوامبر ۲۰۲۶ حدود ۶۷ هزار درهم در سال بوده؛ استودیو حدود ۴۵ هزار و دوخوابه حدود ۹۷ هزار درهم."],
+        ["آف‌پلن بخرم یا آماده؟", "آف‌پلن با پیش‌پرداخت ۱۰ تا ۲۰٪ و اقساط شروع می‌شود؛ واحد آماده از روز اول اجاره می‌دهد. این ماه بیشتر معاملات جی‌وی‌سی آف‌پلن بوده‌اند."],
+        ["با خرید در جی‌وی‌سی ویزای طلایی می‌گیرم؟", "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است؛ یک تاون‌هاوس یا چند آپارتمان با هم در جی‌وی‌سی به این حد می‌رسد."]
+      ]
+    },
+    "ar": {
+      "name": "قرية جميرا الدائرية (JVC)",
+      "short": "JVC",
+      "title": "شراء وإيجار في JVC دبي | الأسعار، عائد 7.5%، الإيجارات وأفضل المشاريع | أمير رضا همتيان",
+      "desc": "دليل العقارات في قرية جميرا الدائرية من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 7.5%، متوسط الإيجارات من الاستوديو إلى الفيلا، وأكثر مشاريع على الخارطة والجاهزة مبيعاً هذا الشهر.",
+      "h1": "شراء وإيجار في <em>قرية جميرا الدائرية (JVC)</em>",
+      "intro": "أكثر مجتمعات الشقق تداولاً في دبي، بعائد إيجاري مرتفع وأسعار دخول أقل من المناطق المركزية. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+      "about": "مجتمع دائري بين شارع الخيل وشارع الشيخ محمد بن زايد، معظمه شقق من الاستوديو إلى غرفتين مع مجموعة من التاون هاوس والفلل. الخيار الأول لمستثمري الإيجار، بعائد أعلى من داون تاون ({downtown}) ودبي هيلز ({hills}).",
+      "faq": [
+        ["هل يمكن للأجانب شراء عقار في JVC؟", "نعم. قرية جميرا الدائرية منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."],
+        ["كم إيجار شقة بغرفة نوم واحدة في JVC؟", "بلغ وسيط عقود الإيجار الجديدة المسجلة في نوفمبر 2026 نحو 67,000 درهم سنوياً؛ الاستوديو نحو 45,000 وغرفتان نحو 97,000 درهم."],
+        ["على الخارطة أم جاهز؟", "يبدأ العقار على الخارطة بدفعة أولى 10–20% وأقساط؛ والوحدة الجاهزة تدرّ إيجاراً من اليوم الأول. معظم مبيعات JVC هذا الشهر كانت على الخارطة."],
+        ["هل يؤهل الشراء في JVC للإقامة الذهبية؟", "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم؛ ويمكن لتاون هاوس أو عدة شقق معاً في JVC بلوغها."]
+      ]
+    }
+  }
+}
