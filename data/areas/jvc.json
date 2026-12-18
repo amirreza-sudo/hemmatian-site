@@ -1,6 +1,6 @@
 {
   "slug": "jvc",
-  "image": "/img/areas/jvc.jpg",
+  "image": "/img/areas/jvc-hq.webp",
   "asOf": "2026-12-18",
   "kpi": { "yield": "7.5%", "psf": "AED 1,233", "growth3y": "+31.4%", "deals12m": "10,037" },
   "priceBars": [["2023-11", 938], ["2025-11", 1310, "approx"], ["2026-11", 1233]],

@@ -252,7 +252,7 @@ ${alt}
       <p>${esc(t.intro)}</p>
       <div class="btns"><a class="btn b1" href="${WA}">${u.wa}</a><a class="btn b2" href="#rent">${u.toRent}</a></div>
     </div>
-    <div class="ph"><img src="${d.image}" width="1920" height="1114" alt="${esc(t.name)}" fetchpriority="high"><span>${esc(d.text.en.name)}</span></div>
+    <div class="ph"><img src="${d.image}" width="1600" height="928" alt="${esc(t.name)}" fetchpriority="high"><span>${esc(d.text.en.name)}</span></div>
   </div>
   <div class="kpi">
     <div class="y"><b>${d.kpi.yield}</b><span>${u.kYield}</span></div>
