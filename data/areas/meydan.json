@@ -1,0 +1,273 @@
+{
+ "slug": "meydan",
+ "image": "/img/areas/meydan-hq.webp",
+ "asOf": "2026-12-18",
+ "kpiSrc": "pf",
+ "kpi": {
+  "yield": "7.0%",
+  "psf": "AED 1,914",
+  "growth3y": "+20.0%",
+  "deals12m": "1,684"
+ },
+ "priceBars": [
+  [
+   "2023-Q4",
+   1598
+  ],
+  [
+   "2024-Q4",
+   1993
+  ],
+  [
+   "2025-Q4",
+   2023
+  ],
+  [
+   "2026-Q4",
+   1918
+  ]
+ ],
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter:",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل:",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع:"
+ },
+ "offplan": [
+  {
+   "n": "Azizi Riviera",
+   "dev": "Azizi Developments",
+   "c": 74,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "0.50M – 9.11M",
+   "f": "1,916",
+   "pp": {
+    "en": "Most towers: 10% down · 20% during construction · 70% on handover",
+    "fa": "بیشتر برج‌ها: ۱۰٪ پیش‌پرداخت · ۲۰٪ حین ساخت · ۷۰٪ هنگام تحویل",
+    "ar": "معظم الأبراج: 10% دفعة أولى · 20% أثناء البناء · 70% عند التسليم"
+   }
+  },
+  {
+   "n": "The Caden by Prescott",
+   "dev": "Prescott Real Estate Development",
+   "c": 31,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.53M – 3.24M",
+   "f": "2,249",
+   "h": "2028-05",
+   "pp": {
+    "en": "20% down · 40% during construction · 40% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۴۰٪ حین ساخت · ۴۰٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 40% أثناء البناء · 40% عند التسليم"
+   }
+  },
+  {
+   "n": "Rabdan Avenue",
+   "dev": "Rabdan Developments",
+   "c": 22,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.22M – 3.35M",
+   "f": "2,200",
+   "pp": {
+    "en": "10% down · 30% during construction · 60% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۳۰٪ حین ساخت · ۶۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 30% أثناء البناء · 60% عند التسليم"
+   }
+  },
+  {
+   "n": "Future Residence",
+   "dev": "True Future",
+   "c": 7,
+   "beds": [
+    1,
+    1
+   ],
+   "p": "1.25M – 1.56M",
+   "f": "2,071",
+   "h": "2027-06",
+   "pp": {
+    "en": "15% down · 35% during construction · 50% on handover",
+    "fa": "۱۵٪ پیش‌پرداخت · ۳۵٪ حین ساخت · ۵۰٪ هنگام تحویل",
+    "ar": "15% دفعة أولى · 35% أثناء البناء · 50% عند التسليم"
+   }
+  }
+ ],
+ "ready": [
+  {
+   "n": "Azizi Riviera",
+   "c": 227,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "0.49M – 3.11M",
+   "f": "1,902"
+  },
+  {
+   "n": "The Polo Residence",
+   "c": 11,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.10M – 3.90M",
+   "f": "1,565"
+  },
+  {
+   "n": "Grand Views (villas)",
+   "c": 9,
+   "beds": [
+    4,
+    6
+   ],
+   "p": "5.30M – 12.50M",
+   "f": "2,041"
+  },
+  {
+   "n": "Azizi Gardens",
+   "c": 3,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "0.82M – 1.32M",
+   "f": "1,816"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-09-18",
+  "to": "2026-12-17"
+ },
+ "rents": [
+  [
+   "studio",
+   45909,
+   47708,
+   4589
+  ],
+  [
+   "1br",
+   70249,
+   74499,
+   2838
+  ],
+  [
+   "2br",
+   100106,
+   118134,
+   1214
+  ],
+  [
+   "3br",
+   122500,
+   144900,
+   255
+  ],
+  [
+   "villa",
+   260000,
+   289000,
+   219
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 1.19M",
+  "districts": {
+   "en": "Meydan One, Meydan Avenue, Meydan Horizon",
+   "fa": "میدان وان، میدان اونیو، میدان هورایزن",
+   "ar": "ميدان ون، ميدان أفينيو، ميدان هورايزن"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Meydan",
+   "short": "Meydan",
+   "title": "Buy & Rent in Meydan Dubai | Prices, 7.0% Yield, Rents & Top Projects | AmirReza Hemmatian",
+   "desc": "Meydan property guide from DLD data: price per sq ft, 7.0% rental yield, average rents from studios to villas, and the best-selling off-plan and ready projects, including Azizi Riviera.",
+   "h1": "Buy & rent in <em>Meydan</em>",
+   "intro": "A waterfront district in Mohammed Bin Rashid City, about ten minutes from Downtown, built around the Meydan racecourse, lagoons and the Riviera canal. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Meydan One, home to the Azizi Riviera waterfront towers, Meydan Avenue and the new Meydan Horizon district, plus gated villa communities. It suits investors who want a central location at a lower price per square foot than Downtown, with rental yields around 7%.",
+   "faq": [
+    [
+     "Can foreigners buy property in Meydan?",
+     "Yes. Meydan is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent for a one-bedroom in Meydan?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 70,000 a year; studios about AED 46,000 and two-bedrooms about AED 100,000."
+    ],
+    [
+     "Off-plan or ready in Meydan?",
+     "Off-plan projects here often ask for only 10–20% down, with the larger share paid at handover; ready units in Azizi Riviera earn rent from day one. In the last three months most sales were ready units."
+    ],
+    [
+     "Does buying in Meydan qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. Larger apartments and the villas in Meydan reach it, or several apartments bought together."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "میدان",
+   "short": "میدان",
+   "title": "خرید و اجاره در میدان دبی | قیمت، بازده ۷٪، اجاره و پروژه‌های پرفروش | امیررضا همتیان",
+   "desc": "راهنمای ملک در میدان با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۷٪، میانگین اجاره از استودیو تا ویلا و پرفروش‌ترین پروژه‌های آف‌پلن و آماده، از جمله عزیزی ریویرا.",
+   "h1": "خرید و اجاره در <em>میدان</em> دبی",
+   "intro": "منطقه‌ای کنار آب در شهر محمد بن راشد، حدود ده دقیقه تا داون‌تاون، ساخته‌شده اطراف پیست میدان، دریاچه‌ها و کانال ریویرا. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "میدان وان با برج‌های کنار آب عزیزی ریویرا، میدان اونیو و منطقه‌ی جدید میدان هورایزن، به‌علاوه‌ی شهرک‌های ویلایی دروازه‌دار. مناسب سرمایه‌گذارانی که موقعیت مرکزی با قیمت هر فوت کمتر از داون‌تاون و بازده اجاره‌ی حدود ۷٪ می‌خواهند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در میدان ملک بخرند؟",
+     "بله. میدان منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره‌ی یک آپارتمان یک‌خوابه در میدان چقدر است؟",
+     "میانه‌ی قراردادهای جدید در نوامبر ۲۰۲۶ حدود ۷۰ هزار درهم در سال بوده؛ استودیو حدود ۴۶ هزار و دوخوابه حدود ۱۰۰ هزار درهم."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "پروژه‌های آف‌پلن اینجا اغلب فقط ۱۰ تا ۲۰٪ پیش‌پرداخت می‌خواهند و سهم بزرگ‌تر هنگام تحویل پرداخت می‌شود؛ واحدهای آماده‌ی عزیزی ریویرا از روز اول اجاره می‌دهند. در سه ماه اخیر بیشتر معاملات واحد آماده بوده است."
+    ],
+    [
+     "با خرید در میدان ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است؛ آپارتمان‌های بزرگ‌تر و ویلاهای میدان، یا چند آپارتمان با هم، به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "ميدان",
+   "short": "ميدان",
+   "title": "شراء وإيجار في ميدان دبي | الأسعار، عائد 7.0%، الإيجارات وأفضل المشاريع | أمير رضا همتيان",
+   "desc": "دليل العقارات في ميدان من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 7.0%، متوسط الإيجارات من الاستوديو إلى الفيلا، وأكثر المشاريع مبيعاً على الخارطة والجاهزة، ومنها عزيزي ريفييرا.",
+   "h1": "شراء وإيجار في <em>ميدان</em>",
+   "intro": "منطقة على الواجهة المائية في مدينة محمد بن راشد، على بعد نحو عشر دقائق من داون تاون، حول مضمار ميدان والبحيرات وقناة ريفييرا. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "ميدان ون حيث أبراج عزيزي ريفييرا المطلة على الماء، وميدان أفينيو، وحي ميدان هورايزن الجديد، إضافة إلى مجمعات فلل مسوّرة. تناسب المستثمرين الباحثين عن موقع مركزي بسعر للقدم أقل من داون تاون، وعائد إيجاري يقارب 7%.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في ميدان؟",
+     "نعم. ميدان منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم إيجار شقة بغرفة نوم واحدة في ميدان؟",
+     "بلغ وسيط عقود الإيجار الجديدة في نوفمبر 2026 نحو 70,000 درهم سنوياً؛ والاستوديو نحو 46,000 وغرفتان نحو 100,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "كثير من المشاريع على الخارطة هنا تطلب دفعة أولى 10–20% فقط، ويُدفع الجزء الأكبر عند التسليم؛ والوحدات الجاهزة في عزيزي ريفييرا تدرّ إيجاراً من اليوم الأول. معظم مبيعات الأشهر الثلاثة الأخيرة كانت وحدات جاهزة."
+    ],
+    [
+     "هل يؤهل الشراء في ميدان للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم؛ وتبلغها الشقق الأكبر والفلل في ميدان، أو عدة شقق معاً."
+    ]
+   ]
+  }
+ }
+}

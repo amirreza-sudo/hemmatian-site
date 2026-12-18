@@ -1,0 +1,261 @@
+{
+ "slug": "dubai-south",
+ "image": "/img/areas/dubai-south-hq.webp",
+ "asOf": "2026-12-18",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "6.2%",
+  "psf": "AED 1,097",
+  "growth3y": "+30.8%",
+  "deals12m": "13,880"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   839
+  ],
+  [
+   "2026-11",
+   1097
+  ]
+ ],
+ "offplan": [
+  {
+   "n": "Azizi Venice",
+   "dev": "Azizi Developments",
+   "c": 177,
+   "beds": [
+    0,
+    2
+   ],
+   "p": "480K – 2.25M",
+   "f": "1,729",
+   "pp": {
+    "en": "Most towers: 10% down · 40% during construction · 50% on handover",
+    "fa": "بیشتر برج‌ها: ۱۰٪ پیش‌پرداخت · ۴۰٪ حین ساخت · ۵۰٪ هنگام تحویل",
+    "ar": "معظم الأبراج: 10% دفعة أولى · 40% أثناء البناء · 50% عند التسليم"
+   }
+  },
+  {
+   "n": "Hayat (townhouses)",
+   "dev": "Dubai South Properties",
+   "c": 26,
+   "beds": [
+    4,
+    5
+   ],
+   "p": "4.47M – 8.50M",
+   "f": "1,431",
+   "h": "2029-03",
+   "pp": {
+    "en": "5% down · 35% during construction · 30% on handover · 30% over 2 years after handover",
+    "fa": "۵٪ پیش‌پرداخت · ۳۵٪ حین ساخت · ۳۰٪ هنگام تحویل · ۳۰٪ در ۲ سال بعد از تحویل",
+    "ar": "5% دفعة أولى · 35% أثناء البناء · 30% عند التسليم · 30% على سنتين بعد التسليم"
+   }
+  },
+  {
+   "n": "Calisi",
+   "dev": "Zoya Developments",
+   "c": 19,
+   "beds": [
+    0,
+    2
+   ],
+   "p": "530K – 1.19M",
+   "f": "1,491",
+   "h": "2027-Q3",
+   "pp": {
+    "en": "20% down · 28% during construction · 10% on handover · 42% after handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۲۸٪ حین ساخت · ۱۰٪ هنگام تحویل · ۴۲٪ بعد از تحویل",
+    "ar": "20% دفعة أولى · 28% أثناء البناء · 10% عند التسليم · 42% بعد التسليم"
+   }
+  },
+  {
+   "n": "Golf Trails (Emaar South)",
+   "dev": "Emaar Properties",
+   "c": 9,
+   "beds": [
+    2,
+    3
+   ],
+   "p": "1.80M – 3.33M",
+   "f": "1,787",
+   "h": "2030-10",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  }
+ ],
+ "ready": [
+  {
+   "n": "The Pulse",
+   "c": 16,
+   "beds": [
+    0,
+    5
+   ],
+   "p": "450K – 6.10M",
+   "f": "1,046"
+  },
+  {
+   "n": "Celestia",
+   "c": 8,
+   "beds": [
+    0,
+    1
+   ],
+   "p": "500K – 860K",
+   "f": "1,134"
+  },
+  {
+   "n": "MAG 5 Boulevard",
+   "c": 7,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "400K – 1.60M",
+   "f": "1,092"
+  },
+  {
+   "n": "Parkside (Emaar South villas)",
+   "c": 5,
+   "beds": [
+    3,
+    4
+   ],
+   "p": "2.00M – 3.00M",
+   "f": "1,427"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-11-18",
+  "to": "2026-12-17"
+ },
+ "rents": [
+  [
+   "studio",
+   38000,
+   39705,
+   1478
+  ],
+  [
+   "1br",
+   52000,
+   50635,
+   1991
+  ],
+  [
+   "2br",
+   75331,
+   76767,
+   1663
+  ],
+  [
+   "3br",
+   105000,
+   110000,
+   309
+  ],
+  [
+   "villa",
+   126744,
+   131675,
+   2106
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 857K",
+  "districts": {
+   "en": "Golf District (Azizi Venice), Residential District, Emaar South",
+   "fa": "گلف دیستریکت (عزیزی ونیز)، رزیدنشیال دیستریکت، اعمار ساوث",
+   "ar": "حي الغولف (عزيزي فينيسيا)، الحي السكني، إعمار ساوث"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Dubai South",
+   "short": "Dubai South",
+   "title": "Buy & Rent in Dubai South | Prices, 6.2% Yield, Rents & Top Projects | AmirReza Hemmatian",
+   "desc": "Dubai South property guide from DLD data: price per sq ft, 6.2% rental yield, prices up 30.8% in 3 years, average rents, and the best-selling off-plan and ready projects such as Azizi Venice.",
+   "h1": "Buy & rent in <em>Dubai South</em>",
+   "intro": "The fast-growing city around Al Maktoum International Airport and Expo City, and the closest established community to Palm Jebel Ali. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Waterfront Azizi Venice, The Pulse beachfront, Emaar South's golf community and the Hayat townhouses, with some of the lowest entry prices in Dubai. It suits first-time investors and families looking for space, and buyers who expect the expanding airport and Palm Jebel Ali to keep demand rising.",
+   "faq": [
+    [
+     "Can foreigners buy property in Dubai South?",
+     "Yes. The residential parts of Dubai South are freehold and open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent for a one-bedroom in Dubai South?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 52,000 a year; studios about AED 38,000 and villas or townhouses about AED 127,000."
+    ],
+    [
+     "Off-plan or ready in Dubai South?",
+     "Most sales here are off-plan, often with post-handover plans that spread payments for years after you receive the keys; ready units in The Pulse and MAG 5 earn rent from day one."
+    ],
+    [
+     "Why is Dubai South linked to Palm Jebel Ali?",
+     "Dubai South sits close to Palm Jebel Ali and Al Maktoum International Airport, so it is the nearest place to buy today at much lower prices per square foot in the same growth corridor."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دبی ساوث",
+   "short": "دبی ساوث",
+   "title": "خرید و اجاره در دبی ساوث | قیمت، بازده ۶٫۲٪، اجاره و پروژه‌های پرفروش | امیررضا همتیان",
+   "desc": "راهنمای ملک در دبی ساوث با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۶٫۲٪، رشد ۳۰٫۸٪ قیمت در ۳ سال، میانگین اجاره و پرفروش‌ترین پروژه‌های آف‌پلن و آماده مثل عزیزی ونیز.",
+   "h1": "خرید و اجاره در <em>دبی ساوث</em>",
+   "intro": "شهر رو به رشد اطراف فرودگاه بین‌المللی آل مکتوم و اکسپو سیتی، و نزدیک‌ترین منطقه‌ی جاافتاده به پالم جبل علی. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "عزیزی ونیز کنار آب، د پالس بیچ‌فرانت، شهرک گلف اعمار ساوث و تاون‌هاوس‌های حیات؛ با یکی از پایین‌ترین قیمت‌های ورود در دبی. مناسب سرمایه‌گذاران تازه‌کار، خانواده‌هایی که فضای بیشتر می‌خواهند و خریدارانی که توسعه‌ی فرودگاه و پالم جبل علی را موتور رشد تقاضا می‌دانند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در دبی ساوث ملک بخرند؟",
+     "بله. بخش‌های مسکونی دبی ساوث فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره‌ی یک آپارتمان یک‌خوابه در دبی ساوث چقدر است؟",
+     "میانه‌ی قراردادهای جدید در نوامبر ۲۰۲۶ حدود ۵۲ هزار درهم در سال بوده؛ استودیو حدود ۳۸ هزار و ویلا یا تاون‌هاوس حدود ۱۲۷ هزار درهم."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "بیشتر معاملات اینجا آف‌پلن است، اغلب با طرح پرداخت بعد از تحویل که اقساط را تا چند سال بعد از گرفتن کلید ادامه می‌دهد؛ واحدهای آماده در د پالس و مگ ۵ از روز اول اجاره می‌دهند."
+    ],
+    [
+     "دبی ساوث چه ربطی به پالم جبل علی دارد؟",
+     "دبی ساوث نزدیک پالم جبل علی و فرودگاه آل مکتوم است؛ یعنی نزدیک‌ترین جایی که امروز می‌شود در همین مسیر رشد، با قیمت هر فوت بسیار پایین‌تر، خرید کرد."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "دبي الجنوب",
+   "short": "دبي الجنوب",
+   "title": "شراء وإيجار في دبي الجنوب | الأسعار، عائد 6.2%، الإيجارات وأفضل المشاريع | أمير رضا همتيان",
+   "desc": "دليل العقارات في دبي الجنوب من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 6.2%، نمو الأسعار 30.8% خلال 3 سنوات، متوسط الإيجارات، وأكثر المشاريع مبيعاً مثل عزيزي فينيسيا.",
+   "h1": "شراء وإيجار في <em>دبي الجنوب</em>",
+   "intro": "المدينة سريعة النمو حول مطار آل مكتوم الدولي وإكسبو سيتي، وأقرب مجتمع قائم إلى نخلة جبل علي. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "عزيزي فينيسيا على الواجهة المائية، وذا بلس بيتشفرونت، ومجتمع الغولف في إعمار ساوث، وتاون هاوس حياة، مع بعض أقل أسعار الدخول في دبي. تناسب المستثمرين الجدد والعائلات الباحثة عن مساحة، ومن يرى في توسعة المطار ونخلة جبل علي محركاً لنمو الطلب.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في دبي الجنوب؟",
+     "نعم. الأجزاء السكنية في دبي الجنوب تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم إيجار شقة بغرفة نوم واحدة في دبي الجنوب؟",
+     "بلغ وسيط عقود الإيجار الجديدة في نوفمبر 2026 نحو 52,000 درهم سنوياً؛ والاستوديو نحو 38,000 والفلل أو التاون هاوس نحو 127,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "معظم المبيعات هنا على الخارطة، وكثير منها بخطط دفع بعد التسليم تمتد لسنوات بعد استلام المفتاح؛ والوحدات الجاهزة في ذا بلس وماج 5 تدرّ إيجاراً من اليوم الأول."
+    ],
+    [
+     "ما علاقة دبي الجنوب بنخلة جبل علي؟",
+     "تقع دبي الجنوب قرب نخلة جبل علي ومطار آل مكتوم، فهي أقرب مكان يمكن الشراء فيه اليوم ضمن ممر النمو نفسه بسعر للقدم أقل بكثير."
+    ]
+   ]
+  }
+ }
+}

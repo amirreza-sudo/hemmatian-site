@@ -1,0 +1,260 @@
+{
+ "slug": "downtown-dubai",
+ "image": "/img/areas/downtown-dubai-hq.webp",
+ "asOf": "2026-12-18",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "5.4%",
+  "psf": "AED 2,419",
+  "growth3y": "+15.5%",
+  "deals12m": "2,141"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   2094
+  ],
+  [
+   "2026-11",
+   2419
+  ]
+ ],
+ "priceLead": {
+  "en": "Median price per square foot (apartments):",
+  "fa": "میانه‌ی قیمت هر فوت مربع (آپارتمان):",
+  "ar": "وسيط سعر القدم المربع (الشقق):"
+ },
+ "offplan": [
+  {
+   "n": "The St. Regis Residences",
+   "dev": "Emaar Properties",
+   "c": 29,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "2.41M – 8.00M",
+   "f": "3,430",
+   "h": "2026-12",
+   "pp": {
+    "en": "10% down · 60% during construction · 30% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۶۰٪ حین ساخت · ۳۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 60% أثناء البناء · 30% عند التسليم"
+   }
+  },
+  {
+   "n": "Binghatti Skyblade",
+   "dev": "Binghatti Developers",
+   "c": 15,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "1.80M – 11.25M",
+   "f": "3,781",
+   "h": "2027-11",
+   "pp": {
+    "en": "20% down · 50% during construction · 30% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۵۰٪ حین ساخت · ۳۰٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 50% أثناء البناء · 30% عند التسليم"
+   }
+  },
+  {
+   "n": "W Residences Downtown",
+   "dev": "Dar Al Arkan",
+   "c": 8,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.63M – 5.60M",
+   "f": "2,683",
+   "pp": {
+    "en": "60% during construction · 40% on handover",
+    "fa": "۶۰٪ حین ساخت · ۴۰٪ هنگام تحویل",
+    "ar": "60% أثناء البناء · 40% عند التسليم"
+   }
+  },
+  {
+   "n": "Inaura Hotels & Residences",
+   "dev": "ARADA",
+   "c": 7,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "3.51M – 14.22M",
+   "f": "4,869",
+   "h": "2030-06",
+   "pp": {
+    "en": "10% down · 40% during construction · 50% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۴۰٪ حین ساخت · ۵۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 40% أثناء البناء · 50% عند التسليم"
+   }
+  }
+ ],
+ "ready": [
+  {
+   "n": "Society House",
+   "c": 30,
+   "beds": [
+    0,
+    2
+   ],
+   "p": "1.01M – 7.26M",
+   "f": "2,584"
+  },
+  {
+   "n": "Burj Royale",
+   "c": 20,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.60M – 4.50M",
+   "f": "3,035"
+  },
+  {
+   "n": "Burj Khalifa",
+   "c": 18,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "2.24M – 13.00M",
+   "f": "2,988"
+  },
+  {
+   "n": "The Address Residence Fountain Views",
+   "c": 15,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "3.58M – 12.40M",
+   "f": "4,185"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-09-18",
+  "to": "2026-12-17"
+ },
+ "rents": [
+  [
+   "studio",
+   67749,
+   65000,
+   750
+  ],
+  [
+   "1br",
+   111375,
+   109575,
+   4896
+  ],
+  [
+   "2br",
+   169407,
+   168604,
+   3850
+  ],
+  [
+   "3br",
+   281654,
+   280000,
+   1185
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 3.12M",
+  "districts": {
+   "en": "Society House, St. Regis, Burj Royale",
+   "fa": "سوسایتی هاوس، سنت رجیس، برج رویال",
+   "ar": "سوسايتي هاوس، سانت ريجيس، برج رويال"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Downtown Dubai",
+   "short": "Downtown",
+   "title": "Buy & Rent in Downtown Dubai | Prices, 5.4% Yield, Rents & Top Projects | AmirReza Hemmatian",
+   "desc": "Downtown Dubai property guide from DLD data: price per sq ft, 5.4% rental yield, average rents from studios to three-bedrooms, and the best-selling off-plan and ready projects.",
+   "h1": "Buy & rent in <em>Downtown Dubai</em>",
+   "intro": "The heart of Dubai around Burj Khalifa, The Dubai Mall and the Dubai Fountain, with branded residences and high short-let demand. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Mostly apartments, from studios to large branded residences, between Sheikh Zayed Road, Business Bay and the Opera District, with metro access and the city's best-known landmarks on foot. It suits buyers who want a prime address, holiday-home investors and anyone who values walkable city living.",
+   "faq": [
+    [
+     "Can foreigners buy property in Downtown Dubai?",
+     "Yes. Downtown Dubai is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent for a one-bedroom in Downtown?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 111,000 a year; studios about AED 68,000 and two-bedrooms about AED 169,000."
+    ],
+    [
+     "Off-plan or ready in Downtown?",
+     "Off-plan launches such as St. Regis and Binghatti Skyblade spread payments until handover; ready apartments can be rented, long-term or as holiday homes, from day one. In the last three months most sales were ready units."
+    ],
+    [
+     "Does buying in Downtown qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price in Downtown is about AED 3.12 million, so most one-bedroom and larger apartments reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "داون‌تاون دبی",
+   "short": "داون‌تاون",
+   "title": "خرید و اجاره در داون‌تاون دبی | قیمت، بازده ۵٫۴٪، اجاره و پروژه‌های پرفروش | امیررضا همتیان",
+   "desc": "راهنمای ملک در داون‌تاون دبی با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۵٫۴٪، میانگین اجاره از استودیو تا سه‌خوابه و پرفروش‌ترین پروژه‌های آف‌پلن و آماده.",
+   "h1": "خرید و اجاره در <em>داون‌تاون دبی</em>",
+   "intro": "قلب دبی، اطراف برج خلیفه، دبی مال و فواره‌ی دبی، با برندد رزیدنس‌ها و تقاضای بالای اجاره‌ی کوتاه‌مدت. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "بیشتر آپارتمان، از استودیو تا برندد رزیدنس‌های بزرگ، بین شیخ زاید رود، بیزینس بی و اپرا دیستریکت؛ با دسترسی به مترو و معروف‌ترین نقاط شهر در فاصله‌ی پیاده. مناسب خریدارانی که آدرس ممتاز می‌خواهند، سرمایه‌گذاران هالیدی‌هوم و کسانی که زندگی شهری پیاده‌محور را دوست دارند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در داون‌تاون ملک بخرند؟",
+     "بله. داون‌تاون دبی منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره‌ی یک آپارتمان یک‌خوابه در داون‌تاون چقدر است؟",
+     "میانه‌ی قراردادهای جدید در نوامبر ۲۰۲۶ حدود ۱۱۱ هزار درهم در سال بوده؛ استودیو حدود ۶۸ هزار و دوخوابه حدود ۱۶۹ هزار درهم."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "پروژه‌های آف‌پلن مثل سنت رجیس و بینقاتی اسکای‌بلید پرداخت را تا تحویل تقسیم می‌کنند؛ آپارتمان آماده از روز اول، به‌صورت بلندمدت یا هالیدی‌هوم، اجاره می‌دهد. در سه ماه اخیر بیشتر معاملات واحد آماده بوده است."
+    ],
+    [
+     "با خرید در داون‌تاون ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات در داون‌تاون حدود ۳٫۱۲ میلیون درهم است؛ بیشتر آپارتمان‌های یک‌خوابه و بزرگ‌تر به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "داون تاون دبي",
+   "short": "داون تاون",
+   "title": "شراء وإيجار في داون تاون دبي | الأسعار، عائد 5.4%، الإيجارات وأفضل المشاريع | أمير رضا همتيان",
+   "desc": "دليل العقارات في داون تاون دبي من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 5.4%، متوسط الإيجارات من الاستوديو إلى 3 غرف، وأكثر المشاريع مبيعاً على الخارطة والجاهزة.",
+   "h1": "شراء وإيجار في <em>داون تاون دبي</em>",
+   "intro": "قلب دبي حول برج خليفة ودبي مول ونافورة دبي، مع مساكن تحمل علامات فندقية وطلب مرتفع على الإيجار القصير. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "معظمها شقق، من الاستوديو إلى المساكن الفاخرة الكبيرة، بين شارع الشيخ زايد والخليج التجاري وحي الأوبرا، مع محطة مترو وأشهر معالم المدينة على مسافة قريبة سيراً. تناسب من يريد عنواناً مميزاً، ومستثمري بيوت العطلات، ومحبي الحياة الحضرية القريبة من كل شيء.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في داون تاون دبي؟",
+     "نعم. داون تاون دبي منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم إيجار شقة بغرفة نوم واحدة في داون تاون؟",
+     "بلغ وسيط عقود الإيجار الجديدة في نوفمبر 2026 نحو 111,000 درهم سنوياً؛ والاستوديو نحو 68,000 وغرفتان نحو 169,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "مشاريع على الخارطة مثل سانت ريجيس وبنغاتي سكاي بليد توزّع الدفعات حتى التسليم؛ والشقق الجاهزة تدرّ إيجاراً من اليوم الأول، طويل الأمد أو كبيوت عطلات. معظم مبيعات الأشهر الثلاثة الأخيرة كانت وحدات جاهزة."
+    ],
+    [
+     "هل يؤهل الشراء في داون تاون للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر الصفقات في داون تاون نحو 3.12 مليون درهم، لذا تبلغها معظم شقق الغرفة الواحدة فما فوق."
+    ]
+   ]
+  }
+ }
+}

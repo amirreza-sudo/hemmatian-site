@@ -20,7 +20,8 @@ const MONTHS = {
   ar: ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],
 };
 const faNum = (s, l) => l === 'fa' ? String(s).replace(/\d/g, d => FA_DIG[d]) : String(s);
-const ym = (s, l) => { const [y, m] = s.split('-'); return `${MONTHS[l][+m - 1]} ${faNum(y, l)}`; };
+const QN = { en: ['Q1', 'Q2', 'Q3', 'Q4'], fa: ['سه‌ماهه‌ی اول', 'سه‌ماهه‌ی دوم', 'سه‌ماهه‌ی سوم', 'سه‌ماهه‌ی چهارم'], ar: ['الربع الأول', 'الربع الثاني', 'الربع الثالث', 'الربع الرابع'] };
+const ym = (s, l) => { const [y, m] = s.split('-'); if (m[0] === 'Q') return `${QN[l][+m[1] - 1]} ${faNum(y, l)}`; return `${MONTHS[l][+m - 1]} ${faNum(y, l)}`; };
 const dmy = (s, l) => { const [y, m, d] = s.split('-'); return l === 'en' ? `${+d} ${MONTHS.en[+m - 1]} ${y}` : `${faNum(+d, l)} ${MONTHS[l][+m - 1]} ${faNum(y, l)}`; };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fmt = n => n.toLocaleString('en-US');
@@ -31,9 +32,10 @@ const UI = {
     home: 'Home', areas: 'Dubai areas', wa: 'Free consultation on WhatsApp', toRent: 'Rent table',
     kYield: 'Gross rental yield', kPsf: 'Median price per sq ft', kGrowth: 'Price growth over 3 years', kDeals: 'Sales in 12 months',
     kSrc: (m) => `Property Monitor (sales index and yield, ${m}) · Sales count: Property Finder, last 12 months (DLD data)`,
-    topEb: (a, b) => `Best-selling projects · ${a} – ${b}`, topH: (n) => `This month's best-selling projects in ${n}`,
+    kSrcPF: (m) => `Property Finder (DLD transactions): price per sq ft ${m}, yield and sales count for the last 12 months`, priceEbPF: 'Prices · DLD transactions',
+    topEb: (a, b) => `Best-selling projects · ${a} – ${b}`, topH: (n) => `Best-selling projects in ${n}`,
     topLead: 'Ranked by sales registered with the DLD. Off-plan means buying from the developer before completion; ready means buying a completed unit on the resale market.',
-    tOff: 'Off-plan', tRdy: 'Ready (resale)', deals: 'Sales this month', types: 'Unit types', range: 'Price range', medPsf: 'Median per sq ft', hand: 'Handover', pay: 'Payment plan',
+    tOff: 'Off-plan', tRdy: 'Ready (resale)', deals: 'Registered sales', types: 'Unit types', range: 'Price range', medPsf: 'Median per sq ft', hand: 'Handover', pay: 'Payment plan',
     topSrc: 'Source: sales registered with the DLD, via Property Finder; payment plans as announced by the developers.',
     rentEb: 'Rents · leases registered with the DLD', rentH: (n) => `Average rent in ${n} by unit type`,
     rentLead: (m) => `Median yearly rent in leases registered in ${m}. "New lease" means a new tenant; "renewal" means the same tenant renewing.`,
@@ -44,7 +46,7 @@ const UI = {
     priceEb: 'Prices · Property Monitor', priceH: (g) => `Prices are up ${g} in 3 years`, priceLead: 'Median price per square foot (all unit types):',
     aboutEb: 'At a glance', aboutH: 'Who is it for?',
     fOwn: 'Ownership', fOwnV: 'Freehold, all nationalities', fMed: 'Median sale price', fDist: 'Most traded parts', fRent1: '1-bedroom rent', perYr: '/ yr',
-    exEb: 'A simple example', exH: (n) => `What rent does an AED 1M apartment in ${n} earn?`, exLead: (y) => `At a ${y} gross yield (Property Monitor):`,
+    exEb: 'A simple example', exH: (n) => `What rent does an AED 1M apartment in ${n} earn?`, exLead: (y) => `At a ${y} gross yield:`,
     ex1: 'Purchase price', ex2: 'Approx. yearly rent (gross)', ex3: 'DLD transfer fee (4%)',
     faqEb: 'Questions', faqH: (n) => `Before you buy or rent in ${n}`,
     ctaH: (n) => `Looking for the right unit in ${n}?`, ctaP: 'Tell us your budget and goal; AmirReza will personally send you the best options.',
@@ -56,9 +58,10 @@ const UI = {
     home: 'خانه', areas: 'مناطق دبی', wa: 'مشاوره‌ی رایگان در واتساپ', toRent: 'جدول اجاره‌ها',
     kYield: 'بازده ناخالص اجاره', kPsf: 'میانه‌ی قیمت هر فوت', kGrowth: 'رشد قیمت در ۳ سال', kDeals: 'معامله‌ی فروش در ۱۲ ماه',
     kSrc: (m) => `Property Monitor (شاخص فروش و بازده، ${m}) · تعداد معاملات: Property Finder، ۱۲ ماه اخیر (داده‌ی DLD)`,
-    topEb: (a, b) => `پروژه‌های پرفروش · ${a} تا ${b}`, topH: (n) => `پرفروش‌ترین پروژه‌های ${n} در این ماه`,
+    kSrcPF: (m) => `Property Finder (معاملات DLD): قیمت هر فوت ${m}، بازده و تعداد معاملات ۱۲ ماه اخیر`, priceEbPF: 'قیمت · معاملات DLD',
+    topEb: (a, b) => `پروژه‌های پرفروش · ${a} تا ${b}`, topH: (n) => `پرفروش‌ترین پروژه‌های ${n}`,
     topLead: 'رتبه‌بندی بر اساس معاملات فروش ثبت‌شده در DLD. آف‌پلن یعنی خرید از سازنده قبل از تحویل؛ آماده یعنی خرید واحد تحویل‌شده (ریسیل).',
-    tOff: 'آف‌پلن', tRdy: 'آماده (ریسیل)', deals: 'معاملات این ماه', types: 'نوع واحد', range: 'بازه‌ی قیمت', medPsf: 'میانه‌ی هر فوت', hand: 'تحویل', pay: 'شرایط پرداخت',
+    tOff: 'آف‌پلن', tRdy: 'آماده (ریسیل)', deals: 'معاملات ثبت‌شده', types: 'نوع واحد', range: 'بازه‌ی قیمت', medPsf: 'میانه‌ی هر فوت', hand: 'تحویل', pay: 'شرایط پرداخت',
     topSrc: 'منبع: معاملات ثبت‌شده در DLD از طریق Property Finder؛ شرایط پرداخت طبق اعلام سازنده.',
     rentEb: 'اجاره · قراردادهای ثبت‌شده در DLD', rentH: (n) => `میانگین اجاره در ${n} به تفکیک نوع واحد`,
     rentLead: (m) => `میانه‌ی اجاره‌ی سالانه در قراردادهای ثبت‌شده‌ی ${m}. «قرارداد جدید» یعنی مستأجر تازه؛ «تمدید» یعنی همان مستأجر قبلی.`,
@@ -69,7 +72,7 @@ const UI = {
     priceEb: 'قیمت · Property Monitor', priceH: (g) => `قیمت در ۳ سال ${g} بالا رفته`, priceLead: 'میانه‌ی قیمت هر فوت مربع (همه‌ی نوع واحدها):',
     aboutEb: 'در یک نگاه', aboutH: 'برای چه کسی مناسب است؟',
     fOwn: 'مالکیت', fOwnV: 'فری‌هولد، برای همه‌ی ملیت‌ها', fMed: 'میانه‌ی قیمت معاملات', fDist: 'پرمعامله‌ترین بخش‌ها', fRent1: 'اجاره‌ی ۱ خوابه', perYr: '/ yr',
-    exEb: 'یک مثال ساده', exH: (n) => `آپارتمان یک‌میلیون درهمی در ${n} چقدر اجاره می‌دهد؟`, exLead: (y) => `با بازده ناخالص ${y} (Property Monitor):`,
+    exEb: 'یک مثال ساده', exH: (n) => `آپارتمان یک‌میلیون درهمی در ${n} چقدر اجاره می‌دهد؟`, exLead: (y) => `با بازده ناخالص ${y}:`,
     ex1: 'قیمت خرید', ex2: 'اجاره‌ی سالانه‌ی تقریبی (ناخالص)', ex3: 'هزینه‌ی انتقال DLD (۴٪)',
     faqEb: 'سؤال‌های رایج', faqH: (n) => `قبل از خرید یا اجاره در ${n}`,
     ctaH: (n) => `دنبال واحد مناسب در ${n} هستید؟`, ctaP: 'بودجه و هدفتان را بگویید؛ امیررضا شخصاً بهترین گزینه‌ها را برایتان می‌فرستد.',
@@ -81,9 +84,10 @@ const UI = {
     home: 'الرئيسية', areas: 'مناطق دبي', wa: 'استشارة مجانية عبر واتساب', toRent: 'جدول الإيجارات',
     kYield: 'العائد الإيجاري الإجمالي', kPsf: 'وسيط سعر القدم المربع', kGrowth: 'نمو الأسعار خلال 3 سنوات', kDeals: 'صفقات بيع خلال 12 شهراً',
     kSrc: (m) => `Property Monitor (مؤشر المبيعات والعائد، ${m}) · عدد الصفقات: Property Finder، آخر 12 شهراً (بيانات DLD)`,
-    topEb: (a, b) => `المشاريع الأكثر مبيعاً · ${a} – ${b}`, topH: (n) => `المشاريع الأكثر مبيعاً في ${n} هذا الشهر`,
+    kSrcPF: (m) => `Property Finder (معاملات DLD): سعر القدم ${m}، والعائد وعدد الصفقات لآخر 12 شهراً`, priceEbPF: 'الأسعار · معاملات DLD',
+    topEb: (a, b) => `المشاريع الأكثر مبيعاً · ${a} – ${b}`, topH: (n) => `المشاريع الأكثر مبيعاً في ${n}`,
     topLead: 'الترتيب حسب صفقات البيع المسجلة لدى دائرة الأراضي. على الخارطة يعني الشراء من المطوّر قبل الإنجاز؛ الجاهز يعني شراء وحدة مكتملة في سوق إعادة البيع.',
-    tOff: 'على الخارطة', tRdy: 'جاهز (إعادة بيع)', deals: 'صفقات هذا الشهر', types: 'أنواع الوحدات', range: 'نطاق السعر', medPsf: 'وسيط القدم المربع', hand: 'التسليم', pay: 'خطة الدفع',
+    tOff: 'على الخارطة', tRdy: 'جاهز (إعادة بيع)', deals: 'الصفقات المسجلة', types: 'أنواع الوحدات', range: 'نطاق السعر', medPsf: 'وسيط القدم المربع', hand: 'التسليم', pay: 'خطة الدفع',
     topSrc: 'المصدر: صفقات مسجلة لدى دائرة الأراضي عبر Property Finder؛ خطط الدفع كما أعلنها المطوّرون.',
     rentEb: 'الإيجارات · عقود مسجلة لدى دائرة الأراضي', rentH: (n) => `متوسط الإيجار في ${n} حسب نوع الوحدة`,
     rentLead: (m) => `وسيط الإيجار السنوي في العقود المسجلة في ${m}. «عقد جديد» يعني مستأجراً جديداً؛ «تجديد» يعني المستأجر نفسه.`,
@@ -94,7 +98,7 @@ const UI = {
     priceEb: 'الأسعار · Property Monitor', priceH: (g) => `ارتفعت الأسعار ${g} خلال 3 سنوات`, priceLead: 'وسيط سعر القدم المربع (جميع أنواع الوحدات):',
     aboutEb: 'لمحة سريعة', aboutH: 'لمن تناسب؟',
     fOwn: 'الملكية', fOwnV: 'تملك حر لجميع الجنسيات', fMed: 'وسيط سعر الصفقات', fDist: 'الأكثر تداولاً', fRent1: 'إيجار غرفة نوم', perYr: '/ yr',
-    exEb: 'مثال بسيط', exH: (n) => `كم تدرّ شقة بمليون درهم في ${n}؟`, exLead: (y) => `بعائد إجمالي ${y} (Property Monitor):`,
+    exEb: 'مثال بسيط', exH: (n) => `كم تدرّ شقة بمليون درهم في ${n}؟`, exLead: (y) => `بعائد إجمالي ${y}:`,
     ex1: 'سعر الشراء', ex2: 'الإيجار السنوي التقريبي (إجمالي)', ex3: 'رسوم نقل الملكية DLD (4%)',
     faqEb: 'أسئلة شائعة', faqH: (n) => `قبل الشراء أو الإيجار في ${n}`,
     ctaH: (n) => `تبحث عن الوحدة المناسبة في ${n}؟`, ctaP: 'أخبرنا بميزانيتك وهدفك؛ وسيرسل لك أمير رضا شخصياً أفضل الخيارات.',
@@ -197,14 +201,15 @@ function page(d, l) {
   const url = `${SITE}${PFX[l]}/areas/${d.slug}/`;
   const alt = LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${SITE}${PFX[x]}/areas/${d.slug}/">`).join('\n') +
     `\n<link rel="alternate" hreflang="x-default" href="${SITE}/areas/${d.slug}/">`;
-  const about = t.about.replace('{downtown}', d.compare.downtown).replace('{hills}', d.compare.hills);
+  const cmp = d.compare || {};
+  const about = t.about.replace('{downtown}', cmp.downtown).replace('{hills}', cmp.hills);
   const mx = Math.max(...d.priceBars.map(b => b[1]));
   const bars = d.priceBars.map(([m, v, ap]) => `<div class="bar"><span>${ym(m, l)}</span><i style="--p:${Math.round(v / mx * 100)}%"></i><b class="num">${ap ? '≈ ' : ''}AED ${fmt(v)}</b></div>`).join('');
   const card = (x, i, top, off) => `<article class="pc"><div class="h"><h3><bdi dir="ltr">${esc(x.n)}</bdi>${x.dev ? `<small><bdi dir="ltr">${esc(x.dev)}</bdi></small>` : ''}</h3><span class="rk">${i + 1}</span></div>
-<dl><dt>${u.deals}</dt><dd class="num">${x.c}</dd><dt>${u.types}</dt><dd>${u.beds(x.beds[0], x.beds[1])}</dd><dt>${u.range}</dt><dd class="num">AED ${x.p}</dd><dt>${u.medPsf}</dt><dd class="num">AED ${x.f}</dd>${off ? `<dt>${u.hand}</dt><dd>${ym(x.h, l)}</dd>` : ''}</dl>
-${off ? `<div class="pp">${u.pay}: ${esc(x.pp[l])}</div>` : ''}</article>`;
+<dl><dt>${u.deals}</dt><dd class="num">${x.c}</dd><dt>${u.types}</dt><dd>${u.beds(x.beds[0], x.beds[1])}</dd><dt>${u.range}</dt><dd class="num">AED ${x.p}</dd><dt>${u.medPsf}</dt><dd class="num">AED ${x.f}</dd>${off && x.h ? `<dt>${u.hand}</dt><dd>${ym(x.h, l)}</dd>` : ''}</dl>
+${off && x.pp ? `<div class="pp">${u.pay}: ${esc(x.pp[l])}</div>` : ''}</article>`;
   const maxR = Math.max(...d.rents.map(r => r[1]));
-  const rentRows = d.rents.map(r => `<tr><td data-l="${u.rCols[0]}">${u.rTypes[r[0]]}</td><td class="v" data-l="${u.rCols[1]}"><span class="num">AED ${fmt(r[1])}</span></td><td class="m" data-l="${u.rCols[2]}"><span class="num">AED ${fmt(r[2])}</span></td><td class="m" data-l="${u.rCols[3]}"><span class="num">≈ AED ${fmt(Math.round(r[1] / 12 / 100) * 100)}</span></td><td class="m" data-l="${u.rCols[4]}"><span class="num">${fmt(r[3])}</span></td></tr>`).join('');
+  const rentRows = d.rents.filter(r => r[1] > 0).map(r => `<tr><td data-l="${u.rCols[0]}">${u.rTypes[r[0]]}</td><td class="v" data-l="${u.rCols[1]}"><span class="num">AED ${fmt(r[1])}</span></td><td class="m" data-l="${u.rCols[2]}"><span class="num">AED ${fmt(r[2])}</span></td><td class="m" data-l="${u.rCols[3]}"><span class="num">≈ AED ${fmt(Math.round(r[1] / 12 / 100) * 100)}</span></td><td class="m" data-l="${u.rCols[4]}"><span class="num">${fmt(r[3])}</span></td></tr>`).join('');
   const rent1 = d.rents.find(r => r[0] === '1br');
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -252,7 +257,7 @@ ${alt}
     <div><b>${d.kpi.growth3y}</b><span>${u.kGrowth}</span></div>
     <div><b>${d.kpi.deals12m}</b><span>${u.kDeals}</span></div>
   </div>
-  <div class="src">${u.kSrc(ym(d.rentMonth, l))}</div>
+  <div class="src">${d.kpiSrc === 'pf' ? u.kSrcPF(ym(d.rentMonth, l)) : u.kSrc(ym(d.rentMonth, l))}</div>
 </div></header>
 
 <section id="top"><div class="w">
@@ -275,9 +280,9 @@ ${alt}
 
 <section><div class="w two">
   <div>
-    <span class="eb">${u.priceEb}</span>
+    <span class="eb">${d.kpiSrc === 'pf' ? u.priceEbPF : u.priceEb}</span>
     <h2>${u.priceH(d.kpi.growth3y.replace('+', '') )}</h2>
-    <p class="lead">${u.priceLead}</p>
+    <p class="lead">${d.priceLead ? d.priceLead[l] : u.priceLead}</p>
     <div class="bars">${bars}</div>
   </div>
   <div>

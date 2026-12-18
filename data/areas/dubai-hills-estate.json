@@ -1,0 +1,262 @@
+{
+ "slug": "dubai-hills-estate",
+ "image": "/img/areas/dubai-hills-estate-hq.webp",
+ "asOf": "2026-12-18",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "5.9%",
+  "psf": "AED 2,212",
+  "growth3y": "+11.2%",
+  "deals12m": "2,221"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   1990
+  ],
+  [
+   "2026-11",
+   2212
+  ]
+ ],
+ "offplan": [
+  {
+   "n": "Vida Residences Hillside",
+   "dev": "Emaar Properties",
+   "c": 18,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.81M – 4.62M",
+   "f": "2,483",
+   "h": "2029-05",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  },
+  {
+   "n": "Hillsedge",
+   "dev": "Emaar Properties",
+   "c": 14,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.76M – 2.70M",
+   "f": "2,503",
+   "h": "2029-01",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  },
+  {
+   "n": "Palace Residences",
+   "dev": "Emaar Properties",
+   "c": 10,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.70M – 4.14M",
+   "f": "2,463",
+   "h": "2028-Q2",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  },
+  {
+   "n": "Park Lane",
+   "dev": "Emaar Properties",
+   "c": 8,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.35M – 2.74M",
+   "f": "2,156",
+   "h": "2028-10",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  }
+ ],
+ "ready": [
+  {
+   "n": "Elvira",
+   "c": 29,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.50M – 5.70M",
+   "f": "2,267"
+  },
+  {
+   "n": "Parkside Views",
+   "c": 27,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.60M – 4.25M",
+   "f": "2,322"
+  },
+  {
+   "n": "399 Hills Park",
+   "c": 23,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.75M – 6.00M",
+   "f": "2,222"
+  },
+  {
+   "n": "Maple (villas)",
+   "c": 22,
+   "beds": [
+    3,
+    5
+   ],
+   "p": "4.60M – 6.60M",
+   "f": "1,881"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-09-18",
+  "to": "2026-12-17"
+ },
+ "rents": [
+  [
+   "studio",
+   63000,
+   65500,
+   120
+  ],
+  [
+   "1br",
+   93573,
+   89636,
+   2673
+  ],
+  [
+   "2br",
+   145543,
+   145230,
+   2288
+  ],
+  [
+   "3br",
+   235000,
+   250000,
+   496
+  ],
+  [
+   "villa",
+   377149,
+   298887,
+   1876
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 2.48M",
+  "districts": {
+   "en": "Park Heights, Greencrest, Palace Residences Hillside",
+   "fa": "پارک هایتس، گرین‌کرست، پالاس رزیدنسز هیل‌ساید",
+   "ar": "بارك هايتس، غرين كريست، بالاس رزيدنسز هيلسايد"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Dubai Hills Estate",
+   "short": "Dubai Hills",
+   "title": "Buy & Rent in Dubai Hills Estate | Prices, 5.9% Yield, Rents & Top Projects | AmirReza Hemmatian",
+   "desc": "Dubai Hills Estate property guide from DLD data: price per sq ft, 5.9% rental yield, average rents from studios to villas, and the best-selling off-plan and ready projects.",
+   "h1": "Buy & rent in <em>Dubai Hills Estate</em>",
+   "intro": "A green, family community by Emaar around an 18-hole golf course and Dubai Hills Park, between Downtown and Dubai Marina. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Apartments around Dubai Hills Mall and the central park, plus villas and townhouses in gated clusters such as Maple, Sidra and Golf Place. It suits families who want space, schools and Dubai Hills Mall on the doorstep, and investors looking for long-term demand in a prime Emaar address.",
+   "faq": [
+    [
+     "Can foreigners buy property in Dubai Hills Estate?",
+     "Yes. Dubai Hills Estate is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent for a one-bedroom in Dubai Hills?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 94,000 a year; two-bedrooms about AED 146,000 and villas about AED 377,000."
+    ],
+    [
+     "Off-plan or ready in Dubai Hills?",
+     "Emaar's off-plan towers here start with 10% down and 70% during construction; ready apartments and villas can be rented from day one. In the last three months most sales were ready units."
+    ],
+    [
+     "Does buying in Dubai Hills qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price in Dubai Hills is about AED 2.48 million, so many two-bedroom apartments and all villas reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دبی هیلز استیت",
+   "short": "دبی هیلز",
+   "title": "خرید و اجاره در دبی هیلز استیت | قیمت، بازده ۵٫۹٪، اجاره و پروژه‌های پرفروش | امیررضا همتیان",
+   "desc": "راهنمای ملک در دبی هیلز استیت با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۵٫۹٪، میانگین اجاره از استودیو تا ویلا و پرفروش‌ترین پروژه‌های آف‌پلن و آماده.",
+   "h1": "خرید و اجاره در <em>دبی هیلز استیت</em>",
+   "intro": "شهرکی سرسبز و خانوادگی از اعمار، دور یک زمین گلف ۱۸ حفره‌ای و پارک دبی هیلز، بین داون‌تاون و دبی مارینا. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "آپارتمان‌ها اطراف دبی هیلز مال و پارک مرکزی، و ویلا و تاون‌هاوس در مجموعه‌های دروازه‌دار مثل میپل، سدرا و گلف پلیس. مناسب خانواده‌هایی که فضا، مدرسه و دبی هیلز مال را کنار خود می‌خواهند، و سرمایه‌گذارانی که دنبال تقاضای پایدار در یک آدرس معتبر اعمار هستند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در دبی هیلز ملک بخرند؟",
+     "بله. دبی هیلز استیت منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره‌ی یک آپارتمان یک‌خوابه در دبی هیلز چقدر است؟",
+     "میانه‌ی قراردادهای جدید در نوامبر ۲۰۲۶ حدود ۹۴ هزار درهم در سال بوده؛ دوخوابه حدود ۱۴۶ هزار و ویلا حدود ۳۷۷ هزار درهم."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "برج‌های آف‌پلن اعمار در این منطقه با ۱۰٪ پیش‌پرداخت و ۷۰٪ حین ساخت فروخته می‌شوند؛ آپارتمان و ویلای آماده از روز اول اجاره می‌دهد. در سه ماه اخیر بیشتر معاملات واحد آماده بوده است."
+    ],
+    [
+     "با خرید در دبی هیلز ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات در دبی هیلز حدود ۲٫۴۸ میلیون درهم است؛ بسیاری از آپارتمان‌های دوخوابه و همه‌ی ویلاها به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "دبي هيلز استيت",
+   "short": "دبي هيلز",
+   "title": "شراء وإيجار في دبي هيلز استيت | الأسعار، عائد 5.9%، الإيجارات وأفضل المشاريع | أمير رضا همتيان",
+   "desc": "دليل العقارات في دبي هيلز استيت من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 5.9%، متوسط الإيجارات من الاستوديو إلى الفيلا، وأكثر المشاريع مبيعاً على الخارطة والجاهزة.",
+   "h1": "شراء وإيجار في <em>دبي هيلز استيت</em>",
+   "intro": "مجتمع عائلي أخضر من إعمار حول ملعب غولف من 18 حفرة وحديقة دبي هيلز، بين داون تاون ودبي مارينا. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "شقق حول دبي هيلز مول والحديقة المركزية، وفلل وتاون هاوس في مجمعات مسوّرة مثل ميبل وسدرة وغولف بليس. تناسب العائلات التي تريد المساحة والمدارس ودبي هيلز مول بالقرب منها، والمستثمرين الباحثين عن طلب مستمر في عنوان مميز من إعمار.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في دبي هيلز استيت؟",
+     "نعم. دبي هيلز استيت منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم إيجار شقة بغرفة نوم واحدة في دبي هيلز؟",
+     "بلغ وسيط عقود الإيجار الجديدة في نوفمبر 2026 نحو 94,000 درهم سنوياً؛ وغرفتان نحو 146,000 والفلل نحو 377,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "تُباع أبراج إعمار على الخارطة هنا بدفعة أولى 10% و70% أثناء البناء؛ والشقق والفلل الجاهزة تدرّ إيجاراً من اليوم الأول. معظم مبيعات الأشهر الثلاثة الأخيرة كانت وحدات جاهزة."
+    ],
+    [
+     "هل يؤهل الشراء في دبي هيلز للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر الصفقات في دبي هيلز نحو 2.48 مليون درهم، لذا تبلغها كثير من شقق الغرفتين وجميع الفلل."
+    ]
+   ]
+  }
+ }
+}
