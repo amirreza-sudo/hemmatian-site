@@ -1,0 +1,256 @@
+{
+ "slug": "damac-islands",
+ "image": "/img/areas/damac-islands-hq.webp",
+ "asOf": "2026-12-19",
+ "kpiSrc": "pf",
+ "kpiList": [
+  [
+   "AED 1,647",
+   {
+    "en": "Median price per sq ft (Nov 2026)",
+    "fa": "میانه‌ی قیمت هر فوت (نوامبر ۲۰۲۶)",
+    "ar": "وسيط سعر القدم (نوفمبر 2026)"
+   }
+  ],
+  [
+   "AED 3.04M",
+   {
+    "en": "Median sale price",
+    "fa": "میانه‌ی قیمت معاملات",
+    "ar": "وسيط سعر الصفقات"
+   }
+  ],
+  [
+   "362",
+   {
+    "en": "Sales in 12 months",
+    "fa": "معامله‌ی فروش در ۱۲ ماه",
+    "ar": "صفقات بيع خلال 12 شهراً"
+   }
+  ],
+  [
+   {
+    "en": "Q4 2028",
+    "fa": "سه‌ماهه‌ی چهارم ۲۰۲۸",
+    "ar": "الربع الرابع 2028"
+   },
+   {
+    "en": "First handovers",
+    "fa": "اولین تحویل‌ها",
+    "ar": "أول عمليات التسليم"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "Property Finder (DLD transactions): price per sq ft November 2026, median price and sales count for the last 12 months",
+  "fa": "Property Finder (معاملات DLD): قیمت هر فوت نوامبر ۲۰۲۶، میانه‌ی قیمت و تعداد معاملات ۱۲ ماه اخیر",
+  "ar": "Property Finder (معاملات DLD): سعر القدم نوفمبر 2026، ووسيط السعر وعدد الصفقات لآخر 12 شهراً"
+ },
+ "kpi": {},
+ "priceBars": [
+  [
+   "2025-Q1",
+   1559
+  ],
+  [
+   "2025-Q2",
+   1510
+  ],
+  [
+   "2025-Q3",
+   1619
+  ],
+  [
+   "2025-Q4",
+   1624
+  ],
+  [
+   "2026-Q1",
+   1782
+  ],
+  [
+   "2026-Q2",
+   1896
+  ],
+  [
+   "2026-Q3",
+   1574
+  ],
+  [
+   "2026-Q4",
+   1557
+  ]
+ ],
+ "priceHead": {
+  "en": "Price per sq ft since launch",
+  "fa": "قیمت هر فوت از زمان لانچ",
+  "ar": "سعر القدم منذ الإطلاق"
+ },
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter:",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل:",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع:"
+ },
+ "offplan": [
+  {
+   "n": "Maldives",
+   "dev": "DAMAC Properties",
+   "c": 22,
+   "beds": [
+    4,
+    6
+   ],
+   "p": "2.10M – 6.31M",
+   "f": "1,481",
+   "h": "2028-Q4",
+   "pp": {
+    "en": "20% down · 55% during construction · 25% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۵۵٪ حین ساخت · ۲۵٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 55% أثناء البناء · 25% عند التسليم"
+   }
+  },
+  {
+   "n": "Bora Bora",
+   "dev": "DAMAC Properties",
+   "c": 21,
+   "beds": [
+    4,
+    6
+   ],
+   "p": "2.10M – 8.14M",
+   "f": "1,515",
+   "h": "2028-Q4",
+   "pp": {
+    "en": "20% down · 55% during construction · 25% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۵۵٪ حین ساخت · ۲۵٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 55% أثناء البناء · 25% عند التسليم"
+   }
+  },
+  {
+   "n": "Fiji",
+   "dev": "DAMAC Properties",
+   "c": 13,
+   "beds": [
+    4,
+    5
+   ],
+   "p": "2.33M – 4.10M",
+   "f": "1,503",
+   "h": "2028-Q4",
+   "pp": {
+    "en": "20% down · 55% during construction · 25% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۵۵٪ حین ساخت · ۲۵٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 55% أثناء البناء · 25% عند التسليم"
+   }
+  },
+  {
+   "n": "Seychelles",
+   "dev": "DAMAC Properties",
+   "c": 10,
+   "beds": [
+    4,
+    5
+   ],
+   "p": "2.04M – 4.96M",
+   "f": "1,802"
+  }
+ ],
+ "ready": [],
+ "topPeriod": {
+  "from": "2026-09-21",
+  "to": "2026-12-18"
+ },
+ "rents": [],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 3.04M",
+  "districts": {
+   "en": "Maldives, Bora Bora, Seychelles",
+   "fa": "مالدیو، بورا بورا، سیشل",
+   "ar": "المالديف، بورا بورا، سيشل"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "DAMAC Islands",
+   "short": "DAMAC Islands",
+   "title": "DAMAC Islands Dubai | Prices, Payment Plans & Top Clusters | AmirReza Hemmatian",
+   "desc": "DAMAC Islands guide from DLD data: price per sq ft, median prices, sales and the best-selling clusters such as Maldives, Bora Bora and Fiji, with payment plans and handover dates.",
+   "h1": "Buy at <em>DAMAC Islands</em>",
+   "intro": "DAMAC's tropical-themed villa and townhouse community in Dubailand, with lagoons, beaches and clusters named after island destinations. Prices and top clusters on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Four- to seven-bedroom townhouses and villas in clusters such as Maldives, Bora Bora, Fiji, Seychelles and Bali, around water features, a marina and a central beach. It suits families who want a large home at a lower price per square foot than established villa areas, with 20% down and the rest spread until handover.",
+   "faq": [
+    [
+     "Can foreigners buy at DAMAC Islands?",
+     "Yes. DAMAC Islands is a freehold community open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "What is the payment plan at DAMAC Islands?",
+     "The main clusters were sold with 20% down, 55% during construction and 25% on handover, with the first handovers planned for the fourth quarter of 2028."
+    ],
+    [
+     "How much does a home at DAMAC Islands cost?",
+     "In the last three months registered sales ranged from about AED 2.04 million for a four-bedroom townhouse to over AED 8 million for the largest villas; the median over 12 months was about AED 3.04 million."
+    ],
+    [
+     "Does buying at DAMAC Islands qualify for a Golden Visa?",
+     "Yes. Homes here are priced above AED 2 million, the threshold for the property Golden Visa."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "داماک آیلندز",
+   "short": "داماک آیلندز",
+   "title": "داماک آیلندز دبی | قیمت، طرح پرداخت و پرفروش‌ترین کلاسترها | امیررضا همتیان",
+   "desc": "راهنمای داماک آیلندز با داده‌های DLD: قیمت هر فوت، میانه‌ی قیمت، تعداد معاملات و پرفروش‌ترین کلاسترها مثل مالدیو، بورا بورا و فیجی، با طرح پرداخت و تاریخ تحویل.",
+   "h1": "خرید در <em>داماک آیلندز</em>",
+   "intro": "شهرک ویلا و تاون‌هاوس داماک در دبی‌لند با تم جزایر استوایی، دریاچه، ساحل و کلاسترهایی به نام جزیره‌های معروف. قیمت و کلاسترهای پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "تاون‌هاوس و ویلای چهار تا هفت‌خوابه در کلاسترهایی مثل مالدیو، بورا بورا، فیجی، سیشل و بالی، اطراف آب‌نماها، مارینا و یک ساحل مرکزی. مناسب خانواده‌هایی که خانه‌ی بزرگ با قیمت هر فوت پایین‌تر از مناطق ویلایی جاافتاده می‌خواهند، با ۲۰٪ پیش‌پرداخت و بقیه تا تحویل.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در داماک آیلندز ملک بخرند؟",
+     "بله. داماک آیلندز شهرک فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "طرح پرداخت داماک آیلندز چیست؟",
+     "کلاسترهای اصلی با ۲۰٪ پیش‌پرداخت، ۵۵٪ حین ساخت و ۲۵٪ هنگام تحویل فروخته شده‌اند و اولین تحویل‌ها برای سه‌ماهه‌ی چهارم ۲۰۲۸ برنامه‌ریزی شده است."
+    ],
+    [
+     "خانه در داماک آیلندز چقدر قیمت دارد؟",
+     "در سه ماه اخیر معاملات ثبت‌شده از حدود ۲٫۰۴ میلیون درهم برای تاون‌هاوس چهارخوابه تا بیش از ۸ میلیون درهم برای بزرگ‌ترین ویلاها بوده؛ میانه‌ی ۱۲ ماه حدود ۳٫۰۴ میلیون درهم است."
+    ],
+    [
+     "با خرید در داماک آیلندز ویزای طلایی می‌گیرم؟",
+     "بله. قیمت خانه‌ها اینجا بالای ۲ میلیون درهم است که حد لازم برای ویزای طلایی ملکی است."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "داماك آيلاندز",
+   "short": "داماك آيلاندز",
+   "title": "داماك آيلاندز دبي | الأسعار وخطط الدفع وأكثر المجمعات مبيعاً | أمير رضا همتيان",
+   "desc": "دليل داماك آيلاندز من بيانات دائرة الأراضي: سعر القدم المربع، ووسيط الأسعار، والصفقات، وأكثر المجمعات مبيعاً مثل المالديف وبورا بورا وفيجي، مع خطط الدفع ومواعيد التسليم.",
+   "h1": "الشراء في <em>داماك آيلاندز</em>",
+   "intro": "مجتمع فلل وتاون هاوس من داماك في دبي لاند بطابع الجزر الاستوائية، مع بحيرات وشواطئ ومجمعات تحمل أسماء جزر شهيرة. الأسعار وأكثر المجمعات مبيعاً في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "تاون هاوس وفلل من أربع إلى سبع غرف في مجمعات مثل المالديف وبورا بورا وفيجي وسيشل وبالي، حول المسطحات المائية ومرسى وشاطئ مركزي. تناسب العائلات التي تريد منزلاً كبيراً بسعر للقدم أقل من مناطق الفلل القائمة، بدفعة أولى 20% والباقي حتى التسليم.",
+   "faq": [
+    [
+     "هل يمكن للأجانب الشراء في داماك آيلاندز؟",
+     "نعم. داماك آيلاندز مجتمع تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "ما خطة الدفع في داماك آيلاندز؟",
+     "بيعت المجمعات الرئيسية بدفعة أولى 20% و55% أثناء البناء و25% عند التسليم، مع أول عمليات تسليم مخطط لها في الربع الرابع من 2028."
+    ],
+    [
+     "كم سعر المنزل في داماك آيلاندز؟",
+     "تراوحت الصفقات المسجلة في الأشهر الثلاثة الأخيرة من نحو 2.04 مليون درهم لتاون هاوس بأربع غرف إلى أكثر من 8 ملايين درهم لأكبر الفلل؛ وبلغ وسيط 12 شهراً نحو 3.04 مليون درهم."
+    ],
+    [
+     "هل يؤهل الشراء في داماك آيلاندز للإقامة الذهبية؟",
+     "نعم. أسعار المنازل هنا تتجاوز مليوني درهم، وهو الحد المطلوب للإقامة الذهبية العقارية."
+    ]
+   ]
+  }
+ }
+}

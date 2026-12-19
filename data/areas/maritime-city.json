@@ -1,0 +1,253 @@
+{
+ "slug": "maritime-city",
+ "image": "/img/areas/maritime-city-hq.webp",
+ "asOf": "2026-12-19",
+ "kpiSrc": "pf",
+ "kpi": {
+  "yield": "4.8%",
+  "psf": "AED 3,257",
+  "growth3y": "+34.3%",
+  "deals12m": "1,927"
+ },
+ "growthLabel": {
+  "en": "Price growth since early 2024",
+  "fa": "رشد قیمت از اوایل ۲۰۲۴",
+  "ar": "نمو الأسعار منذ مطلع 2024"
+ },
+ "priceHead": {
+  "en": "Prices are up 34.3% since early 2024",
+  "fa": "قیمت از اوایل ۲۰۲۴، ۳۴٫۳٪ بالا رفته",
+  "ar": "ارتفعت الأسعار 34.3% منذ مطلع 2024"
+ },
+ "priceBars": [
+  [
+   "2024-Q1",
+   2463
+  ],
+  [
+   "2025-Q1",
+   2649
+  ],
+  [
+   "2026-Q1",
+   3147
+  ],
+  [
+   "2026-Q4",
+   3307
+  ]
+ ],
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter:",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل:",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع:"
+ },
+ "offplan": [
+  {
+   "n": "Chelsea Residences",
+   "dev": "DAMAC Properties",
+   "c": 129,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "2.29M – 7.30M",
+   "f": "3,213",
+   "h": "2029-12",
+   "pp": {
+    "en": "20% down · 40% during construction · 40% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۴۰٪ حین ساخت · ۴۰٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 40% أثناء البناء · 40% عند التسليم"
+   }
+  },
+  {
+   "n": "Breez by Danube",
+   "dev": "Danube Properties",
+   "c": 77,
+   "beds": [
+    0,
+    2
+   ],
+   "p": "1.25M – 3.80M",
+   "f": "3,752",
+   "h": "2029-03",
+   "pp": {
+    "en": "20% down · 50% during construction · 30% over 30 months after handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۵۰٪ حین ساخت · ۳۰٪ در ۳۰ ماه بعد از تحویل",
+    "ar": "20% دفعة أولى · 50% أثناء البناء · 30% على 30 شهراً بعد التسليم"
+   }
+  },
+  {
+   "n": "Shahrukhz Residences by Danube",
+   "dev": "Danube Properties",
+   "c": 75,
+   "beds": [
+    0,
+    2
+   ],
+   "p": "1.67M – 5.84M",
+   "f": "4,692",
+   "h": "2029-Q4",
+   "pp": {
+    "en": "10% down · 20% during construction · 70% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۲۰٪ حین ساخت · ۷۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 20% أثناء البناء · 70% عند التسليم"
+   }
+  },
+  {
+   "n": "Oceanz by Danube",
+   "dev": "Danube Properties",
+   "c": 29,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "1.17M – 4.31M",
+   "f": "2,756",
+   "h": "2027-03",
+   "pp": {
+    "en": "10% down · 54% during construction · 1% on handover · 35% after handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۵۴٪ حین ساخت · ۱٪ هنگام تحویل · ۳۵٪ بعد از تحویل",
+    "ar": "10% دفعة أولى · 54% أثناء البناء · 1% عند التسليم · 35% بعد التسليم"
+   }
+  }
+ ],
+ "ready": [
+  {
+   "n": "Riva Residence",
+   "c": 3,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.45M – 3.66M",
+   "f": "2,068"
+  },
+  {
+   "n": "ANWA",
+   "c": 3,
+   "beds": [
+    2,
+    3
+   ],
+   "p": "2.22M – 4.01M",
+   "f": "2,120"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-09-21",
+  "to": "2026-12-18"
+ },
+ "rents": [
+  [
+   "studio",
+   62500,
+   52800,
+   17
+  ],
+  [
+   "1br",
+   85750,
+   88200,
+   62
+  ],
+  [
+   "2br",
+   120000,
+   145000,
+   55
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 2.51M",
+  "districts": {
+   "en": "Breez by Danube, Kanyon by Beyond, Chelsea Residences",
+   "fa": "بریز دانوب، کنیون بای بیاند، چلسی رزیدنسز",
+   "ar": "بريز من دانوب، كانيون من بيوند، تشيلسي رزيدنسز"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Dubai Maritime City",
+   "short": "Maritime City",
+   "title": "Buy & Rent in Dubai Maritime City | Prices, Yield, Rents & Top Projects | AmirReza Hemmatian",
+   "desc": "Dubai Maritime City property guide from DLD data: price per sq ft, prices up 34% since early 2024, rents, and the best-selling off-plan towers such as Chelsea Residences, Breez and Shahrukhz.",
+   "h1": "Buy & rent in <em>Dubai Maritime City</em>",
+   "intro": "A peninsula on the sea between Port Rashid and Dubai Islands, minutes from Downtown and Bur Dubai, now one of the city's busiest waterfront launch areas. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "New sea-view towers from DAMAC, Danube, Beyond, Omniyat and others, with branded residences such as Chelsea Residences and Shahrukhz, plus a small stock of ready buildings. It suits investors who want a central sea-front address early, with plans that spread most of the price until or after handover.",
+   "faq": [
+    [
+     "Can foreigners buy property in Maritime City?",
+     "Yes. Dubai Maritime City is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent in Maritime City?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 86,000 a year, and two-bedrooms about AED 120,000. Most of the area is still under construction, so the rental stock is small for now."
+    ],
+    [
+     "Off-plan or ready in Maritime City?",
+     "Almost all sales here are off-plan, with plans such as 20% down and 40% on handover at Chelsea Residences or 30% after handover at Breez; only a few ready buildings trade."
+    ],
+    [
+     "Does buying in Maritime City qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price here is about AED 2.51 million, so most one-bedroom and larger apartments reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دبی ماریتایم سیتی",
+   "short": "ماریتایم سیتی",
+   "title": "خرید و اجاره در دبی ماریتایم سیتی | قیمت، بازده، اجاره و پروژه‌های پرفروش | امیررضا همتیان",
+   "desc": "راهنمای ملک در دبی ماریتایم سیتی با داده‌های DLD: قیمت هر فوت، رشد ۳۴٪ قیمت از اوایل ۲۰۲۴، اجاره و پرفروش‌ترین برج‌های آف‌پلن مثل چلسی رزیدنسز، بریز و شاهرخز.",
+   "h1": "خرید و اجاره در <em>دبی ماریتایم سیتی</em>",
+   "intro": "شبه‌جزیره‌ای روی دریا بین بندر راشد و دبی آیلندز، چند دقیقه تا داون‌تاون و بر دبی، که حالا یکی از پرلانچ‌ترین مناطق ساحلی شهر است. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "برج‌های جدید رو به دریا از داماک، دانوب، بیاند، اومنیات و دیگران، با برندد رزیدنس‌هایی مثل چلسی رزیدنسز و شاهرخز، به‌علاوه‌ی تعداد کمی ساختمان آماده. مناسب سرمایه‌گذارانی که می‌خواهند زودتر در یک آدرس مرکزی کنار دریا وارد شوند، با طرح‌هایی که بیشتر قیمت را تا تحویل یا بعد از آن پخش می‌کنند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در ماریتایم سیتی ملک بخرند؟",
+     "بله. دبی ماریتایم سیتی منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره در ماریتایم سیتی چقدر است؟",
+     "میانه‌ی قراردادهای جدید یک‌خوابه در نوامبر ۲۰۲۶ حدود ۸۶ هزار درهم در سال و دوخوابه حدود ۱۲۰ هزار درهم بوده. بیشتر منطقه هنوز در حال ساخت است و فعلاً تعداد واحدهای اجاره‌ای کم است."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "تقریباً همه‌ی معاملات اینجا آف‌پلن است، با طرح‌هایی مثل ۲۰٪ پیش‌پرداخت و ۴۰٪ هنگام تحویل در چلسی رزیدنسز یا ۳۰٪ بعد از تحویل در بریز؛ فقط چند ساختمان آماده معامله می‌شوند."
+    ],
+    [
+     "با خرید در ماریتایم سیتی ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات اینجا حدود ۲٫۵۱ میلیون درهم است؛ بیشتر آپارتمان‌های یک‌خوابه و بزرگ‌تر به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "مدينة دبي الملاحية",
+   "short": "المدينة الملاحية",
+   "title": "شراء وإيجار في مدينة دبي الملاحية | الأسعار والعائد والإيجارات وأفضل المشاريع | أمير رضا همتيان",
+   "desc": "دليل العقارات في مدينة دبي الملاحية من بيانات دائرة الأراضي: سعر القدم المربع، ارتفاع الأسعار 34% منذ مطلع 2024، الإيجارات، وأكثر الأبراج مبيعاً مثل تشيلسي رزيدنسز وبريز وشاروخز.",
+   "h1": "شراء وإيجار في <em>مدينة دبي الملاحية</em>",
+   "intro": "شبه جزيرة على البحر بين ميناء راشد وجزر دبي، على بعد دقائق من داون تاون وبر دبي، وأصبحت من أنشط مناطق الإطلاقات على الواجهة البحرية. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "أبراج جديدة مطلة على البحر من داماك ودانوب وبيوند وأومنيات وغيرهم، مع مساكن تحمل علامات مثل تشيلسي رزيدنسز وشاروخز، إضافة إلى عدد قليل من المباني الجاهزة. تناسب المستثمرين الراغبين في دخول مبكر إلى عنوان مركزي على البحر، بخطط توزّع معظم السعر حتى التسليم أو بعده.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في المدينة الملاحية؟",
+     "نعم. مدينة دبي الملاحية منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم الإيجار في المدينة الملاحية؟",
+     "بلغ وسيط عقود الإيجار الجديدة لغرفة واحدة في نوفمبر 2026 نحو 86,000 درهم سنوياً، وغرفتين نحو 120,000 درهم. معظم المنطقة ما زال قيد الإنشاء، لذا فالمعروض الإيجاري قليل حالياً."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "تكاد كل المبيعات هنا تكون على الخارطة، بخطط مثل 20% دفعة أولى و40% عند التسليم في تشيلسي رزيدنسز أو 30% بعد التسليم في بريز؛ ولا يُتداول إلا عدد قليل من المباني الجاهزة."
+    ],
+    [
+     "هل يؤهل الشراء في المدينة الملاحية للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر الصفقات هنا نحو 2.51 مليون درهم، لذا تبلغها معظم شقق الغرفة الواحدة فما فوق."
+    ]
+   ]
+  }
+ }
+}

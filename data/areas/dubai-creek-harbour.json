@@ -1,0 +1,263 @@
+{
+ "slug": "dubai-creek-harbour",
+ "image": "/img/areas/dubai-creek-harbour-hq.webp",
+ "asOf": "2026-12-19",
+ "kpiSrc": "pf",
+ "kpi": {
+  "yield": "5.5%",
+  "psf": "AED 2,387",
+  "growth3y": "+12.4%",
+  "deals12m": "3,390"
+ },
+ "priceBars": [
+  [
+   "2023-Q4",
+   2150
+  ],
+  [
+   "2024-Q4",
+   2392
+  ],
+  [
+   "2025-Q4",
+   2538
+  ],
+  [
+   "2026-Q4",
+   2416
+  ]
+ ],
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter:",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل:",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع:"
+ },
+ "offplan": [
+  {
+   "n": "Valia",
+   "dev": "Emaar Properties",
+   "c": 162,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "1.92M – 6.98M",
+   "f": "2,525",
+   "h": "2030-08",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  },
+  {
+   "n": "Creek Waters",
+   "dev": "Emaar Properties",
+   "c": 20,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "1.76M – 6.47M",
+   "f": "2,352",
+   "h": "2027-09",
+   "pp": {
+    "en": "10% down · 80% during construction · 10% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۸۰٪ حین ساخت · ۱۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 80% أثناء البناء · 10% عند التسليم"
+   }
+  },
+  {
+   "n": "Creek Bay",
+   "dev": "Emaar Properties",
+   "c": 20,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.83M – 5.66M",
+   "f": "2,984",
+   "h": "2030-04",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  },
+  {
+   "n": "Creek Haven",
+   "dev": "Emaar Properties",
+   "c": 15,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.88M – 6.27M",
+   "f": "3,207",
+   "h": "2030-03",
+   "pp": {
+    "en": "10% down · 70% during construction · 20% on handover",
+    "fa": "۱۰٪ پیش‌پرداخت · ۷۰٪ حین ساخت · ۲۰٪ هنگام تحویل",
+    "ar": "10% دفعة أولى · 70% أثناء البناء · 20% عند التسليم"
+   }
+  }
+ ],
+ "ready": [
+  {
+   "n": "The Cove II",
+   "c": 42,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.20M – 7.10M",
+   "f": "2,403"
+  },
+  {
+   "n": "The Grand",
+   "c": 18,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.90M – 3.98M",
+   "f": "2,303"
+  },
+  {
+   "n": "Address Harbour Point",
+   "c": 14,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.75M – 5.80M",
+   "f": "3,202"
+  },
+  {
+   "n": "Palace Residences North",
+   "c": 11,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.52M – 4.20M",
+   "f": "2,540"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-09-25",
+  "to": "2026-12-17"
+ },
+ "rents": [
+  [
+   "1br",
+   93398,
+   100000,
+   2813
+  ],
+  [
+   "2br",
+   140414,
+   144319,
+   2843
+  ],
+  [
+   "3br",
+   212494,
+   210000,
+   1027
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 2.71M",
+  "districts": {
+   "en": "Creek Bay, Creek Haven, Valia",
+   "fa": "کریک بی، کریک هیون، والیا",
+   "ar": "كريك باي، كريك هيفن، فاليا"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Dubai Creek Harbour",
+   "short": "Creek Harbour",
+   "title": "Buy & Rent in Dubai Creek Harbour | Prices, 5.5% Yield, Rents & Top Projects | AmirReza Hemmatian",
+   "desc": "Dubai Creek Harbour property guide from DLD data: price per sq ft, 5.5% rental yield, average rents, and the best-selling Emaar off-plan and ready projects such as Valia and The Cove.",
+   "h1": "Buy & rent in <em>Dubai Creek Harbour</em>",
+   "intro": "Emaar's waterfront city on Dubai Creek, ten minutes from Downtown and the airport, with skyline views, a marina and Creek Beach. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Mostly apartment towers by Emaar around the creek, the Ras Al Khor wildlife sanctuary and the future Dubai Square mall, from Creek Island to the Sanctuary district. It suits buyers who want a new Emaar community close to the centre, and investors looking for steady rental demand with long payment plans.",
+   "faq": [
+    [
+     "Can foreigners buy property in Dubai Creek Harbour?",
+     "Yes. Dubai Creek Harbour is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent for a one-bedroom in Creek Harbour?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 93,000 a year; two-bedrooms about AED 140,000 and three-bedrooms about AED 212,000."
+    ],
+    [
+     "Off-plan or ready in Creek Harbour?",
+     "Emaar's new towers here usually start with 10% down and 70% during construction; ready apartments in The Cove, The Grand and Address Harbour Point earn rent from day one. In the last three months sales were split about evenly between the two."
+    ],
+    [
+     "Does buying in Creek Harbour qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price here is about AED 2.71 million, so most one-bedroom and larger apartments reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دبی کریک هاربر",
+   "short": "کریک هاربر",
+   "title": "خرید و اجاره در دبی کریک هاربر | قیمت، بازده ۵٫۵٪، اجاره و پروژه‌های پرفروش | امیررضا همتیان",
+   "desc": "راهنمای ملک در دبی کریک هاربر با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۵٫۵٪، میانگین اجاره و پرفروش‌ترین پروژه‌های آف‌پلن و آماده‌ی اعمار مثل والیا و د کوو.",
+   "h1": "خرید و اجاره در <em>دبی کریک هاربر</em>",
+   "intro": "شهر کنار آب اعمار در کناره‌ی خور دبی، ده دقیقه تا داون‌تاون و فرودگاه، با منظره‌ی اسکای‌لاین، مارینا و کریک بیچ. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "بیشتر برج‌های آپارتمانی اعمار اطراف خور، پناهگاه حیات وحش راس الخور و مرکز خرید آینده‌ی دبی اسکوئر، از کریک آیلند تا منطقه‌ی سنکچوئری. مناسب خریدارانی که یک شهرک نوساز اعمار نزدیک مرکز شهر می‌خواهند، و سرمایه‌گذارانی که دنبال تقاضای اجاره‌ی پایدار با طرح پرداخت طولانی هستند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در کریک هاربر ملک بخرند؟",
+     "بله. دبی کریک هاربر منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره‌ی یک آپارتمان یک‌خوابه در کریک هاربر چقدر است؟",
+     "میانه‌ی قراردادهای جدید در نوامبر ۲۰۲۶ حدود ۹۳ هزار درهم در سال بوده؛ دوخوابه حدود ۱۴۰ هزار و سه‌خوابه حدود ۲۱۲ هزار درهم."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "برج‌های جدید اعمار اینجا معمولاً با ۱۰٪ پیش‌پرداخت و ۷۰٪ حین ساخت فروخته می‌شوند؛ آپارتمان‌های آماده در د کوو، د گرند و ادرس هاربر پوینت از روز اول اجاره می‌دهند. در سه ماه اخیر معاملات تقریباً نصف‌نصف بین این دو بوده است."
+    ],
+    [
+     "با خرید در کریک هاربر ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات اینجا حدود ۲٫۷۱ میلیون درهم است؛ بیشتر آپارتمان‌های یک‌خوابه و بزرگ‌تر به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "دبي كريك هاربر",
+   "short": "كريك هاربر",
+   "title": "شراء وإيجار في دبي كريك هاربر | الأسعار، عائد 5.5%، الإيجارات وأفضل المشاريع | أمير رضا همتيان",
+   "desc": "دليل العقارات في دبي كريك هاربر من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 5.5%، متوسط الإيجارات، وأكثر مشاريع إعمار مبيعاً على الخارطة والجاهزة مثل فاليا وذا كوف.",
+   "h1": "شراء وإيجار في <em>دبي كريك هاربر</em>",
+   "intro": "مدينة إعمار على الواجهة المائية لخور دبي، على بعد عشر دقائق من داون تاون والمطار، بإطلالات على الأفق ومرسى وكريك بيتش. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "معظمها أبراج شقق من إعمار حول الخور ومحمية رأس الخور ومركز دبي سكوير المستقبلي، من كريك آيلاند إلى حي سانكتشوري. تناسب من يريد مجتمعاً جديداً من إعمار قريباً من وسط المدينة، والمستثمرين الباحثين عن طلب إيجاري مستقر مع خطط دفع طويلة.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في دبي كريك هاربر؟",
+     "نعم. دبي كريك هاربر منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم إيجار شقة بغرفة نوم واحدة في كريك هاربر؟",
+     "بلغ وسيط عقود الإيجار الجديدة في نوفمبر 2026 نحو 93,000 درهم سنوياً؛ وغرفتان نحو 140,000 وثلاث غرف نحو 212,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "تُباع أبراج إعمار الجديدة هنا عادة بدفعة أولى 10% و70% أثناء البناء؛ والشقق الجاهزة في ذا كوف وذا غراند وأدرس هاربر بوينت تدرّ إيجاراً من اليوم الأول. انقسمت مبيعات الأشهر الثلاثة الأخيرة بالتساوي تقريباً بين النوعين."
+    ],
+    [
+     "هل يؤهل الشراء في كريك هاربر للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر الصفقات هنا نحو 2.71 مليون درهم، لذا تبلغها معظم شقق الغرفة الواحدة فما فوق."
+    ]
+   ]
+  }
+ }
+}

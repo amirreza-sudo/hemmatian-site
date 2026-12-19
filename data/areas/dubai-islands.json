@@ -1,0 +1,247 @@
+{
+ "slug": "dubai-islands",
+ "image": "/img/areas/dubai-islands-hq.webp",
+ "asOf": "2026-12-19",
+ "kpiSrc": "pf",
+ "kpi": {},
+ "kpiList": [
+  [
+   "AED 2,083",
+   {
+    "en": "Median price per sq ft (Nov 2026)",
+    "fa": "میانه‌ی قیمت هر فوت (نوامبر ۲۰۲۶)",
+    "ar": "وسيط سعر القدم (نوفمبر 2026)"
+   }
+  ],
+  [
+   "+20.5%",
+   {
+    "en": "Price growth since early 2024",
+    "fa": "رشد قیمت از اوایل ۲۰۲۴",
+    "ar": "نمو الأسعار منذ مطلع 2024"
+   }
+  ],
+  [
+   "AED 2.99M",
+   {
+    "en": "Median sale price",
+    "fa": "میانه‌ی قیمت معاملات",
+    "ar": "وسيط سعر الصفقات"
+   }
+  ],
+  [
+   "4,343",
+   {
+    "en": "Sales in 12 months",
+    "fa": "معامله‌ی فروش در ۱۲ ماه",
+    "ar": "صفقات بيع خلال 12 شهراً"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "Property Finder (DLD transactions): price per sq ft November 2026, quarterly medians since Q1 2024, median price and sales count for the last 12 months",
+  "fa": "Property Finder (معاملات DLD): قیمت هر فوت نوامبر ۲۰۲۶، میانه‌ی فصلی از سه‌ماهه‌ی اول ۲۰۲۴، میانه‌ی قیمت و تعداد معاملات ۱۲ ماه اخیر",
+  "ar": "Property Finder (معاملات DLD): سعر القدم نوفمبر 2026، والوسيط الفصلي منذ الربع الأول 2024، ووسيط السعر وعدد الصفقات لآخر 12 شهراً"
+ },
+ "priceBars": [
+  [
+   "2024-Q1",
+   1827
+  ],
+  [
+   "2025-Q1",
+   2275
+  ],
+  [
+   "2026-Q1",
+   2777
+  ],
+  [
+   "2026-Q4",
+   2202
+  ]
+ ],
+ "priceHead": {
+  "en": "Price per sq ft since early 2024",
+  "fa": "قیمت هر فوت از اوایل ۲۰۲۴",
+  "ar": "سعر القدم منذ مطلع 2024"
+ },
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter (the latest quarter includes many Bay Estate villas, which have a lower price per sq ft):",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل (فصل آخر شامل تعداد زیادی ویلای بی‌استیت است که قیمت هر فوتشان پایین‌تر است):",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع (يشمل الربع الأخير كثيراً من فلل باي استيت ذات السعر الأقل للقدم):"
+ },
+ "offplan": [
+  {
+   "n": "Bay Estate",
+   "dev": "Nakheel",
+   "c": 284,
+   "beds": [
+    3,
+    4
+   ],
+   "p": "5.88M – 11.39M",
+   "f": "1,877",
+   "h": "2029-Q4"
+  },
+  {
+   "n": "The Meriva Collection",
+   "dev": "Ellington Properties",
+   "c": 30,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "2.64M – 8.96M",
+   "f": "3,401",
+   "pp": {
+    "en": "20% down · 50% during construction · 30% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۵۰٪ حین ساخت · ۳۰٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 50% أثناء البناء · 30% عند التسليم"
+   }
+  },
+  {
+   "n": "Seacliff by Imtiaz",
+   "dev": "Imtiaz Developments",
+   "c": 14,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "2.08M – 8.21M",
+   "f": "2,400",
+   "h": "2028-08",
+   "pp": {
+    "en": "20% down · 30% during construction · 50% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۳۰٪ حین ساخت · ۵۰٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 30% أثناء البناء · 50% عند التسليم"
+   }
+  },
+  {
+   "n": "Villa del Garda",
+   "dev": "Mr. Eight Development",
+   "c": 9,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "2.71M – 6.55M",
+   "f": "3,842",
+   "h": "2028-03",
+   "pp": {
+    "en": "20% down · 15% during construction · 65% on handover",
+    "fa": "۲۰٪ پیش‌پرداخت · ۱۵٪ حین ساخت · ۶۵٪ هنگام تحویل",
+    "ar": "20% دفعة أولى · 15% أثناء البناء · 65% عند التسليم"
+   }
+  }
+ ],
+ "ready": [
+  {
+   "n": "Beach Walk Residences",
+   "c": 25,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.81M – 4.94M",
+   "f": "2,166"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-10-28",
+  "to": "2026-12-18"
+ },
+ "rents": [],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 2.99M",
+  "districts": {
+   "en": "Hado by Beyond, Ellington Sands, The Meriva Collection",
+   "fa": "هادو بای بیاند، الینگتون سندز، مریوا کالکشن",
+   "ar": "هادو من بيوند، إلينغتون ساندز، مجموعة ميريفا"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Dubai Islands",
+   "short": "Dubai Islands",
+   "title": "Buy at Dubai Islands | Prices, Payment Plans & Top Projects | AmirReza Hemmatian",
+   "desc": "Dubai Islands property guide from DLD data: price per sq ft, prices up 20% since early 2024, 4,343 sales in 12 months, and the best-selling projects such as Bay Estate, The Meriva Collection and Seacliff.",
+   "h1": "Buy at <em>Dubai Islands</em>",
+   "intro": "Nakheel's five islands off the Deira coast, with over 20 km of beaches, a marina, resorts and a mall, about 15 minutes from the airport. Prices and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Beachfront apartments by Ellington, Beyond, Imtiaz, Samana and others, and Nakheel's Bay Villas and Bay Estate homes, with Beach Walk Residences among the first completed buildings. It suits buyers who want a beachfront address close to old Dubai and the airport, early in the area's growth.",
+   "faq": [
+    [
+     "Can foreigners buy property at Dubai Islands?",
+     "Yes. Dubai Islands is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "What are the payment plans at Dubai Islands?",
+     "Most projects ask for 20% down and spread the rest until handover, for example 20/50/30 at The Meriva Collection or 20/30/50 at Seacliff, with handovers from 2028."
+    ],
+    [
+     "How much does a home at Dubai Islands cost?",
+     "In the last weeks of 2026, one-bedroom apartments started from about AED 1.5–2 million and Bay Estate villas from about AED 5.9 million; the median sale price over 12 months was about AED 2.99 million."
+    ],
+    [
+     "Does buying at Dubai Islands qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price here is about AED 2.99 million, so most homes reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دبی آیلندز",
+   "short": "دبی آیلندز",
+   "title": "خرید در دبی آیلندز | قیمت، طرح پرداخت و پروژه‌های پرفروش | امیررضا همتیان",
+   "desc": "راهنمای ملک در دبی آیلندز با داده‌های DLD: قیمت هر فوت، رشد ۲۰٪ قیمت از اوایل ۲۰۲۴، ۴٬۳۴۳ معامله در ۱۲ ماه و پرفروش‌ترین پروژه‌ها مثل بی‌استیت، مریوا کالکشن و سی‌کلیف.",
+   "h1": "خرید در <em>دبی آیلندز</em>",
+   "intro": "پنج جزیره‌ی نخیل روبه‌روی ساحل دیره، با بیش از ۲۰ کیلومتر ساحل، مارینا، ریزورت و مرکز خرید، حدود ۱۵ دقیقه تا فرودگاه. قیمت و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "آپارتمان‌های ساحلی از الینگتون، بیاند، امتیاز، سامانا و دیگران، و خانه‌های بی‌ویلاز و بی‌استیت نخیل؛ بیچ واک رزیدنسز از اولین ساختمان‌های تکمیل‌شده است. مناسب خریدارانی که یک آدرس ساحلی نزدیک دبی قدیم و فرودگاه می‌خواهند، در ابتدای مسیر رشد منطقه.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در دبی آیلندز ملک بخرند؟",
+     "بله. دبی آیلندز منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "طرح پرداخت پروژه‌های دبی آیلندز چطور است؟",
+     "بیشتر پروژه‌ها ۲۰٪ پیش‌پرداخت می‌خواهند و بقیه را تا تحویل تقسیم می‌کنند؛ مثلاً ۲۰/۵۰/۳۰ در مریوا کالکشن یا ۲۰/۳۰/۵۰ در سی‌کلیف، با تحویل از ۲۰۲۸."
+    ],
+    [
+     "خانه در دبی آیلندز چقدر قیمت دارد؟",
+     "در هفته‌های آخر ۲۰۲۶ آپارتمان یک‌خوابه از حدود ۱٫۵ تا ۲ میلیون درهم و ویلاهای بی‌استیت از حدود ۵٫۹ میلیون درهم شروع می‌شد؛ میانه‌ی قیمت معاملات ۱۲ ماه حدود ۲٫۹۹ میلیون درهم بوده است."
+    ],
+    [
+     "با خرید در دبی آیلندز ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات اینجا حدود ۲٫۹۹ میلیون درهم است؛ بیشتر واحدها به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "جزر دبي",
+   "short": "جزر دبي",
+   "title": "الشراء في جزر دبي | الأسعار وخطط الدفع وأفضل المشاريع | أمير رضا همتيان",
+   "desc": "دليل العقارات في جزر دبي من بيانات دائرة الأراضي: سعر القدم المربع، ارتفاع الأسعار 20% منذ مطلع 2024، و4,343 صفقة خلال 12 شهراً، وأكثر المشاريع مبيعاً مثل باي استيت ومجموعة ميريفا وسي كليف.",
+   "h1": "الشراء في <em>جزر دبي</em>",
+   "intro": "جزر نخيل الخمس قبالة ساحل ديرة، بأكثر من 20 كم من الشواطئ ومرسى ومنتجعات ومركز تسوق، على بعد نحو 15 دقيقة من المطار. الأسعار وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "شقق على الشاطئ من إلينغتون وبيوند وامتياز وسمانا وغيرهم، ومنازل باي فيلاز وباي استيت من نخيل، وبيتش ووك رزيدنسز من أوائل المباني المكتملة. تناسب من يريد عنواناً على الشاطئ قريباً من دبي القديمة والمطار، في بداية مسيرة نمو المنطقة.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في جزر دبي؟",
+     "نعم. جزر دبي منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "ما خطط الدفع في مشاريع جزر دبي؟",
+     "تطلب معظم المشاريع دفعة أولى 20% وتوزّع الباقي حتى التسليم، مثل 20/50/30 في مجموعة ميريفا أو 20/30/50 في سي كليف، مع تسليمات تبدأ من 2028."
+    ],
+    [
+     "كم سعر المنزل في جزر دبي؟",
+     "في الأسابيع الأخيرة من 2026 بدأت شقق الغرفة الواحدة من نحو 1.5–2 مليون درهم وفلل باي استيت من نحو 5.9 مليون درهم؛ وبلغ وسيط سعر الصفقات خلال 12 شهراً نحو 2.99 مليون درهم."
+    ],
+    [
+     "هل يؤهل الشراء في جزر دبي للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر الصفقات هنا نحو 2.99 مليون درهم، لذا تبلغها معظم الوحدات."
+    ]
+   ]
+  }
+ }
+}

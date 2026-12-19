@@ -247,41 +247,41 @@ ${alt}
       <div class="crumb"><a href="${PFX[l]}/">${u.home}</a> › <a href="${PFX[l]}/#areas">${u.areas}</a> › ${esc(t.short)}</div>
       <h1>${t.h1}</h1>
       <p>${esc(t.intro)}</p>
-      <div class="btns"><a class="btn b1" href="${WA}">${u.wa}</a><a class="btn b2" href="#rent">${u.toRent}</a></div>
+      <div class="btns"><a class="btn b1" href="${WA}">${u.wa}</a>${d.rents.length ? `<a class="btn b2" href="#rent">${u.toRent}</a>` : ''}</div>
     </div>
     <div class="ph"><img src="${d.image}" width="1600" height="928" alt="${esc(t.name)}" fetchpriority="high"><span>${esc(d.text.en.name)}</span></div>
   </div>
-  <div class="kpi">
+  <div class="kpi">${d.kpiList ? d.kpiList.map(([v, lb]) => `<div><b>${typeof v === 'object' ? v[l] : v}</b><span>${lb[l]}</span></div>`).join('') : `
     <div class="y"><b>${d.kpi.yield}</b><span>${u.kYield}</span></div>
     <div><b>${d.kpi.psf}</b><span>${u.kPsf}</span></div>
-    <div><b>${d.kpi.growth3y}</b><span>${u.kGrowth}</span></div>
-    <div><b>${d.kpi.deals12m}</b><span>${u.kDeals}</span></div>
+    <div><b>${d.kpi.growth3y}</b><span>${d.growthLabel ? d.growthLabel[l] : u.kGrowth}</span></div>
+    <div><b>${d.kpi.deals12m}</b><span>${u.kDeals}</span></div>`}
   </div>
-  <div class="src">${d.kpiSrc === 'pf' ? u.kSrcPF(ym(d.rentMonth, l)) : u.kSrc(ym(d.rentMonth, l))}</div>
+  <div class="src">${d.srcText ? d.srcText[l] : d.kpiSrc === 'pf' ? u.kSrcPF(ym(d.rentMonth, l)) : u.kSrc(ym(d.rentMonth, l))}</div>
 </div></header>
 
 <section id="top"><div class="w">
   <span class="eb">${u.topEb(dmy(d.topPeriod.from, l), dmy(d.topPeriod.to, l))}</span>
   <h2>${u.topH(N)}</h2>
   <p class="lead">${u.topLead}</p>
-  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="p-off">${u.tOff}</button><button role="tab" aria-selected="false" aria-controls="p-rdy">${u.tRdy}</button></div>
+  ${d.ready.length ? `<div class="tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="p-off">${u.tOff}</button><button role="tab" aria-selected="false" aria-controls="p-rdy">${u.tRdy}</button></div>` : ''}
   <div class="pj" id="p-off" role="tabpanel">${d.offplan.map((x, i) => card(x, i, d.offplan[0].c, true)).join('')}</div>
-  <div class="pj" id="p-rdy" role="tabpanel" hidden>${d.ready.map((x, i) => card(x, i, d.ready[0].c, false)).join('')}</div>
+  ${d.ready.length ? `<div class="pj" id="p-rdy" role="tabpanel" hidden>${d.ready.map((x, i) => card(x, i, d.ready[0].c, false)).join('')}</div>` : ''}
   <p class="note">${u.topSrc}</p>
 </div></section>
 
-<section id="rent"><div class="w">
+${d.rents.length ? `<section id="rent"><div class="w">
   <span class="eb">${u.rentEb}</span>
   <h2>${u.rentH(N)}</h2>
   <p class="lead">${u.rentLead(ym(d.rentMonth, l))}</p>
   <div class="tb"><table class="rt"><thead><tr>${u.rCols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${rentRows}</tbody></table></div>
   <p class="note">${u.rentSrc}</p>
-</div></section>
+</div></section>` : ''}
 
 <section><div class="w two">
   <div>
     <span class="eb">${d.kpiSrc === 'pf' ? u.priceEbPF : u.priceEb}</span>
-    <h2>${u.priceH(d.kpi.growth3y.replace('+', '') )}</h2>
+    <h2>${d.priceHead ? d.priceHead[l] : u.priceH(d.kpi.growth3y.replace('+', ''))}</h2>
     <p class="lead">${d.priceLead ? d.priceLead[l] : u.priceLead}</p>
     <div class="bars">${bars}</div>
   </div>
@@ -293,12 +293,12 @@ ${alt}
       <li><span>${u.fOwn}</span><b>${u.fOwnV}</b></li>
       <li><span>${u.fMed}</span><b class="num">${d.facts.median}</b></li>
       <li><span>${u.fDist}</span><b>${esc(d.facts.districts[l])}</b></li>
-      <li><span>${u.fRent1}</span><b class="num">AED ${fmt(rent1[1])} ${u.perYr}</b></li>
+      ${rent1 ? `<li><span>${u.fRent1}</span><b class="num">AED ${fmt(rent1[1])} ${u.perYr}</b></li>` : ''}
     </ul>
   </div>
 </div></section>
 
-<section><div class="w">
+${d.kpi && d.kpi.yield ? `<section><div class="w">
   <span class="eb">${u.exEb}</span>
   <h2>${u.exH(N)}</h2>
   <p class="lead">${u.exLead(d.kpi.yield)}</p>
@@ -307,7 +307,7 @@ ${alt}
     <div class="g"><span>${u.ex2}</span><b>AED ${fmt(Math.round(1e6 * parseFloat(d.kpi.yield) / 100))}</b></div>
     <div><span>${u.ex3}</span><b>AED 40,000</b></div>
   </div>
-</div></section>
+</div></section>` : ''}
 
 <section><div class="w">
   <span class="eb">${u.faqEb}</span>
