@@ -453,7 +453,14 @@
 "3-yr growth": "رشد ۳ ساله",
 "1.5-yr growth": "رشد ۱.۵ ساله",
 "2.5-yr growth": "رشد ۲.۵ ساله",
-"Growth": "رشد"
+"Growth": "رشد",
+"Closed": "بسته شد",
+"Recent Launches": "لانچ‌های اخیر",
+"Palm Jebel Ali — Nakheel": "پالم جبل علی — نخیل",
+"Private Residences · Frond D · Palm Jebel Ali": "رزیدنس‌های خصوصی · فراند D · پالم جبل علی",
+"Beach villas · Frond J · Palm Jebel Ali": "ویلاهای ساحلی · فراند J · پالم جبل علی",
+"Online reservation is closed.": "رزرو اینترنتی بسته شده است.",
+"Questions? Message on WhatsApp →": "سؤالی دارید؟ در واتساپ پیام دهید ←"
 },
 "attr": {
 "Your name": "نام شما",
@@ -470,7 +477,9 @@
 "Sell": "فروش",
 "e.g. Downtown Dubai, JVC": "مثلاً داون‌تاون دبی، JVC",
 "Previous areas": "مناطق قبلی",
-"Next areas": "مناطق بعدی"
+"Next areas": "مناطق بعدی",
+"Palm Central Private Residences, Frond D, Palm Jebel Ali": "پالم سنترال، فراند D، پالم جبل علی",
+"The Beach Collection villas, Frond J, Palm Jebel Ali": "ویلاهای بیچ کالکشن، فراند J، پالم جبل علی"
 },
 "patterns": [
 [

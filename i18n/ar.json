@@ -453,7 +453,14 @@
 "3-yr growth": "نمو 3 سنوات",
 "1.5-yr growth": "نمو 1.5 سنة",
 "2.5-yr growth": "نمو 2.5 سنة",
-"Growth": "النمو"
+"Growth": "النمو",
+"Closed": "مغلق",
+"Recent Launches": "أحدث الإطلاقات",
+"Palm Jebel Ali — Nakheel": "نخلة جبل علي — نخيل",
+"Private Residences · Frond D · Palm Jebel Ali": "مساكن خاصة · السعفة D · نخلة جبل علي",
+"Beach villas · Frond J · Palm Jebel Ali": "فلل شاطئية · السعفة J · نخلة جبل علي",
+"Online reservation is closed.": "تم إغلاق الحجز الإلكتروني.",
+"Questions? Message on WhatsApp →": "لديك سؤال؟ راسلنا على واتساب ←"
 },
 "attr": {
 "Your name": "اسمك",
@@ -470,7 +477,9 @@
 "Sell": "بيع",
 "e.g. Downtown Dubai, JVC": "مثال: داون تاون دبي، JVC",
 "Previous areas": "المناطق السابقة",
-"Next areas": "المناطق التالية"
+"Next areas": "المناطق التالية",
+"Palm Central Private Residences, Frond D, Palm Jebel Ali": "بالم سنترال، السعفة D، نخلة جبل علي",
+"The Beach Collection villas, Frond J, Palm Jebel Ali": "فلل ذا بيتش كولكشن، السعفة J، نخلة جبل علي"
 },
 "patterns": [
 [
