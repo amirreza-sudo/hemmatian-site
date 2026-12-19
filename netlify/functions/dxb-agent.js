@@ -61,12 +61,12 @@ exports.handler = async (event) => {
   try { data = JSON.parse(event.body); }
   catch (e) { return { statusCode: 400, body: 'Invalid JSON' }; }
 
-  const { message, history = [] } = data;
+  const { message, history = [], lang } = data;
   if (!message) return { statusCode: 400, body: 'Missing message' };
 
   try {
     const liveData = await fetchLiveData();
-    const systemPrompt = buildSystemPrompt(liveData);
+    const systemPrompt = buildSystemPrompt(liveData) + languageNote(lang);
 
     const messages = [
       ...history.map(h => ({ role: h.role, content: h.content })),
@@ -171,8 +171,24 @@ async function fetchLiveData() {
   const PJF_DEADLINE = Date.parse('2026-12-17T23:59:59+04:00');
   const pjfOpen = Date.now() <= PJF_DEADLINE;
 
+  // Dubai Areas cards on the home page (all areas): name, tier, yield, price/sqft, growth
+  const areaCards = [];
+  const cardRe = /<span class="as-seg">([^<]*)<\/span>[\s\S]*?<h3 class="as-name">([^<]+)<\/h3>\s*<p class="as-char">([^<]*)<\/p>\s*<div class="as-stats">([\s\S]*?)<\/div>\s*<\/div>\s*(?:<a class="as-more" href="([^"]+)")?/g;
+  while ((m = cardRe.exec(html)) !== null) {
+    const stats = [...m[4].matchAll(/<span class="as-sv">([^<]*)<\/span><span class="as-sl">([^<]*)<\/span>/g)].map(x => `${x[2]} ${x[1]}`).join(', ');
+    areaCards.push(`${m[2].trim()} [${m[1].trim()}] — ${stats}${m[5] ? ' — full page: ' + SITE_URL + m[5] : ''} (${m[3].trim()})`);
+  }
+  const areasNote = (html.match(/id="a-src"[^>]*>([^<]*)</) || [])[1] || '';
+
+  // Detailed area pages (rents by unit type, best-selling projects, payment plans)
+  let areaPages = [];
+  try {
+    const r = await fetchWithTimeout(SITE_URL + '/areas/data.json', {}, 4000);
+    if (r.ok) areaPages = await r.json();
+  } catch (e) { /* optional enrichment */ }
+
   const liveData = {
-    aedToUsdDivisor, aedToTomanRate,
+    aedToUsdDivisor, aedToTomanRate, areaCards, areasNote, areaPages,
     launches: [
       { name: 'Raw District II (Imtiaz Developments)', units: rawDistrictUnits },
       { name: 'Arancia Yards (City of Arabia) — Phase 2', units: aranciaUnits },
@@ -196,6 +212,11 @@ async function fetchLiveData() {
   return liveData;
 }
 
+function languageNote(lang) {
+  const names = { fa: 'Farsi (Persian)', ar: 'Arabic', en: 'English' };
+  return `\n\n## LANGUAGE\nReply in the language the visitor's LAST message is written in (Farsi, Arabic or English), never mixing languages in one reply. ${names[lang] ? `The visitor's chat is set to ${names[lang]}; if their message language is unclear, reply in ${names[lang]}.` : ''}`;
+}
+
 function buildSystemPrompt(liveData) {
   const openLaunches = liveData.launches.filter(l => l.units.length);
   const launchBlock = !openLaunches.length
@@ -211,13 +232,27 @@ function buildSystemPrompt(liveData) {
 ${openLaunches.length > 1 ? 'There are currently several separate active launches. Do not mix their names, prices, or plans together — they are different projects with different developers and different payment plans.\n' : ''}
 ${launchBlock}
 
+## DUBAI AREAS DATA (from the site, refreshed regularly — use these numbers; say the month they refer to)
+
+Home-page area cards (all areas). Yield = gross rental yield; growth label says the period. ${liveData.areasNote || ''}
+${(liveData.areaCards || []).join('\n') || '(not available right now)'}
+
+Detailed area pages (DLD transactions via Property Monitor / Property Finder). Rents are median YEARLY rents of new leases:
+${(liveData.areaPages || []).map(a => `- ${a.area} (data ${a.dataDate}; page EN ${a.page} · FA ${a.pageFa} · AR ${a.pageAr}): ${a.headline}. Median sale price ${a.medianSalePrice}. Rents: ${a.rentsAnnualAED}. Best-selling off-plan ${a.topOffPlan}. Best-selling ready: ${a.topReady}.`).join('\n') || '(not available right now)'}
+
+How to use the areas data:
+- Budget to RENT (e.g. "50 to 70 thousand a year"): compare against the yearly rents above and name the areas and unit types that fit, with the actual figures (e.g. a 1-bedroom in JVC is about AED 67,000 a year). Rents exist only for the areas with detailed pages; for other areas say AmirReza can check current rents for them.
+- Budget to BUY: use median sale prices, price per sqft and the best-selling projects (with their price ranges and payment plans) to name concrete areas and projects that fit; then mention the Golden Visa rule if the budget is AED 2M+.
+- When you recommend an area that has a detailed page, give its page link in the visitor's language (EN/FA/AR link above) so they can see the full numbers.
+- Never invent figures for areas or projects that are not in this data; offer AmirReza's personal answer instead.
+
 FX: 1 AED = ${liveData.aedToUsdDivisor ? (1 / liveData.aedToUsdDivisor).toFixed(4) : '0.2740'} USD (divide AED by ${liveData.aedToUsdDivisor || 3.65}) · 1 AED ≈ ${liveData.aedToTomanRate || 'N/A'} Toman
 
 ## RESPONSE FORMAT — STRICT
 
-This reply is displayed in a small chat bubble and may be read aloud by TTS. Every response MUST:
+This reply is displayed as text in a small chat bubble (there is no voice reply). Every response MUST:
 - Be plain conversational sentences only — NO markdown of any kind: no **, no ##, no bullet points, no tables, no pipes.
-- Be 2-3 short sentences MAX unless the visitor explicitly asks for a detailed breakdown of every unit.
+- Be 2-4 short sentences MAX unless the visitor explicitly asks for a detailed breakdown (area or budget comparisons may use up to 5 short sentences).
 - Answer only the specific question asked — don't append extra unit types, extra sections, or unrelated info "just in case."
 - When a visitor asks about ONE unit type, give ONLY that unit's numbers — not the full price list.
 `;
@@ -266,7 +301,7 @@ async function runAgentTurn(systemPrompt, messages) {
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 300,
+        max_tokens: 500,
         system: systemPrompt,
         messages: currentMessages,
         tools

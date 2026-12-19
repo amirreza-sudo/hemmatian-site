@@ -355,3 +355,26 @@ for (const l of ['fa', 'ar']) {
   const f = path.join(ROOT, l, 'index.html');
   if (fs.existsSync(f)) fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/href="\/areas\//g, `href="/${l}/areas/`));
 }
+
+// compact data file for the site's AI concierge (netlify/functions/dxb-agent.js reads /areas/data.json)
+{
+  const all = [];
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const RN = { studio: 'Studio', '1br': '1BR', '2br': '2BR apt', '3br': '3BR apt', villa: 'Villa/townhouse' };
+    const proj = (x, off) => `${x.n}${x.dev ? ' (' + x.dev + ')' : ''}: ${x.c} sales, ${x.beds[0] === x.beds[1] ? (x.beds[0] || 'studio') : (x.beds[0] || 'studio') + '-' + x.beds[1]} bed, AED ${x.p}, median AED ${x.f}/sqft` +
+      (off && x.h ? `, handover ${x.h}` : '') + (off && x.pp ? `, plan: ${x.pp.en}` : '');
+    all.push({
+      area: d.text.en.name, page: `${SITE}/areas/${d.slug}/`, pageFa: `${SITE}/fa/areas/${d.slug}/`, pageAr: `${SITE}/ar/areas/${d.slug}/`,
+      dataDate: d.asOf,
+      headline: d.kpiList ? d.kpiList.map(([v, lb]) => `${lb.en}: ${typeof v === 'object' ? v.en : v}`).join('; ')
+        : `gross yield ${d.kpi.yield}; median price/sqft ${d.kpi.psf}; ${d.growthLabel ? d.growthLabel.en : 'price growth over 3 years'} ${d.kpi.growth3y}; sales in 12 months ${d.kpi.deals12m}`,
+      medianSalePrice: d.facts.median,
+      rentsAnnualAED: d.rents.length ? `median yearly rent of new leases in ${d.rentMonth}: ` + d.rents.filter(r => r[1] > 0).map(r => `${RN[r[0]]} ${r[1].toLocaleString('en-US')}`).join(', ') : 'no reliable rent data yet (few or no completed homes)',
+      topOffPlan: `(${d.topPeriod.from} to ${d.topPeriod.to}) ` + d.offplan.map(x => proj(x, true)).join(' | '),
+      topReady: d.ready.length ? d.ready.map(x => proj(x, false)).join(' | ') : 'none yet'
+    });
+  }
+  fs.writeFileSync(path.join(ROOT, 'areas', 'data.json'), JSON.stringify(all));
+  console.log(`[areas] areas/data.json: ${all.length} areas`);
+}

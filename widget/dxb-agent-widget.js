@@ -55,6 +55,7 @@
     #dxb-mic-btn,#dxb-send-btn{background:#5a7a3a;border:none;border-radius:6px;color:#111;width:38px;
       cursor:pointer;font-size:15px}
     #dxb-mic-btn.rec{background:#e11d48;color:#fff}
+    .dxb-langpick{display:flex;gap:6px;flex-wrap:wrap}.dxb-langpick button{background:transparent;color:#f3f1ec;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}.dxb-langpick button:hover{border-color:#5a7a3a}
   `;
   document.head.appendChild(style);
 
@@ -138,7 +139,7 @@
       const res = await fetch(ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: text, history: history.slice(-10) }),
+        body: JSON.stringify({ message: text, history: history.slice(-10), lang: currentLang }),
         signal: controller.signal
       });
       return await res.json();
@@ -147,8 +148,7 @@
     }
   }
 
-  // viaVoice=true only when the visitor spoke through the mic: then the reply
-  // is also read aloud. Typed messages always get a text-only reply.
+  // Replies are always text only (no voice output), whether the visitor typed or spoke.
   async function sendMessage(text, viaVoice) {
     if (!text.trim()) return;
     stopSpeaking();
@@ -182,7 +182,6 @@
     const reply = data.reply || (currentLang === 'fa' ? 'مشکلی پیش اومد، لطفا دوباره امتحان کنید.' : 'Something went wrong, please try again.');
     addMsg('bot', reply);
     history.push({ role: 'assistant', content: reply });
-    if (viaVoice === true) speak(reply);
   }
 
   sendBtn.addEventListener('click', () => sendMessage(textEl.value, false));
@@ -247,9 +246,40 @@
       addMsg('bot', micErrorMessage(e.error));
     };
 
-    micBtn.addEventListener('click', async () => {
+    // The browser's speech recognition needs to know the spoken language, so the
+    // first time the mic is used we ask (Farsi / English / Arabic) and remember it.
+    let voiceLangChosen = false;
+    function askVoiceLang() {
+      const q = { fa: 'به چه زبانی صحبت می‌کنید؟', ar: 'بأي لغة ستتحدث؟', en: 'Which language will you speak?' };
+      const div = document.createElement('div');
+      div.className = 'dxb-msg bot';
+      div.innerHTML = '<div style="margin-bottom:8px"></div><div class="dxb-langpick"></div>';
+      div.firstChild.textContent = q[currentLang] || q.en;
+      [['fa', 'فارسی'], ['en', 'English'], ['ar', 'العربية']].forEach(([code, label]) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.textContent = label;
+        b.addEventListener('click', () => {
+          currentLang = code; voiceLangChosen = true;
+          if (langSelect) langSelect.value = code;
+          textEl.placeholder = LANGS[code].placeholder;
+          textEl.dir = code === 'en' ? 'ltr' : 'rtl';
+          div.remove();
+          startListening();
+        });
+        div.lastChild.appendChild(b);
+      });
+      msgsEl.appendChild(div);
+      msgsEl.scrollTop = msgsEl.scrollHeight;
+    }
+    langSelect.addEventListener('change', () => { voiceLangChosen = true; });
+
+    micBtn.addEventListener('click', () => {
       if (recognizing) { recognizer.stop(); return; }
-      stopSpeaking();
+      if (!voiceLangChosen) { askVoiceLang(); return; }
+      startListening();
+    });
+
+    async function startListening() {
       const perm = await ensureMicPermission();
       if (!perm.ok) {
         addMsg('bot', micErrorMessage(perm.reason));
@@ -263,7 +293,7 @@
       } catch (err) {
         addMsg('bot', micErrorMessage('generic'));
       }
-    });
+    }
   } else {
     micBtn.addEventListener('click', () => {
       addMsg('bot', micErrorMessage('unsupported'));
@@ -279,6 +309,7 @@
   btn.addEventListener('click', () => { if (!panel.classList.contains('open')) stopSpeaking(); });
 
   function speak(text) {
+    return; // voice replies are switched off: the assistant answers in text only
     if (!window.speechSynthesis) return;
     stopSpeaking();
     const utter = new SpeechSynthesisUtterance(text);
