@@ -469,7 +469,12 @@
 "Grade A offices · LMD · Handover Q2 2031": "مكاتب فئة A · LMD · التسليم في الربع الثاني 2031",
 "Grade A offices · AHS Properties · Handover June 2028": "مكاتب فئة A · AHS Properties · التسليم في يونيو 2028",
 "Reservations open until 25 January 2027, with a down payment.": "الحجز مفتوح حتى 25 يناير 2027 بدفعة مقدمة.",
-"View project and reserve →": "اطّلع على المشروع واحجز ←"
+"View project and reserve →": "اطّلع على المشروع واحجز ←",
+"Start typing — e.g. Jumeirah Living, Binghatti...": "ابدأ الكتابة — مثلاً Jumeirah Living، Binghatti...",
+"Start typing — e.g. World Trade Center, JVC...": "ابدأ الكتابة — مثلاً World Trade Center، JVC...",
+"Enter the email you registered with — nothing else needed.": "أدخل البريد الإلكتروني الذي سجّلت به — لا حاجة لأي شيء آخر.",
+"We couldn't find this email yet — please register once; next time the email alone is enough.": "لم نجد هذا البريد بعد — يرجى التسجيل مرة واحدة؛ في المرة القادمة يكفي البريد الإلكتروني وحده.",
+"Checking...": "جارٍ التحقق..."
 },
 "attr": {
 "Your name": "اسمك",

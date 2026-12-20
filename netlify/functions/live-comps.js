@@ -179,113 +179,196 @@ function stripTags(html) {
     .replace(/\s+/g, ' ');
 }
 
+// ── v3 (2026-12-20) ─────────────────────────────────────────────────────────
+// Property Finder changed its transactions pages (Dec 2026): the old text table
+// that parseRows() read no longer exists in the HTML, so every live check was
+// silently failing and falling back to the static MKT table. The same data is
+// now in the page's structured __NEXT_DATA__ JSON (props.pageProps.list
+// .transactionList), which is far more reliable to read. v3:
+//  * reads that JSON (parseRows() kept only as a fallback);
+//  * resolves the exact building/project through Property Finder's own location
+//    search (or takes the exact slug the Price Checker's type-ahead already
+//    picked), so "Jumeirah Living" in World Trade Center is found directly;
+//  * uses that building's own sales when there are enough (>=3 of the same
+//    property type), otherwise the community's;
+//  * prefers same-bedroom sales when there are >=3 of them;
+//  * uses the median price/sqft, so one odd sale can't skew the result.
+
+const PF = 'https://www.propertyfinder.ae';
+const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; DXBPropertyExpertBot/1.0; +https://dxbpropertyexpert.com)' };
+
+async function fetchJson(url, ms) {
+  const c = new AbortController(); const t = setTimeout(() => c.abort(), ms || 4000);
+  try {
+    const r = await fetch(url, { headers: Object.assign({ Accept: 'application/json' }, UA), signal: c.signal });
+    clearTimeout(t); return r.ok ? await r.json() : null;
+  } catch (e) { clearTimeout(t); return null; }
+}
+
+async function pfSearch(q) {
+  if (!q || q.length < 2) return [];
+  const j = await fetchJson(PF + '/b2c-location/api/v1/en/locations?locale=en&filters.name=' + encodeURIComponent(q) + '&pagination.limit=20');
+  const raw = (j && j.data && j.data.attributes) || [];
+  return raw.filter(a => a && a.url_city_slug_value && a.url_city_slug_value.en === 'dubai').map(a => {
+    const parts = String(a.path_name || '').split(',').map(x => x.trim()).filter(Boolean);
+    if (parts[0] && parts[0].toLowerCase() === 'dubai') parts.shift();
+    const link = a.links && a.links.community_insights_page_link;
+    const type = String(a.location_type || '').toUpperCase();
+    let cs = '';
+    if (type === 'COMMUNITY') cs = a.current_language_slug;
+    else if (link && /\/dubai\/([^/?#]+)/.test(link)) cs = link.match(/\/dubai\/([^/?#]+)/)[1];
+    return { name: a.name, type, slug: a.current_language_slug, community: type === 'COMMUNITY' ? a.name : (parts[0] || ''), communitySlug: cs };
+  });
+}
+
+function wordsOf(s) { return normalize(s).split(' ').filter(w => w.length > 1); }
+function allIn(words, s) { const n = ' ' + normalize(s) + ' '; return words.length && words.every(w => n.indexOf(w) !== -1); }
+
+function bedsNum(b) {
+  const s = String(b || '').toLowerCase();
+  if (!s) return null;
+  if (s.indexOf('studio') !== -1) return 0;
+  const m = s.match(/(\d+)/); return m ? parseInt(m[1], 10) : null;
+}
+
+async function fetchTxPage(slug, page) {
+  const html = await fetchPage(PF + '/en/transactions/sold/dubai/' + slug + (page > 1 ? '?page=' + page : ''));
+  if (!html) return null;
+  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (m) {
+    try {
+      const pp = JSON.parse(m[1]).props.pageProps;
+      const list = (pp && pp.list) || {};
+      return { tx: Array.isArray(list.transactionList) ? list.transactionList : [], pages: list.totalPageCount || 1, structured: true };
+    } catch (e) { /* fall through to legacy */ }
+  }
+  // Legacy text-table fallback (pre-Dec-2026 page format)
+  const rows = parseRows(stripTags(html)).map(c => ({
+    price: c.priceAED, pricePerSqft: c.psf, propertyType: c.type,
+    bedrooms: /studio/i.test(c.beds) ? 0 : parseInt(c.beds, 10), plotArea: c.sizeSqft,
+    builtupArea: c.builtUpAreaSqft, transactionDate: c.date, locationName: c.location, status: c.status
+  }));
+  return { tx: rows, pages: 1, structured: false };
+}
+
+async function fetchTx(slug, maxPages) {
+  const first = await fetchTxPage(slug, 1);
+  if (!first) return null;
+  let tx = first.tx.slice();
+  const extra = [];
+  for (let p = 2; p <= Math.min(first.pages, maxPages || 3); p++) extra.push(fetchTxPage(slug, p));
+  (await Promise.all(extra)).forEach(r => { if (r) tx = tx.concat(r.tx); });
+  return tx.filter(t => t && !t.isBulkTransaction && t.price > 0 && t.pricePerSqft > 0);
+}
+
+function pickSample(tx, propType, beds) {
+  const cats = propType ? typeCategory(propType) : null;
+  let s = cats ? tx.filter(t => cats.indexOf(t.propertyType) !== -1) : tx.slice();
+  const typeOk = s.length > 0;
+  if (!typeOk) s = tx.slice();
+  let bedsMatched = false;
+  if (beds !== null) {
+    const sb = s.filter(t => beds >= 5 ? t.bedrooms >= 5 : t.bedrooms === beds);
+    if (sb.length >= 3) { s = sb; bedsMatched = true; }
+  }
+  return { sample: s, typeFiltered: typeOk && !!cats, bedsMatched };
+}
+
+function median(a) {
+  const v = a.slice().sort((x, y) => x - y); const n = v.length;
+  if (!n) return null; return n % 2 ? v[(n - 1) / 2] : (v[n / 2 - 1] + v[n / 2]) / 2;
+}
+
+function fmtDate(d) {
+  if (!d) return null;
+  const m = String(d).match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return String(d);
+  const mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][parseInt(m[2], 10) - 1];
+  return parseInt(m[3], 10) + ' ' + mon + " '" + m[1].slice(2);
+}
+
 exports.handler = async (event) => {
-  if (event.httpMethod === 'OPTIONS') {
-    return { statusCode: 200, headers: CORS_HEADERS, body: '' };
-  }
+  if (event.httpMethod === 'OPTIONS') return { statusCode: 200, headers: CORS_HEADERS, body: '' };
+  const p = event.queryStringParameters || {};
+  const area = (p.area || '').trim();
+  const project = (p.project || '').trim();
+  const propType = (p.type || '').trim();
+  const beds = bedsNum(p.beds);
+  let slug = (p.slug || '').trim().replace(/[^a-z0-9-]/gi, '');
+  let areaSlug = (p.areaSlug || '').trim().replace(/[^a-z0-9-]/gi, '');
+  let buildingName = project;
 
-  const params = event.queryStringParameters || {};
-  const area = (params.area || '').trim();
-  const project = (params.project || '').trim();
-  const propType = (params.type || '').trim();
-
-  if (!area) {
-    return jsonResponse({ ok: false, reason: 'no-area' });
-  }
-
-  const candidates = slugCandidates(area);
-  if (!candidates.length) {
-    return jsonResponse({ ok: false, reason: 'unresolvable-area', area });
-  }
-
-  let html = null, usedSlug = null, tried = [];
-  for (const slug of candidates) {
-    tried.push(slug);
-    const url = `https://www.propertyfinder.ae/en/transactions/buy/dubai/${slug}`;
-    const pageHtml = await fetchPage(url);
-    if (pageHtml && /average sale price of [\d,]+\s*AED/i.test(pageHtml)) {
-      html = pageHtml;
-      usedSlug = slug;
-      break;
-    }
-  }
-
-  if (!html) {
-    return jsonResponse({ ok: false, reason: 'no-matching-slug', area, tried });
-  }
+  if (!area && !project && !slug) return jsonResponse({ ok: false, reason: 'no-area' });
 
   try {
-    let avgSalePriceAED = null, salesAnalyzed = null, roiPct = null;
-    const metaMatch = html.match(/average sale price of ([\d,]+)\s*AED\.\s*Analyse (\d+)\s*sales?,?\s*with a ([\d.]+)%\s*return on investment/i);
-    if (metaMatch) {
-      avgSalePriceAED = parseInt(metaMatch[1].replace(/,/g, ''), 10);
-      salesAnalyzed = parseInt(metaMatch[2], 10);
-      roiPct = parseFloat(metaMatch[3]);
+    // 1. Resolve the exact building/project if the visitor didn't pick one from the list.
+    if (!slug && project) {
+      const pw = wordsOf(project), aw = wordsOf(area);
+      const hits = (await pfSearch(project)).filter(h => h.type !== 'COMMUNITY' && allIn(pw, h.name));
+      const best = hits.find(h => aw.length && (allIn(aw, h.community) || allIn(wordsOf(h.community), area))) || hits[0];
+      if (best) { slug = best.slug; buildingName = best.name; if (!areaSlug) areaSlug = best.communitySlug; }
+    }
+    // 2. Resolve the community.
+    if (!areaSlug && area) {
+      const aw = wordsOf(area.replace(/\([^)]*\)/g, ' '));
+      const hits = await pfSearch(area.replace(/\([^)]*\)/g, ' ').trim());
+      const best = hits.find(h => h.type === 'COMMUNITY' && allIn(aw, h.name)) ||
+                   hits.find(h => h.type === 'SUBCOMMUNITY' && allIn(aw, h.name)) ||
+                   hits.find(h => h.type === 'COMMUNITY');
+      if (best) areaSlug = best.slug;
+      else { const c = slugCandidates(area); if (c.length) areaSlug = c[0]; }
     }
 
-    let text = stripTags(html);
-    let comps = parseRows(text);
-
-    // If a project/building name was given, fetch a second page to widen the
-    // sample -- a specific building may not appear in just the first 10 sales.
-    if (project && comps.length) {
-      const page2Html = await fetchPage(`https://www.propertyfinder.ae/en/transactions/buy/dubai/${usedSlug}?page=2`);
-      if (page2Html) {
-        comps = comps.concat(parseRows(stripTags(page2Html)));
+    // 3. Building's own sales first, then the community's.
+    let used = null, usedSlug = null, matchedProject = false;
+    if (slug) {
+      const tx = await fetchTx(slug, 3);
+      if (tx && tx.length) {
+        const pick = pickSample(tx, propType, beds);
+        if (pick.typeFiltered && pick.sample.length >= 3) { used = pick; usedSlug = slug; matchedProject = true; }
       }
     }
-
-    let matchedProject = false, usedComps = comps, typeFiltered = false;
-    if (project) {
-      const pWords = normalize(project).split(' ').filter(w => w.length > 2);
-      if (pWords.length) {
-        const projectComps = comps.filter(c => {
-          const lNorm = normalize(c.label);
-          return pWords.every(w => lNorm.includes(w));
-        });
-        if (projectComps.length) {
-          usedComps = projectComps;
-          matchedProject = true;
-        }
-      }
+    if (!used && areaSlug && areaSlug !== slug) {
+      const tx = await fetchTx(areaSlug, 3);
+      if (tx && tx.length) { used = pickSample(tx, propType, beds); usedSlug = areaSlug; }
     }
-    // No specific building match -- at least keep the area average honest by not
-    // blending villas/townhouses in with apartments (or vice versa). Added 2026-08-27.
-    if (!matchedProject && propType) {
-      const cats = typeCategory(propType);
-      const typeComps = comps.filter(c => cats.indexOf(c.type) !== -1);
-      if (typeComps.length) {
-        usedComps = typeComps;
-        typeFiltered = true;
-      }
+    if (!used || !used.sample.length) {
+      return jsonResponse({ ok: false, reason: 'no-transactions', area, project, slug, areaSlug });
     }
 
-    let sampleAvgPsf = null;
-    if (usedComps.length) {
-      sampleAvgPsf = Math.round(usedComps.reduce((s, c) => s + c.psf, 0) / usedComps.length);
-    }
-
-    if (!avgSalePriceAED && !sampleAvgPsf) {
-      return jsonResponse({ ok: false, reason: 'parse-failed', area, usedSlug });
-    }
-
+    const s = used.sample;
+    const psfMedian = Math.round(median(s.map(t => t.pricePerSqft)));
+    const avgPrice = Math.round(s.reduce((a, t) => a + t.price, 0) / s.length);
     return jsonResponse({
       ok: true,
       area,
       resolvedSlug: usedSlug,
+      buildingSlug: slug || null,
+      buildingName: matchedProject ? buildingName : null,
       source: 'Property Finder — live DLD-sourced transactions',
-      sourceUrl: `https://www.propertyfinder.ae/en/transactions/buy/dubai/${usedSlug}`,
+      sourceUrl: PF + '/en/transactions/sold/dubai/' + usedSlug,
       asOf: new Date().toISOString().slice(0, 10),
-      avgSalePriceAED,
-      salesAnalyzed,
-      roiPct,
-      sampleAvgPsf,
-      sampleCount: usedComps.length,
+      avgSalePriceAED: avgPrice,
+      salesAnalyzed: s.length,
+      roiPct: null,
+      sampleAvgPsf: psfMedian,
+      sampleCount: s.length,
       matchedProject,
-      typeFiltered,
-      comps: usedComps.slice(0, 5).map(c => ({ location: c.location, priceAED: c.priceAED, psf: c.psf, date: c.date, status: c.status, type: c.type, beds: c.beds, sizeSqft: c.sizeSqft, builtUpAreaSqft: c.builtUpAreaSqft }))
+      typeFiltered: used.typeFiltered,
+      bedsMatched: used.bedsMatched,
+      comps: s.slice(0, 5).map(t => ({
+        location: t.locationName || buildingName || area,
+        priceAED: t.price,
+        psf: Math.round(t.pricePerSqft),
+        date: fmtDate(t.transactionDate),
+        status: t.status || null,
+        type: t.propertyType,
+        beds: t.bedrooms === 0 ? 'Studio' : (t.bedrooms + (t.bedrooms === 1 ? ' Bed' : ' Beds')),
+        sizeSqft: Math.round(t.builtupArea || t.plotArea || (t.price / t.pricePerSqft)),
+        builtUpAreaSqft: t.builtupArea ? Math.round(t.builtupArea) : null
+      }))
     });
   } catch (e) {
-    return jsonResponse({ ok: false, reason: 'parse-error', detail: String((e && e.message) || e), area });
+    return jsonResponse({ ok: false, reason: 'error', detail: String((e && e.message) || e), area });
   }
 };

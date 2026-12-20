@@ -2636,15 +2636,16 @@ Get Complete Buying Guide
 <button id="pc-tab-register" onclick="pcShowTab('register')" style="flex:1;padding:11px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;background:#111;color:#fff;border:none;cursor:pointer;font-family:Inter,sans-serif;font-weight:700">New User</button>
 <button id="pc-tab-login" onclick="pcShowTab('login')" style="flex:1;padding:11px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;background:transparent;color:#888;border:none;cursor:pointer;font-family:Inter,sans-serif;font-weight:700">Already Registered</button>
 </div>
-<div id="pc-register-tab">
+<form id="pc-register-tab" autocomplete="on" onsubmit="pcRegister();return false;">
 <p style="font-size:13px;color:#333;font-weight:600;margin-bottom:4px">Register to access the Price Checker</p>
 <p style="font-size:11px;color:#888;margin-bottom:20px">You'll also receive Dubai market updates and new launch alerts.</p>
-<label class="pc-reg-lbl">Full Name *</label><input class="pc-reg-inp" id="pc-reg-name" placeholder="Your name">
-<label class="pc-reg-lbl">Email *</label><input class="pc-reg-inp" type="email" id="pc-reg-email" placeholder="your@email.com">
+<div id="pc-reg-first" style="display:none;font-size:11px;color:#b45309;margin:-8px 0 14px;line-height:1.5">We couldn't find this email yet — please register once; next time the email alone is enough.</div>
+<label class="pc-reg-lbl">Full Name *</label><input class="pc-reg-inp" id="pc-reg-name" name="name" autocomplete="name" placeholder="Your name">
+<label class="pc-reg-lbl">Email *</label><input class="pc-reg-inp" type="email" id="pc-reg-email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" placeholder="your@email.com">
 <label class="pc-reg-lbl">WhatsApp *</label>
 <div style="display:flex;gap:8px;margin-bottom:10px">
-<select class="pc-reg-inp" id="pc-reg-cc" style="width:130px;flex-shrink:0;margin:0;padding:10px 8px"><optgroup label="GCC"><option value="+971" selected>🇦🇪 +971</option><option value="+966">🇸🇦 +966</option><option value="+965">🇰🇼 +965</option><option value="+974">🇶🇦 +974</option><option value="+968">🇴🇲 +968</option></optgroup><optgroup label="Iran·Russia"><option value="+98">🇮🇷 +98</option><option value="+7">🇷🇺 +7</option></optgroup><optgroup label="Europe"><option value="+44">🇬🇧 +44</option><option value="+49">🇩🇪 +49</option><option value="+33">🇫🇷 +33</option><option value="+34">🇪🇸 +34</option><option value="+357">🇨🇾 +357</option></optgroup><optgroup label="Americas"><option value="+1">🇺🇸🇨🇦 +1</option></optgroup><optgroup label="Asia"><option value="+91">🇮🇳 +91</option><option value="+65">🇸🇬 +65</option></optgroup><optgroup label="Middle East"><option value="+90">🇹🇷 +90</option><option value="+20">🇪🇬 +20</option></optgroup></select>
-<input class="pc-reg-inp" type="tel" id="pc-reg-phone" placeholder="5XX XXX XXXX" dir="ltr" style="margin:0;flex:1">
+<select class="pc-reg-inp" id="pc-reg-cc" name="tel-country-code" autocomplete="tel-country-code" style="width:130px;flex-shrink:0;margin:0;padding:10px 8px"><optgroup label="GCC"><option value="+971" selected>🇦🇪 +971</option><option value="+966">🇸🇦 +966</option><option value="+965">🇰🇼 +965</option><option value="+974">🇶🇦 +974</option><option value="+968">🇴🇲 +968</option></optgroup><optgroup label="Iran·Russia"><option value="+98">🇮🇷 +98</option><option value="+7">🇷🇺 +7</option></optgroup><optgroup label="Europe"><option value="+44">🇬🇧 +44</option><option value="+49">🇩🇪 +49</option><option value="+33">🇫🇷 +33</option><option value="+34">🇪🇸 +34</option><option value="+357">🇨🇾 +357</option></optgroup><optgroup label="Americas"><option value="+1">🇺🇸🇨🇦 +1</option></optgroup><optgroup label="Asia"><option value="+91">🇮🇳 +91</option><option value="+65">🇸🇬 +65</option></optgroup><optgroup label="Middle East"><option value="+90">🇹🇷 +90</option><option value="+20">🇪🇬 +20</option></optgroup></select>
+<input class="pc-reg-inp" type="tel" id="pc-reg-phone" name="tel" autocomplete="tel" inputmode="tel" placeholder="5XX XXX XXXX" dir="ltr" style="margin:0;flex:1">
 </div>
 <label class="pc-reg-lbl">I am a *</label>
 <div style="display:flex;gap:8px;margin-bottom:14px">
@@ -2653,19 +2654,15 @@ Get Complete Buying Guide
 </div>
 <input type="hidden" id="pc-reg-role" value="buyer">
 <div id="pc-role-note" style="background:#f5f5f3;border:1px solid rgba(0,0,0,.08);border-radius:3px;padding:10px 14px;margin-bottom:14px;font-size:11px;color:#888">✅ Buyer/Owner: you'll receive new launches, market updates &amp; exclusive deals</div>
-<button class="pc-reg-btn" onclick="pcRegister()">Register &amp; Check Price →</button>
-</div>
-<div id="pc-login-tab" style="display:none">
+<button class="pc-reg-btn" type="submit">Register &amp; Check Price →</button>
+</form>
+<form id="pc-login-tab" style="display:none" autocomplete="on" onsubmit="pcLogin();return false;">
 <p style="font-size:13px;color:#333;font-weight:600;margin-bottom:4px">Welcome back</p>
-<p style="font-size:11px;color:#888;margin-bottom:20px">Enter your email and WhatsApp to access the tool.</p>
-<label class="pc-reg-lbl">Email *</label><input class="pc-reg-inp" type="email" id="pc-login-email" placeholder="your@email.com">
-<label class="pc-reg-lbl">WhatsApp *</label>
-<div style="display:flex;gap:8px;margin-bottom:14px">
-<select class="pc-reg-inp" id="pc-login-cc" style="width:130px;flex-shrink:0;margin:0;padding:10px 8px"><optgroup label="GCC"><option value="+971" selected>🇦🇪 +971</option><option value="+966">🇸🇦 +966</option><option value="+965">🇰🇼 +965</option><option value="+974">🇶🇦 +974</option><option value="+968">🇴🇲 +968</option></optgroup><optgroup label="Iran·Russia"><option value="+98">🇮🇷 +98</option><option value="+7">🇷🇺 +7</option></optgroup><optgroup label="Europe"><option value="+44">🇬🇧 +44</option><option value="+49">🇩🇪 +49</option><option value="+33">🇫🇷 +33</option><option value="+34">🇪🇸 +34</option><option value="+357">🇨🇾 +357</option></optgroup><optgroup label="Americas"><option value="+1">🇺🇸🇨🇦 +1</option></optgroup><optgroup label="Asia"><option value="+91">🇮🇳 +91</option><option value="+65">🇸🇬 +65</option></optgroup><optgroup label="Middle East"><option value="+90">🇹🇷 +90</option><option value="+20">🇪🇬 +20</option></optgroup></select>
-<input class="pc-reg-inp" type="tel" id="pc-login-phone" placeholder="5XX XXX XXXX" dir="ltr" style="margin:0;flex:1">
-</div>
-<button class="pc-reg-btn" onclick="pcLogin()">Access Price Checker →</button>
-</div>
+<p style="font-size:11px;color:#888;margin-bottom:20px">Enter the email you registered with — nothing else needed.</p>
+<label class="pc-reg-lbl">Email *</label><input class="pc-reg-inp" type="email" id="pc-login-email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" placeholder="your@email.com">
+<div id="pc-login-msg" style="display:none;font-size:11px;color:#b45309;margin:-2px 0 10px;line-height:1.5"></div>
+<button class="pc-reg-btn" type="submit">Access Price Checker →</button>
+</form>
 </div>
 <div id="pc-wrap-main" style="display:none"><div class="pc-wrap">
 <div id="pc-warn" class="pc-warn" style="display:none">Please register above to use the Price Checker. <a onclick="document.getElementById('pc-reg-section').style.display='block';document.getElementById('pc-wrap-main').style.display='none'">Register here →</a></div>
@@ -2673,37 +2670,13 @@ Get Complete Buying Guide
 <div class="pc-grid">
 <div class="pc-field">
 <label class="pc-lbl">Project / Building Name</label>
-<input class="pc-inp" id="pc-project" list="pc-project-list" placeholder="e.g. DAMAC Icon Tower, Emaar Creek Rise..." oninput="pcProjectAutofill(this.value)">
-<datalist id="pc-project-list"></datalist>
+<input class="pc-inp" id="pc-project" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Start typing — e.g. Jumeirah Living, Binghatti...">
+<input type="hidden" id="pc-slug" value="">
 </div>
 <div class="pc-field">
 <label class="pc-lbl">Dubai Area</label>
-<select class="pc-sel" id="pc-area" onchange="document.getElementById('pc-area-other-wrap').style.display=(this.value==='Other'?'block':'none')">
-<option value="" disabled selected>Select area</option>
-<option>Al Barari</option><option>Al Furjan</option><option>Al Jaddaf</option>
-<option>Al Sufouh</option><option>Al Warqa</option>
-<option>Arabian Ranches</option><option>Arabian Ranches 2</option><option>Arabian Ranches 3</option>
-<option>Arjan</option><option>Barsha Heights (TECOM)</option><option>Bluewaters Island</option>
-<option>Bulgari Island</option><option>Bur Dubai</option><option>Business Bay</option>
-<option>City Walk</option><option>DAMAC Hills</option><option>DAMAC Hills 2</option>
-<option>Deira</option><option>DIFC</option><option>Discovery Gardens</option>
-<option>Downtown Dubai</option><option>Dubai Creek Harbour</option><option>Dubai Hills Estate</option>
-<option>Dubai Investment Park (DIP)</option><option>Dubai Islands</option><option>Dubai Marina</option>
-<option>Dubai Production City (IMPZ)</option><option>Dubai South</option><option>Dubai Sports City</option>
-<option>Dubailand</option><option>Emirates Hills</option><option>Green Community</option>
-<option>International City</option><option>JBR (Jumeirah Beach Residence)</option>
-<option>JLT</option><option>Jumeirah</option><option>Jumeirah Golf Estates</option>
-<option>JVC (Jumeirah Village Circle)</option><option>JVT</option><option>La Mer</option>
-<option>Liwan</option><option>Living Legends</option><option>Maritime City</option>
-<option>MBR City / Meydan</option><option>Mina Rashid</option><option>Mirdif</option>
-<option>Motor City</option><option>Mudon</option><option>Nad Al Sheba</option>
-<option>Palm Jebel Ali</option><option>Palm Jumeirah</option><option>Remraam</option>
-<option>Rukan</option><option>Serena</option><option>Sobha Hartland</option>
-<option>The Springs / Meadows / Lakes</option><option>The Valley</option>
-<option>Tilal Al Ghaf</option><option>Town Square</option><option>Villanova</option>
-<option>World Islands</option><option>Zabeel</option>
-<option>Other</option>
-</select>
+<input class="pc-inp" id="pc-area" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Start typing — e.g. World Trade Center, JVC...">
+<input type="hidden" id="pc-area-slug" value="">
 </div>
 <div class="pc-field" id="pc-area-other-wrap" style="display:none">
 <label class="pc-lbl">Exact Area / Community Name</label>
@@ -3168,7 +3141,7 @@ pgEl.innerHTML = p.k==='ready'
    so returning visitors on the same phone/browser aren't asked again.
    A new device, or coming back after 10 days, will need to register again. */
 var PC_SESSION_KEY='dxb_pc_session';
-var PC_SESSION_DAYS=10;
+var PC_SESSION_DAYS=3650; // (2026-12-20) remember on this device; was 10 days
 function pcSaveSession(name,email,phone){
 try{
 var prev={}; try{prev=JSON.parse(localStorage.getItem(PC_SESSION_KEY))||{};}catch(ex2){}
@@ -3223,14 +3196,13 @@ if(!el||!el.value.trim()){if(el)el.style.borderColor='rgba(255,80,80,.5)';ok=fal
 else{el.style.borderColor='';}
 });
 const _areaOtherEl=document.getElementById('pc-area-other');
-if(document.getElementById('pc-area').value==='Other'){
-if(!_areaOtherEl||!_areaOtherEl.value.trim()){if(_areaOtherEl)_areaOtherEl.style.borderColor='rgba(255,80,80,.5)';ok=false;}
-else{_areaOtherEl.style.borderColor='';}
-}
+// (2026-12-20) Area is now a searchable text field; the old "Other" box is no longer used.
 if(!ok)return;
 const D={
 project:document.getElementById('pc-project').value.trim(),
-area:(document.getElementById('pc-area').value==='Other'&&document.getElementById('pc-area-other').value.trim())?document.getElementById('pc-area-other').value.trim():document.getElementById('pc-area').value,
+area:document.getElementById('pc-area').value.trim(),
+slug:(document.getElementById('pc-slug')||{}).value||'',
+areaSlug:(document.getElementById('pc-area-slug')||{}).value||'',
 beds:document.getElementById('pc-beds').value,
 type:document.getElementById('pc-type').value,
 size:parseInt(document.getElementById('pc-size').value),
@@ -3249,7 +3221,7 @@ document.getElementById('pc-loading').style.display='block';
 // ── Live per-visitor cross-check against Property Finder (public, no login) ──
 // Runs in parallel with the loading animation; if it succeeds for this area we use
 // the real live figure, otherwise we fall back to the static MKT table below.
-var _liveFetch=fetch('/.netlify/functions/live-comps?area='+encodeURIComponent(D.area)+'&beds='+encodeURIComponent(D.beds)+'&type='+encodeURIComponent(D.type)+'&project='+encodeURIComponent(D.project))
+var _liveFetch=fetch('/.netlify/functions/live-comps?area='+encodeURIComponent(D.area)+'&beds='+encodeURIComponent(D.beds)+'&type='+encodeURIComponent(D.type)+'&project='+encodeURIComponent(D.project)+'&slug='+encodeURIComponent(D.slug)+'&areaSlug='+encodeURIComponent(D.areaSlug))
 .then(function(r){return r.json();})
 .catch(function(){return {ok:false,reason:'client-fetch-error'};});
 // ── Dubai Market PSF Database (AED/sqft, 2025-2026) ──
@@ -3332,12 +3304,13 @@ var CITY_BENCH=[
 var _minDelay=new Promise(function(res){setTimeout(res,1800);});
 Promise.all([_liveFetch,_minDelay]).then(function(_r){
 var live=_r[0];
-var mkt=MKT[D.area]||DEF;
+D.mktKey=pcMktKey(D.area,MKT);
+var mkt=MKT[D.mktKey]||DEF;
 // Live Property Finder figure takes priority over the static snapshot when available
 var realData=mkt.real;
 if(live&&live.ok&&live.sampleAvgPsf){
 var _liveDesc=live.matchedProject
-? (live.sampleCount+' recent sale'+(live.sampleCount===1?'':'s')+' matched to '+D.project)
+? (live.sampleCount+' recent sale'+(live.sampleCount===1?'':'s')+' in '+(live.buildingName||D.project)+(live.bedsMatched?' ('+D.beds+')':''))
 : (live.sampleCount+' recent sale'+(live.sampleCount===1?'':'s')+' in '+D.area+(live.roiPct?', '+live.roiPct+'% avg ROI':''));
 realData={psf:live.sampleAvgPsf,src:live.source+' — '+_liveDesc,asOf:live.asOf,live:true,matchedProject:live.matchedProject};
 }
@@ -3540,33 +3513,73 @@ var KNOWN_PROJECTS=[
 {name:'Serenia Residences',area:'Palm Jumeirah'},
 {name:'Emaar South',area:'Dubai South'},{name:'The Pulse',area:'Dubai South'}
 ];
-function pcProjectAutofill(q){
-var dl=document.getElementById('pc-project-list');
-if(!dl)return;
-q=(q||'').trim().toLowerCase();
-dl.innerHTML='';
-if(!q||q.length<2)return;
-var matches=KNOWN_PROJECTS.filter(function(p){return p.name.toLowerCase().indexOf(q)!==-1;});
-matches.slice(0,8).forEach(function(p){
-var opt=document.createElement('option');
-opt.value=p.name;
-dl.appendChild(opt);
-});
-// Auto-fill the Dubai Area the moment the typed text exactly matches a known
-// project -- but never override an area the visitor already picked themselves.
-var areaSel=document.getElementById('pc-area');
-if(areaSel&&!areaSel.value){
-var exact=KNOWN_PROJECTS.filter(function(p){return p.name.toLowerCase()===q;})[0];
-if(exact){
-var hasOpt=Array.prototype.some.call(areaSel.options,function(o){return o.value===exact.area;});
-if(hasOpt){
-areaSel.value=exact.area;
-var otherWrap=document.getElementById('pc-area-other-wrap');
-if(otherWrap)otherWrap.style.display='none';
-}
-}
-}
-}
+/* ── Price Checker type-ahead (2026-12-20) ─────────────────────────────
+   Project/Building and Area are searchable: typing "jumeirah living" lists every
+   Jumeirah Living building with its location, typing "world trade" lists the
+   World Trade Center community, etc. Results come live from Property Finder's
+   own location search (netlify/functions/pc-locations.js), merged with the
+   site's built-in lists, so new projects and areas appear automatically.
+   Picking a building also fills its area. */
+var PC_SITE_AREAS=["Al Barari", "Al Furjan", "Al Jaddaf", "Al Sufouh", "Al Warqa", "Arabian Ranches", "Arabian Ranches 2", "Arabian Ranches 3", "Arjan", "Barsha Heights (TECOM)", "Bluewaters Island", "Bulgari Island", "Bur Dubai", "Business Bay", "City Walk", "DAMAC Hills", "DAMAC Hills 2", "Deira", "DIFC", "Discovery Gardens", "Downtown Dubai", "Dubai Creek Harbour", "Dubai Hills Estate", "Dubai Investment Park (DIP)", "Dubai Islands", "Dubai Marina", "Dubai Production City (IMPZ)", "Dubai South", "Dubai Sports City", "Dubailand", "Emirates Hills", "Green Community", "International City", "JBR (Jumeirah Beach Residence)", "JLT", "Jumeirah", "Jumeirah Golf Estates", "JVC (Jumeirah Village Circle)", "JVT", "La Mer", "Liwan", "Living Legends", "Maritime City", "MBR City / Meydan", "Mina Rashid", "Mirdif", "Motor City", "Mudon", "Nad Al Sheba", "Palm Jebel Ali", "Palm Jumeirah", "Remraam", "Rukan", "Serena", "Sobha Hartland", "The Springs / Meadows / Lakes", "The Valley", "Tilal Al Ghaf", "Town Square", "Villanova", "World Islands", "Zabeel"];
+function pcNorm(s){return String(s||'').toLowerCase().replace(/&/g,' and ').replace(/\([^)]*\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();}
+var PC_AREA_ALIAS={'jumeirah village circle':'JVC (Jumeirah Village Circle)','jvc':'JVC (Jumeirah Village Circle)','jumeirah village triangle':'JVT','jumeirah lake towers':'JLT','jumeirah beach residence':'JBR (Jumeirah Beach Residence)','jbr':'JBR (Jumeirah Beach Residence)','mohammed bin rashid city':'MBR City / Meydan','meydan':'MBR City / Meydan','meydan city':'MBR City / Meydan','barsha heights':'Barsha Heights (TECOM)','tecom':'Barsha Heights (TECOM)','dubai production city':'Dubai Production City (IMPZ)','impz':'Dubai Production City (IMPZ)','dubai investment park':'Dubai Investment Park (DIP)','dubai land':'Dubailand','the springs':'The Springs / Meadows / Lakes','the meadows':'The Springs / Meadows / Lakes','the lakes':'The Springs / Meadows / Lakes','difc':'DIFC','dubai international financial centre':'DIFC'};
+function pcMktKey(area,table){
+if(!area)return area;if(table&&table[area])return area;
+var n=pcNorm(area);if(PC_AREA_ALIAS[n]&&(!table||table[PC_AREA_ALIAS[n]]))return PC_AREA_ALIAS[n];
+if(!table)return area;var best=null,bl=0;
+Object.keys(table).forEach(function(k){var kn=pcNorm(k);if(!kn)return;if(kn===n){best=k;bl=999;return;}
+if(kn.length>=5&&(n.indexOf(kn+' ')===0)&&kn.length>bl){best=k;bl=kn.length;}});
+return best||area;}
+function pcTypeahead(inputId,opts){
+var inp=document.getElementById(inputId);if(!inp)return;
+var wrap=inp.parentNode;wrap.classList.add('pc-ta');
+var box=document.createElement('div');box.className='pc-ta-list';wrap.appendChild(box);
+var timer=null,seq=0,items=[],active=-1;
+function key(it){return pcNorm(it.name)+'|'+pcNorm(it.path);}
+function merge(a,b){var seen={},out=[];a.concat(b).forEach(function(it){var k=key(it);if(!seen[k]){seen[k]=1;out.push(it);}});return out.slice(0,12);}
+function hl(){Array.prototype.forEach.call(box.children,function(el,i){el.classList.toggle('on',i===active);});}
+function render(list){items=list;active=-1;box.innerHTML='';
+if(!list.length||document.activeElement!==inp){box.style.display='none';return;}
+list.forEach(function(it,i){var d=document.createElement('div');d.className='pc-ta-item';
+var a=document.createElement('div');a.className='pc-ta-n';a.textContent=it.name;d.appendChild(a);
+if(it.path){var b=document.createElement('div');b.className='pc-ta-p';b.textContent=it.path;d.appendChild(b);}
+d.addEventListener('mousedown',function(e){e.preventDefault();choose(i);});
+d.addEventListener('touchend',function(e){e.preventDefault();choose(i);});
+box.appendChild(d);});box.style.display='block';}
+function choose(i){var it=items[i];if(!it)return;inp.value=it.name;box.style.display='none';inp.style.borderColor='';opts.onPick(it);}
+inp.addEventListener('input',function(){if(opts.onType)opts.onType();var q=inp.value.trim();clearTimeout(timer);
+var local=opts.local(q);render(local);if(q.length<2)return;var my=++seq;
+timer=setTimeout(function(){fetch('/.netlify/functions/pc-locations?q='+encodeURIComponent(q)+(opts.kind?'&kind='+opts.kind:''))
+.then(function(r){return r.json();}).then(function(j){if(my!==seq)return;var remote=((j&&j.items)||[]).map(opts.mapRemote);
+render(opts.remoteFirst?merge(remote,local):merge(local,remote));}).catch(function(){});},250);});
+inp.addEventListener('keydown',function(e){if(box.style.display!=='block')return;
+if(e.key==='ArrowDown'){active=Math.min(active+1,items.length-1);hl();e.preventDefault();}
+else if(e.key==='ArrowUp'){active=Math.max(active-1,0);hl();e.preventDefault();}
+else if(e.key==='Enter'&&active>=0){choose(active);e.preventDefault();}
+else if(e.key==='Escape'){box.style.display='none';}});
+inp.addEventListener('blur',function(){setTimeout(function(){box.style.display='none';},150);});
+inp.addEventListener('focus',function(){if(inp.value.trim().length>=2)inp.dispatchEvent(new Event('input'));});}
+function pcInitTypeahead(){
+var slugEl=document.getElementById('pc-slug'),aSlugEl=document.getElementById('pc-area-slug'),areaEl=document.getElementById('pc-area');
+function localProjects(q){q=pcNorm(q);if(q.length<2)return [];
+return KNOWN_PROJECTS.filter(function(p){return pcNorm(p.name).indexOf(q)!==-1;}).slice(0,6)
+.map(function(p){return {name:p.name,path:p.area,community:p.area,slug:'',communitySlug:''};});}
+function localAreas(q){q=pcNorm(q);if(!q)return [];
+return PC_SITE_AREAS.filter(function(a){return pcNorm(a).indexOf(q)!==-1;}).slice(0,8)
+.map(function(a){return {name:a,path:'',slug:''};});}
+pcTypeahead('pc-project',{remoteFirst:true,local:localProjects,
+mapRemote:function(it){return {name:it.name,path:it.path||it.community,community:it.community,slug:it.slug,communitySlug:it.communitySlug,type:it.type};},
+onType:function(){if(slugEl)slugEl.value='';},
+onPick:function(it){
+if(it.type==='COMMUNITY'){if(slugEl)slugEl.value='';if(areaEl)areaEl.value=it.name;if(aSlugEl)aSlugEl.value=it.slug||'';return;}
+if(slugEl)slugEl.value=it.slug||'';
+if(areaEl&&it.community){areaEl.value=it.community;areaEl.style.borderColor='';}
+if(aSlugEl)aSlugEl.value=it.communitySlug||'';}});
+pcTypeahead('pc-area',{kind:'area',remoteFirst:false,local:localAreas,
+mapRemote:function(it){return {name:it.name,path:it.type==='SUBCOMMUNITY'?it.path:'',slug:it.slug};},
+onType:function(){if(aSlugEl)aSlugEl.value='';},
+onPick:function(it){if(aSlugEl)aSlugEl.value=it.slug||'';}});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',pcInitTypeahead);else pcInitTypeahead();
 </script>
 <script>
 /* =============================================
@@ -3872,6 +3885,13 @@ flex-shrink:0!important;
 .pc-reg-box p{font-size:12px;color:#888;margin-bottom:20px}
 .pc-reg-inp{width:100%;background:#f5f5f3;border:1px solid rgba(0,0,0,.1);color:#111;padding:12px 14px;font-size:13px;border-radius:3px;outline:none;margin-bottom:10px;transition:border-color .2s;font-family:Inter,sans-serif}
 .pc-reg-inp:focus{border-color:#111}
+.pc-ta{position:relative}
+.pc-ta-list{position:absolute;left:0;right:0;top:100%;z-index:60;background:#fff;border:1px solid rgba(0,0,0,.12);border-top:none;box-shadow:0 10px 24px rgba(0,0,0,.08);max-height:290px;overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
+.pc-ta-item{padding:10px 14px;cursor:pointer;border-bottom:1px solid rgba(0,0,0,.05)}
+.pc-ta-item:last-child{border-bottom:none}
+.pc-ta-item:hover,.pc-ta-item.on{background:#f5f5f3}
+.pc-ta-n{font-size:13px;color:#111;font-weight:500;line-height:1.35}
+.pc-ta-p{font-size:11px;color:#888;margin-top:2px;line-height:1.35}
 .pc-reg-lbl{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#999;display:block;margin-bottom:4px}
 .pc-reg-btn{width:100%;padding:13px;background:#111;color:#fff;border:none;border-radius:3px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;font-family:Inter,sans-serif;transition:background .2s;margin-top:4px}
 .pc-reg-btn:hover{background:#333}
@@ -3935,11 +3955,29 @@ fetch('/.netlify/functions/submit-lead',{method:'POST',headers:{'Content-Type':'
 pcUnlockTool(n,e,dxbIntlPhone(cc,p));
 }
 function pcLogin(){
-const e=document.getElementById('pc-login-email').value.trim();
-const p=document.getElementById('pc-login-phone').value.trim();
-const lcc=document.getElementById('pc-login-cc');
-if(!e||!p){alert('Please enter your email and WhatsApp number.');return;}
-pcUnlockTool('',e,(typeof dxbIntlPhone==='function')?dxbIntlPhone(lcc?lcc.value:'',p):((lcc?lcc.value:'')+p));
+// (2026-12-20) Email only. Checks the email is already registered (Brevo contact)
+// via /.netlify/functions/pc-check-email, which answers only yes/no.
+const el=document.getElementById('pc-login-email');
+const e=(el?el.value:'').trim();
+const msg=document.getElementById('pc-login-msg');
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){if(el)el.style.borderColor='rgba(255,80,80,.5)';return;}
+if(el)el.style.borderColor='';
+const btn=document.querySelector('#pc-login-tab .pc-reg-btn');
+const label=btn?btn.textContent:'';
+if(btn){btn.disabled=true;btn.textContent='Checking...';}
+fetch('/.netlify/functions/pc-check-email',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:e})})
+.then(function(r){return r.json();}).catch(function(){return {ok:false};})
+.then(function(j){
+if(btn){btn.disabled=false;btn.textContent=label;}
+// If the check itself is unavailable, never lock a returning visitor out.
+if(!j||!j.ok||j.registered){pcUnlockTool('',e,'');return;}
+pcShowTab('register');
+const re=document.getElementById('pc-reg-email');if(re)re.value=e;
+const rn=document.getElementById('pc-reg-name');if(rn)rn.focus();
+if(msg)msg.style.display='none';
+const note=document.getElementById('pc-reg-first');
+if(note){note.style.display='block';}
+});
 }
 /* Auto-unlock if already registered on this device within the last 10 days */
 (function(){

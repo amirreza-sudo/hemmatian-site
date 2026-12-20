@@ -469,7 +469,12 @@
 "Grade A offices · LMD · Handover Q2 2031": "دفاتر گرید A · LMD · تحویل سه‌ماهه‌ی دوم ۲۰۳۱",
 "Grade A offices · AHS Properties · Handover June 2028": "دفاتر گرید A · AHS Properties · تحویل ژوئن ۲۰۲۸",
 "Reservations open until 25 January 2027, with a down payment.": "فرصت رزرو تا ۲۵ ژانویه‌ی ۲۰۲۷، با پیش‌پرداخت.",
-"View project and reserve →": "مشاهده‌ی پروژه و رزرو ←"
+"View project and reserve →": "مشاهده‌ی پروژه و رزرو ←",
+"Start typing — e.g. Jumeirah Living, Binghatti...": "نام پروژه را تایپ کنید — مثلاً Jumeirah Living، Binghatti...",
+"Start typing — e.g. World Trade Center, JVC...": "نام منطقه را تایپ کنید — مثلاً World Trade Center، JVC...",
+"Enter the email you registered with — nothing else needed.": "فقط ایمیلی را که با آن ثبت‌نام کرده‌اید وارد کنید — چیز دیگری لازم نیست.",
+"We couldn't find this email yet — please register once; next time the email alone is enough.": "این ایمیل هنوز ثبت نشده — لطفاً یک بار ثبت‌نام کنید؛ دفعه‌ی بعد فقط ایمیل کافی است.",
+"Checking...": "در حال بررسی..."
 },
 "attr": {
 "Your name": "نام شما",
