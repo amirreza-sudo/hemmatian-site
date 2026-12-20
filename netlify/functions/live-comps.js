@@ -49,7 +49,12 @@ const AREA_SLUGS = {
   'Arabian Ranches': 'arabian-ranches',
   'Town Square': 'town-square',
   'Al Furjan': 'al-furjan',
-  'DAMAC Hills 2': 'damac-hills-2'
+  'DAMAC Hills 2': 'damac-hills-2',
+  // Added 2026-12-20 (site area names that differ from Property Finder's)
+  'JVC (Jumeirah Village Circle)': 'jumeirah-village-circle',
+  'JBR (Jumeirah Beach Residence)': 'jumeirah-beach-residence',
+  'Dubai South': 'dubai-south-dubai-world-central',
+  'Barsha Heights (TECOM)': 'barsha-heights-tecom'
 };
 
 const CORS_HEADERS = {
@@ -310,13 +315,23 @@ exports.handler = async (event) => {
     }
     // 2. Resolve the community.
     if (!areaSlug && area) {
-      const aw = wordsOf(area.replace(/\([^)]*\)/g, ' '));
-      const hits = await pfSearch(area.replace(/\([^)]*\)/g, ' ').trim());
-      const best = hits.find(h => h.type === 'COMMUNITY' && allIn(aw, h.name)) ||
-                   hits.find(h => h.type === 'SUBCOMMUNITY' && allIn(aw, h.name)) ||
-                   hits.find(h => h.type === 'COMMUNITY');
-      if (best) areaSlug = best.slug;
-      else { const c = slugCandidates(area); if (c.length) areaSlug = c[0]; }
+      // Site names like "JVC (Jumeirah Village Circle)": the fast-path map first,
+      // then the full name in brackets, then the short name. A community always
+      // wins over a building/sub-community that merely contains the same word
+      // (e.g. "Marriott Residences JVC" must not be taken for JVC).
+      if (AREA_SLUGS[area]) areaSlug = AREA_SLUGS[area];
+      const paren = (area.match(/\(([^)]+)\)/) || [])[1];
+      const queries = [paren, area.replace(/\([^)]*\)/g, ' ').trim()].filter(Boolean);
+      for (let qi = 0; qi < queries.length && !areaSlug; qi++) {
+        const aw = wordsOf(queries[qi]);
+        const hits = await pfSearch(queries[qi]);
+        const best = hits.find(h => h.type === 'COMMUNITY' && normalize(h.name) === normalize(queries[qi])) ||
+                     hits.find(h => h.type === 'COMMUNITY' && allIn(aw, h.name)) ||
+                     hits.find(h => h.type === 'SUBCOMMUNITY' && normalize(h.name) === normalize(queries[qi])) ||
+                     (qi === queries.length - 1 ? hits.find(h => h.type === 'COMMUNITY') : null);
+        if (best) areaSlug = best.slug;
+      }
+      if (!areaSlug) { const c = slugCandidates(area); if (c.length) areaSlug = c[0]; }
     }
 
     // 3. Building's own sales first, then the community's.
