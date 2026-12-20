@@ -1251,6 +1251,29 @@ document.addEventListener('DOMContentLoaded',function(){
 })();
 </script>
 <!-- End Meta Pixel -->
+<style>
+.n-dd{position:relative;display:inline-flex}
+.n-sub{display:none;position:absolute;top:100%;left:0;min-width:210px;background:#111;border:1px solid rgba(255,255,255,.12);padding:6px 0;z-index:50}
+body.fa .n-sub,body.ar .n-sub{left:auto;right:0}
+.n-dd:hover .n-sub,.n-dd:focus-within .n-sub{display:block}
+.n-sub a{display:block!important;padding:9px 14px!important}
+.mkt-anchor{display:block;position:relative;top:-70px;height:0}
+#office-guides{background:#fff;border-top:1px solid rgba(0,0,0,.07);padding:44px 24px}
+#office-guides .og-w{max-width:1100px;margin:0 auto}
+#office-guides .og-tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#888;margin:0 0 6px}
+#office-guides h2{font-size:22px;font-weight:600;color:#111;margin:0 0 4px}
+#office-guides .og-sub{font-size:14px;color:#666;margin:0 0 20px}
+#office-guides .og-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#office-guides .og-c{border:1px solid rgba(0,0,0,.1);padding:18px 18px 16px;display:flex;flex-direction:column}
+#office-guides .og-k{font-size:11px;color:#888;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+#office-guides h3{font-size:16px;font-weight:600;color:#111;margin:0 0 6px;line-height:1.4}
+#office-guides h3 a{color:inherit;text-decoration:none}
+#office-guides p{font-size:13.5px;color:#555;line-height:1.6;margin:0 0 12px;flex:1}
+#office-guides .og-l{color:#1a7a4a;font-weight:600;font-size:14px;text-decoration:none}
+#office-guides .og-p{font-size:12.5px;color:#777;margin-top:8px}
+#office-guides .og-p a{color:#1a7a4a}
+@media(max-width:860px){#office-guides .og-g{grid-template-columns:1fr}#office-guides{padding:32px 18px}}
+</style>
 </head>
 <body>
 <nav>
@@ -1267,6 +1290,7 @@ document.addEventListener('DOMContentLoaded',function(){
 <a href="#guide">Buying Guide</a>
 <a href="#calc">Calculator</a>
 <a href="#pricechecker" style="color:var(--gold)">Price Check</a>
+<span class="n-dd"><a href="#market" aria-haspopup="true">Buy / Sell</a><span class="n-sub" role="menu"><a href="#buy" role="menuitem" data-mkt="buy">Buy a resale property</a><a href="#sell" role="menuitem" data-mkt="sell">Sell your property</a></span></span>
 </div>
 <div class="n-right">
 <div class="lw" id="lw">
@@ -1428,6 +1452,18 @@ document.getElementById('lf-ok').style.display='block';
 </div>
 </div>
 </div>
+<section id="office-guides" aria-labelledby="og-h">
+<div class="og-w">
+<p class="og-tag">Office buying guides</p>
+<h2 id="og-h">Buying an office in Dubai?</h2>
+<p class="og-sub">Two short reads before you compare Grade A offices.</p>
+<div class="og-g">
+<article class="og-c"><div class="og-k">Guide</div><h3><a href="/guides/buying-grade-a-office-dubai/">Buying a Grade A office in Dubai</a></h3><p>Full cost of entry, usable area, fit-out, parking, ready or off-plan, and what to check before handover.</p><a class="og-l" href="/guides/buying-grade-a-office-dubai/">Read the guide →</a></article>
+<article class="og-c"><div class="og-k">Comparison</div><h3><a href="/guides/rockefeller-vs-ahs-twin-towers/">Rockefeller Business Tower vs AHS Twin Towers</a></h3><p>Handover, payment plan, service charge and parking side by side, with dated sources.</p><a class="og-l" href="/guides/rockefeller-vs-ahs-twin-towers/">Read the comparison →</a><div class="og-p">Project pages: <a href="/launches/rockefeller-business-tower/">Rockefeller Business Tower</a> · <a href="/launches/ahs-twin-towers/">AHS Twin Towers</a></div></article>
+<article class="og-c"><div class="og-k">Your brief</div><h3>Need a comparison for your budget?</h3><p>Send your budget, the size you need and how you will use the office. AmirReza replies with the options that fit. No payment is taken on this site.</p><a class="og-l" href="#contact">Request a tailored comparison →</a></article>
+</div>
+</div>
+</section>
 <section id="launches" style="display:block;min-height:auto;background:#050505;padding:56px 24px">
 <!-- Palm Central Frond D + Frond J (Nakheel) closed 17 Dec 2026. Full launch sections removed 2026-12-19 (see git history, commit before this one). -->
 <style>
@@ -1506,7 +1542,7 @@ body.fa #launches .lc-badge,body.ar #launches .lc-badge{left:auto;right:12px}
 <div style="max-width:1160px;margin:0 auto">
 <p class="sec-tag" id="v-tag" style="text-align:center;justify-content:center;margin-bottom:12px">Residency Options</p>
 <h2 class="sh2" id="v-h2" style="text-align:center;margin-bottom:12px">Live &amp; Invest<br><em>Without Limits.</em></h2>
-<p class="ssub" id="v-sub" style="text-align:center;margin:0 auto 48px;max-width:540px">Dubai offers two investor residency visas — both family-inclusive, no sponsor, renewable for as long as you own the property.</p>
+<p class="ssub" id="v-sub" style="text-align:center;margin:0 auto 48px;max-width:540px">Owning property in Dubai can qualify you for residence. Below are the two property-investor routes on the Dubai Land Department’s service pages (checked 20 Dec 2026). The authorities confirm eligibility when you apply.</p>
 <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px">
 <div style="background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 32px rgba(0,0,0,.08);transition:transform .3s,box-shadow .3s" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 12px 48px rgba(0,0,0,.14)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 32px rgba(0,0,0,.08)'">
 <div style="position:relative;overflow:hidden;height:260px">
@@ -1518,10 +1554,10 @@ body.fa #launches .lc-badge,body.ar #launches .lc-badge{left:auto;right:12px}
 <div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#d97706;margin-bottom:8px;font-family:Inter,sans-serif">Golden Visa</div>
 <h3 style="font-size:22px;font-weight:700;color:#111;margin-bottom:10px;line-height:1.2" id="vs1t">AED 2,000,000+<br><span style="font-size:14px;font-weight:400;color:#888">Property Value</span></h3>
 <div style="font-size:13px;color:#555;line-height:1.7" id="vs1d">
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> You + spouse + children (no age limit)</div>
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> Parents included</div>
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> No sponsor required</div>
-<div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> Renewable indefinitely</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> Property bought for AED 2M or more, wholly owned (one or more properties)</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> Mortgaged property: bank no-objection letter needed</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> Family and parents can be sponsored</div>
+<div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> 10-year permit, renewable</div>
 </div>
 <a href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%27m%20interested%20in%20the%2010-year%20Golden%20Visa.%20GOLDENVISA" target="_blank" style="display:inline-flex;align-items:center;gap:6px;margin-top:20px;background:#111;color:#fff;padding:11px 20px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif;transition:background .2s" onmouseover="this.style.background='#333'" onmouseout="this.style.background='#111'" id="v-btn1">Ask About Golden Visa →</a>
 </div>
@@ -1533,31 +1569,31 @@ body.fa #launches .lc-badge,body.ar #launches .lc-badge{left:auto;right:12px}
 <div style="position:absolute;top:16px;left:16px;background:#111;color:#fff;padding:5px 12px;border-radius:2px;font-size:9px;letter-spacing:2px;text-transform:uppercase;font-family:Inter,sans-serif;font-weight:700">2 Years</div>
 </div>
 <div style="padding:24px 28px 32px">
-<div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#1a7a4a;margin-bottom:8px;font-family:Inter,sans-serif">Residence Visa</div>
-<h3 style="font-size:22px;font-weight:700;color:#111;margin-bottom:10px;line-height:1.2" id="vs2t">AED 400,000+<br><span style="font-size:14px;font-weight:400;color:#888">Property Value</span></h3>
+<div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#1a7a4a;margin-bottom:8px;font-family:Inter,sans-serif">Investor Residence (Taskeen)</div>
+<h3 style="font-size:22px;font-weight:700;color:#111;margin-bottom:10px;line-height:1.2" id="vs2t">Electronic title deed in your name<br><span style="font-size:14px;font-weight:400;color:#888">Sole owner: no minimum value listed · joint owners: share of AED 400,000+</span></h3>
 <div style="font-size:13px;color:#555;line-height:1.7" id="vs2d">
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> You + spouse + daughters</div>
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> Sons up to age 21</div>
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> No sponsor required</div>
-<div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> Renewable every 2 years</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> Family can be sponsored</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> Dubai good-conduct certificate needed</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> Apply in person at DLD</div>
+<div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> 2-year permit</div>
 </div>
-<a href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%27m%20interested%20in%20the%202-year%20Residence%20Visa.%20RESIDENCYVISA" target="_blank" style="display:inline-flex;align-items:center;gap:6px;margin-top:20px;background:#111;color:#fff;padding:11px 20px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif;transition:background .2s" onmouseover="this.style.background='#333'" onmouseout="this.style.background='#111'" id="v-btn2">Ask About 2yr Visa →</a>
+<a href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%27m%20interested%20in%20the%202-year%20Residence%20Visa.%20RESIDENCYVISA" target="_blank" style="display:inline-flex;align-items:center;gap:6px;margin-top:20px;background:#111;color:#fff;padding:11px 20px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif;transition:background .2s" onmouseover="this.style.background='#333'" onmouseout="this.style.background='#111'" id="v-btn2">Ask About Investor Residence →</a>
 </div>
 </div>
 <div style="background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 32px rgba(0,0,0,.08);transition:transform .3s,box-shadow .3s" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 12px 48px rgba(0,0,0,.14)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 32px rgba(0,0,0,.08)'">
 <div style="position:relative;overflow:hidden;height:260px">
           <img src="/img/site/visa-3.jpg" width="600" height="345" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
 <div style="position:absolute;bottom:0;left:0;right:0;height:130px;background:linear-gradient(to top,#fff 0%,rgba(255,255,255,.6) 60%,transparent 100%)"></div>
-<div style="position:absolute;top:16px;left:16px;background:#d97706;color:#fff;padding:5px 12px;border-radius:2px;font-size:9px;letter-spacing:2px;text-transform:uppercase;font-family:Inter,sans-serif;font-weight:700">2–4 Weeks</div>
+<div style="position:absolute;top:16px;left:16px;background:#d97706;color:#fff;padding:5px 12px;border-radius:2px;font-size:9px;letter-spacing:2px;text-transform:uppercase;font-family:Inter,sans-serif;font-weight:700">7–10 Working Days (DLD)</div>
 </div>
 <div style="padding:24px 28px 32px">
 <div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#999;margin-bottom:8px;font-family:Inter,sans-serif">How to Apply</div>
-<h3 style="font-size:22px;font-weight:700;color:#111;margin-bottom:10px;line-height:1.2" id="vs3t">Simple Process<br><span style="font-size:14px;font-weight:400;color:#888">I Handle Everything</span></h3>
+<h3 style="font-size:22px;font-weight:700;color:#111;margin-bottom:10px;line-height:1.2" id="vs3t">Documents first<br><span style="font-size:14px;font-weight:400;color:#888">I help you prepare them</span></h3>
 <div style="font-size:13px;color:#555;line-height:1.7" id="vs3d">
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">1</span> Buy property (Title Deed or Oqood)</div>
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">2</span> Apply via ICP portal</div>
-<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">3</span> Medical + biometrics</div>
-<div style="display:flex;align-items:flex-start;gap:8px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">4</span> Emirates ID issued</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">1</span> Title deed in your name</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">2</span> Passport, photo, Emirates ID if any</div>
+<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">3</span> Apply through DLD</div>
+<div style="display:flex;align-items:flex-start;gap:8px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">4</span> Medical test and Emirates ID</div>
 </div>
 <a href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%20want%20to%20start%20my%20residency%20application.%20RESIDENCY" target="_blank" style="display:inline-flex;align-items:center;gap:6px;margin-top:20px;background:#d97706;color:#fff;padding:11px 20px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif;transition:background .2s" onmouseover="this.style.background='#b45309'" onmouseout="this.style.background='#d97706'" id="v-btn3">Start My Application →</a>
 </div>
@@ -1575,7 +1611,7 @@ Get Full Residency Guide
 <div style="max-width:1160px;margin:0 auto">
 <p class="sec-tag" id="r-tag" style="color:rgba(255,255,255,.4)">Market Comparison</p>
 <h2 class="sh2" id="r-h2" style="color:#fff;margin-bottom:12px">Why Investors<br><em style="color:rgba(255,255,255,.5)">Choose Dubai.</em></h2>
-<p class="ssub" id="r-sub" style="color:rgba(255,255,255,.5);margin-bottom:40px;max-width:560px">Dubai is the only major global city with 0% income tax and 0% capital gains tax. Net yield equals gross yield.</p>
+<p class="ssub" id="r-sub" style="color:rgba(255,255,255,.5);margin-bottom:40px;max-width:560px">Gross rental yields and buying rules compared across major cities. Net yield is always lower than gross once service charges, maintenance, empty months and management are paid.</p>
 <div style="display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:118px;gap:10px" id="r-bento">
 <div style="grid-column:span 2;grid-row:span 2;position:relative;overflow:hidden;border-radius:10px;border:2px solid rgba(245,158,11,.6);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
 <div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/ae.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
@@ -1583,8 +1619,8 @@ Get Full Residency Guide
 <div style="position:relative;z-index:1;padding:28px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
 <span style="display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:8px;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;border-radius:2px;margin-bottom:10px;font-family:Inter,sans-serif">★ Best Market</span><br><div style="font-size:16px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Dubai, UAE</div>
 <div style="font-size:52px;font-weight:900;color:#fbbf24;line-height:1;font-family:Inter,sans-serif">6–13%</div>
-<div style="font-size:13px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">0% tax · 0% CGT</div>
-<div style="margin-top:12px;font-size:11px;color:rgba(255,255,255,.7);line-height:1.6">Zero income tax<br>Zero capital gains tax<br>Net yield = Gross yield</div>
+<div style="font-size:13px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">Gross yield range</div>
+<div style="margin-top:12px;font-size:11px;color:rgba(255,255,255,.7);line-height:1.6">Gross yields vary by area and unit.<br>See each area page for dated figures.</div>
 </div>
 </div>
 <div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
@@ -2496,29 +2532,29 @@ View Buying Process
 <div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">3</div>
 <div style="flex:1">
 <div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg3t">Reservation</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg3d">Pay reservation deposit to hold unit while SPA is prepared: AED 50,000 (entry) · AED 50K–500K (mid) · AED 500K–1M (luxury).</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">AED 50K–1M reservation</span>
+<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg3d">A booking amount holds the unit while the sale agreement is prepared. The developer sets it, or you agree it with the seller; it differs by project.</p>
+<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Amount set per project</span>
 </div>
 </div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
 <div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">4</div>
 <div style="flex:1">
 <div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg4t">SPA & Oqood — Pre-Sale</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg4d">Pay 20% down + 4% DLD → SPA signed within 20 days–2 months → Oqood registered → apply for residency immediately.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">20%+4% → SPA → Oqood → Residency</span>
+<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg4d">Pay the booking instalment in the developer’s plan (it differs by project — for example 5%, 10% or 20%) plus the 4% DLD fee. You sign the sale agreement (SPA) and the developer registers it in Oqood, DLD’s off-plan register. Ask before you buy whether an off-plan unit counts for residency.</p>
+<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Plan instalment + 4% DLD → SPA → Oqood</span>
 </div>
 </div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
 <div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">5</div>
 <div style="flex:1">
 <div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg5t">MOU + NOC + Transfer — Ready</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg5d">Form I (MOU) signed · 10% deposit · NOC from developer (5–15 days) · DLD transfer: 4% fee + AED 4,200 admin · Title Deed same day.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">4% DLD · Title Deed same day</span>
+<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg5d">Buyer and seller sign Contract F, the DLD unified sale contract between seller and buyer (often called the MOU), and the buyer usually leaves a deposit. The developer issues a No Objection Certificate, then the transfer is registered at a DLD Trustee office: the 4% DLD fee plus title deed and service fees. The new title deed is issued on transfer.</p>
+<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Contract F → NOC → 4% DLD → Title deed</span>
 </div>
 </div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
 <div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">6</div>
 <div style="flex:1">
 <div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg6t">Residency Application</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg6d">Golden Visa (10yr): AED 2M+ — spouse, children (no age limit), parents. 2-Year Visa: AED 400K+ — spouse and children (sons up to 21). No sponsor required.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Golden Visa AED 2M+ · 2yr AED 400K+</span>
+<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg6d">Golden Visa (10 years): property bought for AED 2M or more, wholly owned. 2-year investor residence: conditions on DLD’s service page. The authorities confirm eligibility when you apply.</p>
+<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Golden Visa AED 2M+ (DLD)</span>
 </div>
 </div>
 <div style="margin-top:24px;text-align:center">
@@ -2590,7 +2626,7 @@ Get Complete Buying Guide
 <div id="cout" style="display:none;margin-top:16px">
 <div style="display:none" id="cl6">All Plans — Full Breakdown</div>
 <div class="pg" id="pg" style="display:none"></div>
-<p class="cnote" id="cnote" style="font-size:10px;color:rgba(255,255,255,.3);line-height:1.6;margin-top:12px">* 1 AED = 0.2740 USD (fixed peg) · 1 AED ≈ 82,300 Toman (bonbast.com — updated 2026-12-03). DLD = exactly 4% of property price. AED 4,200 admin fee at Trustee office.</p>
+<p class="cnote" id="cnote" style="font-size:10px;color:rgba(255,255,255,.3);line-height:1.6;margin-top:12px">* 1 AED = 0.2740 USD (fixed peg) · 1 AED ≈ 82,300 Toman (bonbast.com — updated 2026-12-03). DLD fee = 4% of the sale value. Trustee office and title deed fees are extra.</p>
 </div>
 </div>
 <div style="background:rgba(8,8,8,.75);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:36px 32px;backdrop-filter:blur(16px);max-width:420px;margin-left:auto">
@@ -2622,7 +2658,7 @@ Get Complete Buying Guide
 <button onclick="calc()" id="calc-go" style="width:100%;padding:16px;background:#f59e0b;color:#000;border:none;border-radius:8px;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;cursor:pointer;font-family:Inter,sans-serif;transition:all .25s;display:flex;align-items:center;justify-content:center;gap:8px" onmouseover="this.style.background='#fbbf24'" onmouseout="this.style.background='#f59e0b'">
 ▶ Calculate
 </button>
-<p style="font-size:10px;color:rgba(255,255,255,.25);text-align:center;margin-top:16px">Down payment always 20% · DLD always 4% (fixed)</p>
+<p style="font-size:10px;color:rgba(255,255,255,.25);text-align:center;margin-top:16px">Illustrative: assumes a 20% first payment. Real payment plans differ by project. DLD fee: 4% of the sale value.</p>
 </div>
 </div>
 </section>
@@ -2783,6 +2819,7 @@ Analyse Price — 4-Source Check
 </div>
 </section>
 <section id="market" style="background:#f9f9f7;border-top:1px solid rgba(0,0,0,.07)">
+<span id="buy" class="mkt-anchor"></span><span id="sell" class="mkt-anchor"></span>
 <div style="display:grid;grid-template-columns:1fr 1fr;min-height:480px;position:relative">
 <div style="position:relative;overflow:hidden;cursor:pointer" onclick="mktOpen('buy')">
       <img src="/img/site/market-buy.jpg" width="600" height="450" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55);transition:transform .5s,filter .4s" alt="Buy">
@@ -4112,9 +4149,9 @@ body{padding-bottom:62px!important}
 </style>
 <script>
 (function(){
-var ALL=['contact','launches','visa','roi','areas','guide','calc','pricechecker','market'];
+var ALL=['contact','office-guides','launches','visa','roi','areas','guide','calc','pricechecker','market'];
 var TABS={
-home:['contact','visa','roi','areas','guide'],
+home:['contact','office-guides','visa','roi','areas','guide'],
 launch:['launches'],
 calc:['calc'],
 price:['pricechecker'],
@@ -4137,6 +4174,7 @@ function init(){
 if(window.innerWidth<=960){
 var hash=(window.location.hash||'').replace('#','');
 var tab='home';
+if(hash==='buy'||hash==='sell')hash='market';
 for(var t in TABS){if(TABS[t].indexOf(hash)!==-1){tab=t;break;}}
 mobTab(tab);
 if(hash&&tab==='home'&&hash!=='contact'){
@@ -4237,6 +4275,16 @@ body.fa h1,body.fa h2,body.fa h3,body.ar h1,body.ar h2,body.ar h3{line-height:1.
 /* Area cards: colour the growth figure by its sign (works on /, /fa/ and /ar/) */
 (function(){document.querySelectorAll('#areas .as-item').forEach(function(el){var s=el.querySelectorAll('.as-stat .as-sv');if(s.length<3)return;for(var j=0;j<3;j++){if((s[j].textContent||'').trim().length>12)s[j].classList.add('as-long');}var v=s[2];var t=(v.textContent||'').trim();
 if(/^[-\u2212]/.test(t)){v.classList.add('as-down');v.textContent=t.replace(/^-/,'\u2212');}else if(/^\+/.test(t)){v.classList.add('as-up');}});})();
+</script>
+<script>
+/* Buy / Sell menu: open the right Secondary Market form (no submission, only shows the form) */
+(function(){
+function openMkt(k){var m=document.getElementById('market');if(!m)return;if(window.innerWidth<=960&&window.mobTab)mobTab('buysell');if(typeof mktOpen==='function')mktOpen(k);var fa=document.getElementById('mkt-form-area');setTimeout(function(){(fa||m).scrollIntoView({behavior:'smooth',block:'start'});},40);}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#buy"],a[href="#sell"]');if(!a)return;e.preventDefault();var k=a.getAttribute('href').slice(1);history.replaceState(null,'','#'+k);openMkt(k);});
+function fromHash(){var h=(location.hash||'').slice(1);if(h==='buy'||h==='sell')openMkt(h);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(fromHash,120);});else setTimeout(fromHash,120);
+window.addEventListener('hashchange',fromHash);
+})();
 </script>
 </body>
 </html>
