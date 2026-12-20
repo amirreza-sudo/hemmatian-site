@@ -1274,6 +1274,60 @@ body.fa .n-sub,body.ar .n-sub{left:auto;right:0}
 #office-guides .og-p a{color:#1a7a4a}
 @media(max-width:860px){#office-guides .og-g{grid-template-columns:1fr}#office-guides{padding:32px 18px}}
 </style>
+<style>
+.pcx-w{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:64px 24px;color:#fff}
+.pcx-tag{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin:0 0 8px}
+.pcx-h2{font-size:clamp(24px,3vw,34px);font-weight:600;margin:0 0 10px;color:#fff}
+.pcx-lead{max-width:760px;color:rgba(255,255,255,.82);font-size:15px;line-height:1.7;margin:0 0 22px}
+#paycalc{background:rgba(10,10,10,.72);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:20px}
+.pcx-tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}
+.pcx-tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+.pcx-tabs button[aria-selected=true]{background:#fff;color:#111}
+.pcx-hint{font-size:13.5px;color:rgba(255,255,255,.75);margin:4px 0 12px}
+.pcx-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px 14px;margin-bottom:12px}
+.pcx-f{display:flex;flex-direction:column;gap:4px;min-width:0}
+#calc .pcx-f label,#calc .pcx-r{font-size:13px!important;letter-spacing:0!important;color:rgba(255,255,255,.85)!important;text-transform:none}
+.pcx-f small{font-size:12px;color:rgba(255,255,255,.6)}
+#paycalc input[type=text],#paycalc input[type=number],#paycalc input[type=month],#paycalc select{width:100%;min-height:44px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:8px;color:#fff;padding:8px 12px;font:16px Inter,var(--R,Vazirmatn),sans-serif;color-scheme:dark}
+#paycalc select option{color:#111}
+#paycalc input:focus,#paycalc select:focus,#paycalc button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#paycalc input:disabled{opacity:.45}
+.pcx-fs{border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.pcx-fs legend{padding:0 6px;font-size:13.5px;color:#fff}
+.pcx-r{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}
+.pcx-r input{width:18px;height:18px}
+.pcx-row{display:grid;grid-template-columns:1.1fr 1.2fr 1fr 1.5fr 1.3fr 44px;gap:8px;align-items:end;padding:10px 0;border-top:1px solid rgba(255,255,255,.1)}
+.pcx-vu{display:grid;grid-template-columns:1fr 76px;gap:6px}
+.pcx-x{min-height:44px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.pcx-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pcx-b1,.pcx-b2{min-height:44px;padding:0 20px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.pcx-b1{background:#1a8c4e;color:#fff;border:0}
+.pcx-b2{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+#pcx-out{margin-top:18px}
+.pcx-err,.pcx-warn{border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:14px}
+.pcx-err{background:rgba(220,38,38,.18);border:1px solid rgba(248,113,113,.6)}
+.pcx-warn{background:rgba(245,158,11,.14);border:1px solid rgba(251,191,36,.5)}
+.pcx-err ul,.pcx-warn ul{margin:0;padding-inline-start:18px}
+.pcx-sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px;margin-bottom:16px}
+.pcx-c{border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:10px 12px}
+.pcx-c span{display:block;font-size:12.5px;color:rgba(255,255,255,.7)}
+.pcx-c b{font:600 16px Inter,var(--R,Vazirmatn),sans-serif;color:#fff;direction:ltr;unicode-bidi:isolate}
+.pcx-c.pcx-cw{border-color:rgba(251,191,36,.7)}.pcx-c.pcx-cb{background:rgba(255,255,255,.08)}
+.pcx-h{font-size:16px;font-weight:600;margin:18px 0 8px;color:#fff}
+.pcx-scroll{overflow-x:auto}
+.pcx-t{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+.pcx-t th,.pcx-t td{border-bottom:1px solid rgba(255,255,255,.12);padding:8px;text-align:start;color:#fff}
+.pcx-t thead th{font-weight:500;color:rgba(255,255,255,.7);font-size:12.5px}
+.pcx-t .n{font-family:Inter,sans-serif;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.pcx-t em,.pcx-tbd em{font-style:normal;color:rgba(255,255,255,.65);font-size:12.5px}
+.pcx-det summary,.pcx-how summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#fff;font-size:15px}
+.pcx-note{font-size:13px;color:rgba(255,255,255,.7)!important;margin:8px 0}
+.pcx-how{margin-top:18px;color:rgba(255,255,255,.85)}
+.pcx-how li{margin:6px 0;font-size:14px;line-height:1.65}
+@media(max-width:760px){.pcx-row{grid-template-columns:1fr 1fr}.pcx-row .pcx-x{grid-column:span 2}#paycalc{padding:14px}.pcx-w{padding:48px 16px}}
+@media print{body.pcx-printing>*:not(#calc){display:none!important}body.pcx-printing #calc{background:#fff!important}body.pcx-printing #calc *{color:#000!important;background:transparent!important;border-color:#ccc!important}body.pcx-printing #pcx-form,body.pcx-printing .pcx-how,body.pcx-printing #mob-tabs{display:none!important}body.pcx-printing details{display:block}body.pcx-printing .pcx-det>*{display:block}}
+</style>
+<script src="/js/paycalc.js" defer></script>
 </head>
 <body>
 <nav>
@@ -2566,100 +2620,26 @@ Get Complete Buying Guide
 </div>
 </div>
 </div>
-<section id="calc" style="position:relative;background:url('/img/site/calc-bg.webp') center/cover no-repeat;min-height:80vh;display:flex;align-items:center;overflow:hidden">
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:2;max-width:1160px;margin:0 auto;width:100%;padding:80px 48px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center" id="calc-grid">
-<div id="calc-results-panel" style="opacity:1;transition:opacity .4s">
-<p style="font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:8px">Payment Breakdown</p>
-<h2 style="font-size:clamp(28px,3vw,44px);font-weight:800;color:#fff;line-height:1.05;margin-bottom:32px" id="c-h2">Calculate Your<br><em style="font-style:italic;font-weight:300">Investment.</em></h2>
-<div style="margin-bottom:20px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:20px">
-<div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:10px" id="cl4a">Down Payment — 20%</div>
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px">
-<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px">AED</div>
-<div class="calc-rv" id="dp-a" style="font-size:18px;font-weight:800;color:#fff;animation:none">—</div>
-</div>
-<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px">USD</div>
-<div class="calc-rv" id="dp-u" style="font-size:18px;font-weight:800;color:#fff">—</div>
-</div>
-<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px">Toman</div>
-<div class="calc-rv" id="dp-t" style="font-size:16px;font-weight:800;color:#fff">—</div>
-</div>
-</div>
-</div>
-<div style="margin-bottom:20px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:20px">
-<div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:10px" id="cl5">DLD Fee — 4%</div>
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px">
-<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px">AED</div>
-<div class="calc-rv" id="dld-a" style="font-size:18px;font-weight:800;color:#fff">—</div>
-</div>
-<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px">USD</div>
-<div class="calc-rv" id="dld-u" style="font-size:18px;font-weight:800;color:#fff">—</div>
-</div>
-<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px">Toman</div>
-<div class="calc-rv" id="dld-t" style="font-size:16px;font-weight:800;color:#fff">—</div>
-</div>
-</div>
-</div>
-<div style="margin-bottom:20px">
-<div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:10px" id="cl4b">Total to Start (20% + 4% DLD)</div>
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px">
-<div style="background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.3);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(245,158,11,.7);margin-bottom:6px">AED</div>
-<div class="calc-rv" id="ip-a" style="font-size:18px;font-weight:800;color:#fbbf24">—</div>
-</div>
-<div style="background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.3);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(245,158,11,.7);margin-bottom:6px">USD</div>
-<div class="calc-rv" id="ip-u" style="font-size:18px;font-weight:800;color:#fbbf24">—</div>
-</div>
-<div style="background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.3);border-radius:6px;padding:14px 12px;text-align:center">
-<div style="font-size:9px;letter-spacing:1px;text-transform:uppercase;color:rgba(245,158,11,.7);margin-bottom:6px">Toman</div>
-<div class="calc-rv" id="ip-t" style="font-size:16px;font-weight:800;color:#fbbf24">—</div>
-</div>
-</div>
-</div>
-<div id="cout" style="display:none;margin-top:16px">
-<div style="display:none" id="cl6">All Plans — Full Breakdown</div>
-<div class="pg" id="pg" style="display:none"></div>
+<section id="calc" style="position:relative;background:url('/img/site/calc-bg.webp') center/cover no-repeat;overflow:hidden">
+<div style="position:absolute;inset:0;background:rgba(0,0,0,.78);z-index:0"></div>
+<div class="pcx-w">
+<p class="pcx-tag">Payment Calculator</p>
+<h2 class="pcx-h2">Plan your payments year by year</h2>
+<p class="pcx-lead">Enter the price, the booking payment, the instalments and the handover payment exactly as the developer gives them. The calculator groups every payment by calendar year and shows the balance left on the contract. Fees and VAT are shown separately from the price.</p>
+<div id="paycalc"></div>
+<noscript><p class="pcx-lead">The payment calculator needs JavaScript. You can ask AmirReza for a payment schedule on WhatsApp.</p></noscript>
+<details class="pcx-how">
+<summary>How this calculator works</summary>
+<ul>
+<li><b>Quick estimate:</b> you enter the booking %, the instalment % and how many instalments, how often, and the handover %. Or the calculator spreads the remaining % evenly between two dates; that result is marked as an estimate.</li>
+<li><b>Exact developer schedule:</b> you copy each line of the developer’s plan, with a month, a number of months after booking, a quarter or “to be confirmed”, as a % or an amount in AED. Lines after handover are allowed and marked.</li>
+<li><b>Nothing is adjusted for you:</b> if your lines do not add up to 100% of the price, the difference is shown as not in the schedule. Amounts are calculated in fils and any rounding difference is shown.</li>
+<li><b>Fees and VAT:</b> the DLD registration fee (4% of the sale value under DLD’s fee schedule; you can change it) and any other fees you enter are shown apart from the price. VAT is only added if you tick commercial property; the Federal Tax Authority applies 5% to commercial property, while residential property is generally exempt.</li>
+<li><b>Presets</b> come only from published developer plans, with their date. Check the current price list and your sale agreement; this is an illustration, not an offer.</li>
+<li>Nothing you type here is sent or saved.</li>
+</ul>
+</details>
 <p class="cnote" id="cnote" style="font-size:10px;color:rgba(255,255,255,.3);line-height:1.6;margin-top:12px">* 1 AED = 0.2740 USD (fixed peg) · 1 AED ≈ 82,300 Toman (bonbast.com — updated 2026-12-03). DLD fee = 4% of the sale value. Trustee office and title deed fees are extra.</p>
-</div>
-</div>
-<div style="background:rgba(8,8,8,.75);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:36px 32px;backdrop-filter:blur(16px);max-width:420px;margin-left:auto">
-<div style="font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:24px" id="c-tag">Investment Calculator</div>
-<div style="margin-bottom:20px">
-<label style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.45);display:block;margin-bottom:8px" id="cl1">Property Price (AED)</label>
-<input class="calc-inp" type="number" id="pp" placeholder="2,000,000" oninput="calc()" style="width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#fff;padding:16px 18px;font-size:20px;font-weight:700;border-radius:8px;outline:none;font-family:Inter,sans-serif;transition:border-color .2s;letter-spacing:0">
-</div>
-<div style="margin-bottom:20px">
-<label style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.45);display:block;margin-bottom:8px" id="cl2">Payment Plan</label>
-<select id="ps" onchange="calc()" style="width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#fff;padding:14px 18px;font-size:14px;border-radius:8px;outline:none;font-family:Inter,sans-serif;appearance:none;cursor:pointer">
-<option value="80_20">80/20 — Pre-sale</option>
-<option value="75_25">75/25 — Pre-sale</option>
-<option value="70_30">70/30 — Pre-sale</option>
-<option value="65_35">65/35 — Pre-sale</option>
-<option value="60_40" selected>60/40 — Pre-sale</option>
-<option value="50_50">50/50 — Pre-sale</option>
-<option value="40_60">40/60 — Pre-sale</option>
-<option value="35_65">35/65 — Pre-sale</option>
-<option value="ready">Ready Property — Full Price</option>
-</select>
-</div>
-<div style="margin-bottom:20px" id="c-curr-wrap">
-<label style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.45);display:block;margin-bottom:8px" id="cl3">Currency Display</label>
-<select id="cs" onchange="calc()" style="width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#fff;padding:14px 18px;font-size:14px;border-radius:8px;outline:none;font-family:Inter,sans-serif;appearance:none">
-<option value="all">AED · USD · Toman</option>
-</select>
-</div>
-<button onclick="calc()" id="calc-go" style="width:100%;padding:16px;background:#f59e0b;color:#000;border:none;border-radius:8px;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;cursor:pointer;font-family:Inter,sans-serif;transition:all .25s;display:flex;align-items:center;justify-content:center;gap:8px" onmouseover="this.style.background='#fbbf24'" onmouseout="this.style.background='#f59e0b'">
-▶ Calculate
-</button>
-<p style="font-size:10px;color:rgba(255,255,255,.25);text-align:center;margin-top:16px">Illustrative: assumes a 20% first payment. Real payment plans differ by project. DLD fee: 4% of the sale value.</p>
-</div>
 </div>
 </section>
 <section id="pricechecker" style="background:#f9f9f7;border-top:1px solid rgba(0,0,0,.07);display:flex;min-height:82vh;overflow:hidden">
@@ -3063,15 +3043,7 @@ if(tn)tn.textContent=val;
 const EXT={
 fa:{
 'lt-badge':'لانچ بعدی · به‌زودی','lt-h':'نشانی بعدی که همهٔ دبی درباره‌اش حرف خواهند زد، تقریباً آماده است.','lt-p':'هنوز نمی‌توانیم بگوییم چیست — یا کجاست. فقط این را بدانید که دسترسی زودهنگام، اول به کسانی می‌رسد که از قبل در لیست هستند.','lt-tg':'دسترسی زودهنگام در تلگرام','lt-wa':'در واتساپ از من بپرسید','lt-note':'جزئیات اول برای اعضای لیست منتشر می‌شود',
-'v-sub':'دبی دو ویزای اقامتی برای سرمایه‌گذاران دارد — هر دو شامل خانواده، بدون نیاز به کفیل، و تا زمانی که ملک در اختیار دارید قابل تمدید.',
-'vs1t':'بیش از ۲٬۰۰۰٬۰۰۰ درهم<br><span style="font-size:14px;font-weight:400;color:#888">ارزش ملک</span>',
-'vs1d':'<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> شما + همسر + فرزندان (بدون محدودیت سنی)</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> والدین هم شامل می‌شوند</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> نیازی به کفیل نیست</div><div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> به‌صورت نامحدود قابل تمدید</div>',
 'v-btn1':'درباره ویزای طلایی بپرسید ←',
-'vs2t':'بیش از ۴۰۰٬۰۰۰ درهم<br><span style="font-size:14px;font-weight:400;color:#888">ارزش ملک</span>',
-'vs2d':'<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> شما + همسر + دختران</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> پسران تا ۲۱ سال</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> نیازی به کفیل نیست</div><div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> هر ۲ سال یک‌بار تمدید</div>',
-'v-btn2':'درباره ویزای ۲ ساله بپرسید ←',
-'vs3t':'فرایند ساده<br><span style="font-size:14px;font-weight:400;color:#888">من همه چیز را انجام می‌دهم</span>',
-'vs3d':'<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">۱</span> خرید ملک (سند یا عقود)</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">۲</span> ثبت‌نام از طریق پورتال ICP</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">۳</span> آزمایش پزشکی + بیومتریک</div><div style="display:flex;align-items:flex-start;gap:8px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">۴</span> صدور کارت شناسایی امارات</div>',
 'v-btn3':'شروع درخواست ←',
 'v-wb':'راهنمای کامل اقامت را دریافت کن',
 'lf-b0':'محدوده بودجه را انتخاب کنید','lf-b1':'زیر ۲۲۰٬۰۰۰ دلار','lf-b2':'۲۲۰٬۰۰۰ تا ۵۵۰٬۰۰۰ دلار',
@@ -3082,15 +3054,7 @@ fa:{
 },
 ar:{
 'lt-badge':'الإطلاق القادم · قريباً','lt-h':'العنوان القادم الذي ستتحدث عنه دبي بأكملها أصبح شبه جاهز.','lt-p':'لا يمكننا الكشف عن ماهيته بعد — ولا عن موقعه. كل ما نستطيع قوله أن الأولوية في الوصول المبكر لمن هم على القائمة مسبقاً.','lt-tg':'احصل على وصول مبكر عبر تيليجرام','lt-wa':'اسألني على واتساب','lt-note':'التفاصيل تُعلن أولاً لأعضاء القائمة',
-'v-sub':'يوفر دبي تأشيرتين للمقيمين للمستثمرين — كلاهما يشمل الأسرة، بدون كفيل، وقابلتان للتجديد طالما تملك العقار.',
-'vs1t':'+٢,٠٠٠,٠٠٠ درهم<br><span style="font-size:14px;font-weight:400;color:#888">قيمة العقار</span>',
-'vs1d':'<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> أنت + الزوج/الزوجة + الأبناء (بلا حد عمري)</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> الوالدان مشمولان</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> لا يلزم كفيل</div><div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#d97706;font-size:14px;flex-shrink:0">✓</span> قابلة للتجديد إلى الأبد</div>',
 'v-btn1':'اسأل عن التأشيرة الذهبية →',
-'vs2t':'+٤٠٠,٠٠٠ درهم<br><span style="font-size:14px;font-weight:400;color:#888">قيمة العقار</span>',
-'vs2d':'<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> أنت + الزوج/الزوجة + البنات</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> الأبناء حتى ٢١ سنة</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> لا يلزم كفيل</div><div style="display:flex;align-items:flex-start;gap:8px"><span style="color:#1a7a4a;font-size:14px;flex-shrink:0">✓</span> تُجدَّد كل سنتين</div>',
-'v-btn2':'اسأل عن تأشيرة السنتين →',
-'vs3t':'عملية بسيطة<br><span style="font-size:14px;font-weight:400;color:#888">أتولى كل شيء</span>',
-'vs3d':'<div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">١</span> شراء العقار (سند ملكية أو عقد)</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">٢</span> التسجيل عبر بوابة ICP</div><div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">٣</span> فحص طبي + بيومتريك</div><div style="display:flex;align-items:flex-start;gap:8px"><span style="background:#111;color:#fff;border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px">٤</span> إصدار الهوية الإماراتية</div>',
 'v-btn3':'ابدأ طلبي →',
 'v-wb':'احصل على دليل الإقامة الكامل',
 'lf-b0':'اختر النطاق','lf-b1':'أقل من $220,000','lf-b2':'$220,000 – $550,000',
