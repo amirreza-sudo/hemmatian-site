@@ -186,9 +186,15 @@ async function fetchLiveData() {
     const r = await fetchWithTimeout(SITE_URL + '/areas/data.json', {}, 4000);
     if (r.ok) areaPages = await r.json();
   } catch (e) { /* optional enrichment */ }
+  // Office launches with their own pages (/launches/<slug>/), built from data/launches/*.json — added 2026-12-20
+  let officeLaunches = [];
+  try {
+    const r = await fetchWithTimeout(SITE_URL + '/launches/data.json', {}, 4000);
+    if (r.ok) officeLaunches = (await r.json()).filter(x => !x.registrationOpenUntil || Date.now() <= Date.parse(x.registrationOpenUntil));
+  } catch (e) { /* optional enrichment */ }
 
   const liveData = {
-    aedToUsdDivisor, aedToTomanRate, areaCards, areasNote, areaPages,
+    aedToUsdDivisor, aedToTomanRate, areaCards, areasNote, areaPages, officeLaunches,
     launches: [
       { name: 'Raw District II (Imtiaz Developments)', units: rawDistrictUnits },
       { name: 'Arancia Yards (City of Arabia) — Phase 2', units: aranciaUnits },
@@ -219,7 +225,9 @@ function languageNote(lang) {
 
 function buildSystemPrompt(liveData) {
   const openLaunches = liveData.launches.filter(l => l.units.length);
-  const launchBlock = !openLaunches.length
+  const office = liveData.officeLaunches || [];
+  const officeBlock = office.length ? `OPEN FOR REGISTRATION NOW — ${office.length} separate Grade A office projects on Sheikh Zayed Road, each with its own page and its own interest form (registration open until 25 January 2027, Dubai time). They are different developers with different prices and payment plans: never mix them. To register, send the visitor to that project's page and its "Register your interest" form (project, intended use, budget, office size, timing, name, email, WhatsApp; no payment and no documents), or take name, email and WhatsApp here with submit_qualified_lead. Never promise that a specific office, floor or view is available — AmirReza checks availability personally for serious enquiries. Use the visitor's language page link (EN / FA / AR).\n\n` + office.map(x => `### ${x.name} — ${x.developer}\nPages: EN ${x.page} | FA ${x.pageFa} | AR ${x.pageAr}\n${x.summary}\nKey numbers: ${x.keyNumbers}\nStatus: ${x.status}\nOffices: ${x.offices}\nFacts: ${x.facts}\nPayment plan: ${x.paymentPlan}\nAmenities: ${x.amenities}\nAccess: ${x.access}\nSources: ${x.sources}`).join('\n\n') + '\n\nOther launches: Palm Central Frond D and The Beach Collection Frond J villas (Palm Jebel Ali, Nakheel) closed on 17 December 2026 — online reservation is closed; questions go to AmirReza on WhatsApp.' : '';
+  const launchBlock = officeBlock && !openLaunches.length ? officeBlock : !openLaunches.length
     ? `NO LAUNCH IS OPEN FOR REGISTRATION RIGHT NOW. The previous launches (including Palm Central Frond D — which closed on 17 December 2026 — The Beach Collection Frond J villas — which closed on 17 December 2026 — Palm Jebel Ali Frond F, Raw District II and Arancia Yards) are closed. The site's Launches section shows no open registration. AmirReza is deliberately keeping the next project secret — do NOT guess or hint at its name, location, developer, price, or whether it is residential or commercial. If a visitor asks about launches, build curiosity, say details go to the list first, and invite them to join the Telegram channel (t.me/amirrez_realtor) or message AmirReza on WhatsApp for early access; you may also offer to note their interest with submit_qualified_lead once you have name, email and WhatsApp.`
     : openLaunches.map(l => {
     const lines = l.units.map(u => `  - ${u.type}: from AED ${u.priceAED.toLocaleString()} | reservation/EOI: AED ${u.eoiAED.toLocaleString()} (cash or manager's cheque) | ${u.plan}`).join('\n');

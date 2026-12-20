@@ -460,7 +460,16 @@
 "Private Residences · Frond D · Palm Jebel Ali": "مساكن خاصة · السعفة D · نخلة جبل علي",
 "Beach villas · Frond J · Palm Jebel Ali": "فلل شاطئية · السعفة J · نخلة جبل علي",
 "Online reservation is closed.": "تم إغلاق الحجز الإلكتروني.",
-"Questions? Message on WhatsApp →": "لديك سؤال؟ راسلنا على واتساب ←"
+"Questions? Message on WhatsApp →": "لديك سؤال؟ راسلنا على واتساب ←",
+"Open for Registration": "التسجيل مفتوح",
+"Grade A Offices on Sheikh Zayed Road": "مكاتب فئة A على شارع الشيخ زايد",
+"Open": "مفتوح",
+"Rockefeller Business Tower": "برج روكفلر للأعمال",
+"AHS Twin Towers": "أبراج AHS التوأم",
+"Grade A offices · LMD · Handover Q2 2031": "مكاتب فئة A · LMD · التسليم في الربع الثاني 2031",
+"Grade A offices · AHS Properties · Handover June 2028": "مكاتب فئة A · AHS Properties · التسليم في يونيو 2028",
+"Registration open until 25 January 2027.": "التسجيل مفتوح حتى 25 يناير 2027.",
+"View project and register →": "اطّلع على المشروع وسجّل ←"
 },
 "attr": {
 "Your name": "اسمك",
@@ -479,7 +488,9 @@
 "Previous areas": "المناطق السابقة",
 "Next areas": "المناطق التالية",
 "Palm Central Private Residences, Frond D, Palm Jebel Ali": "بالم سنترال، السعفة D، نخلة جبل علي",
-"The Beach Collection villas, Frond J, Palm Jebel Ali": "فلل ذا بيتش كولكشن، السعفة J، نخلة جبل علي"
+"The Beach Collection villas, Frond J, Palm Jebel Ali": "فلل ذا بيتش كولكشن، السعفة J، نخلة جبل علي",
+"Christian A. Rockefeller Business Tower, Sheikh Zayed Road": "برج كريستيان إيه. روكفلر للأعمال، شارع الشيخ زايد",
+"AHS Twin Towers, Sheikh Zayed Road": "أبراج AHS التوأم، شارع الشيخ زايد"
 },
 "patterns": [
 [
