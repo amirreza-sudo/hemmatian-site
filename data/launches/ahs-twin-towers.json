@@ -653,9 +653,9 @@
     "ar": "كيف أحجز؟"
    },
    {
-    "en": "Send the form below. AmirReza contacts you personally with the offices that match your brief and the booking steps. No payment or documents are needed to register.",
-    "fa": "فرم پایین را بفرستید. امیررضا شخصاً با دفاتر مناسب درخواست شما و مراحل رزرو با شما تماس می‌گیرد. برای ثبت علاقه‌مندی نه پرداختی لازم است و نه مدرکی.",
-    "ar": "أرسل النموذج أدناه. سيتواصل معك أمير رضا شخصياً بالمكاتب المناسبة لطلبك وخطوات الحجز. لا يلزم دفع أو مستندات للتسجيل."
+    "en": "Reservations are open until 25 January 2027. Send the form below and AmirReza contacts you personally with the offices that match your brief; the office is reserved with the 5% down payment.",
+    "fa": "فرصت رزرو تا ۲۵ ژانویه‌ی ۲۰۲۷ است. فرم پایین را بفرستید تا امیررضا شخصاً با دفاتر مناسب درخواست شما تماس بگیرد؛ دفتر با پیش‌پرداخت ۵٪ رزرو می‌شود.",
+    "ar": "الحجز مفتوح حتى 25 يناير 2027. أرسل النموذج أدناه وسيتواصل معك أمير رضا شخصياً بالمكاتب المناسبة لطلبك؛ ويُحجز المكتب بدفعة مقدمة 5%."
    }
   ]
  ],
@@ -667,6 +667,10 @@
  "budgets": [
   [
    0,
+   5
+  ],
+  [
+   5,
    7.5
   ],
   [
