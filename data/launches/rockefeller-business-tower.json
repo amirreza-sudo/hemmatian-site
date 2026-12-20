@@ -1,0 +1,757 @@
+{
+ "slug": "rockefeller-business-tower",
+ "order": 1,
+ "leadSource": "launch-rockefeller-business-tower",
+ "campaignEnd": "2027-01-25T23:59:59+04:00",
+ "image": "/img/rockefeller-business-tower/hero.webp",
+ "cardImage": "/img/rockefeller-business-tower/hero.webp",
+ "projectName": "Christian A. Rockefeller Business Tower",
+ "name": {
+  "en": "Christian A. Rockefeller Business Tower",
+  "fa": "برج تجاری کریستین ای. راکفلر",
+  "ar": "برج كريستيان إيه. روكفلر للأعمال"
+ },
+ "short": {
+  "en": "Rockefeller Business Tower",
+  "fa": "برج تجاری راکفلر",
+  "ar": "برج روكفلر للأعمال"
+ },
+ "cardMeta": {
+  "en": "Grade A offices · Sheikh Zayed Road · LMD",
+  "fa": "دفاتر اداری گرید A · شیخ زاید رود · LMD",
+  "ar": "مكاتب فئة A · شارع الشيخ زايد · LMD"
+ },
+ "title": {
+  "en": "Christian A. Rockefeller Business Tower by LMD · Offices on Sheikh Zayed Road | AmirReza Hemmatian",
+  "fa": "برج تجاری کریستین ای. راکفلر (LMD) · دفتر اداری در شیخ زاید رود | امیررضا همتیان",
+  "ar": "برج كريستيان إيه. روكفلر للأعمال من LMD · مكاتب على شارع الشيخ زايد | أمير رضا همتيان"
+ },
+ "desc": {
+  "en": "87-storey, 400 m Grade A freehold office tower on Sheikh Zayed Road. Offices from 1,077 sq ft, 50/50 payment plan, handover Q2 2031. Register your interest with AmirReza Hemmatian.",
+  "fa": "برج اداری ۸۷ طبقه و ۴۰۰ متری با دفاتر گرید A و مالکیت آزاد در شیخ زاید رود. دفاتر از ۱٬۰۷۷ فوت مربع، پرداخت ۵۰/۵۰، تحویل سه‌ماهه‌ی دوم ۲۰۳۱. علاقه‌مندی خود را نزد امیررضا همتیان ثبت کنید.",
+  "ar": "برج مكاتب فئة A بتملك حر من 87 طابقاً وارتفاع 400 متر على شارع الشيخ زايد. مكاتب من 1,077 قدم مربع، خطة سداد 50/50، التسليم في الربع الثاني 2031. سجّل اهتمامك مع أمير رضا همتيان."
+ },
+ "sub": {
+  "en": "by LMD · Sheikh Zayed Road, Dubai",
+  "fa": "سازنده: LMD · شیخ زاید رود، دبی",
+  "ar": "المطوّر: LMD · شارع الشيخ زايد، دبي"
+ },
+ "intro": {
+  "en": "The first Rockefeller business tower outside New York: Grade A freehold offices in a 400-metre landmark on Sheikh Zayed Road, between DIFC, Downtown and Business Bay — from a single office to a full-floor headquarters.",
+  "fa": "نخستین برج تجاری راکفلر خارج از نیویورک: دفاتر اداری گرید A با مالکیت آزاد در یک برج ۴۰۰ متری در شیخ زاید رود، بین DIFC، داون‌تاون و بیزینس بی؛ از یک دفتر تا یک طبقه‌ی کامل برای دفتر مرکزی.",
+  "ar": "أول برج أعمال يحمل اسم روكفلر خارج نيويورك: مكاتب فئة A بتملك حر في معلم بارتفاع 400 متر على شارع الشيخ زايد، بين مركز دبي المالي العالمي ووسط المدينة والخليج التجاري — من مكتب واحد إلى مقر رئيسي بطابق كامل."
+ },
+ "kpi": [
+  [
+   "87",
+   {
+    "en": "Floors",
+    "fa": "طبقه",
+    "ar": "طابقاً"
+   }
+  ],
+  [
+   "400 m",
+   {
+    "en": "Height",
+    "fa": "ارتفاع",
+    "ar": "الارتفاع"
+   }
+  ],
+  [
+   "332",
+   {
+    "en": "Offices",
+    "fa": "دفتر اداری",
+    "ar": "مكتباً"
+   }
+  ],
+  [
+   "Q2 2031",
+   {
+    "en": "Expected handover",
+    "fa": "تحویل پیش‌بینی‌شده",
+    "ar": "التسليم المتوقع"
+   }
+  ]
+ ],
+ "kpiSrc": {
+  "en": "Source: developer sales material (client catalog, Dec 2026).",
+  "fa": "منبع: متریال فروش سازنده (کاتالوگ مشتریان، دسامبر ۲۰۲۶).",
+  "ar": "المصدر: مواد المبيعات من المطوّر (كتالوج العملاء، ديسمبر 2026)."
+ },
+ "status": [
+  {
+   "en": "Sales",
+   "fa": "وضعیت فروش",
+   "ar": "المبيعات"
+  },
+  {
+   "en": "LMD closed the first expression-of-interest phase in November 2026 with sales above AED 1 billion, and announced Phase Two for January 2027. Register now and AmirReza will contact you with the Phase Two details.",
+   "fa": "LMD مرحله‌ی اول ثبت علاقه‌مندی (EOI) را در نوامبر ۲۰۲۶ با فروشی بیش از یک میلیارد درهم بست و فاز دوم را برای ژانویه‌ی ۲۰۲۷ اعلام کرد. همین حالا ثبت کنید تا امیررضا جزئیات فاز دوم را برایتان بفرستد.",
+   "ar": "أغلقت LMD مرحلة إبداء الاهتمام الأولى في نوفمبر 2026 بمبيعات تجاوزت مليار درهم، وأعلنت عن المرحلة الثانية في يناير 2027. سجّل الآن وسيتواصل معك أمير رضا بتفاصيل المرحلة الثانية."
+  }
+ ],
+ "gallery": [
+  [
+   "hero",
+   {
+    "en": "Sheikh Zayed Road skyline",
+    "fa": "اسکای‌لاین شیخ زاید رود",
+    "ar": "أفق شارع الشيخ زايد"
+   }
+  ],
+  [
+   "lobby",
+   {
+    "en": "Triple-height arrival lobby",
+    "fa": "لابی ورودی سه‌طبقه",
+    "ar": "ردهة استقبال بارتفاع ثلاثة طوابق"
+   }
+  ],
+  [
+   "observatory",
+   {
+    "en": "Level 87 · The Observatory",
+    "fa": "طبقه‌ی ۸۷ · آبزرواتوری",
+    "ar": "الطابق 87 · المرصد"
+   }
+  ],
+  [
+   "retreat",
+   {
+    "en": "Level 13 · The Retreat pool",
+    "fa": "طبقه‌ی ۱۳ · استخر ریتریت",
+    "ar": "الطابق 13 · مسبح ذا ريتريت"
+   }
+  ],
+  [
+   "gym",
+   {
+    "en": "Level 14 · The Reset gym",
+    "fa": "طبقه‌ی ۱۴ · باشگاه ریست",
+    "ar": "الطابق 14 · نادي ذا ريست"
+   }
+  ],
+  [
+   "offices",
+   {
+    "en": "Office interiors",
+    "fa": "فضای داخلی دفاتر",
+    "ar": "التصميم الداخلي للمكاتب"
+   }
+  ],
+  [
+   "crown",
+   {
+    "en": "The crown and vertical terraces",
+    "fa": "تاج برج و تراس‌های عمودی",
+    "ar": "تاج البرج والتراسات العمودية"
+   }
+  ],
+  [
+   "terraces",
+   {
+    "en": "Planted terraces",
+    "fa": "تراس‌های سبز",
+    "ar": "تراسات مزروعة"
+   }
+  ]
+ ],
+ "unitsH": {
+  "en": "From a single office to a full-floor headquarters",
+  "fa": "از یک دفتر تا یک طبقه‌ی کامل",
+  "ar": "من مكتب واحد إلى مقر بطابق كامل"
+ },
+ "unitsLead": {
+  "en": "Every office has a 4 m slab-to-slab ceiling height.",
+  "fa": "همه‌ی دفاتر ۴ متر ارتفاع از کف تا سقف سازه دارند.",
+  "ar": "جميع المكاتب بارتفاع 4 أمتار من البلاطة إلى البلاطة."
+ },
+ "unitCols": [
+  {
+   "en": "Office type",
+   "fa": "نوع دفتر",
+   "ar": "نوع المكتب"
+  },
+  {
+   "en": "Floors",
+   "fa": "طبقات",
+   "ar": "الطوابق"
+  },
+  {
+   "en": "Size (sq ft)",
+   "fa": "متراژ (فوت مربع)",
+   "ar": "المساحة (قدم مربع)"
+  }
+ ],
+ "units": [
+  [
+   "Core",
+   "15–53",
+   "1,077 – 1,350"
+  ],
+  [
+   "Medium",
+   "15–57",
+   "1,489 – 1,522"
+  ],
+  [
+   "Premier",
+   "15–57",
+   "2,300 – 3,250"
+  ],
+  [
+   {
+    "en": "Half floor",
+    "fa": "نیم‌طبقه",
+    "ar": "نصف طابق"
+   },
+   "58–70 · 81–85",
+   "5,888 – 7,550"
+  ],
+  [
+   {
+    "en": "Full floor",
+    "fa": "یک طبقه‌ی کامل",
+    "ar": "طابق كامل"
+   },
+   "71–80",
+   "11,500 – 13,400"
+  ]
+ ],
+ "unitsNote": {
+  "en": "Floors 15–53: 7 offices per floor · 54: 5 · 55–57: 8 · 58–62, 64–70, 81–85: 2 (half floors) · 71–80: 1 (full floor).",
+  "fa": "طبقات ۱۵ تا ۵۳: ۷ دفتر در هر طبقه · طبقه‌ی ۵۴: ۵ دفتر · ۵۵ تا ۵۷: ۸ دفتر · ۵۸ تا ۶۲، ۶۴ تا ۷۰ و ۸۱ تا ۸۵: ۲ دفتر (نیم‌طبقه) · ۷۱ تا ۸۰: یک دفتر (طبقه‌ی کامل).",
+  "ar": "الطوابق 15–53: 7 مكاتب في الطابق · 54: 5 · 55–57: 8 · 58–62 و64–70 و81–85: مكتبان (نصف طابق) · 71–80: مكتب واحد (طابق كامل)."
+ },
+ "plans": [
+  [
+   "plan-7",
+   {
+    "en": "Typical floor · 7 offices (levels 15–53)",
+    "fa": "پلان طبقه‌ی تیپ · ۷ دفتر (طبقات ۱۵ تا ۵۳)",
+    "ar": "طابق نموذجي · 7 مكاتب (الطوابق 15–53)"
+   }
+  ],
+  [
+   "plan-full",
+   {
+    "en": "Full floor (levels 71–80)",
+    "fa": "طبقه‌ی کامل (طبقات ۷۱ تا ۸۰)",
+    "ar": "طابق كامل (الطوابق 71–80)"
+   }
+  ]
+ ],
+ "priceH": {
+  "en": "Pre-launch pricing",
+  "fa": "قیمت پیش از لانچ",
+  "ar": "أسعار ما قبل الإطلاق"
+ },
+ "facts": [
+  [
+   {
+    "en": "Price per sq ft",
+    "fa": "قیمت هر فوت مربع",
+    "ar": "السعر للقدم المربع"
+   },
+   "AED 4,000 – 4,600"
+  ],
+  [
+   {
+    "en": "Entry point",
+    "fa": "شروع قیمت",
+    "ar": "نقطة الدخول"
+   },
+   {
+    "en": "≈ AED 4.31M (Core office, 1,077 sq ft)",
+    "fa": "≈ ۴٫۳۱ میلیون درهم (دفتر Core، ۱٬۰۷۷ فوت)",
+    "ar": "≈ 4.31 مليون درهم (مكتب Core، 1,077 قدم)"
+   }
+  ],
+  [
+   {
+    "en": "Ownership",
+    "fa": "نوع مالکیت",
+    "ar": "نوع التملك"
+   },
+   {
+    "en": "Freehold",
+    "fa": "مالکیت آزاد (فری‌هولد)",
+    "ar": "تملك حر"
+   }
+  ],
+  [
+   {
+    "en": "Service charge",
+    "fa": "شارژ ساختمان",
+    "ar": "رسوم الخدمات"
+   },
+   {
+    "en": "Estimated AED 18 per sq ft",
+    "fa": "حدود ۱۸ درهم برای هر فوت مربع",
+    "ar": "تقديرياً 18 درهم للقدم المربع"
+   }
+  ],
+  [
+   {
+    "en": "Registration",
+    "fa": "ثبت پروژه",
+    "ar": "التسجيل"
+   },
+   {
+    "en": "Escrow account and project registration complete",
+    "fa": "حساب اسکرو و ثبت پروژه انجام شده",
+    "ar": "حساب الضمان وتسجيل المشروع مكتملان"
+   }
+  ],
+  [
+   {
+    "en": "Handover",
+    "fa": "تحویل",
+    "ar": "التسليم"
+   },
+   "Q2 2031"
+  ]
+ ],
+ "factsNote": {
+  "en": "Pre-launch rates from the developer’s sales material, December 2026. The price of each office is set on the official price list at booking.",
+  "fa": "نرخ‌های پیش از لانچ از متریال فروش سازنده، دسامبر ۲۰۲۶. قیمت هر دفتر در لیست قیمت رسمی هنگام رزرو تعیین می‌شود.",
+  "ar": "أسعار ما قبل الإطلاق من مواد المبيعات لدى المطوّر، ديسمبر 2026. يُحدَّد سعر كل مكتب في قائمة الأسعار الرسمية عند الحجز."
+ },
+ "payH": {
+  "en": "Payment plan · 50% during construction, 50% on handover",
+  "fa": "طرح پرداخت · ۵۰٪ در دوران ساخت، ۵۰٪ هنگام تحویل",
+  "ar": "خطة السداد · 50% خلال البناء و50% عند التسليم"
+ },
+ "pay": [
+  [
+   {
+    "en": "Plan A · Standard",
+    "fa": "طرح A · استاندارد",
+    "ar": "الخطة A · قياسية"
+   },
+   [
+    [
+     "10%",
+     {
+      "en": "On booking",
+      "fa": "هنگام رزرو",
+      "ar": "عند الحجز"
+     }
+    ],
+    [
+     "10%",
+     {
+      "en": "1 month after booking",
+      "fa": "یک ماه بعد از رزرو",
+      "ar": "بعد شهر من الحجز"
+     }
+    ],
+    [
+     "6 × 5%",
+     {
+      "en": "Months 15, 21, 27, 33, 39 and 45",
+      "fa": "ماه‌های ۱۵، ۲۱، ۲۷، ۳۳، ۳۹ و ۴۵",
+      "ar": "الأشهر 15 و21 و27 و33 و39 و45"
+     }
+    ],
+    [
+     "50%",
+     {
+      "en": "On handover (Q2 2031)",
+      "fa": "هنگام تحویل (سه‌ماهه‌ی دوم ۲۰۳۱)",
+      "ar": "عند التسليم (الربع الثاني 2031)"
+     }
+    ]
+   ]
+  ],
+  [
+   {
+    "en": "Plan B · Incentivised pricing",
+    "fa": "طرح B · قیمت تشویقی",
+    "ar": "الخطة B · سعر تحفيزي"
+   },
+   [
+    [
+     "20%",
+     {
+      "en": "On booking",
+      "fa": "هنگام رزرو",
+      "ar": "عند الحجز"
+     }
+    ],
+    [
+     "6 × 5%",
+     {
+      "en": "Months 15, 21, 27, 33, 39 and 45",
+      "fa": "ماه‌های ۱۵، ۲۱، ۲۷، ۳۳، ۳۹ و ۴۵",
+      "ar": "الأشهر 15 و21 و27 و33 و39 و45"
+     }
+    ],
+    [
+     "50%",
+     {
+      "en": "On handover (Q2 2031)",
+      "fa": "هنگام تحویل (سه‌ماهه‌ی دوم ۲۰۳۱)",
+      "ar": "عند التسليم (الربع الثاني 2031)"
+     }
+    ]
+   ]
+  ]
+ ],
+ "payNote": {
+  "en": "A higher booking payment unlocks incentivised pricing. 5% VAT is paid with each instalment; the 4% DLD fee is added.",
+  "fa": "پرداخت بیشتر هنگام رزرو، قیمت تشویقی دارد. ۵٪ مالیات بر ارزش افزوده همراه هر قسط پرداخت می‌شود و ۴٪ هزینه‌ی DLD جداگانه اضافه می‌شود.",
+  "ar": "دفعة حجز أعلى تمنحك سعراً تحفيزياً. تُدفع ضريبة القيمة المضافة 5% مع كل قسط، وتُضاف رسوم دائرة الأراضي 4%."
+ },
+ "amenH": {
+  "en": "Five levels of amenities",
+  "fa": "پنج طبقه امکانات",
+  "ar": "خمسة طوابق من المرافق"
+ },
+ "amen": [
+  [
+   {
+    "en": "Level 87 · The Observatory",
+    "fa": "طبقه‌ی ۸۷ · آبزرواتوری",
+    "ar": "الطابق 87 · المرصد"
+   },
+   {
+    "en": "Sky lounge, ballroom, outdoor deck and infinity pool.",
+    "fa": "لانژ آسمان، سالن تشریفات، دک فضای باز و استخر اینفینیتی.",
+    "ar": "صالة في السماء، قاعة احتفالات، سطح خارجي ومسبح لا متناهي."
+   }
+  ],
+  [
+   {
+    "en": "Level 87 · The Exchange",
+    "fa": "طبقه‌ی ۸۷ · اکسچنج",
+    "ar": "الطابق 87 · ذا إكستشينج"
+   },
+   {
+    "en": "Business lounge, conference centre, co-working and podcast rooms.",
+    "fa": "لانژ کسب‌وکار، مرکز کنفرانس، فضای کار اشتراکی و اتاق پادکست.",
+    "ar": "صالة أعمال، مركز مؤتمرات، مساحات عمل مشتركة وغرف بودكاست."
+   }
+  ],
+  [
+   {
+    "en": "Level 13 · The Retreat",
+    "fa": "طبقه‌ی ۱۳ · ریتریت",
+    "ar": "الطابق 13 · ذا ريتريت"
+   },
+   {
+    "en": "Spa, treatment rooms, ice, steam and sauna, meditation area, padel court and infinity pool.",
+    "fa": "اسپا، اتاق‌های درمان، حمام یخ، بخار و سونا، فضای مدیتیشن، زمین پدل و استخر اینفینیتی.",
+    "ar": "سبا، غرف علاج، ثلج وبخار وساونا، منطقة تأمل، ملعب بادل ومسبح لا متناهي."
+   }
+  ],
+  [
+   {
+    "en": "Level 14 · The Reset",
+    "fa": "طبقه‌ی ۱۴ · ریست",
+    "ar": "الطابق 14 · ذا ريست"
+   },
+   {
+    "en": "Fully equipped gym, multipurpose studios and changing facilities.",
+    "fa": "باشگاه کامل، استودیوهای چندمنظوره و رختکن.",
+    "ar": "نادٍ رياضي متكامل، استوديوهات متعددة الاستخدامات وغرف تبديل."
+   }
+  ],
+  [
+   {
+    "en": "Podium · Food & beverage",
+    "fa": "پودیوم · رستوران",
+    "ar": "المنصة · المطاعم"
+   },
+   {
+    "en": "Healthy dining for occupiers and guests.",
+    "fa": "رستوران‌های سالم برای ساکنان و مهمانان.",
+    "ar": "مطاعم صحية للشاغلين والضيوف."
+   }
+  ],
+  [
+   {
+    "en": "Ground · Lobby & retail",
+    "fa": "همکف · لابی و فروشگاه",
+    "ar": "الطابق الأرضي · الردهة والتجزئة"
+   },
+   {
+    "en": "Triple-height lobby, healthy eateries and retail.",
+    "fa": "لابی سه‌طبقه، کافه‌های سالم و فروشگاه.",
+    "ar": "ردهة بارتفاع ثلاثة طوابق، مقاهٍ صحية ومحلات."
+   }
+  ],
+  [
+   {
+    "en": "Parking",
+    "fa": "پارکینگ",
+    "ar": "المواقف"
+   },
+   {
+    "en": "1,100+ spaces on 16 levels, plus valet.",
+    "fa": "بیش از ۱٬۱۰۰ جای پارک در ۱۶ طبقه، به‌علاوه‌ی ولت.",
+    "ar": "أكثر من 1,100 موقف على 16 طابقاً، مع خدمة صفّ السيارات."
+   }
+  ],
+  [
+   {
+    "en": "Lifts",
+    "fa": "آسانسورها",
+    "ar": "المصاعد"
+   },
+   {
+    "en": "23 lifts, including 16 high-speed double-deck cabins.",
+    "fa": "۲۳ آسانسور، از جمله ۱۶ کابین دوطبقه‌ی پرسرعت.",
+    "ar": "23 مصعداً، منها 16 مقصورة مزدوجة عالية السرعة."
+   }
+  ]
+ ],
+ "locH": {
+  "en": "Location · Sheikh Zayed Road",
+  "fa": "لوکیشن · شیخ زاید رود",
+  "ar": "الموقع · شارع الشيخ زايد"
+ },
+ "loc": [
+  [
+   {
+    "en": "Sheikh Zayed Road",
+    "fa": "شیخ زاید رود",
+    "ar": "شارع الشيخ زايد"
+   },
+   1
+  ],
+  [
+   {
+    "en": "Dubai Mall metro station",
+    "fa": "ایستگاه متروی دبی مال",
+    "ar": "محطة مترو دبي مول"
+   },
+   1
+  ],
+  [
+   {
+    "en": "Business Bay metro station",
+    "fa": "ایستگاه متروی بیزینس بی",
+    "ar": "محطة مترو الخليج التجاري"
+   },
+   1
+  ],
+  [
+   {
+    "en": "Dubai Mall",
+    "fa": "دبی مال",
+    "ar": "دبي مول"
+   },
+   5
+  ],
+  [
+   {
+    "en": "DIFC",
+    "fa": "DIFC",
+    "ar": "مركز دبي المالي العالمي"
+   },
+   8
+  ],
+  [
+   {
+    "en": "Al Khail Road",
+    "fa": "جاده‌ی الخیل",
+    "ar": "شارع الخيل"
+   },
+   12
+  ],
+  [
+   {
+    "en": "DXB airport",
+    "fa": "فرودگاه دبی",
+    "ar": "مطار دبي الدولي"
+   },
+   20
+  ]
+ ],
+ "benchH": {
+  "en": "Where the price stands (AED per sq ft)",
+  "fa": "قیمت در مقایسه با بازار (درهم برای هر فوت)",
+  "ar": "موقع السعر من السوق (درهم للقدم المربع)"
+ },
+ "bench": [
+  [
+   {
+    "en": "Enara by Omniyat (off-plan)",
+    "fa": "Enara از Omniyat (پیش‌فروش)",
+    "ar": "Enara من Omniyat (على الخارطة)"
+   },
+   6375
+  ],
+  [
+   {
+    "en": "Lumena Alta by Omniyat (off-plan)",
+    "fa": "Lumena Alta از Omniyat (پیش‌فروش)",
+    "ar": "Lumena Alta من Omniyat (على الخارطة)"
+   },
+   6076
+  ],
+  [
+   {
+    "en": "Opus Tower (ready)",
+    "fa": "Opus Tower (آماده)",
+    "ar": "Opus Tower (جاهز)"
+   },
+   5535
+  ],
+  [
+   {
+    "en": "Boulevard Plaza (ready)",
+    "fa": "Boulevard Plaza (آماده)",
+    "ar": "Boulevard Plaza (جاهز)"
+   },
+   5345
+  ],
+  [
+   {
+    "en": "Blended market average",
+    "fa": "میانگین بازار",
+    "ar": "متوسط السوق"
+   },
+   5065
+  ],
+  [
+   {
+    "en": "HQ by Rove (off-plan)",
+    "fa": "HQ by Rove (پیش‌فروش)",
+    "ar": "HQ by Rove (على الخارطة)"
+   },
+   4705
+  ],
+  [
+   {
+    "en": "Anantara Business Tower (ready)",
+    "fa": "Anantara Business Tower (آماده)",
+    "ar": "Anantara Business Tower (جاهز)"
+   },
+   4546
+  ],
+  [
+   {
+    "en": "Rockefeller Tower · pre-launch",
+    "fa": "برج راکفلر · پیش از لانچ",
+    "ar": "برج روكفلر · ما قبل الإطلاق"
+   },
+   [
+    4000,
+    4600
+   ]
+  ]
+ ],
+ "benchNote": {
+  "en": "Office transactions and asking rates, Jan–Oct 2026. Sources: REIDIN, Property Finder and developer market research. Average Grade A office rent on comparable Downtown / Sheikh Zayed Road towers: AED 537 per sq ft a year; prime office occupancy around 95%.",
+  "fa": "معاملات و قیمت‌های پیشنهادی دفاتر اداری، ژانویه تا اکتبر ۲۰۲۶. منابع: REIDIN، Property Finder و تحقیقات بازار سازنده. میانگین اجاره‌ی دفاتر گرید A در برج‌های مشابه داون‌تاون و شیخ زاید رود: ۵۳۷ درهم برای هر فوت در سال؛ اشغال دفاتر ممتاز حدود ۹۵٪.",
+  "ar": "صفقات المكاتب وأسعار العرض، يناير–أكتوبر 2026. المصادر: REIDIN وProperty Finder وأبحاث السوق لدى المطوّر. متوسط إيجار مكاتب فئة A في الأبراج المماثلة في وسط المدينة وشارع الشيخ زايد: 537 درهماً للقدم المربع سنوياً؛ ونسبة إشغال المكاتب الممتازة نحو 95%."
+ },
+ "faq": [
+  [
+   {
+    "en": "Who is developing the tower?",
+    "fa": "سازنده‌ی برج کیست؟",
+    "ar": "من يطوّر البرج؟"
+   },
+   {
+    "en": "LMD, in partnership with Christian A. Rockefeller (represented by Iconique Living Group).",
+    "fa": "LMD با مشارکت کریستین ای. راکفلر (با نمایندگی Iconique Living Group).",
+    "ar": "LMD بالشراكة مع كريستيان إيه. روكفلر (ممثلاً بمجموعة Iconique Living)."
+   }
+  ],
+  [
+   {
+    "en": "Can I buy a single office?",
+    "fa": "می‌توانم فقط یک دفتر بخرم؟",
+    "ar": "هل يمكنني شراء مكتب واحد؟"
+   },
+   {
+    "en": "Yes. Offices start from 1,077 sq ft (Core), up to half floors and full floors of 11,500–13,400 sq ft.",
+    "fa": "بله. دفاتر از ۱٬۰۷۷ فوت مربع (Core) شروع می‌شوند و تا نیم‌طبقه و طبقه‌ی کامل ۱۱٬۵۰۰ تا ۱۳٬۴۰۰ فوتی ادامه دارند.",
+    "ar": "نعم. تبدأ المكاتب من 1,077 قدماً مربعاً (Core) وتصل إلى نصف طابق وطابق كامل بمساحة 11,500–13,400 قدم مربع."
+   }
+  ],
+  [
+   {
+    "en": "When is handover?",
+    "fa": "تحویل کی است؟",
+    "ar": "متى التسليم؟"
+   },
+   {
+    "en": "Expected in Q2 2031.",
+    "fa": "سه‌ماهه‌ی دوم ۲۰۳۱.",
+    "ar": "متوقع في الربع الثاني 2031."
+   }
+  ],
+  [
+   {
+    "en": "How do I reserve?",
+    "fa": "چطور رزرو کنم؟",
+    "ar": "كيف أحجز؟"
+   },
+   {
+    "en": "Reservations are open until 25 January 2027. Send the form below and AmirReza contacts you personally with the offices that match your brief; the office is reserved with the booking down payment (10% on Plan A, 20% on Plan B).",
+    "fa": "فرصت رزرو تا ۲۵ ژانویه‌ی ۲۰۲۷ است. فرم پایین را بفرستید تا امیررضا شخصاً با دفاتر مناسب درخواست شما تماس بگیرد؛ دفتر با پیش‌پرداخت رزرو (۱۰٪ در طرح A، ۲۰٪ در طرح B) رزرو می‌شود.",
+    "ar": "الحجز مفتوح حتى 25 يناير 2027. أرسل النموذج أدناه وسيتواصل معك أمير رضا شخصياً بالمكاتب المناسبة لطلبك؛ ويُحجز المكتب بالدفعة المقدمة (10% في الخطة A و20% في الخطة B)."
+   }
+  ]
+ ],
+ "srcList": {
+  "en": "Developer sales material (client catalog v3, Dec 2026) · LMD announcement via TradeArabia, 23 Nov 2026",
+  "fa": "متریال فروش سازنده (کاتالوگ مشتریان، نسخه‌ی ۳، دسامبر ۲۰۲۶) · اعلام LMD در TradeArabia، ۲۳ نوامبر ۲۰۲۶",
+  "ar": "مواد المبيعات لدى المطوّر (كتالوج العملاء، الإصدار 3، ديسمبر 2026) · إعلان LMD عبر TradeArabia، 23 نوفمبر 2026"
+ },
+ "budgets": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   10,
+   25
+  ],
+  [
+   25,
+   60
+  ],
+  [
+   60,
+   0
+  ]
+ ],
+ "sizes": [
+  {
+   "en": "Core · 1,077 – 1,350 sq ft",
+   "fa": "Core · ۱٬۰۷۷ تا ۱٬۳۵۰ فوت",
+   "ar": "Core · 1,077 – 1,350 قدم"
+  },
+  {
+   "en": "Medium · 1,489 – 1,522 sq ft",
+   "fa": "Medium · ۱٬۴۸۹ تا ۱٬۵۲۲ فوت",
+   "ar": "Medium · 1,489 – 1,522 قدم"
+  },
+  {
+   "en": "Premier · 2,300 – 3,250 sq ft",
+   "fa": "Premier · ۲٬۳۰۰ تا ۳٬۲۵۰ فوت",
+   "ar": "Premier · 2,300 – 3,250 قدم"
+  },
+  {
+   "en": "Half floor · 5,888 – 7,550 sq ft",
+   "fa": "نیم‌طبقه · ۵٬۸۸۸ تا ۷٬۵۵۰ فوت",
+   "ar": "نصف طابق · 5,888 – 7,550 قدم"
+  },
+  {
+   "en": "Full floor · 11,500 – 13,400 sq ft",
+   "fa": "طبقه‌ی کامل · ۱۱٬۵۰۰ تا ۱۳٬۴۰۰ فوت",
+   "ar": "طابق كامل · 11,500 – 13,400 قدم"
+  }
+ ]
+}

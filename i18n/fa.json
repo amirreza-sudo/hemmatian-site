@@ -460,7 +460,16 @@
 "Private Residences · Frond D · Palm Jebel Ali": "رزیدنس‌های خصوصی · فراند D · پالم جبل علی",
 "Beach villas · Frond J · Palm Jebel Ali": "ویلاهای ساحلی · فراند J · پالم جبل علی",
 "Online reservation is closed.": "رزرو اینترنتی بسته شده است.",
-"Questions? Message on WhatsApp →": "سؤالی دارید؟ در واتساپ پیام دهید ←"
+"Questions? Message on WhatsApp →": "سؤالی دارید؟ در واتساپ پیام دهید ←",
+"Open for Reservation": "فرصت رزرو باز است",
+"Grade A Offices on Sheikh Zayed Road": "دفاتر اداری گرید A در شیخ زاید رود",
+"Open": "باز",
+"Rockefeller Business Tower": "برج تجاری راکفلر",
+"AHS Twin Towers": "AHS Twin Towers",
+"Grade A offices · LMD · Handover Q2 2031": "دفاتر گرید A · LMD · تحویل سه‌ماهه‌ی دوم ۲۰۳۱",
+"Grade A offices · AHS Properties · Handover June 2028": "دفاتر گرید A · AHS Properties · تحویل ژوئن ۲۰۲۸",
+"Reservations open until 25 January 2027, with a down payment.": "فرصت رزرو تا ۲۵ ژانویه‌ی ۲۰۲۷، با پیش‌پرداخت.",
+"View project and reserve →": "مشاهده‌ی پروژه و رزرو ←"
 },
 "attr": {
 "Your name": "نام شما",
@@ -479,7 +488,9 @@
 "Previous areas": "مناطق قبلی",
 "Next areas": "مناطق بعدی",
 "Palm Central Private Residences, Frond D, Palm Jebel Ali": "پالم سنترال، فراند D، پالم جبل علی",
-"The Beach Collection villas, Frond J, Palm Jebel Ali": "ویلاهای بیچ کالکشن، فراند J، پالم جبل علی"
+"The Beach Collection villas, Frond J, Palm Jebel Ali": "ویلاهای بیچ کالکشن، فراند J، پالم جبل علی",
+"Christian A. Rockefeller Business Tower, Sheikh Zayed Road": "برج تجاری کریستین ای. راکفلر، شیخ زاید رود",
+"AHS Twin Towers, Sheikh Zayed Road": "AHS Twin Towers، شیخ زاید رود"
 },
 "patterns": [
 [

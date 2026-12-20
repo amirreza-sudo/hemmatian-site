@@ -1,0 +1,715 @@
+{
+ "slug": "ahs-twin-towers",
+ "order": 2,
+ "leadSource": "launch-ahs-twin-towers",
+ "campaignEnd": "2027-01-25T23:59:59+04:00",
+ "image": "/img/ahs-twin-towers/hero.webp",
+ "cardImage": "/img/ahs-twin-towers/hero.webp",
+ "projectName": "AHS Twin Towers",
+ "name": {
+  "en": "AHS Twin Towers",
+  "fa": "AHS Twin Towers",
+  "ar": "أبراج AHS التوأم"
+ },
+ "short": {
+  "en": "AHS Twin Towers",
+  "fa": "AHS Twin Towers",
+  "ar": "أبراج AHS التوأم"
+ },
+ "cardMeta": {
+  "en": "Grade A offices · Sheikh Zayed Road · AHS Properties",
+  "fa": "دفاتر اداری گرید A · شیخ زاید رود · AHS Properties",
+  "ar": "مكاتب فئة A · شارع الشيخ زايد · AHS Properties"
+ },
+ "title": {
+  "en": "AHS Twin Towers by AHS Properties · Offices on Sheikh Zayed Road | AmirReza Hemmatian",
+  "fa": "AHS Twin Towers (AHS Properties) · دفتر اداری در شیخ زاید رود | امیررضا همتیان",
+  "ar": "أبراج AHS التوأم من AHS Properties · مكاتب على شارع الشيخ زايد | أمير رضا همتيان"
+ },
+ "desc": {
+  "en": "The former Shangri-La twin towers on Sheikh Zayed Road, reborn as 183 Grade A offices. From AED 4.78M, 50/50 payment plan, handover June 2028. Register your interest with AmirReza Hemmatian.",
+  "fa": "برج‌های دوقلوی هتل سابق شانگری‌لا در شیخ زاید رود، حالا ۱۸۳ دفتر اداری گرید A. از ۴٫۷۸ میلیون درهم، پرداخت ۵۰/۵۰، تحویل ژوئن ۲۰۲۸. علاقه‌مندی خود را نزد امیررضا همتیان ثبت کنید.",
+  "ar": "برجا فندق شانغريلا السابق على شارع الشيخ زايد يولدان من جديد بـ183 مكتباً من فئة A. من 4.78 مليون درهم، خطة سداد 50/50، التسليم في يونيو 2028. سجّل اهتمامك مع أمير رضا همتيان."
+ },
+ "sub": {
+  "en": "by AHS Properties · Sheikh Zayed Road, Dubai",
+  "fa": "سازنده: AHS Properties · شیخ زاید رود، دبی",
+  "ar": "المطوّر: AHS Properties · شارع الشيخ زايد، دبي"
+ },
+ "intro": {
+  "en": "For more than twenty years the Shangri-La twin towers have been a symbol of Sheikh Zayed Road. AHS Properties bought them for AED 1.1 billion and is reshaping Towers A and B into a new generation of Grade A offices, designed by Gensler.",
+  "fa": "برج‌های دوقلوی شانگری‌لا بیش از بیست سال نماد شیخ زاید رود بوده‌اند. AHS Properties آن‌ها را به ارزش ۱٫۱ میلیارد درهم خرید و حالا برج A و برج B را با طراحی Gensler به نسل جدیدی از دفاتر اداری گرید A تبدیل می‌کند.",
+  "ar": "على مدى أكثر من عشرين عاماً كان برجا شانغريلا رمزاً لشارع الشيخ زايد. اشترتهما AHS Properties بقيمة 1.1 مليار درهم، وتحوّل البرجين A وB إلى جيل جديد من مكاتب فئة A بتصميم Gensler."
+ },
+ "kpi": [
+  [
+   "183",
+   {
+    "en": "Offices",
+    "fa": "دفتر اداری",
+    "ar": "مكتباً"
+   }
+  ],
+  [
+   "G+50",
+   {
+    "en": "Floors, Towers A & B",
+    "fa": "طبقه، برج A و B",
+    "ar": "طابقاً، البرجان A وB"
+   }
+  ],
+  [
+   "AED 4.78M",
+   {
+    "en": "Starting price",
+    "fa": "شروع قیمت",
+    "ar": "السعر الابتدائي"
+   }
+  ],
+  [
+   "Jun 2028",
+   {
+    "en": "Handover",
+    "fa": "تحویل",
+    "ar": "التسليم"
+   }
+  ]
+ ],
+ "kpiSrc": {
+  "en": "Source: AHS availability guide, 26 Nov 2026; AHS Properties press release, 27 Oct 2026.",
+  "fa": "منبع: راهنمای واحدهای AHS، ۲۶ نوامبر ۲۰۲۶؛ اطلاعیه‌ی مطبوعاتی AHS Properties، ۲۷ اکتبر ۲۰۲۶.",
+  "ar": "المصدر: دليل الوحدات من AHS، 26 نوفمبر 2026؛ بيان AHS Properties الصحفي، 27 أكتوبر 2026."
+ },
+ "status": [
+  {
+   "en": "Why it hands over in 2028",
+   "fa": "چرا تحویل ۲۰۲۸ است",
+   "ar": "لماذا التسليم في 2028"
+  },
+  {
+   "en": "The structure already stands, so handover is set for June 2028. AHS Tower, the developer’s first office tower on the same road, sold out during construction for more than USD 700 million; according to the CEO, more than 30% of Twin Towers was reserved at its introduction.",
+   "fa": "سازه از قبل وجود دارد، برای همین تحویل ژوئن ۲۰۲۸ است. AHS Tower، نخستین برج اداری همین سازنده در همین خیابان، در دوران ساخت با فروشی بیش از ۷۰۰ میلیون دلار کامل فروخته شد؛ طبق گفته‌ی مدیرعامل، بیش از ۳۰٪ Twin Towers در همان مرحله‌ی معرفی رزرو شد.",
+   "ar": "الهيكل قائم بالفعل، لذا حُدِّد التسليم في يونيو 2028. برج AHS، أول برج مكاتب للمطوّر على الشارع نفسه، بيع بالكامل أثناء البناء بأكثر من 700 مليون دولار؛ وبحسب الرئيس التنفيذي حُجز أكثر من 30% من الأبراج التوأم عند الإعلان عنها."
+  }
+ ],
+ "gallery": [
+  [
+   "hero",
+   {
+    "en": "Towers A and B at sunset",
+    "fa": "برج A و B هنگام غروب",
+    "ar": "البرجان A وB عند الغروب"
+   }
+  ],
+  [
+   "night",
+   {
+    "en": "Sheikh Zayed Road at night",
+    "fa": "شیخ زاید رود در شب",
+    "ar": "شارع الشيخ زايد ليلاً"
+   }
+  ],
+  [
+   "lobby",
+   {
+    "en": "Grand lobby · 17,000+ sq ft",
+    "fa": "لابی بزرگ · بیش از ۱۷٬۰۰۰ فوت",
+    "ar": "الردهة الكبرى · أكثر من 17,000 قدم"
+   }
+  ],
+  [
+   "office",
+   {
+    "en": "Office interiors",
+    "fa": "فضای داخلی دفاتر",
+    "ar": "التصميم الداخلي للمكاتب"
+   }
+  ],
+  [
+   "pool",
+   {
+    "en": "Lap pool · wellness levels",
+    "fa": "استخر لپ · طبقات سلامتی",
+    "ar": "مسبح السباحة · طوابق العافية"
+   }
+  ],
+  [
+   "spa",
+   {
+    "en": "Spa and thermal baths",
+    "fa": "اسپا و حمام حرارتی",
+    "ar": "السبا والحمّامات الحرارية"
+   }
+  ],
+  [
+   "foodhall",
+   {
+    "en": "Gourmet food hall · level 1",
+    "fa": "فود هال · طبقه‌ی ۱",
+    "ar": "قاعة الطعام · الطابق 1"
+   }
+  ],
+  [
+   "rooftop",
+   {
+    "en": "Rooftop lounge",
+    "fa": "لانژ پشت‌بام",
+    "ar": "صالة السطح"
+   }
+  ],
+  [
+   "skygarden",
+   {
+    "en": "Sky garden",
+    "fa": "اسکای گاردن",
+    "ar": "حديقة السماء"
+   }
+  ]
+ ],
+ "unitsH": {
+  "en": "Four office types, from one office to both towers",
+  "fa": "چهار نوع دفتر، از یک دفتر تا یک طبقه‌ی دوبرجی",
+  "ar": "أربعة أنواع من المكاتب، من مكتب واحد إلى البرجين معاً"
+ },
+ "unitsLead": {
+  "en": "The price per sq ft rises with the floor; each office is priced individually.",
+  "fa": "قیمت هر فوت با بالا رفتن طبقه بیشتر می‌شود و قیمت هر دفتر جداگانه تعیین می‌شود.",
+  "ar": "يرتفع سعر القدم مع الطابق، ويُسعَّر كل مكتب على حدة."
+ },
+ "unitCols": [
+  {
+   "en": "Office type",
+   "fa": "نوع دفتر",
+   "ar": "نوع المكتب"
+  },
+  {
+   "en": "Floors",
+   "fa": "طبقات",
+   "ar": "الطوابق"
+  },
+  {
+   "en": "Size (sq ft)",
+   "fa": "متراژ (فوت مربع)",
+   "ar": "المساحة (قدم مربع)"
+  },
+  {
+   "en": "AED / sq ft",
+   "fa": "درهم / فوت",
+   "ar": "درهم / قدم"
+  },
+  {
+   "en": "Price (AED)",
+   "fa": "قیمت (درهم)",
+   "ar": "السعر (درهم)"
+  },
+  {
+   "en": "Parking",
+   "fa": "پارکینگ",
+   "ar": "المواقف"
+  }
+ ],
+ "units": [
+  [
+   {
+    "en": "Individual · 10 per floor",
+    "fa": "Individual · ۱۰ دفتر در طبقه",
+    "ar": "Individual · 10 في الطابق"
+   },
+   "4–14",
+   "1,195 – 1,969",
+   "4,000 – 4,200",
+   "4.78M – 7.50M",
+   "2"
+  ],
+  [
+   {
+    "en": "Executive · half floor",
+    "fa": "Executive · نیم‌طبقه",
+    "ar": "Executive · نصف طابق"
+   },
+   "2–3 · 15–25",
+   "3,713 – 4,600",
+   "4,250 – 4,500",
+   "16.0M – 20.2M",
+   "4 – 6"
+  ],
+  [
+   {
+    "en": "Grand · full floor",
+    "fa": "Grand · یک طبقه‌ی کامل",
+    "ar": "Grand · طابق كامل"
+   },
+   "26–37",
+   "7,223 – 9,035",
+   "4,550 – 4,750",
+   "34.7M – 40.5M",
+   "10"
+  ],
+  [
+   {
+    "en": "Twin Crown · both towers",
+    "fa": "Twin Crown · دو برج یکجا",
+    "ar": "Twin Crown · البرجان معاً"
+   },
+   "38–50",
+   "14,321 – 20,423",
+   "4,800",
+   "68.7M – 98.0M",
+   "20"
+  ]
+ ],
+ "unitsNote": {
+  "en": "Prices for the offices on the developer’s availability guide of 26 November 2026. Weighted average AED 4,553 per sq ft; total office area 762,307 sq ft.",
+  "fa": "قیمت‌ها مربوط به دفاتر راهنمای واحدهای سازنده در ۲۶ نوامبر ۲۰۲۶ است. میانگین موزون ۴٬۵۵۳ درهم برای هر فوت؛ کل متراژ دفاتر ۷۶۲٬۳۰۷ فوت مربع.",
+  "ar": "الأسعار للمكاتب الواردة في دليل الوحدات لدى المطوّر بتاريخ 26 نوفمبر 2026. المتوسط المرجّح 4,553 درهماً للقدم؛ إجمالي مساحة المكاتب 762,307 قدم مربع."
+ },
+ "plans": [
+  [
+   "plan-individual",
+   {
+    "en": "Individual offices · levels 4–14 (10 per floor)",
+    "fa": "دفاتر Individual · طبقات ۴ تا ۱۴ (۱۰ دفتر در طبقه)",
+    "ar": "مكاتب Individual · الطوابق 4–14 (10 في الطابق)"
+   }
+  ]
+ ],
+ "priceH": {
+  "en": "Key facts",
+  "fa": "مشخصات کلیدی",
+  "ar": "حقائق رئيسية"
+ },
+ "facts": [
+  [
+   {
+    "en": "Developer",
+    "fa": "سازنده",
+    "ar": "المطوّر"
+   },
+   "AHS Properties"
+  ],
+  [
+   {
+    "en": "Architecture",
+    "fa": "معماری",
+    "ar": "التصميم المعماري"
+   },
+   "Gensler"
+  ],
+  [
+   {
+    "en": "Interiors",
+    "fa": "طراحی داخلی",
+    "ar": "التصميم الداخلي"
+   },
+   "AHS Atelier"
+  ],
+  [
+   {
+    "en": "Location",
+    "fa": "لوکیشن",
+    "ar": "الموقع"
+   },
+   {
+    "en": "Sheikh Zayed Road, next to Dubai World Trade Centre",
+    "fa": "شیخ زاید رود، کنار مرکز تجارت جهانی",
+    "ar": "شارع الشيخ زايد، بجوار مركز دبي التجاري العالمي"
+   }
+  ],
+  [
+   {
+    "en": "Ownership",
+    "fa": "نوع مالکیت",
+    "ar": "نوع التملك"
+   },
+   {
+    "en": "Freehold Grade A offices",
+    "fa": "دفاتر گرید A با مالکیت کامل",
+    "ar": "مكاتب فئة A بتملك حر"
+   }
+  ],
+  [
+   {
+    "en": "Price per sq ft",
+    "fa": "قیمت هر فوت مربع",
+    "ar": "السعر للقدم المربع"
+   },
+   "AED 4,000 – 4,800"
+  ],
+  [
+   {
+    "en": "Service charge",
+    "fa": "شارژ ساختمان",
+    "ar": "رسوم الخدمات"
+   },
+   {
+    "en": "AED 22 per sq ft a year",
+    "fa": "۲۲ درهم برای هر فوت در سال",
+    "ar": "22 درهماً للقدم سنوياً"
+   }
+  ],
+  [
+   {
+    "en": "Parking",
+    "fa": "پارکینگ",
+    "ar": "المواقف"
+   },
+   {
+    "en": "1,000+ spaces",
+    "fa": "بیش از ۱٬۰۰۰ جای پارک",
+    "ar": "أكثر من 1,000 موقف"
+   }
+  ]
+ ],
+ "factsNote": {
+  "en": "Next door on the same road, AHS Tower offices resold at an average of AED 5,310 per sq ft (7 registered sales, April–October 2026, Propsearch.ae).",
+  "fa": "در همین خیابان، دفاتر AHS Tower در بازار ثانویه به‌طور میانگین ۵٬۳۱۰ درهم برای هر فوت معامله شده‌اند (۷ معامله‌ی ثبت‌شده، آوریل تا اکتبر ۲۰۲۶، Propsearch.ae).",
+  "ar": "على الشارع نفسه، أُعيد بيع مكاتب برج AHS بمتوسط 5,310 دراهم للقدم المربع (7 صفقات مسجّلة، أبريل–أكتوبر 2026، Propsearch.ae)."
+ },
+ "payH": {
+  "en": "Payment plan · 50% during construction, 50% on handover",
+  "fa": "طرح پرداخت · ۵۰٪ در دوران ساخت، ۵۰٪ هنگام تحویل",
+  "ar": "خطة السداد · 50% خلال البناء و50% عند التسليم"
+ },
+ "pay": [
+  [
+   {
+    "en": "Instalments",
+    "fa": "اقساط",
+    "ar": "الأقساط"
+   },
+   [
+    [
+     "5%",
+     {
+      "en": "On reservation",
+      "fa": "هنگام رزرو",
+      "ar": "عند الحجز"
+     }
+    ],
+    [
+     "20% + 4% DLD",
+     {
+      "en": "On signing the sale agreement",
+      "fa": "هنگام امضای قرارداد خرید",
+      "ar": "عند توقيع اتفاقية البيع"
+     }
+    ],
+    [
+     "5%",
+     {
+      "en": "1 April 2027",
+      "fa": "۱ آوریل ۲۰۲۷",
+      "ar": "1 أبريل 2027"
+     }
+    ],
+    [
+     "5%",
+     {
+      "en": "1 July 2027",
+      "fa": "۱ ژوئیه ۲۰۲۷",
+      "ar": "1 يوليو 2027"
+     }
+    ],
+    [
+     "5%",
+     {
+      "en": "1 October 2027",
+      "fa": "۱ اکتبر ۲۰۲۷",
+      "ar": "1 أكتوبر 2027"
+     }
+    ],
+    [
+     "5%",
+     {
+      "en": "1 January 2028",
+      "fa": "۱ ژانویه ۲۰۲۸",
+      "ar": "1 يناير 2028"
+     }
+    ],
+    [
+     "5%",
+     {
+      "en": "1 April 2028",
+      "fa": "۱ آوریل ۲۰۲۸",
+      "ar": "1 أبريل 2028"
+     }
+    ],
+    [
+     "50%",
+     {
+      "en": "On handover · 30 June 2028",
+      "fa": "هنگام تحویل · ۳۰ ژوئن ۲۰۲۸",
+      "ar": "عند التسليم · 30 يونيو 2028"
+     }
+    ]
+   ]
+  ]
+ ],
+ "payNote": {
+  "en": "The 4% Dubai Land Department fee is paid with the sale-agreement instalment. Commercial property in the UAE carries 5% VAT, paid with each instalment.",
+  "fa": "۴٪ هزینه‌ی ثبت اداره‌ی اراضی دبی همراه قسط امضای قرارداد پرداخت می‌شود. املاک اداری در امارات ۵٪ مالیات بر ارزش افزوده دارند که همراه هر قسط پرداخت می‌شود.",
+  "ar": "تُدفع رسوم دائرة الأراضي والأملاك 4% مع قسط توقيع الاتفاقية. تخضع العقارات التجارية في الإمارات لضريبة القيمة المضافة 5% وتُدفع مع كل قسط."
+ },
+ "amenH": {
+  "en": "From basement to rooftop",
+  "fa": "از زیرزمین تا پشت‌بام",
+  "ar": "من القبو إلى السطح"
+ },
+ "amen": [
+  [
+   {
+    "en": "Rooftop · 11,000+ sq ft",
+    "fa": "پشت‌بام · بیش از ۱۱٬۰۰۰ فوت",
+    "ar": "السطح · أكثر من 11,000 قدم"
+   },
+   {
+    "en": "Sky garden, cocktail lounge, dining lounge and cigar lounge with city and sea views.",
+    "fa": "اسکای گاردن، کوکتل لانژ، لانژ غذاخوری و سیگار لانژ با منظره‌ی شهر و دریا.",
+    "ar": "حديقة السماء، صالة مشروبات، صالة طعام وصالة سيجار بإطلالة على المدينة والبحر."
+   }
+  ],
+  [
+   {
+    "en": "Levels 38–50 · Twin Crown",
+    "fa": "طبقات ۳۸ تا ۵۰ · Twin Crown",
+    "ar": "الطوابق 38–50 · Twin Crown"
+   },
+   {
+    "en": "Headquarters across both towers, 20 parking spaces each.",
+    "fa": "دفتر مرکزی روی هر دو برج، هر کدام با ۲۰ جای پارک.",
+    "ar": "مقرات تمتد على البرجين، لكل منها 20 موقفاً."
+   }
+  ],
+  [
+   {
+    "en": "Level 1 · Gourmet food hall",
+    "fa": "طبقه‌ی ۱ · فود هال",
+    "ar": "الطابق 1 · قاعة الطعام"
+   },
+   {
+    "en": "12,000+ sq ft: deli, wood-fired pizza, Mediterranean grill, Japanese omakase, Korean grill, sushi, oyster and caviar bar, smokehouse.",
+    "fa": "بیش از ۱۲٬۰۰۰ فوت: دلی، پیتزای تنوری، گریل مدیترانه‌ای، اوماکاسه‌ی ژاپنی، گریل کره‌ای، سوشی، بار صدف و خاویار و اسموک‌هاوس.",
+    "ar": "أكثر من 12,000 قدم: ديلي، بيتزا على الحطب، مشويات متوسطية، أوماكاسي ياباني، مشويات كورية، سوشي، بار المحار والكافيار، ومطعم مدخّنات."
+   }
+  ],
+  [
+   {
+    "en": "Ground · Grand lobby",
+    "fa": "همکف · لابی بزرگ",
+    "ar": "الأرضي · الردهة الكبرى"
+   },
+   {
+    "en": "17,000+ sq ft: valet, concierge, reception, lounges, espresso bar and café.",
+    "fa": "بیش از ۱۷٬۰۰۰ فوت: ولت، کانسیرژ، پذیرش، لانژ، اسپرسو بار و کافه.",
+    "ar": "أكثر من 17,000 قدم: صفّ السيارات، كونسيرج، استقبال، صالات، بار إسبريسو ومقهى."
+   }
+  ],
+  [
+   {
+    "en": "Basement 1 · Business",
+    "fa": "زیرزمین ۱ · بخش تجاری",
+    "ar": "القبو 1 · قسم الأعمال"
+   },
+   {
+    "en": "4,000+ sq ft: conference hall, two podcast studios and business reception.",
+    "fa": "بیش از ۴٬۰۰۰ فوت: سالن همایش، دو استودیوی پادکست و پذیرش تجاری.",
+    "ar": "أكثر من 4,000 قدم: قاعة مؤتمرات، استوديوهان للبودكاست واستقبال للأعمال."
+   }
+  ],
+  [
+   {
+    "en": "Basements 1–2 · Wellness",
+    "fa": "زیرزمین ۱ و ۲ · سلامتی و ورزش",
+    "ar": "القبو 1–2 · العافية"
+   },
+   {
+    "en": "30,000+ sq ft: lap pool, spa with 4 treatment rooms, thermal baths, gym, yoga and pilates, golf simulator.",
+    "fa": "بیش از ۳۰٬۰۰۰ فوت: استخر لپ، اسپا با ۴ اتاق درمان، حمام حرارتی، باشگاه، یوگا و پیلاتس، شبیه‌ساز گلف.",
+    "ar": "أكثر من 30,000 قدم: مسبح سباحة، سبا بأربع غرف علاج، حمّامات حرارية، نادٍ رياضي، يوغا وبيلاتس، محاكي غولف."
+   }
+  ]
+ ],
+ "locH": {
+  "en": "Location · Sheikh Zayed Road",
+  "fa": "لوکیشن · شیخ زاید رود",
+  "ar": "الموقع · شارع الشيخ زايد"
+ },
+ "loc": [
+  [
+   {
+    "en": "Metro station",
+    "fa": "ایستگاه مترو",
+    "ar": "محطة المترو"
+   },
+   2
+  ],
+  [
+   {
+    "en": "Downtown Dubai",
+    "fa": "داون‌تاون دبی",
+    "ar": "وسط مدينة دبي"
+   },
+   3
+  ],
+  [
+   {
+    "en": "Burj Khalifa",
+    "fa": "برج خلیفه",
+    "ar": "برج خليفة"
+   },
+   3
+  ],
+  [
+   {
+    "en": "Dubai Mall",
+    "fa": "دبی مال",
+    "ar": "دبي مول"
+   },
+   3
+  ],
+  [
+   {
+    "en": "DIFC",
+    "fa": "DIFC",
+    "ar": "مركز دبي المالي العالمي"
+   },
+   5
+  ],
+  [
+   {
+    "en": "Dubai World Trade Centre",
+    "fa": "مرکز تجارت جهانی",
+    "ar": "مركز دبي التجاري العالمي"
+   },
+   5
+  ],
+  [
+   {
+    "en": "Emirates Towers",
+    "fa": "امارات تاورز",
+    "ar": "أبراج الإمارات"
+   },
+   5
+  ],
+  [
+   {
+    "en": "Dubai Marina",
+    "fa": "دبی مارینا",
+    "ar": "دبي مارينا"
+   },
+   10
+  ],
+  [
+   {
+    "en": "DXB airport",
+    "fa": "فرودگاه دبی",
+    "ar": "مطار دبي الدولي"
+   },
+   15
+  ]
+ ],
+ "bench": null,
+ "faq": [
+  [
+   {
+    "en": "Is this the same project as AHS Tower?",
+    "fa": "آیا این همان AHS Tower است؟",
+    "ar": "هل هذا هو برج AHS نفسه؟"
+   },
+   {
+    "en": "No. AHS Tower was the developer’s first office tower and is sold out. AHS Twin Towers is the new project in the former Shangri-La twin towers.",
+    "fa": "خیر. AHS Tower نخستین برج اداری سازنده بود و کامل فروخته شده. AHS Twin Towers پروژه‌ی جدید در برج‌های دوقلوی سابق شانگری‌لا است.",
+    "ar": "لا. برج AHS كان أول برج مكاتب للمطوّر وقد بيع بالكامل. أبراج AHS التوأم مشروع جديد في برجي شانغريلا السابقين."
+   }
+  ],
+  [
+   {
+    "en": "What is the smallest office?",
+    "fa": "کوچک‌ترین دفتر چقدر است؟",
+    "ar": "ما أصغر مكتب؟"
+   },
+   {
+    "en": "1,195 sq ft (Individual office, from AED 4.78M), with 2 parking spaces.",
+    "fa": "۱٬۱۹۵ فوت مربع (دفتر Individual، از ۴٫۷۸ میلیون درهم)، با ۲ جای پارک.",
+    "ar": "1,195 قدماً مربعاً (مكتب Individual، من 4.78 مليون درهم) مع موقفين."
+   }
+  ],
+  [
+   {
+    "en": "When is handover?",
+    "fa": "تحویل کی است؟",
+    "ar": "متى التسليم؟"
+   },
+   {
+    "en": "30 June 2028.",
+    "fa": "۳۰ ژوئن ۲۰۲۸.",
+    "ar": "30 يونيو 2028."
+   }
+  ],
+  [
+   {
+    "en": "How do I reserve?",
+    "fa": "چطور رزرو کنم؟",
+    "ar": "كيف أحجز؟"
+   },
+   {
+    "en": "Reservations are open until 25 January 2027. Send the form below and AmirReza contacts you personally with the offices that match your brief; the office is reserved with the 5% down payment.",
+    "fa": "فرصت رزرو تا ۲۵ ژانویه‌ی ۲۰۲۷ است. فرم پایین را بفرستید تا امیررضا شخصاً با دفاتر مناسب درخواست شما تماس بگیرد؛ دفتر با پیش‌پرداخت ۵٪ رزرو می‌شود.",
+    "ar": "الحجز مفتوح حتى 25 يناير 2027. أرسل النموذج أدناه وسيتواصل معك أمير رضا شخصياً بالمكاتب المناسبة لطلبك؛ ويُحجز المكتب بدفعة مقدمة 5%."
+   }
+  ]
+ ],
+ "srcList": {
+  "en": "AHS availability guide (26 Nov 2026) and sales brochure · AHS Properties press release, Business Wire, 27 Oct 2026 · Propsearch.ae (AHS Tower resales)",
+  "fa": "راهنمای واحدهای AHS (۲۶ نوامبر ۲۰۲۶) و بروشور فروش · اطلاعیه‌ی مطبوعاتی AHS Properties، Business Wire، ۲۷ اکتبر ۲۰۲۶ · Propsearch.ae (فروش‌های مجدد AHS Tower)",
+  "ar": "دليل الوحدات من AHS (26 نوفمبر 2026) وكتيّب المبيعات · بيان AHS Properties الصحفي، Business Wire، 27 أكتوبر 2026 · Propsearch.ae (إعادة بيع مكاتب برج AHS)"
+ },
+ "budgets": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   7.5
+  ],
+  [
+   7.5,
+   20
+  ],
+  [
+   20,
+   40
+  ],
+  [
+   40,
+   100
+  ],
+  [
+   100,
+   0
+  ]
+ ],
+ "sizes": [
+  {
+   "en": "Individual · 1,195 – 1,969 sq ft",
+   "fa": "Individual · ۱٬۱۹۵ تا ۱٬۹۶۹ فوت",
+   "ar": "Individual · 1,195 – 1,969 قدم"
+  },
+  {
+   "en": "Executive, half floor · 3,713 – 4,600 sq ft",
+   "fa": "Executive، نیم‌طبقه · ۳٬۷۱۳ تا ۴٬۶۰۰ فوت",
+   "ar": "Executive، نصف طابق · 3,713 – 4,600 قدم"
+  },
+  {
+   "en": "Grand, full floor · 7,223 – 9,035 sq ft",
+   "fa": "Grand، طبقه‌ی کامل · ۷٬۲۲۳ تا ۹٬۰۳۵ فوت",
+   "ar": "Grand، طابق كامل · 7,223 – 9,035 قدم"
+  },
+  {
+   "en": "Twin Crown, both towers · 14,321 – 20,423 sq ft",
+   "fa": "Twin Crown، دو برج · ۱۴٬۳۲۱ تا ۲۰٬۴۲۳ فوت",
+   "ar": "Twin Crown، البرجان · 14,321 – 20,423 قدم"
+  }
+ ]
+}

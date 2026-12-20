@@ -33,7 +33,8 @@ exports.handler = async (event) => {
     source        = 'hero-form',
     reservation   = null,   // launch reservation details (Palm Central Frond D, 2026-11-24)
     idFile        = null,   // legacy single document { name, type, data(base64) }
-    idFiles       = null    // [{ label, name, type, data(base64) }] — passport and/or ID card (launch form requires at least one)
+    idFiles       = null,   // [{ label, name, type, data(base64) }] — passport and/or ID card (launch form requires at least one)
+    marketingConsent = null // launch interest forms (Dec 2026): false = visitor did not tick the email-marketing box → not added to Brevo lists
   } = data;
 
   if (!name || !email || !phone) {
@@ -51,7 +52,9 @@ exports.handler = async (event) => {
 
   await Promise.allSettled([
     addToHubSpot({ firstName, lastName, email, phone, budget, goal, role, source }),
-    addToBrevo({ firstName, email, phone, budget, goal, role, source, listId: brevoListId }),
+    marketingConsent === false
+      ? Promise.resolve(console.log('Brevo: skipped (no email-marketing consent)'))
+      : addToBrevo({ firstName, email, phone, budget, goal, role, source, listId: brevoListId }),
     reservation
       ? sendReservationTelegram({ name, email, phone, reservation, idFiles: Array.isArray(idFiles) ? idFiles : (idFile ? [Object.assign({ label: 'ID copy' }, idFile)] : []) })
       : sendTelegram({ name, email, phone, budget, goal, role, source }),
@@ -176,6 +179,8 @@ async function sendTelegram({ name, email, phone, budget, goal, role, source }) 
     : source === 'PRICE_CHECK' ? 'Price Checker Result'
     : source === 'website-buy-search' ? 'Buy — Secondary Market Search'
     : source === 'website-sell-listing' ? 'Sell — Property Listing'
+    : source === 'launch-rockefeller-business-tower' ? 'Launch interest — Rockefeller Business Tower'
+    : source === 'launch-ahs-twin-towers' ? 'Launch interest — AHS Twin Towers'
     : source.startsWith('launch-') ? 'Launch EOI — ' + source.replace('launch-','').replace(/-/g,' ')
     : source;
 
