@@ -222,6 +222,8 @@ for (const lang of LANGS) {
   body = body.replace(/<body([^>]*)>/i, (all, attrs) => `<body${attrs} class="${lang}" dir="rtl">`)
     .replace(/(id="lbl">)EN/, `$1${lang.toUpperCase()}`);
 
+  // internal links to pages that are built in every language go to this language's copy
+  body = body.replace(/href="\/(guides|areas|launches|abu-dhabi)\//g, (m, dir) => `href="/${lang}/${dir}/`);
   fs.mkdirSync(path.join(ROOT, lang), { recursive: true });
   fs.writeFileSync(path.join(ROOT, lang, 'index.html'), h + body);
   total += missing.size;
