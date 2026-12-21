@@ -570,6 +570,8 @@
       PROJECTS = (list || []).filter(function (p) { return p && p.startPrice > 0; });
       PRESETS = []; PROJECTS.forEach(function (p) { (p.plans || []).forEach(function (pl) { pl._proj = p; PRESETS.push(pl); }); });
       fillPresetSelect();
+      // deep link: /?calc=<slug>#calc preselects a project preset
+      try { var want = new URLSearchParams(location.search).get('calc'); if (want && PROJECTS.some(function (p) { return p.slug === want; })) { $('pcx-proj').value = want; $('pcx-proj').onchange(); } } catch (e) {}
     }).catch(function () {});
   } catch (e) {}
   methodUI();

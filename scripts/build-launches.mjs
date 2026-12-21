@@ -393,6 +393,12 @@ for (const l of ['fa', 'ar']) {
     if (!d.calc || !(Date.now() < Date.parse(d.campaignEnd))) continue;
     out.push({ slug: d.slug, name: d.short || d.name, ...d.calc });
   }
+  // calculator-only presets (projects without a launch page, e.g. Abu Dhabi): data/calc/*.json, active until activeUntil
+  const cdir = path.join(ROOT, 'data', 'calc');
+  if (fs.existsSync(cdir)) for (const f of fs.readdirSync(cdir).filter(f => f.endsWith('.json')).sort()) {
+    const d = JSON.parse(fs.readFileSync(path.join(cdir, f), 'utf8'));
+    if (d.calc && Date.now() < Date.parse(d.activeUntil)) out.push({ slug: d.slug, name: d.name, ...d.calc });
+  }
   fs.writeFileSync(path.join(ROOT, 'launches', 'calc.json'), JSON.stringify(out));
   // office-request deadlines for the home-page cards (js/intake-badge.js reads this; one source with the project pages)
   const intake = {};

@@ -1,0 +1,34 @@
+{
+ "slug": "muheira",
+ "name": { "en": "Muheira — Modon, Reem Island (Abu Dhabi)", "fa": "Muheira — Modon، جزیره‌ی الریم (ابوظبی)", "ar": "Muheira — مدن، جزيرة الريم (أبوظبي)" },
+ "activeUntil": "2026-12-28T23:59:59+04:00",
+ "source": "Modon MUHEIRA_FACTSHEET_261220_v05 + MUHEIRA_PAYMENT_PLAN_261220_v04 (20 Dec 2026). Instalment dates follow the payment plan v04 (factsheet v05 shows '31 Apr 2028' and '30 Dec 2027'). Reem Island register = ADGM (AccessRP): no standard fee, manual input.",
+ "calc": {
+  "emirate": "abudhabi",
+  "regime": "adgm",
+  "mode": "offplan",
+  "vat": false,
+  "startPrice": 2700000,
+  "startPriceDate": "2026-12-20",
+  "startPriceNote": {
+   "en": "2-bedroom “from” price in Modon’s Muheira final-release factsheet of 20 Dec 2026 — an editable estimate, not a quote or confirmed availability. 3-bedroom from AED 4.1M.",
+   "fa": "قیمت «از» دوخوابه در فکت‌شیت عرضه‌ی نهایی Muheira از Modon، ۲۰ دسامبر ۲۰۲۶ — برآوردی قابل ویرایش، نه پیشنهاد قیمت یا تأیید موجودی. سه‌خوابه از ۴٫۱ میلیون درهم.",
+   "ar": "سعر «ابتداءً من» للشقة بغرفتين في نشرة الإصدار الأخير من Muheira من مدن بتاريخ 20 ديسمبر 2026 — تقدير قابل للتعديل، لا عرض سعر ولا تأكيد توفر. ثلاث غرف من 4.1 مليون درهم."
+  },
+  "plans": [
+   {
+    "id": "muheira",
+    "name": { "en": "Muheira — Modon payment plan, 20 Dec 2026 (40/60)", "fa": "Muheira — برنامه‌ی پرداخت Modon، ۲۰ دسامبر ۲۰۲۶ (۴۰/۶۰)", "ar": "Muheira — خطة سداد مدن، 20 ديسمبر 2026 (40/60)" },
+    "rows": [
+     ["booking", "m", "2026-12", 5, { "en": "Down payment (on reservation)", "fa": "پیش‌پرداخت (هنگام رزرو)", "ar": "الدفعة الأولى (عند الحجز)" }],
+     ["inst", "m", "2027-05", 5, { "en": "1st instalment (30 May 2027)", "fa": "قسط اول (۳۰ مه ۲۰۲۷)", "ar": "القسط الأول (30 مايو 2027)" }],
+     ["inst", "m", "2027-12", 5, { "en": "2nd instalment (31 Dec 2027)", "fa": "قسط دوم (۳۱ دسامبر ۲۰۲۷)", "ar": "القسط الثاني (31 ديسمبر 2027)" }],
+     ["inst", "m", "2028-04", 10, { "en": "3rd instalment (30 Apr 2028)", "fa": "قسط سوم (۳۰ آوریل ۲۰۲۸)", "ar": "القسط الثالث (30 أبريل 2028)" }],
+     ["inst", "m", "2028-10", 5, { "en": "4th instalment (30 Oct 2028)", "fa": "قسط چهارم (۳۰ اکتبر ۲۰۲۸)", "ar": "القسط الرابع (30 أكتوبر 2028)" }],
+     ["inst", "m", "2029-02", 10, { "en": "5th instalment (28 Feb 2029)", "fa": "قسط پنجم (۲۸ فوریه ۲۰۲۹)", "ar": "القسط الخامس (28 فبراير 2029)" }],
+     ["handover", "q", "2029-Q2", 60, { "en": "Handover, on completion (expected Q2 2029)", "fa": "تحویل، پس از اتمام ساخت (پیش‌بینی سه‌ماهه‌ی دوم ۲۰۲۹)", "ar": "التسليم عند الإنجاز (المتوقع الربع الثاني 2029)" }]
+    ]
+   }
+  ]
+ }
+}

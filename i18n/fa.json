@@ -509,7 +509,11 @@
 "Almost sold out": "تقریباً فروش رفته",
 "Almost sold out.": "تقریباً فروش رفته.",
 "Sold out": "فروش تمام شد",
-"Sold out (Modon, 15 Dec 2026).": "فروش تمام شد (Modon، ۱۵ دسامبر ۲۰۲۶)."
+"Sold out (Modon, 15 Dec 2026).": "فروش تمام شد (Modon، ۱۵ دسامبر ۲۰۲۶).",
+"Modon · Final release · Reem Island, next to AlMarkaz ADGM": "Modon · عرضه‌ی نهایی · جزیره‌ی الریم، کنار AlMarkaz ADGM",
+"2-bed from AED 2.7M · 3-bed from AED 4.1M · 40/60 plan, 5% down payment (Modon, 20 Dec 2026).": "دوخوابه از ۲٫۷ میلیون درهم · سه‌خوابه از ۴٫۱ میلیون درهم · طرح ۴۰/۶۰، پیش‌پرداخت ۵٪ (Modon، ۲۰ دسامبر ۲۰۲۶).",
+"Prices, payment plan and request →": "قیمت، برنامه‌ی پرداخت و درخواست ←",
+"Modon projects with dated developer sources. Prices and availability are confirmed by Modon at booking.": "پروژه‌های Modon با منابع تاریخ‌دار سازنده. قیمت و موجودی هنگام رزرو توسط Modon تأیید می‌شود."
 },
 "attr": {
 "Your name": "نام شما",
@@ -532,7 +536,8 @@
 "Christian A. Rockefeller Business Tower, Sheikh Zayed Road": "برج تجاری کریستین ای. راکفلر، شیخ زاید رود",
 "AHS Twin Towers, Sheikh Zayed Road": "AHS Twin Towers، شیخ زاید رود",
 "Seed Residences, AlMarkaz ADGM, Abu Dhabi": "Seed Residences، AlMarkaz ADGM، ابوظبی",
-"Equinox Residences Abu Dhabi, AlMarkaz ADGM": "Equinox Residences ابوظبی، AlMarkaz ADGM"
+"Equinox Residences Abu Dhabi, AlMarkaz ADGM": "Equinox Residences ابوظبی، AlMarkaz ADGM",
+"Muheira, two residential towers by Modon on Al Reem Island": "Muheira، دو برج مسکونی Modon در جزیره‌ی الریم"
 },
 "patterns": [
 [
