@@ -648,14 +648,14 @@
   ],
   [
    {
-    "en": "How do I reserve?",
-    "fa": "چطور رزرو کنم؟",
-    "ar": "كيف أحجز؟"
+    "en": "How do I request an office?",
+    "fa": "چطور درخواست دفتر بدهم؟",
+    "ar": "كيف أطلب مكتباً؟"
    },
    {
-    "en": "Reservations are open until 25 January 2027. Send the form below and AmirReza contacts you personally with the offices that match your brief; the office is reserved with the 5% down payment.",
-    "fa": "فرصت رزرو تا ۲۵ ژانویه‌ی ۲۰۲۷ است. فرم پایین را بفرستید تا امیررضا شخصاً با دفاتر مناسب درخواست شما تماس بگیرد؛ دفتر با پیش‌پرداخت ۵٪ رزرو می‌شود.",
-    "ar": "الحجز مفتوح حتى 25 يناير 2027. أرسل النموذج أدناه وسيتواصل معك أمير رضا شخصياً بالمكاتب المناسبة لطلبك؛ ويُحجز المكتب بدفعة مقدمة 5%."
+    "en": "AmirReza’s office takes requests until 25 January 2027; this is our office’s deadline, not the developer’s. Send the form below and AmirReza contacts you personally with the offices the developer currently offers. An office is booked only after the developer confirms it and the 5% booking payment is made under the developer’s terms.",
+    "fa": "دفتر امیررضا تا ۲۵ ژانویه‌ی ۲۰۲۷ درخواست می‌پذیرد؛ این مهلت دفتر ماست، نه سازنده. فرم پایین را بفرستید تا امیررضا شخصاً با دفاتری که سازنده در حال حاضر عرضه می‌کند با شما تماس بگیرد. دفتر فقط پس از تأیید سازنده و پرداخت ۵٪ رزرو طبق شرایط سازنده رزرو می‌شود.",
+    "ar": "يستقبل مكتب أمير رضا الطلبات حتى 25 يناير 2027، وهذا موعد مكتبنا لا موعد المطوّر. أرسل النموذج أدناه وسيتواصل معك أمير رضا شخصياً بالمكاتب التي يعرضها المطوّر حالياً. لا يُحجز المكتب إلا بعد تأكيد المطوّر ودفع 5% وفق شروطه."
    }
   ]
  ],
@@ -716,7 +716,7 @@
   "emirate": "dubai",
   "regime": "dld",
   "buyerSharePct": 100,
-  "buyerShareSource": "AHS payment plan: \u201c20% + 4% DLD\u201d on signing",
+  "buyerShareSource": "AHS payment plan: “20% + 4% DLD” on signing",
   "mode": "offplan",
   "vat": true,
   "startPrice": 4780000,

@@ -13,4 +13,18 @@ eq('UTC evening before Dubai midnight counted in Dubai time', intakeState('2027-
 eq('25 Jan option, on 21 Dec 2026 -> 35 days', intakeState('2027-01-25', at('2026-12-21T08:00:00+04:00')), { state: 'open', daysLeft: 35 });
 eq('15 Jan option, on 21 Dec 2026 -> 25 days', intakeState('2027-01-15', at('2026-12-21T08:00:00+04:00')), { state: 'open', daysLeft: 25 });
 eq('labels: days only, no hours', [T.en.left(1), T.en.left(12), T.fa.left(12)], ['1 day left', '12 days left', '۱۲ روز مانده']);
+
+// "New on our site" label: 7 Dubai calendar days from actual publication
+{
+  const { newState } = createRequire(import.meta.url)('../js/intake-badge.js');
+  const at = (iso) => Date.parse(iso);
+  const cases = [
+    ['no date', newState(null, at('2026-12-22T10:00:00+04:00')), false],
+    ['publication day', newState('2026-12-22', at('2026-12-22T08:00:00+04:00')), true],
+    ['day 7 (last)', newState('2026-12-22', at('2026-12-28T23:50:00+04:00')), true],
+    ['day 8 hidden', newState('2026-12-22', at('2026-12-29T00:10:00+04:00')), false],
+    ['before publication hidden', newState('2026-12-22', at('2026-12-21T23:00:00+04:00')), false],
+  ];
+  for (const [n, got, want] of cases) { eq(n, got, want); }
+}
 console.log(f ? `${f} failed` : 'all passed'); process.exit(f ? 1 : 0);

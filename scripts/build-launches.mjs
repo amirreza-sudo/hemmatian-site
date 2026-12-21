@@ -55,62 +55,62 @@ form.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;
 const UI = {
   en: {
     brand: 'AmirReza Hemmatian', tag: 'Dubai Real Estate Expert · DXB Property Expert', cta: 'Free consultation',
-    home: 'Home', launches: 'Launches', reg: 'Reserve an office', waBtn: 'Ask on WhatsApp',
+    home: 'Home', launches: 'Launches', reg: 'Request information', waBtn: 'Ask on WhatsApp',
     galEb: 'Gallery', galPrev: 'Previous image', galNext: 'Next image', unitsEb: 'Offices', planEb: 'Floor plans', payEb: 'Payment',
     amenEb: 'Amenities', locEb: 'Access', min: 'min', benchEb: 'Market comparison', faqEb: 'Questions', srcEb: 'Sources',
-    formEb: 'Reserve until 25 January', formH: 'Tell AmirReza what you are looking for',
-    formLead: 'Reservations are open until 25 January 2027 and are made with a down payment. Send your brief and AmirReza replies personally with the matching offices and the reservation steps.',
+    formEb: 'Office requests until 25 January', formH: 'Tell AmirReza what you are looking for',
+    formLead: 'AmirReza’s office takes requests for this project until 25 January 2027. This is our office’s request deadline, not a developer deadline. Send your brief and AmirReza replies personally with the offices the developer currently offers and the booking steps. Sending this form does not reserve an office.',
     fProject: 'Project', fUse: 'Intended use', fBudget: 'Budget', fSize: 'Office size', fTiming: 'When are you planning to buy?',
     fName: 'Full name', fEmail: 'Email', fPhone: 'WhatsApp / phone (with country code)', fLang: 'Preferred language', opt: '(optional)', choose: 'Choose…',
     use: ['Own business use', 'Investment (leasing)', 'Both'], timing: ['Ready now', 'Within 1 month', '1 – 3 months', 'Just exploring'],
     notSure: 'Not sure yet', upTo: 'Up to', above: 'Above', langs: ['English', 'فارسی', 'العربية'],
     consent: 'Yes, send me occasional emails about Dubai launches and market updates. I can unsubscribe at any time.',
-    priv: 'Your details are used to reply to this request. Nothing is paid on this form: the down payment is arranged with AmirReza.',
+    priv: 'Your details are used to reply to this request. Nothing is paid on this form and no office is held by sending it; any booking follows the developer’s confirmation and terms.',
     submit: 'Send my request', sending: 'Sending…', req: 'Please fill in this field.', bad: 'Please check this entry.',
     okH: 'Thank you — your request is with AmirReza', okP: 'He will contact you on WhatsApp or by email shortly.',
     failH: 'Sorry, the form could not be sent', failP: 'Please message AmirReza on WhatsApp: ',
-    closedH: 'Reservations for this campaign have closed', closedP: 'Questions? Message AmirReza on WhatsApp: ',
-    ctaH: 'Talk to AmirReza about this project', ctaP: 'Prices, available offices and the booking steps — personally, on WhatsApp.',
+    closedH: 'Office requests for this campaign have closed', closedP: 'Questions? Message AmirReza on WhatsApp: ',
+    ctaH: 'Talk to AmirReza about this project', ctaP: 'Prices, the developer’s current availability and the booking steps — personally, on WhatsApp.',
     foot: '© 2026 AmirReza Hemmatian · DXB Property Expert', agent: 'dxbpropertyexpert.com',
   },
   fa: {
     brand: 'امیررضا همتیان', tag: 'مشاور املاک دبی · DXB Property Expert', cta: 'مشاوره‌ی رایگان',
-    home: 'خانه', launches: 'پروژه‌های جدید', reg: 'رزرو دفتر', waBtn: 'سؤال در واتساپ',
+    home: 'خانه', launches: 'پروژه‌های جدید', reg: 'درخواست اطلاعات', waBtn: 'سؤال در واتساپ',
     galEb: 'تصاویر', galPrev: 'تصویر قبلی', galNext: 'تصویر بعدی', unitsEb: 'دفاتر', planEb: 'پلان طبقات', payEb: 'پرداخت',
     amenEb: 'امکانات', locEb: 'دسترسی', min: 'دقیقه', benchEb: 'مقایسه با بازار', faqEb: 'پرسش‌ها', srcEb: 'منابع',
-    formEb: 'رزرو تا ۲۵ ژانویه', formH: 'به امیررضا بگویید دنبال چه دفتری هستید',
-    formLead: 'فرصت رزرو تا ۲۵ ژانویه‌ی ۲۰۲۷ است و رزرو با پیش‌پرداخت انجام می‌شود. درخواستتان را بفرستید تا امیررضا شخصاً دفاتر مناسب و مراحل رزرو را برایتان بفرستد.',
+    formEb: 'درخواست در دفتر تا ۲۵ ژانویه', formH: 'به امیررضا بگویید دنبال چه دفتری هستید',
+    formLead: 'دفتر امیررضا تا ۲۵ ژانویه‌ی ۲۰۲۷ برای این پروژه درخواست می‌پذیرد. این مهلت دفتر ماست، نه مهلت سازنده. درخواستتان را بفرستید تا امیررضا شخصاً دفاتری را که سازنده در حال حاضر عرضه می‌کند و مراحل رزرو را برایتان بفرستد. ارسال این فرم دفتری را رزرو نمی‌کند.',
     fProject: 'پروژه', fUse: 'کاربری مورد نظر', fBudget: 'بودجه', fSize: 'متراژ دفتر', fTiming: 'چه زمانی قصد خرید دارید؟',
     fName: 'نام و نام خانوادگی', fEmail: 'ایمیل', fPhone: 'واتساپ / تلفن (با کد کشور)', fLang: 'زبان ترجیحی', opt: '(اختیاری)', choose: 'انتخاب کنید…',
     use: ['استفاده برای کسب‌وکار خودم', 'سرمایه‌گذاری (اجاره)', 'هر دو'], timing: ['همین حالا', 'تا یک ماه دیگر', '۱ تا ۳ ماه دیگر', 'فعلاً در حال بررسی'],
     notSure: 'هنوز مطمئن نیستم', upTo: 'تا', above: 'بیش از', langs: ['English', 'فارسی', 'العربية'],
     consent: 'بله، گاهی ایمیل درباره‌ی پروژه‌های جدید و اخبار بازار دبی برایم بفرستید. هر وقت بخواهم می‌توانم لغو کنم.',
-    priv: 'اطلاعات شما فقط برای پاسخ به همین درخواست استفاده می‌شود. در این فرم پرداختی انجام نمی‌شود؛ پیش‌پرداخت با هماهنگی امیررضا انجام می‌شود.',
+    priv: 'اطلاعات شما فقط برای پاسخ به همین درخواست استفاده می‌شود. در این فرم پرداختی انجام نمی‌شود و با ارسال آن دفتری نگه داشته نمی‌شود؛ هر رزروی پس از تأیید و طبق شرایط سازنده انجام می‌شود.',
     submit: 'ارسال درخواست', sending: 'در حال ارسال…', req: 'لطفاً این قسمت را پر کنید.', bad: 'لطفاً این مورد را بررسی کنید.',
     okH: 'ممنون — درخواست شما به دست امیررضا رسید', okP: 'به‌زودی در واتساپ یا با ایمیل با شما تماس می‌گیرد.',
     failH: 'متأسفانه فرم ارسال نشد', failP: 'لطفاً در واتساپ به امیررضا پیام دهید: ',
-    closedH: 'رزرو این کمپین بسته شده است', closedP: 'سؤالی دارید؟ در واتساپ به امیررضا پیام دهید: ',
-    ctaH: 'درباره‌ی این پروژه با امیررضا صحبت کنید', ctaP: 'قیمت‌ها، دفاتر و مراحل رزرو — شخصاً، در واتساپ.',
+    closedH: 'مهلت درخواست در این کمپین تمام شده است', closedP: 'سؤالی دارید؟ در واتساپ به امیررضا پیام دهید: ',
+    ctaH: 'درباره‌ی این پروژه با امیررضا صحبت کنید', ctaP: 'قیمت‌ها، موجودی فعلی سازنده و مراحل رزرو — شخصاً، در واتساپ.',
     foot: '© ۲۰۲۶ امیررضا همتیان · DXB Property Expert', agent: 'dxbpropertyexpert.com',
   },
   ar: {
     brand: 'أمير رضا همتيان', tag: 'خبير العقارات في دبي · DXB Property Expert', cta: 'استشارة مجانية',
-    home: 'الرئيسية', launches: 'المشاريع الجديدة', reg: 'احجز مكتباً', waBtn: 'اسأل عبر واتساب',
+    home: 'الرئيسية', launches: 'المشاريع الجديدة', reg: 'اطلب معلومات', waBtn: 'اسأل عبر واتساب',
     galEb: 'الصور', galPrev: 'الصورة السابقة', galNext: 'الصورة التالية', unitsEb: 'المكاتب', planEb: 'مخططات الطوابق', payEb: 'السداد',
     amenEb: 'المرافق', locEb: 'الوصول', min: 'دقيقة', benchEb: 'مقارنة بالسوق', faqEb: 'أسئلة', srcEb: 'المصادر',
-    formEb: 'الحجز حتى 25 يناير', formH: 'أخبر أمير رضا بما تبحث عنه',
-    formLead: 'الحجز مفتوح حتى 25 يناير 2027 ويتم بدفعة مقدمة. أرسل طلبك وسيرد أمير رضا شخصياً بالمكاتب المناسبة وخطوات الحجز.',
+    formEb: 'طلبات المكتب حتى 25 يناير', formH: 'أخبر أمير رضا بما تبحث عنه',
+    formLead: 'يستقبل مكتب أمير رضا الطلبات لهذا المشروع حتى 25 يناير 2027. هذا موعد مكتبنا لاستقبال الطلبات وليس موعداً من المطوّر. أرسل طلبك وسيرد أمير رضا شخصياً بالمكاتب التي يعرضها المطوّر حالياً وخطوات الحجز. إرسال هذا النموذج لا يحجز مكتباً.',
     fProject: 'المشروع', fUse: 'الاستخدام', fBudget: 'الميزانية', fSize: 'مساحة المكتب', fTiming: 'متى تخطط للشراء؟',
     fName: 'الاسم الكامل', fEmail: 'البريد الإلكتروني', fPhone: 'واتساب / الهاتف (مع رمز الدولة)', fLang: 'اللغة المفضلة', opt: '(اختياري)', choose: 'اختر…',
     use: ['لاستخدام شركتي', 'استثمار (تأجير)', 'كلاهما'], timing: ['جاهز الآن', 'خلال شهر', 'من 1 إلى 3 أشهر', 'أستكشف فقط'],
     notSure: 'لست متأكداً بعد', upTo: 'حتى', above: 'أكثر من', langs: ['English', 'فارسی', 'العربية'],
     consent: 'نعم، أرسلوا لي أحياناً رسائل عن المشاريع الجديدة وأخبار سوق دبي. يمكنني إلغاء الاشتراك في أي وقت.',
-    priv: 'تُستخدم بياناتك للرد على هذا الطلب فقط. لا يتم أي دفع في هذا النموذج: تُرتَّب الدفعة المقدمة مع أمير رضا.',
+    priv: 'تُستخدم بياناتك للرد على هذا الطلب فقط. لا يتم أي دفع في هذا النموذج ولا يُحجز أي مكتب بإرساله؛ أي حجز يتم بعد تأكيد المطوّر ووفق شروطه.',
     submit: 'أرسل طلبي', sending: 'جارٍ الإرسال…', req: 'يرجى تعبئة هذا الحقل.', bad: 'يرجى التحقق من هذا الإدخال.',
     okH: 'شكراً لك — وصل طلبك إلى أمير رضا', okP: 'سيتواصل معك قريباً عبر واتساب أو البريد الإلكتروني.',
     failH: 'عذراً، تعذّر إرسال النموذج', failP: 'يرجى مراسلة أمير رضا عبر واتساب: ',
-    closedH: 'انتهى الحجز في هذه الحملة', closedP: 'لديك سؤال؟ راسل أمير رضا عبر واتساب: ',
-    ctaH: 'تحدّث مع أمير رضا عن هذا المشروع', ctaP: 'الأسعار والمكاتب وخطوات الحجز — شخصياً عبر واتساب.',
+    closedH: 'انتهى استقبال الطلبات في هذه الحملة', closedP: 'لديك سؤال؟ راسل أمير رضا عبر واتساب: ',
+    ctaH: 'تحدّث مع أمير رضا عن هذا المشروع', ctaP: 'الأسعار والتوفر الحالي لدى المطوّر وخطوات الحجز — شخصياً عبر واتساب.',
     foot: '© 2026 أمير رضا همتيان · DXB Property Expert', agent: 'dxbpropertyexpert.com',
   },
 };
@@ -129,9 +129,9 @@ function budgetLabel([a, b], l) {
 
 // Optional office-intake badge (days only). d.intakeDeadline = "YYYY-MM-DD" (AmirReza's office intake date, not a developer deadline); null = off.
 const IB = {
-  en: { until: 'Office intake until', closed: 'Office intake closed — book a consultation' },
-  fa: { until: 'مهلت ثبت درخواست در دفتر امیررضا تا', closed: 'مهلت ثبت درخواست دفتر تمام شد — مشاوره بگیرید' },
-  ar: { until: 'استقبال الطلبات في المكتب حتى', closed: 'انتهت فترة استقبال الطلبات — احجز استشارة' },
+  en: { until: 'AmirReza’s office takes requests until', closed: 'Office requests closed — book a consultation' },
+  fa: { until: 'دفتر امیررضا تا این تاریخ درخواست می‌پذیرد:', closed: 'مهلت درخواست در دفتر تمام شد — مشاوره بگیرید' },
+  ar: { until: 'يستقبل مكتب أمير رضا الطلبات حتى', closed: 'انتهى استقبال الطلبات في المكتب — احجز استشارة' },
 };
 function intakeBadge(d, l) {
   const v = d.intakeDeadline;
@@ -393,5 +393,12 @@ for (const l of ['fa', 'ar']) {
     out.push({ slug: d.slug, name: d.short || d.name, ...d.calc });
   }
   fs.writeFileSync(path.join(ROOT, 'launches', 'calc.json'), JSON.stringify(out));
+  // office-request deadlines for the home-page cards (js/intake-badge.js reads this; one source with the project pages)
+  const intake = {};
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    if (d.intakeDeadline && Date.now() < Date.parse(d.campaignEnd)) intake[d.slug] = d.intakeDeadline;
+  }
+  fs.writeFileSync(path.join(ROOT, 'launches', 'intake.json'), JSON.stringify(intake));
   console.log(`[launches] launches/calc.json: ${out.length} active calculator presets`);
 }
