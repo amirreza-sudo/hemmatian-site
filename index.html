@@ -1571,6 +1571,11 @@ body.fa #launches .lc-badge,body.ar #launches .lc-badge{left:auto;right:12px}
 #launches .lc-open{color:rgba(255,255,255,.8);font-size:14px;margin:0 0 8px}
 #launches .lc-wrap+.lc-wrap{margin-top:48px}
 #launches .lc-ib{margin:0 0 8px}#launches .lc-ib .ib-d{display:inline-block;border:1px solid rgba(143,184,102,.55);color:#cfe3b8;font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:999px}#launches .lc-ib:empty,#launches .lc-ib .ib-d:empty{display:none}#launches .lc-ib a{color:#8fb866;font-size:14px}
+#launches .lc-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#launches .lc-ph{position:relative;text-decoration:none;aspect-ratio:16/9;display:flex;align-items:flex-end;padding:12px 14px;background:repeating-linear-gradient(135deg,#121212 0 14px,#161616 14px 28px);border-bottom:1px solid rgba(255,255,255,.08);color:rgba(255,255,255,.55);font-size:12px;letter-spacing:1px;text-transform:uppercase}
+#launches .lc-ph .lc-badge{background:#2563eb}#launches .lc-ph .lc-badge.arch{background:#57534e}
+#launches .lc-sub{color:rgba(255,255,255,.55);font-size:13px;text-align:center;margin:-18px 0 24px}
+@media(max-width:860px){#launches .lc-grid3{grid-template-columns:1fr}#launches .lc-sub{margin-top:-10px}}
 @media(max-width:600px){#launches .lc-grid{gap:10px}#launches .lc-h{font-size:19px;margin-bottom:18px}#launches .lc-img{aspect-ratio:4/3}#launches .lc-body{padding:10px 10px 12px}#launches .lc-name{font-size:14px}#launches .lc-meta{font-size:11px;margin-bottom:8px}#launches .lc-note,#launches .lc-wa{font-size:12px}#launches .lc-badge{font-size:11px;padding:4px 8px;top:8px;left:8px}body.fa #launches .lc-badge,body.ar #launches .lc-badge{right:8px}}
 </style>
 <!-- Office launches, registration open until 25 Jan 2027 (Dubai). Pages: /launches/<slug>/ built by scripts/build-launches.mjs from data/launches/*.json -->
@@ -1599,6 +1604,42 @@ body.fa #launches .lc-badge,body.ar #launches .lc-badge{left:auto;right:12px}
  </div>
 </div>
 </div>
+</div>
+<!-- Abu Dhabi · Modon: editorial pages only (no offers, prices, availability or reservation). data-new-from = date Muheira was actually published on this site; the "New on our site" label shows for 7 days from it. -->
+<div class="lc-wrap" id="modon-abu-dhabi">
+<p class="lc-tag">Abu Dhabi · Modon</p>
+<h2 class="lc-h">Modon projects in Abu Dhabi</h2>
+<p class="lc-sub">Editorial overviews from the developer’s published information. Not offers or listings.</p>
+<div class="lc-grid3">
+<div class="lc-card on">
+ <a class="lc-ph" href="/abu-dhabi/muheira/"><span class="lc-badge" data-new-from="" hidden></span>Reem Island</a>
+ <div class="lc-body">
+  <h3 class="lc-name">Muheira</h3>
+  <p class="lc-meta">Modon · Reem Island, near ADGM</p>
+  <p class="lc-open">Modon lists a new phase. The original 2025 launch sold out on launch day.</p>
+  <a class="lc-go" href="/abu-dhabi/muheira/">Read the overview →</a>
+ </div>
+</div>
+<div class="lc-card on">
+ <a class="lc-ph" href="/abu-dhabi/seed-residences/">AlMarkaz ADGM</a>
+ <div class="lc-body">
+  <h3 class="lc-name">Seed Residences</h3>
+  <p class="lc-meta">Modon · AlMarkaz ADGM</p>
+  <p class="lc-open">Check current release status with the developer.</p>
+  <a class="lc-go" href="/abu-dhabi/seed-residences/">Read the overview →</a>
+ </div>
+</div>
+<div class="lc-card">
+ <a class="lc-ph" href="/abu-dhabi/equinox-residences/"><span class="lc-badge arch">Archive</span>AlMarkaz ADGM</a>
+ <div class="lc-body">
+  <h3 class="lc-name">Equinox Residences</h3>
+  <p class="lc-meta">Modon · AlMarkaz ADGM</p>
+  <p class="lc-note">Original release sold out (Modon, 15 Dec 2026).</p>
+  <a class="lc-go" href="/abu-dhabi/equinox-residences/">Read the record →</a>
+ </div>
+</div>
+</div>
+<p class="lc-sub" style="margin:18px 0 0"><a class="lc-go" href="/abu-dhabi/">All Abu Dhabi pages →</a></p>
 </div>
 <div class="lc-wrap">
 <p class="lc-tag">Recent Launches</p>
