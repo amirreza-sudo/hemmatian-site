@@ -1,8 +1,22 @@
 {
  "slug": "property-investor-residence",
  "published": "2026-12-20",
- "reviewed": "2026-12-20",
+ "reviewed": "2026-12-21",
  "sources": [
+  {
+   "name": {
+    "en": "ICP — UAE Golden Residency",
+    "fa": "ICP — اقامت طلایی امارات",
+    "ar": "الهيئة الاتحادية للهوية والجنسية — الإقامة الذهبية"
+   },
+   "url": "https://icp.gov.ae/en/services/uae-residency-system-guide/uae-golden-residency/",
+   "note": {
+    "en": "Real estate investor: one or more properties worth at least AED 2,000,000 in total; off-plan from approved developers; loans from approved local banks; 10 years (page updated 16 Dec 2026)",
+    "fa": "سرمایه‌گذار ملکی: یک یا چند ملک جمعاً حداقل ۲٬۰۰۰٬۰۰۰ درهم؛ پیش‌فروش از سازنده‌ی تأییدشده؛ وام از بانک محلی تأییدشده؛ ۱۰ سال (به‌روزرسانی ۱۶ دسامبر ۲۰۲۶)",
+    "ar": "المستثمر العقاري: عقار أو أكثر بقيمة إجمالية 2,000,000 درهم على الأقل؛ على المخطط من مطوّر معتمد؛ قرض من بنك محلي معتمد؛ 10 سنوات (تحديث 16 ديسمبر 2026)"
+   },
+   "checked": "2026-12-21"
+  },
   {
    "name": {
     "en": "Dubai Land Department — Investor residence (Taskeen) service",
@@ -44,19 +58,38 @@
     "ar": "حسابات الضمان، خدمة حالة المشروع، تأكيد مرحلة الإنجاز قبل القسط، عدم الممانعة لإعادة بيع الوحدات على المخطط، بطلان التصرفات غير المسجلة، وجوب تسجيل الرهن، تعريف رسوم الخدمات، التسجيل المبدئي 540 درهماً للوحدة"
    },
    "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "ADRO — Abu Dhabi Golden Visa, investors",
+    "fa": "ADRO — گلدن ویزای ابوظبی، سرمایه‌گذاران",
+    "ar": "مكتب أبوظبي للإقامة — الإقامة الذهبية في أبوظبي، المستثمرون"
+   },
+   "url": "https://adro.gov.ae/en/Visas/Types-of-Visas/Abu-Dhabi-Golden-Visa/Investors",
+   "note": {
+    "en": "Real estate route: AED 2,000,000 purchase value outside a mortgage; off-plan: at least AED 2,000,000 paid to the developer; 10 years",
+    "fa": "مسیر ملکی: ارزش خرید ۲٬۰۰۰٬۰۰۰ درهم بدون احتساب وام؛ پیش‌فروش: حداقل ۲٬۰۰۰٬۰۰۰ درهم پرداخت به سازنده؛ ۱۰ سال",
+    "ar": "مسار العقار: قيمة شراء 2,000,000 درهم خارج الرهن؛ على المخطط: دفع 2,000,000 درهم على الأقل للمطوّر؛ 10 سنوات"
+   },
+   "checked": "2026-12-21"
   }
  ],
  "text": {
   "en": {
-   "title": "Dubai Property Investor Residence: Golden Visa vs 2-Year Taskeen | AmirReza Hemmatian",
-   "desc": "How property owners apply for UAE residence through the Dubai Land Department: the 10-year Golden Visa (AED 2M+) and the 2-year Taskeen investor residence, with documents, fees and dated sources.",
-   "h1": "Residence through property in Dubai: Golden Visa and Taskeen",
+   "title": "UAE Property Investor Residence: Dubai Golden Visa, Taskeen and Abu Dhabi | AmirReza Hemmatian",
+   "desc": "The AED 2M Golden Residency reference, Dubai’s Golden Visa and 2-year Taskeen routes, and Abu Dhabi’s investor route, each with its own documents and dated official sources.",
+   "h1": "Residence through property: Dubai and Abu Dhabi",
    "short": "Property investor residence",
    "intro": "Owning property in Dubai can make you eligible for a UAE residence permit through the Dubai Land Department (DLD). There are two property-investor routes: the 10-year Golden Visa and the 2-year investor residence known as Taskeen. The conditions below are taken from DLD’s own service pages, checked on 20 December 2026. The authorities decide eligibility when you apply; nothing here is a promise of a visa or a timeline.",
    "sections": [
     {
+     "id": "reference",
+     "h": "The AED 2 million reference",
+     "html": "<p>The UAE’s Golden Residency for real estate investors (ICP) uses a shared reference: one or more properties in the UAE worth at least AED 2 million in total, registered in the investor’s name. ICP also lists off-plan units bought from approved developers, and property financed by approved local banks. It is a reference, not an automatic approval, and it does not make Dubai and Abu Dhabi the same: each emirate has its own process, documents and authority, described below.</p>"
+    },
+    {
      "id": "routes",
-     "h": "The two routes side by side",
+     "h": "Dubai: the two DLD routes side by side",
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Golden Visa (10 years)</th><th scope=\"col\">Investor residence — Taskeen (2 years)</th></tr></thead><tbody><tr><td>Property value</td><td>AED 2 million or more at purchase, in one or more properties</td><td>Sole owner: no minimum value listed. Joint owners: each share worth at least AED 400,000</td></tr><tr><td>Ownership</td><td>Wholly owned by the applicant</td><td>Sole or joint ownership as above</td></tr><tr><td>Mortgaged property</td><td>Bank no-objection letter showing the amount paid and the balance</td><td>Not stated on the service page — ask DLD</td></tr><tr><td>Ownership document</td><td>e-Certificate of title or title deed</td><td>Electronic copy of the title deed</td></tr><tr><td>Other documents</td><td>Passport, photo, Emirates ID and current residence permit if any</td><td>Passport, photo, Emirates ID and current visa if any, Dubai good-conduct certificate addressed to DLD</td></tr><tr><td>DLD-listed fees</td><td>AED 9,884.75 in total for the investor</td><td>AED 10,212.50 for the investor’s 2-year permit</td></tr><tr><td>Processing time stated</td><td>7–10 working days</td><td>7–10 working days</td></tr><tr><td>How to apply</td><td>The applicant attends; representatives are not accepted</td><td>The applicant attends in person, without companions or representatives</td></tr></tbody></table></div><p class=\"note\">Source: DLD service pages, both updated 17 December 2026, checked 20 December 2026.</p>"
     },
     {
@@ -68,6 +101,11 @@
      "id": "off-plan",
      "h": "Off-plan property and residency",
      "html": "<p>Both DLD service pages ask for a title deed or an e-certificate of title. Neither page says that an Oqood (off-plan registration) certificate is enough, so do not count on residence from an off-plan purchase until DLD confirms it for your unit. Some older DLD pages still mention earlier value thresholds; the service pages above are the current terms we found.</p>"
+    },
+    {
+     "id": "abu-dhabi",
+     "h": "Abu Dhabi: the Golden Visa investor route",
+     "html": "<p>Abu Dhabi’s Residents Office (ADRO) lists the real estate route separately. The property must have been bought for at least AED 2 million in total outside any mortgage; with a national-bank mortgage, the investor’s own capital in the property must still be at least AED 2 million. Documents include a registered purchase agreement or a Real Estate Unit Value Certificate. For off-plan property, ADRO asks for a purchase agreement with an approved developer and evidence that at least AED 2 million has already been paid to the developer. The visa is for 10 years and covers spouse and children. UAE residents apply for nomination through TAMM.</p><p class=\"note\">Dubai’s 2-year Taskeen permit above is a Dubai Land Department service for Dubai property only. We make no statement about whether any specific project, or a commercial office, qualifies; that is decided by the authorities case by case.</p>"
     },
     {
      "id": "steps",
@@ -103,15 +141,20 @@
    ]
   },
   "fa": {
-   "title": "اقامت دبی از طریق خرید ملک: گلدن ویزا و اقامت ۲ ساله‌ی تسکین | امیررضا همتیان",
-   "desc": "مالکان ملک چطور از طریق اداره‌ی اراضی دبی اقامت امارات می‌گیرند: گلدن ویزای ۱۰ ساله (۲ میلیون درهم به بالا) و اقامت ۲ ساله‌ی سرمایه‌گذار (تسکین)، با مدارک، هزینه‌ها و منابع تاریخ‌دار.",
-   "h1": "اقامت دبی از طریق ملک: گلدن ویزا و تسکین",
+   "title": "اقامت امارات از طریق ملک: گلدن ویزای دبی، تسکین و ابوظبی | امیررضا همتیان",
+   "desc": "مرجع ۲ میلیون درهمی اقامت طلایی، مسیرهای گلدن ویزا و تسکین ۲ ساله‌ی دبی، و مسیر سرمایه‌گذار ابوظبی، هر کدام با مدارک خودش و منابع رسمی تاریخ‌دار.",
+   "h1": "اقامت از طریق ملک: دبی و ابوظبی",
    "short": "اقامت از طریق خرید ملک",
    "intro": "مالکیت ملک در دبی می‌تواند شما را برای اقامت امارات از طریق اداره‌ی اراضی دبی (DLD) واجد شرایط کند. دو مسیر برای سرمایه‌گذار ملکی وجود دارد: گلدن ویزای ۱۰ ساله و اقامت ۲ ساله‌ی سرمایه‌گذار که «تسکین» نام دارد. شرایط زیر از صفحه‌های خدمات خود DLD گرفته شده و در ۲۰ دسامبر ۲۰۲۶ بررسی شده است. واجد شرایط بودن را مراجع رسمی هنگام درخواست تعیین می‌کنند؛ هیچ‌چیز در این صفحه وعده‌ی ویزا یا زمان نیست.",
    "sections": [
     {
+     "id": "reference",
+     "h": "مرجع ۲ میلیون درهمی",
+     "html": "<p>اقامت طلایی امارات برای سرمایه‌گذاران ملکی (ICP) یک مرجع مشترک دارد: یک یا چند ملک در امارات جمعاً به ارزش حداقل ۲ میلیون درهم، به نام سرمایه‌گذار. ICP واحد پیش‌فروش خریداری‌شده از سازنده‌ی تأییدشده و ملک با وام بانک محلی تأییدشده را هم ذکر می‌کند. این یک مرجع است، نه تأیید خودکار، و دبی و ابوظبی را یکسان نمی‌کند: هر امارت روند، مدارک و مرجع خودش را دارد که در ادامه آمده است.</p>"
+    },
+    {
      "id": "routes",
-     "h": "دو مسیر کنار هم",
+     "h": "دبی: دو مسیر DLD کنار هم",
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">گلدن ویزا (۱۰ ساله)</th><th scope=\"col\">اقامت سرمایه‌گذار — تسکین (۲ ساله)</th></tr></thead><tbody><tr><td>ارزش ملک</td><td>۲ میلیون درهم یا بیشتر هنگام خرید، در یک یا چند ملک</td><td>مالک انفرادی: حداقل ارزشی ذکر نشده. مالکیت مشترک: سهم هر نفر حداقل ۴۰۰٬۰۰۰ درهم</td></tr><tr><td>مالکیت</td><td>تماماً به نام متقاضی</td><td>انفرادی یا مشترک طبق بالا</td></tr><tr><td>ملک رهنی</td><td>نامه‌ی عدم مانع بانک با مبلغ پرداخت‌شده و مانده</td><td>در صفحه‌ی خدمت ذکر نشده؛ از DLD بپرسید</td></tr><tr><td>سند مالکیت</td><td>گواهی الکترونیکی مالکیت یا سند</td><td>نسخه‌ی الکترونیکی سند</td></tr><tr><td>سایر مدارک</td><td>گذرنامه، عکس، کارت شناسایی امارات و اقامت فعلی اگر دارید</td><td>گذرنامه، عکس، کارت شناسایی امارات و ویزای فعلی اگر دارید، گواهی عدم سوءپیشینه‌ی دبی خطاب به DLD</td></tr><tr><td>هزینه‌های اعلام‌شده‌ی DLD</td><td>جمعاً ۹٬۸۸۴٫۷۵ درهم برای سرمایه‌گذار</td><td>۱۰٬۲۱۲٫۵۰ درهم برای اقامت ۲ ساله‌ی سرمایه‌گذار</td></tr><tr><td>زمان رسیدگی اعلام‌شده</td><td>۷ تا ۱۰ روز کاری</td><td>۷ تا ۱۰ روز کاری</td></tr><tr><td>نحوه‌ی درخواست</td><td>حضور خود متقاضی؛ نماینده پذیرفته نمی‌شود</td><td>حضور شخص متقاضی، بدون همراه یا نماینده</td></tr></tbody></table></div><p class=\"note\">منبع: صفحه‌های خدمات DLD، هر دو به‌روزرسانی‌شده در ۱۷ دسامبر ۲۰۲۶ و بررسی‌شده در ۲۰ دسامبر ۲۰۲۶.</p>"
     },
     {
@@ -123,6 +166,11 @@
      "id": "off-plan",
      "h": "ملک پیش‌فروش و اقامت",
      "html": "<p>هر دو صفحه‌ی خدمات DLD سند یا گواهی الکترونیکی مالکیت می‌خواهند. هیچ‌کدام نمی‌گوید گواهی اوقود (ثبت پیش‌فروش) کافی است؛ پس تا وقتی DLD برای واحد شما تأیید نکرده، روی اقامت از خرید پیش‌فروش حساب نکنید. بعضی صفحه‌های قدیمی‌تر DLD هنوز آستانه‌های قبلی را ذکر می‌کنند؛ صفحه‌های خدمات بالا شرایط فعلی‌ای است که پیدا کردیم.</p>"
+    },
+    {
+     "id": "abu-dhabi",
+     "h": "ابوظبی: مسیر گلدن ویزای سرمایه‌گذار",
+     "html": "<p>دفتر اقامت ابوظبی (ADRO) مسیر ملکی را جداگانه شرح داده است. ملک باید جمعاً حداقل ۲ میلیون درهم و بدون احتساب وام خریداری شده باشد؛ با وام بانک ملی هم سرمایه‌ی خود سرمایه‌گذار در ملک باید حداقل ۲ میلیون درهم باشد. مدارک شامل قرارداد خرید ثبت‌شده یا گواهی ارزش واحد ملکی است. برای پیش‌فروش، ADRO قرارداد خرید با سازنده‌ی تأییدشده و مدرک پرداخت دست‌کم ۲ میلیون درهم به سازنده را می‌خواهد. ویزا ۱۰ ساله است و همسر و فرزندان را هم شامل می‌شود. ساکنان امارات درخواست معرفی را از طریق TAMM ثبت می‌کنند.</p><p class=\"note\">اقامت ۲ ساله‌ی تسکین که بالاتر آمد، خدمت اداره‌ی اراضی دبی و فقط برای ملک در دبی است. درباره‌ی اینکه یک پروژه‌ی مشخص یا یک دفتر تجاری واجد شرایط است یا نه هیچ نظری نمی‌دهیم؛ این را مراجع رسمی در هر مورد تعیین می‌کنند.</p>"
     },
     {
      "id": "steps",
@@ -158,15 +206,20 @@
    ]
   },
   "ar": {
-   "title": "الإقامة عبر تملك العقار في دبي: الإقامة الذهبية مقابل تسكين لسنتين | أمير رضا همتيان",
-   "desc": "كيف يتقدم ملاك العقارات للإقامة في الإمارات عبر دائرة الأراضي والأملاك في دبي: الإقامة الذهبية لعشر سنوات (2 مليون درهم فأكثر) وإقامة المستثمر لسنتين (تسكين)، مع المستندات والرسوم ومصادر مؤرخة.",
-   "h1": "الإقامة عبر العقار في دبي: الإقامة الذهبية وتسكين",
+   "title": "الإقامة عبر العقار: الإقامة الذهبية في دبي وتسكين وأبوظبي | أمير رضا همتيان",
+   "desc": "مرجع المليوني درهم للإقامة الذهبية، ومسارا الإقامة الذهبية وتسكين في دبي، ومسار المستثمر في أبوظبي، لكل منها مستنداته ومصادر رسمية مؤرخة.",
+   "h1": "الإقامة عبر العقار: دبي وأبوظبي",
    "short": "الإقامة عبر تملك العقار",
    "intro": "قد يؤهلك تملك عقار في دبي للحصول على إقامة في الإمارات عبر دائرة الأراضي والأملاك. هناك مساران للمستثمر العقاري: الإقامة الذهبية لعشر سنوات، وإقامة المستثمر لسنتين المعروفة بـ«تسكين». الشروط أدناه مأخوذة من صفحات خدمات الدائرة نفسها وروجعت في 20 ديسمبر 2026. تقرر الجهات المختصة الأهلية عند التقديم؛ لا شيء هنا وعد بتأشيرة أو بمدة.",
    "sections": [
     {
+     "id": "reference",
+     "h": "مرجع المليوني درهم",
+     "html": "<p>تعتمد الإقامة الذهبية للمستثمرين العقاريين في الإمارات (الهيئة الاتحادية للهوية والجنسية) مرجعاً مشتركاً: عقار أو أكثر في الدولة بقيمة إجمالية لا تقل عن 2 مليون درهم مسجلة باسم المستثمر. وتذكر الهيئة أيضاً الوحدات على المخطط المشتراة من مطورين معتمدين، والعقار الممول من بنوك محلية معتمدة. إنه مرجع وليس موافقة تلقائية، ولا يجعل دبي وأبوظبي متطابقتين: لكل إمارة إجراءاتها ومستنداتها وجهتها، كما يلي.</p>"
+    },
+    {
      "id": "routes",
-     "h": "المساران جنباً إلى جنب",
+     "h": "دبي: مسارا الدائرة جنباً إلى جنب",
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">الإقامة الذهبية (10 سنوات)</th><th scope=\"col\">إقامة المستثمر — تسكين (سنتان)</th></tr></thead><tbody><tr><td>قيمة العقار</td><td>2 مليون درهم أو أكثر عند الشراء، في عقار أو أكثر</td><td>المالك المنفرد: لا حد أدنى مذكور. الملكية المشتركة: حصة كل مالك 400,000 درهم على الأقل</td></tr><tr><td>الملكية</td><td>مملوك بالكامل للمتقدم</td><td>منفردة أو مشتركة كما سبق</td></tr><tr><td>العقار المرهون</td><td>خطاب عدم ممانعة من البنك يبيّن المدفوع والمتبقي</td><td>غير مذكور في صفحة الخدمة — اسأل الدائرة</td></tr><tr><td>مستند الملكية</td><td>شهادة ملكية إلكترونية أو سند ملكية</td><td>نسخة إلكترونية من سند الملكية</td></tr><tr><td>مستندات أخرى</td><td>جواز السفر وصورة والهوية والإقامة الحالية إن وجدت</td><td>جواز السفر وصورة والهوية والتأشيرة الحالية إن وجدت، وشهادة حسن سيرة من دبي موجهة إلى الدائرة</td></tr><tr><td>رسوم الدائرة المعلنة</td><td>9,884.75 درهم إجمالاً للمستثمر</td><td>10,212.50 درهم لتصريح المستثمر لسنتين</td></tr><tr><td>مدة المعالجة المذكورة</td><td>7–10 أيام عمل</td><td>7–10 أيام عمل</td></tr><tr><td>طريقة التقديم</td><td>يحضر المتقدم؛ لا يُقبل ممثلون</td><td>يحضر المتقدم شخصياً دون مرافقين أو ممثلين</td></tr></tbody></table></div><p class=\"note\">المصدر: صفحات خدمات الدائرة، محدثة في 17 ديسمبر 2026 وروجعت في 20 ديسمبر 2026.</p>"
     },
     {
@@ -178,6 +231,11 @@
      "id": "off-plan",
      "h": "العقار على المخطط والإقامة",
      "html": "<p>تطلب صفحتا الخدمة سند ملكية أو شهادة ملكية إلكترونية، ولا تذكر أيٌّ منهما أن شهادة أوقود (تسجيل البيع على المخطط) كافية؛ فلا تعتمد على إقامة من شراء على المخطط حتى تؤكد الدائرة ذلك لوحدتك. ما زالت بعض صفحات الدائرة القديمة تذكر حدوداً سابقة؛ وصفحات الخدمة أعلاه هي الشروط الحالية التي وجدناها.</p>"
+    },
+    {
+     "id": "abu-dhabi",
+     "h": "أبوظبي: مسار الإقامة الذهبية للمستثمر",
+     "html": "<p>يعرض مكتب أبوظبي للإقامة مسار العقار بشكل منفصل: يجب أن يكون العقار قد اشتُري بقيمة إجمالية لا تقل عن 2 مليون درهم خارج أي رهن؛ ومع رهن من بنك وطني يجب ألا يقل رأس مال المستثمر نفسه في العقار عن 2 مليون درهم. تشمل المستندات اتفاقية شراء مسجلة أو شهادة قيمة الوحدة العقارية. وللعقار على المخطط يطلب المكتب اتفاقية شراء مع مطوّر معتمد وإثبات دفع 2 مليون درهم على الأقل للمطوّر. مدة الإقامة 10 سنوات وتشمل الزوج والأبناء. ويتقدم المقيمون في الدولة بطلب الترشيح عبر منصة تم.</p><p class=\"note\">تصريح تسكين لسنتين المذكور أعلاه خدمة من دائرة الأراضي والأملاك في دبي ولعقارات دبي فقط. لا نقول شيئاً عن أهلية أي مشروع محدد أو مكتب تجاري؛ فذلك تقرره الجهات المختصة في كل حالة.</p>"
     },
     {
      "id": "steps",

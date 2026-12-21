@@ -466,7 +466,13 @@
 "Buyer and seller sign the sale contract (RERA Form F, also called the MOU), and the buyer usually leaves a deposit. The developer issues a No Objection Certificate, then the transfer is registered at a DLD Trustee office: the 4% DLD fee plus title deed and service fees. The new title deed is issued on transfer.": "يوقّع البائع والمشتري عقد البيع (نموذج F من ريرا، ويسمى مذكرة التفاهم)، وعادةً يدفع المشتري عربوناً. يصدر المطوّر شهادة عدم ممانعة، ثم يُسجَّل النقل في أحد مكاتب أمناء التسجيل التابعة للدائرة: رسوم 4% إضافة إلى رسوم سند الملكية والخدمات. يصدر سند الملكية الجديد عند النقل.",
 "Golden Visa (10 years): property bought for AED 2M or more, wholly owned. 2-year investor residence: conditions on DLD’s service page. The authorities confirm eligibility when you apply.": "الإقامة الذهبية (10 سنوات): عقار بقيمة شراء 2 مليون درهم أو أكثر مملوك بالكامل. إقامة المستثمر لسنتين: الشروط في صفحة خدمة الدائرة. تؤكد الجهات المختصة الأهلية عند التقديم.",
 "Buyer and seller sign Contract F, the DLD unified sale contract between seller and buyer (often called the MOU), and the buyer usually leaves a deposit. The developer issues a No Objection Certificate, then the transfer is registered at a DLD Trustee office: the 4% DLD fee plus title deed and service fees. The new title deed is issued on transfer.": "يوقّع البائع والمشتري العقد F، وهو عقد البيع الموحد بين البائع والمشتري لدى الدائرة (ويسمى عادة مذكرة التفاهم)، وعادةً يدفع المشتري عربوناً. يصدر المطوّر شهادة عدم ممانعة، ثم يُسجَّل النقل في أحد مكاتب أمناء التسجيل التابعة للدائرة: رسوم 4% إضافة إلى رسوم سند الملكية والخدمات. يصدر سند الملكية الجديد عند النقل.",
-"Contract F → NOC → 4% DLD → Title deed": "العقد F → عدم ممانعة → 4% → سند الملكية"
+"Contract F → NOC → 4% DLD → Title deed": "العقد F → عدم ممانعة → 4% → سند الملكية",
+"Registration fees (Dubai DLD 4% total, Abu Dhabi DARI estimate), VAT on commercial property and running costs.": "رسوم التسجيل (دائرة دبي 4% إجمالاً، وتقدير داري في أبوظبي)، والضريبة على العقار التجاري، والتكاليف الجارية.",
+"Booking, the sale agreement and the DLD registration fee, Oqood registration, instalments and handover.": "الحجز واتفاقية البيع ورسوم تسجيل الدائرة، وتسجيل أوقود والأقساط والتسليم.",
+"DLD registration (2% buyer + 2% seller), Abu Dhabi’s DARI estimate, VAT, broker and running costs.": "تسجيل الدائرة (2% المشتري + 2% البائع)، وتقدير داري في أبوظبي، والضريبة، والوساطة والتكاليف الجارية.",
+"The AED 2M Golden Residency reference, Dubai’s Golden Visa and Taskeen routes, and Abu Dhabi’s investor route.": "مرجع المليوني درهم للإقامة الذهبية، ومسارا الإقامة الذهبية وتسكين في دبي، ومسار المستثمر في أبوظبي.",
+"DLD total · 2%+2%": "الدائرة إجمالاً · 2%+2%",
+"The AED 2 million figure is the UAE Golden Residency reference for property investors (ICP), not an automatic approval. Abu Dhabi applies it through its own Residents Office route, with its own documents. Taskeen is a Dubai-only service.": "رقم المليوني درهم هو مرجع الإقامة الذهبية في الإمارات للمستثمرين العقاريين (الهيئة الاتحادية للهوية والجنسية)، وليس موافقة تلقائية. وتطبقه أبوظبي عبر مسار مكتب الإقامة الخاص بها وبمستنداتها. وتسكين خدمة خاصة بدبي فقط."
 },
 "attr": {
 "Your name": "اسمك",
@@ -503,8 +509,8 @@
 "$1 (متوقع)"
 ],
 [
-"^\\* 1 AED = 0\\.2740 USD \\(fixed peg\\) · 1 AED ≈ ([\\d,]+) Toman \\(bonbast\\.com — updated ([\\d-]+)\\)\\. DLD fee = 4% of the sale value\\. Trustee office and title deed fees are extra\\.$",
-"* الدرهم = 0.2740 دولار (سعر صرف ثابت) · الدرهم ≈ $1 تومان (bonbast.com — آخر تحديث $2). رسوم الدائرة 4% من قيمة البيع، ورسوم مكتب الأمين وسند الملكية إضافية."
+"^\\* 1 AED = 0\\.2740 USD \\(fixed peg\\) · 1 AED ≈ ([\\d,]+) Toman \\(bonbast\\.com — updated ([\\d-]+)\\)\\. Dubai DLD registration = 4% of the sale value in total \\(2% buyer \\+ 2% seller\\)\\. Trustee office and title deed fees are extra\\.$",
+"* الدرهم = 0.2740 دولار (سعر صرف ثابت) · الدرهم ≈ $1 تومان (bonbast.com — آخر تحديث $2). رسوم تسجيل دائرة دبي 4% من قيمة البيع إجمالاً (2% المشتري + 2% البائع)، ورسوم مكتب الأمين وسند الملكية إضافية."
 ],
 [
 "^([+-]?\\d+)% vs market avg$",

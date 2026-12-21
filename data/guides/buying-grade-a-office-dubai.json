@@ -1,23 +1,9 @@
 {
  "slug": "buying-grade-a-office-dubai",
  "published": "2026-12-20",
- "reviewed": "2026-12-20",
+ "reviewed": "2026-12-21",
  "image": "/img/rockefeller-business-tower/hero.webp",
  "sources": [
-  {
-   "name": {
-    "en": "Dubai Land Department — Real estate legislation, fee schedule",
-    "fa": "اداره‌ی اراضی دبی — قوانین املاک، جدول تعرفه‌ها",
-    "ar": "دائرة الأراضي والأملاك في دبي — التشريعات العقارية، جدول الرسوم"
-   },
-   "url": "https://rdc.dubailand.gov.ae/Assets/img/Real_Estate_Legislation_en.pdf",
-   "note": {
-    "en": "Registering a real property sale contract: 4% of the sale contract value; shared equally by seller and buyer unless agreed otherwise",
-    "fa": "ثبت قرارداد فروش ملک: ۴٪ ارزش قرارداد؛ مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌شود",
-    "ar": "تسجيل عقد بيع عقار: 4% من قيمة العقد؛ تُقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
-   },
-   "checked": "2026-12-20"
-  },
   {
    "name": {
     "en": "Federal Tax Authority — FAQ “How will real estate be treated?”",
@@ -45,12 +31,26 @@
     "ar": "حسابات الضمان، خدمة حالة المشروع، تأكيد مرحلة الإنجاز قبل القسط، شهادة عدم ممانعة لإعادة بيع الوحدات على المخطط، وجوب تسجيل كل التصرفات، تملك الأجانب والشركات الأجنبية، التسجيل المبدئي 540 درهماً للوحدة"
    },
    "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "DLD — Property sale registration service",
+    "fa": "DLD — خدمت ثبت فروش ملک",
+    "ar": "الدائرة — خدمة تسجيل بيع العقار"
+   },
+   "url": "https://dubailand.gov.ae/en/eservices/property-sale-registration/",
+   "note": {
+    "en": "Seller 2% and buyer 2% of the sale value; fixed fees listed separately (page updated 17 Dec 2026)",
+    "fa": "فروشنده ۲٪ و خریدار ۲٪ ارزش معامله؛ هزینه‌های ثابت جداگانه (به‌روزرسانی ۱۷ دسامبر ۲۰۲۶)",
+    "ar": "البائع 2% والمشتري 2% من قيمة البيع؛ والرسوم الثابتة منفصلة (تحديث 17 ديسمبر 2026)"
+   },
+   "checked": "2026-12-21"
   }
  ],
  "text": {
   "en": {
    "title": "Buying a Grade A Office in Dubai: Costs, Checks and Checklist | AmirReza Hemmatian",
-   "desc": "A practical guide to buying a Grade A office in Dubai: full cost of entry (4% DLD fee, 5% VAT on commercial property), usable area, fit-out, parking, ready vs off-plan and handover.",
+   "desc": "A practical guide to buying a Grade A office in Dubai: full cost of entry (DLD registration fee, 5% VAT on commercial property), usable area, fit-out, parking, ready vs off-plan and handover.",
    "h1": "Buying a Grade A office in Dubai: a practical guide",
    "short": "Buying a Grade A office",
    "intro": "This guide is for business owners and investors looking at a Grade A office in Dubai, ready or off-plan. It covers the full cost of entry, the area you can actually use, fit-out, access and parking, and what to check before handover. Fees and rules come from the Dubai Land Department (DLD) and the Federal Tax Authority (FTA), with the date we last checked them. To see two current projects side by side, read <a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">Rockefeller Business Tower vs AHS Twin Towers</a>.",
@@ -63,7 +63,7 @@
     {
      "id": "budget",
      "h": "Budget: the full cost of entry",
-     "html": "<p>The price on an offer is not the whole amount you need. For a commercial unit, plan for:</p><ul><li><b>Purchase price</b> — from the developer’s official price list (off-plan) or agreed with the seller (ready).</li><li><b>DLD registration fee: 4% of the sale value.</b> DLD’s fee schedule sets 4% of the sale contract value and says it is shared equally by seller and buyer unless they agree otherwise. Many contracts put it on the buyer, so check yours.</li><li><b>VAT: 5% on commercial property.</b> The FTA says sales and leases of commercial property are taxed at the standard 5% rate; residential property is treated differently. Whether your business can recover that VAT depends on its own VAT registration, so ask your tax adviser.</li><li><b>Registration and service fees</b> of the Trustee office or developer, and title deed or Oqood issuance. DLD lists the initial registration of an off-plan unit at AED 540 per unit.</li><li><b>Broker fee</b>, if one applies, agreed in writing before you start.</li><li><b>Fit-out</b> and furniture, and <b>service charges</b> from handover.</li><li><b>Finance costs</b> if you take a mortgage: bank fees and registration of the mortgage with DLD.</li></ul><p>The <a href=\"/#calc\">payment calculator</a> shows an illustrative payment schedule; check the real plan of the project you are looking at.</p>"
+     "html": "<p>The price on an offer is not the whole amount you need. For a commercial unit, plan for:</p><ul><li><b>Purchase price</b> — from the developer’s official price list (off-plan) or agreed with the seller (ready).</li><li><b>DLD registration fee: 4% of the sale value in total.</b> DLD’s sale-registration service lists 2% for the buyer and 2% for the seller. Your contract or the developer’s payment plan may allocate it differently, so check who pays what.</li><li><b>VAT: 5% on commercial property.</b> The FTA says sales and leases of commercial property are taxed at the standard 5% rate; residential property is treated differently. Whether your business can recover that VAT depends on its own VAT registration, so ask your tax adviser.</li><li><b>Registration and service fees</b> of the Trustee office or developer, and title deed or Oqood issuance. DLD lists the initial registration of an off-plan unit at AED 540 per unit.</li><li><b>Broker fee</b>, if one applies, agreed in writing before you start.</li><li><b>Fit-out</b> and furniture, and <b>service charges</b> from handover.</li><li><b>Finance costs</b> if you take a mortgage: bank fees and registration of the mortgage with DLD.</li></ul><p>The <a href=\"/#calc\">payment calculator</a> shows an illustrative payment schedule; check the real plan of the project you are looking at.</p>"
     },
     {
      "id": "area",
@@ -98,7 +98,7 @@
     {
      "id": "checklist",
      "h": "Buyer checklist",
-     "html": "<ul class=\"chk\"><li>Full cost of entry worked out: price + 4% DLD fee + 5% VAT + fees + fit-out</li><li>Usable area and unit plan checked, not just the brochure size</li><li>Parking bays per office confirmed in writing</li><li>Service charge estimate per square foot received</li><li>Ready: real service charge, building rules and the seller’s title deed checked</li><li>Off-plan: official price list, payment plan and sale agreement read; DLD registration and escrow account confirmed</li><li>Handover date and delay terms understood</li><li>Ownership structure chosen with your adviser</li><li>Options compared side by side (see <a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">our comparison</a>)</li></ul>"
+     "html": "<ul class=\"chk\"><li>Full cost of entry worked out: price + your share of the DLD registration fee + 5% VAT + fees + fit-out</li><li>Usable area and unit plan checked, not just the brochure size</li><li>Parking bays per office confirmed in writing</li><li>Service charge estimate per square foot received</li><li>Ready: real service charge, building rules and the seller’s title deed checked</li><li>Off-plan: official price list, payment plan and sale agreement read; DLD registration and escrow account confirmed</li><li>Handover date and delay terms understood</li><li>Ownership structure chosen with your adviser</li><li>Options compared side by side (see <a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">our comparison</a>)</li></ul>"
     }
    ],
    "ctaH": "Want a comparison for your own brief?",
@@ -125,7 +125,7 @@
   },
   "fa": {
    "title": "خرید دفتر اداری گرید A در دبی: هزینه‌ها، نکات و چک‌لیست | امیررضا همتیان",
-   "desc": "راهنمای عملی خرید دفتر اداری گرید A در دبی: هزینه‌ی کامل ورود (۴٪ اداره‌ی اراضی دبی و ۵٪ مالیات بر ارزش افزوده‌ی ملک تجاری)، متراژ قابل استفاده، فیت‌اوت، پارکینگ، آماده یا پیش‌فروش و تحویل.",
+   "desc": "راهنمای عملی خرید دفتر اداری گرید A در دبی: هزینه‌ی کامل ورود (هزینه‌ی ثبت DLD و ۵٪ مالیات بر ارزش افزوده‌ی ملک تجاری)، متراژ قابل استفاده، فیت‌اوت، پارکینگ، آماده یا پیش‌فروش و تحویل.",
    "h1": "خرید دفتر اداری گرید A در دبی: راهنمای عملی",
    "short": "خرید دفتر گرید A",
    "intro": "این راهنما برای صاحبان کسب‌وکار و سرمایه‌گذارانی است که به خرید یک دفتر اداری گرید A در دبی فکر می‌کنند، چه آماده و چه پیش‌فروش. هزینه‌ی کامل ورود، متراژی که واقعاً قابل استفاده است، فیت‌اوت، دسترسی و پارکینگ، و نکاتی که پیش از تحویل باید بررسی کنید در آن آمده است. هزینه‌ها و قوانین از اداره‌ی اراضی دبی (DLD) و سازمان مالیات فدرال امارات (FTA) گرفته شده و تاریخ آخرین بررسی کنارشان آمده است. برای دیدن دو پروژه‌ی فعلی کنار هم، <a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">مقایسه‌ی برج راکفلر و AHS Twin Towers</a> را بخوانید.",
@@ -138,7 +138,7 @@
     {
      "id": "budget",
      "h": "بودجه: هزینه‌ی کامل ورود",
-     "html": "<p>قیمتی که در پیشنهاد می‌بینید همه‌ی پولی نیست که لازم دارید. برای یک واحد تجاری این‌ها را در نظر بگیرید:</p><ul><li><b>قیمت خرید</b> — از لیست قیمت رسمی سازنده (پیش‌فروش) یا طبق توافق با فروشنده (آماده).</li><li><b>هزینه‌ی ثبت اداره‌ی اراضی دبی: ۴٪ ارزش معامله.</b> جدول تعرفه‌ی DLD این هزینه را ۴٪ ارزش قرارداد فروش تعیین کرده و می‌گوید، مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌شود. بسیاری از قراردادها آن را به عهده‌ی خریدار می‌گذارند، پس قرارداد خودتان را بررسی کنید.</li><li><b>مالیات بر ارزش افزوده: ۵٪ برای ملک تجاری.</b> طبق سازمان مالیات فدرال، فروش و اجاره‌ی ملک تجاری مشمول نرخ استاندارد ۵٪ است؛ ملک مسکونی قاعده‌ی دیگری دارد. اینکه شرکت شما بتواند این مالیات را پس بگیرد به ثبت مالیاتی خودش بستگی دارد؛ از مشاور مالیاتی‌تان بپرسید.</li><li><b>هزینه‌های ثبت و خدمات</b> دفتر ثبت (Trustee) یا سازنده، و صدور سند یا اوقود. DLD ثبت اولیه‌ی هر واحد پیش‌فروش را ۵۴۰ درهم اعلام کرده است.</li><li><b>کمیسیون مشاور املاک</b>، اگر باشد؛ کتبی و از قبل توافق شود.</li><li><b>فیت‌اوت</b> و مبلمان، و <b>شارژ ساختمان</b> از زمان تحویل.</li><li><b>هزینه‌های وام</b>، اگر وام می‌گیرید: کارمزد بانک و ثبت رهن در DLD.</li></ul><p><a href=\"/#calc\">ماشین‌حساب پرداخت</a> یک برنامه‌ی پرداخت نمونه نشان می‌دهد؛ برنامه‌ی واقعی پروژه‌ای را که بررسی می‌کنید جداگانه چک کنید.</p>"
+     "html": "<p>قیمتی که در پیشنهاد می‌بینید همه‌ی پولی نیست که لازم دارید. برای یک واحد تجاری این‌ها را در نظر بگیرید:</p><ul><li><b>قیمت خرید</b> — از لیست قیمت رسمی سازنده (پیش‌فروش) یا طبق توافق با فروشنده (آماده).</li><li><b>هزینه‌ی ثبت DLD: جمعاً ۴٪ ارزش معامله.</b> خدمت ثبت فروش DLD، ۲٪ برای خریدار و ۲٪ برای فروشنده اعلام کرده است. قرارداد شما یا طرح پرداخت سازنده ممکن است تقسیم دیگری داشته باشد؛ بررسی کنید چه کسی چقدر می‌پردازد.</li><li><b>مالیات بر ارزش افزوده: ۵٪ برای ملک تجاری.</b> طبق سازمان مالیات فدرال، فروش و اجاره‌ی ملک تجاری مشمول نرخ استاندارد ۵٪ است؛ ملک مسکونی قاعده‌ی دیگری دارد. اینکه شرکت شما بتواند این مالیات را پس بگیرد به ثبت مالیاتی خودش بستگی دارد؛ از مشاور مالیاتی‌تان بپرسید.</li><li><b>هزینه‌های ثبت و خدمات</b> دفتر ثبت (Trustee) یا سازنده، و صدور سند یا اوقود. DLD ثبت اولیه‌ی هر واحد پیش‌فروش را ۵۴۰ درهم اعلام کرده است.</li><li><b>کمیسیون مشاور املاک</b>، اگر باشد؛ کتبی و از قبل توافق شود.</li><li><b>فیت‌اوت</b> و مبلمان، و <b>شارژ ساختمان</b> از زمان تحویل.</li><li><b>هزینه‌های وام</b>، اگر وام می‌گیرید: کارمزد بانک و ثبت رهن در DLD.</li></ul><p><a href=\"/#calc\">ماشین‌حساب پرداخت</a> یک برنامه‌ی پرداخت نمونه نشان می‌دهد؛ برنامه‌ی واقعی پروژه‌ای را که بررسی می‌کنید جداگانه چک کنید.</p>"
     },
     {
      "id": "area",
@@ -173,7 +173,7 @@
     {
      "id": "checklist",
      "h": "چک‌لیست خریدار",
-     "html": "<ul class=\"chk\"><li>هزینه‌ی کامل ورود حساب شده: قیمت + ۴٪ DLD + ۵٪ مالیات بر ارزش افزوده + هزینه‌ها + فیت‌اوت</li><li>متراژ قابل استفاده و پلان واحد بررسی شده، نه فقط متراژ بروشور</li><li>تعداد جای پارک هر دفتر کتبی تأیید شده</li><li>برآورد شارژ ساختمان برای هر فوت مربع گرفته شده</li><li>آماده: شارژ واقعی، قوانین ساختمان و سند فروشنده بررسی شده</li><li>پیش‌فروش: لیست قیمت رسمی، برنامه‌ی پرداخت و قرارداد خوانده شده؛ ثبت در DLD و حساب امانی تأیید شده</li><li>تاریخ تحویل و شرایط تأخیر روشن است</li><li>ساختار مالکیت با مشاور انتخاب شده</li><li>گزینه‌ها کنار هم مقایسه شده‌اند (<a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">مقایسه‌ی ما</a> را ببینید)</li></ul>"
+     "html": "<ul class=\"chk\"><li>هزینه‌ی کامل ورود حساب شده: قیمت + سهم شما از هزینه‌ی ثبت DLD + ۵٪ مالیات بر ارزش افزوده + هزینه‌ها + فیت‌اوت</li><li>متراژ قابل استفاده و پلان واحد بررسی شده، نه فقط متراژ بروشور</li><li>تعداد جای پارک هر دفتر کتبی تأیید شده</li><li>برآورد شارژ ساختمان برای هر فوت مربع گرفته شده</li><li>آماده: شارژ واقعی، قوانین ساختمان و سند فروشنده بررسی شده</li><li>پیش‌فروش: لیست قیمت رسمی، برنامه‌ی پرداخت و قرارداد خوانده شده؛ ثبت در DLD و حساب امانی تأیید شده</li><li>تاریخ تحویل و شرایط تأخیر روشن است</li><li>ساختار مالکیت با مشاور انتخاب شده</li><li>گزینه‌ها کنار هم مقایسه شده‌اند (<a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">مقایسه‌ی ما</a> را ببینید)</li></ul>"
     }
    ],
    "ctaH": "مقایسه‌ای برای نیاز خودتان می‌خواهید؟",
@@ -200,7 +200,7 @@
   },
   "ar": {
    "title": "شراء مكتب من الفئة A في دبي: التكاليف والفحوصات وقائمة التحقق | أمير رضا همتيان",
-   "desc": "دليل عملي لشراء مكتب من الفئة A في دبي: التكلفة الكاملة للدخول (رسوم الدائرة 4% وضريبة 5% على العقار التجاري)، والمساحة القابلة للاستخدام، والتجهيز، والمواقف، والجاهز أو على المخطط، والتسليم.",
+   "desc": "دليل عملي لشراء مكتب من الفئة A في دبي: التكلفة الكاملة للدخول (رسوم تسجيل الدائرة وضريبة 5% على العقار التجاري)، والمساحة القابلة للاستخدام، والتجهيز، والمواقف، والجاهز أو على المخطط، والتسليم.",
    "h1": "شراء مكتب من الفئة A في دبي: دليل عملي",
    "short": "شراء مكتب من الفئة A",
    "intro": "هذا الدليل لأصحاب الأعمال والمستثمرين الذين يفكرون في شراء مكتب من الفئة A في دبي، جاهزاً كان أو على المخطط. يتناول التكلفة الكاملة للدخول، والمساحة التي تستخدمها فعلاً، والتجهيز، والوصول والمواقف، وما يجب فحصه قبل التسليم. الرسوم والقواعد مأخوذة من دائرة الأراضي والأملاك في دبي والهيئة الاتحادية للضرائب، مع تاريخ آخر مراجعة. لمقارنة مشروعين حاليين جنباً إلى جنب، اقرأ <a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">برج روكفلر للأعمال أم أبراج AHS التوأم</a>.",
@@ -213,7 +213,7 @@
     {
      "id": "budget",
      "h": "الميزانية: التكلفة الكاملة للدخول",
-     "html": "<p>السعر في العرض ليس كل ما تحتاجه. لوحدة تجارية، خطّط لما يلي:</p><ul><li><b>سعر الشراء</b> — من قائمة الأسعار الرسمية للمطوّر (على المخطط) أو بالاتفاق مع البائع (جاهز).</li><li><b>رسوم تسجيل الدائرة: 4% من قيمة البيع.</b> يحدد جدول رسوم الدائرة 4% من قيمة عقد البيع ويقسمها مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك. كثير من العقود تضعها على المشتري، فراجع عقدك.</li><li><b>ضريبة القيمة المضافة: 5% على العقار التجاري.</b> تقول الهيئة الاتحادية للضرائب إن بيع العقار التجاري وتأجيره خاضعان للنسبة القياسية 5%، أما السكني فله معاملة مختلفة. استرداد هذه الضريبة يعتمد على تسجيل شركتك الضريبي، فاسأل مستشارك الضريبي.</li><li><b>رسوم التسجيل والخدمات</b> لدى مكتب أمين التسجيل أو المطوّر، وإصدار سند الملكية أو شهادة أوقود. تذكر الدائرة أن التسجيل المبدئي للوحدة على المخطط 540 درهماً للوحدة.</li><li><b>عمولة الوسيط</b>، إن وُجدت، باتفاق مكتوب قبل البدء.</li><li><b>التجهيز</b> والأثاث، و<b>رسوم الخدمات</b> من تاريخ التسليم.</li><li><b>تكاليف التمويل</b> إذا أخذت رهناً: رسوم البنك وتسجيل الرهن لدى الدائرة.</li></ul><p>تعرض <a href=\"/#calc\">حاسبة الدفعات</a> جدول دفعات توضيحياً؛ تحقق من الخطة الفعلية للمشروع الذي تدرسه.</p>"
+     "html": "<p>السعر في العرض ليس كل ما تحتاجه. لوحدة تجارية، خطّط لما يلي:</p><ul><li><b>سعر الشراء</b> — من قائمة الأسعار الرسمية للمطوّر (على المخطط) أو بالاتفاق مع البائع (جاهز).</li><li><b>رسوم تسجيل الدائرة: 4% من قيمة البيع إجمالاً.</b> تذكر خدمة تسجيل البيع لدى الدائرة 2% على المشتري و2% على البائع. وقد يوزعها عقدك أو خطة سداد المطوّر بشكل مختلف، فتحقق ممن يدفع ماذا.</li><li><b>ضريبة القيمة المضافة: 5% على العقار التجاري.</b> تقول الهيئة الاتحادية للضرائب إن بيع العقار التجاري وتأجيره خاضعان للنسبة القياسية 5%، أما السكني فله معاملة مختلفة. استرداد هذه الضريبة يعتمد على تسجيل شركتك الضريبي، فاسأل مستشارك الضريبي.</li><li><b>رسوم التسجيل والخدمات</b> لدى مكتب أمين التسجيل أو المطوّر، وإصدار سند الملكية أو شهادة أوقود. تذكر الدائرة أن التسجيل المبدئي للوحدة على المخطط 540 درهماً للوحدة.</li><li><b>عمولة الوسيط</b>، إن وُجدت، باتفاق مكتوب قبل البدء.</li><li><b>التجهيز</b> والأثاث، و<b>رسوم الخدمات</b> من تاريخ التسليم.</li><li><b>تكاليف التمويل</b> إذا أخذت رهناً: رسوم البنك وتسجيل الرهن لدى الدائرة.</li></ul><p>تعرض <a href=\"/#calc\">حاسبة الدفعات</a> جدول دفعات توضيحياً؛ تحقق من الخطة الفعلية للمشروع الذي تدرسه.</p>"
     },
     {
      "id": "area",
@@ -248,7 +248,7 @@
     {
      "id": "checklist",
      "h": "قائمة تحقق المشتري",
-     "html": "<ul class=\"chk\"><li>حُسبت التكلفة الكاملة للدخول: السعر + 4% للدائرة + 5% ضريبة + الرسوم + التجهيز</li><li>تم فحص المساحة القابلة للاستخدام ومخطط الوحدة، لا رقم الكتيب فقط</li><li>تأكيد مكتوب لعدد المواقف لكل مكتب</li><li>تم استلام تقدير رسوم الخدمات للقدم المربع</li><li>للجاهز: فُحصت رسوم الخدمات الفعلية وقواعد المبنى وسند البائع</li><li>على المخطط: قُرئت قائمة الأسعار الرسمية وخطة الدفع واتفاقية البيع؛ وتم التأكد من التسجيل لدى الدائرة وحساب الضمان</li><li>موعد التسليم وشروط التأخير واضحة</li><li>اختير هيكل التملك مع مستشارك</li><li>قورنت الخيارات جنباً إلى جنب (راجع <a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">مقارنتنا</a>)</li></ul>"
+     "html": "<ul class=\"chk\"><li>حُسبت التكلفة الكاملة للدخول: السعر + حصتك من رسوم تسجيل الدائرة + ضريبة 5% + الرسوم + التجهيز</li><li>تم فحص المساحة القابلة للاستخدام ومخطط الوحدة، لا رقم الكتيب فقط</li><li>تأكيد مكتوب لعدد المواقف لكل مكتب</li><li>تم استلام تقدير رسوم الخدمات للقدم المربع</li><li>للجاهز: فُحصت رسوم الخدمات الفعلية وقواعد المبنى وسند البائع</li><li>على المخطط: قُرئت قائمة الأسعار الرسمية وخطة الدفع واتفاقية البيع؛ وتم التأكد من التسجيل لدى الدائرة وحساب الضمان</li><li>موعد التسليم وشروط التأخير واضحة</li><li>اختير هيكل التملك مع مستشارك</li><li>قورنت الخيارات جنباً إلى جنب (راجع <a href=\"/guides/rockefeller-vs-ahs-twin-towers/\">مقارنتنا</a>)</li></ul>"
     }
    ],
    "ctaH": "تريد مقارنة حسب احتياجك؟",

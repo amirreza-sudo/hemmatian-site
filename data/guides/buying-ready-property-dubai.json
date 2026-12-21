@@ -1,7 +1,7 @@
 {
  "slug": "buying-ready-property-dubai",
  "published": "2026-12-20",
- "reviewed": "2026-12-20",
+ "reviewed": "2026-12-21",
  "sources": [
   {
    "name": {
@@ -19,20 +19,6 @@
   },
   {
    "name": {
-    "en": "Dubai Land Department — Real estate legislation, fee schedule",
-    "fa": "اداره‌ی اراضی دبی — قوانین املاک، جدول تعرفه‌ها",
-    "ar": "دائرة الأراضي والأملاك — التشريعات العقارية، جدول الرسوم"
-   },
-   "url": "https://rdc.dubailand.gov.ae/Assets/img/Real_Estate_Legislation_en.pdf",
-   "note": {
-    "en": "Registering a real property sale contract: 4% of the sale contract value, shared equally by seller and buyer unless agreed otherwise",
-    "fa": "ثبت قرارداد فروش ملک: ۴٪ ارزش قرارداد؛ مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌شود",
-    "ar": "تسجيل عقد بيع عقار: 4% من قيمة العقد، تُقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
-   },
-   "checked": "2026-12-20"
-  },
-  {
-   "name": {
     "en": "Dubai Land Department — Frequently asked questions",
     "fa": "اداره‌ی اراضی دبی — پرسش‌های متداول",
     "ar": "دائرة الأراضي والأملاك — الأسئلة الشائعة"
@@ -44,6 +30,20 @@
     "ar": "حسابات الضمان، خدمة حالة المشروع، تأكيد مرحلة الإنجاز قبل القسط، عدم الممانعة لإعادة بيع الوحدات على المخطط، بطلان التصرفات غير المسجلة، وجوب تسجيل الرهن، تعريف رسوم الخدمات، التسجيل المبدئي 540 درهماً للوحدة"
    },
    "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "DLD — Property sale registration service",
+    "fa": "DLD — خدمت ثبت فروش ملک",
+    "ar": "الدائرة — خدمة تسجيل بيع العقار"
+   },
+   "url": "https://dubailand.gov.ae/en/eservices/property-sale-registration/",
+   "note": {
+    "en": "Seller 2% and buyer 2% of the sale value; fixed fees listed separately (page updated 17 Dec 2026)",
+    "fa": "فروشنده ۲٪ و خریدار ۲٪ ارزش معامله؛ هزینه‌های ثابت جداگانه (به‌روزرسانی ۱۷ دسامبر ۲۰۲۶)",
+    "ar": "البائع 2% والمشتري 2% من قيمة البيع؛ والرسوم الثابتة منفصلة (تحديث 17 ديسمبر 2026)"
+   },
+   "checked": "2026-12-21"
   }
  ],
  "text": {
@@ -57,7 +57,7 @@
     {
      "id": "steps",
      "h": "The steps",
-     "html": "<ol><li><b>Budget and finance.</b> Work out the full cost: price, the 4% DLD registration fee, Trustee and title deed fees, the broker fee and, if you borrow, bank and mortgage registration costs. See <a href=\"/guides/dubai-property-purchase-costs/\">purchase and ownership costs</a>. If you need a mortgage, get the bank’s pre-approval before you make an offer.</li><li><b>Buyer’s broker agreement (Contract B).</b> If you use a broker, RERA’s brokerage guide makes Contract B the agreement between buyer and broker; it sets the broker’s fee in writing.</li><li><b>Check the price.</b> Compare with recent transactions in the same building or community — the <a href=\"/#pricechecker\">Price Check</a> helps — and ask for the service charge and any arrears.</li><li><b>Sign Contract F.</b> RERA’s guide defines Contract F as the agreement to sell between seller and buyer (often called the MOU). It records the price, the deposit, the transfer date and what happens if either side does not complete. The buyer usually gives a deposit at this stage.</li><li><b>Developer NOC.</b> The seller asks the developer for a No Objection Certificate, which typically confirms there are no unpaid service charges. DLD’s Contract F template has a field for it.</li><li><b>Mortgage (if any).</b> The bank values the property and issues the final offer. A mortgage is not valid unless it is registered with DLD. If the seller has a mortgage, it is settled at transfer.</li><li><b>Transfer at a DLD Trustee office.</b> Buyer and seller (or their representatives) attend, the 4% DLD fee and the Trustee fees are paid, and the new title deed is issued to the buyer.</li><li><b>After transfer.</b> Move utilities and access cards into your name and set up service-charge payments. If you will rent the property out, the tenancy must be registered.</li></ol>"
+     "html": "<ol><li><b>Budget and finance.</b> Work out the full cost: price, your share of the DLD registration fee (4% of the sale value in total; DLD lists 2% for the buyer and 2% for the seller), Trustee and title deed fees, the broker fee and, if you borrow, bank and mortgage registration costs. See <a href=\"/guides/dubai-property-purchase-costs/\">purchase and ownership costs</a>. If you need a mortgage, get the bank’s pre-approval before you make an offer.</li><li><b>Buyer’s broker agreement (Contract B).</b> If you use a broker, RERA’s brokerage guide makes Contract B the agreement between buyer and broker; it sets the broker’s fee in writing.</li><li><b>Check the price.</b> Compare with recent transactions in the same building or community — the <a href=\"/#pricechecker\">Price Check</a> helps — and ask for the service charge and any arrears.</li><li><b>Sign Contract F.</b> RERA’s guide defines Contract F as the agreement to sell between seller and buyer (often called the MOU). It records the price, the deposit, the transfer date and what happens if either side does not complete. The buyer usually gives a deposit at this stage.</li><li><b>Developer NOC.</b> The seller asks the developer for a No Objection Certificate, which typically confirms there are no unpaid service charges. DLD’s Contract F template has a field for it.</li><li><b>Mortgage (if any).</b> The bank values the property and issues the final offer. A mortgage is not valid unless it is registered with DLD. If the seller has a mortgage, it is settled at transfer.</li><li><b>Transfer at a DLD Trustee office.</b> Buyer and seller (or their representatives) attend, the DLD registration fee (split as agreed in Contract F) and the Trustee fees are paid, and the new title deed is issued to the buyer.</li><li><b>After transfer.</b> Move utilities and access cards into your name and set up service-charge payments. If you will rent the property out, the tenancy must be registered.</li></ol>"
     },
     {
      "id": "checklist",
@@ -102,7 +102,7 @@
     {
      "id": "steps",
      "h": "قدم‌ها",
-     "html": "<ol><li><b>بودجه و تأمین مالی.</b> هزینه‌ی کامل را حساب کنید: قیمت، ۴٪ هزینه‌ی ثبت DLD، هزینه‌های دفتر ثبت و سند، کمیسیون مشاور و اگر وام می‌گیرید، هزینه‌های بانک و ثبت رهن. <a href=\"/guides/dubai-property-purchase-costs/\">هزینه‌های خرید و مالکیت</a> را ببینید. اگر وام لازم دارید، پیش از پیشنهاد قیمت، پیش‌تأیید بانک را بگیرید.</li><li><b>قرارداد با مشاور خریدار (قرارداد B).</b> اگر با مشاور کار می‌کنید، طبق راهنمای کارگزاری رِرا قرارداد B بین خریدار و مشاور است و کمیسیون را کتبی مشخص می‌کند.</li><li><b>قیمت را بسنجید.</b> با معاملات اخیر همان ساختمان یا منطقه مقایسه کنید — <a href=\"/#pricechecker\">بررسی قیمت</a> کمک می‌کند — و شارژ ساختمان و بدهی‌های معوق را بپرسید.</li><li><b>امضای قرارداد F.</b> راهنمای رِرا قرارداد F را قرارداد فروش بین فروشنده و خریدار تعریف می‌کند (که معمولاً MOU نامیده می‌شود). قیمت، ودیعه، تاریخ انتقال و پیامد انجام نشدن تعهد هر طرف در آن ثبت می‌شود. خریدار معمولاً در این مرحله ودیعه می‌دهد.</li><li><b>NOC سازنده.</b> فروشنده از سازنده نامه‌ی عدم مانع می‌گیرد که معمولاً نبود بدهی شارژ را تأیید می‌کند. فرم قرارداد F در DLD جای آن را دارد.</li><li><b>وام (اگر هست).</b> بانک ملک را ارزیابی و پیشنهاد نهایی را صادر می‌کند. رهن تا در DLD ثبت نشود معتبر نیست. اگر ملک فروشنده رهن دارد، هنگام انتقال تسویه می‌شود.</li><li><b>انتقال در دفتر ثبت (Trustee) DLD.</b> خریدار و فروشنده (یا نماینده‌هایشان) حاضر می‌شوند، ۴٪ DLD و هزینه‌های دفتر ثبت پرداخت می‌شود و سند جدید به نام خریدار صادر می‌شود.</li><li><b>بعد از انتقال.</b> قبوض و کارت‌های ورود را به نام خود کنید و پرداخت شارژ را تنظیم کنید. اگر ملک را اجاره می‌دهید، قرارداد اجاره باید ثبت شود.</li></ol>"
+     "html": "<ol><li><b>بودجه و تأمین مالی.</b> هزینه‌ی کامل را حساب کنید: قیمت، سهم شما از هزینه‌ی ثبت DLD (جمعاً ۴٪ ارزش معامله؛ DLD ۲٪ برای خریدار و ۲٪ برای فروشنده اعلام کرده)، هزینه‌های دفتر ثبت و سند، کمیسیون مشاور و اگر وام می‌گیرید، هزینه‌های بانک و ثبت رهن. <a href=\"/guides/dubai-property-purchase-costs/\">هزینه‌های خرید و مالکیت</a> را ببینید. اگر وام لازم دارید، پیش از پیشنهاد قیمت، پیش‌تأیید بانک را بگیرید.</li><li><b>قرارداد با مشاور خریدار (قرارداد B).</b> اگر با مشاور کار می‌کنید، طبق راهنمای کارگزاری رِرا قرارداد B بین خریدار و مشاور است و کمیسیون را کتبی مشخص می‌کند.</li><li><b>قیمت را بسنجید.</b> با معاملات اخیر همان ساختمان یا منطقه مقایسه کنید — <a href=\"/#pricechecker\">بررسی قیمت</a> کمک می‌کند — و شارژ ساختمان و بدهی‌های معوق را بپرسید.</li><li><b>امضای قرارداد F.</b> راهنمای رِرا قرارداد F را قرارداد فروش بین فروشنده و خریدار تعریف می‌کند (که معمولاً MOU نامیده می‌شود). قیمت، ودیعه، تاریخ انتقال و پیامد انجام نشدن تعهد هر طرف در آن ثبت می‌شود. خریدار معمولاً در این مرحله ودیعه می‌دهد.</li><li><b>NOC سازنده.</b> فروشنده از سازنده نامه‌ی عدم مانع می‌گیرد که معمولاً نبود بدهی شارژ را تأیید می‌کند. فرم قرارداد F در DLD جای آن را دارد.</li><li><b>وام (اگر هست).</b> بانک ملک را ارزیابی و پیشنهاد نهایی را صادر می‌کند. رهن تا در DLD ثبت نشود معتبر نیست. اگر ملک فروشنده رهن دارد، هنگام انتقال تسویه می‌شود.</li><li><b>انتقال در دفتر ثبت (Trustee) DLD.</b> خریدار و فروشنده (یا نماینده‌هایشان) حاضر می‌شوند، هزینه‌ی ثبت DLD (طبق تقسیم قرارداد F) و هزینه‌های دفتر ثبت پرداخت می‌شود و سند جدید به نام خریدار صادر می‌شود.</li><li><b>بعد از انتقال.</b> قبوض و کارت‌های ورود را به نام خود کنید و پرداخت شارژ را تنظیم کنید. اگر ملک را اجاره می‌دهید، قرارداد اجاره باید ثبت شود.</li></ol>"
     },
     {
      "id": "checklist",
@@ -147,7 +147,7 @@
     {
      "id": "steps",
      "h": "الخطوات",
-     "html": "<ol><li><b>الميزانية والتمويل.</b> احسب التكلفة الكاملة: السعر، ورسوم تسجيل الدائرة 4%، ورسوم أمين التسجيل والسند، وعمولة الوسيط، وتكاليف البنك وتسجيل الرهن إن اقترضت. راجع <a href=\"/guides/dubai-property-purchase-costs/\">تكاليف الشراء والتملك</a>. إن احتجت تمويلاً فاحصل على موافقة مبدئية قبل تقديم العرض.</li><li><b>اتفاقية وسيط المشتري (العقد B).</b> إذا استعنت بوسيط، فدليل ريرا يجعل العقد B الاتفاق بين المشتري والوسيط، ويحدد العمولة كتابةً.</li><li><b>تحقق من السعر.</b> قارن بالصفقات الأخيرة في المبنى أو المجتمع نفسه — <a href=\"/#pricechecker\">فحص السعر</a> يساعد — واسأل عن رسوم الخدمات والمتأخرات.</li><li><b>توقيع العقد F.</b> يعرّف دليل ريرا العقد F بأنه اتفاقية بيع بين البائع والمشتري (ويسمى عادة مذكرة التفاهم). يسجل السعر والعربون وموعد النقل وما يحدث إذا لم يُكمل أحد الطرفين. يدفع المشتري عادة عربوناً في هذه المرحلة.</li><li><b>عدم ممانعة المطوّر.</b> يطلب البائع شهادة عدم ممانعة من المطوّر تؤكد عادة عدم وجود رسوم خدمات غير مدفوعة. ونموذج العقد F لدى الدائرة فيه خانة لها.</li><li><b>الرهن (إن وجد).</b> يقيّم البنك العقار ويصدر العرض النهائي. لا يصح الرهن ما لم يُسجَّل لدى الدائرة. وإن كان على عقار البائع رهن فيُسدَّد عند النقل.</li><li><b>النقل في مكتب أمين التسجيل.</b> يحضر البائع والمشتري (أو ممثلوهما)، وتُدفع رسوم الدائرة 4% ورسوم الأمين، ويصدر سند الملكية الجديد باسم المشتري.</li><li><b>بعد النقل.</b> انقل الخدمات وبطاقات الدخول إلى اسمك ورتّب دفع رسوم الخدمات. وإن أجّرت العقار فيجب تسجيل عقد الإيجار.</li></ol>"
+     "html": "<ol><li><b>الميزانية والتمويل.</b> احسب التكلفة الكاملة: السعر، وحصتك من رسوم تسجيل الدائرة (4% من قيمة البيع إجمالاً؛ تذكر الدائرة 2% على المشتري و2% على البائع)، ورسوم أمين التسجيل والسند، وعمولة الوسيط، وتكاليف البنك وتسجيل الرهن إن اقترضت. راجع <a href=\"/guides/dubai-property-purchase-costs/\">تكاليف الشراء والتملك</a>. إن احتجت تمويلاً فاحصل على موافقة مبدئية قبل تقديم العرض.</li><li><b>اتفاقية وسيط المشتري (العقد B).</b> إذا استعنت بوسيط، فدليل ريرا يجعل العقد B الاتفاق بين المشتري والوسيط، ويحدد العمولة كتابةً.</li><li><b>تحقق من السعر.</b> قارن بالصفقات الأخيرة في المبنى أو المجتمع نفسه — <a href=\"/#pricechecker\">فحص السعر</a> يساعد — واسأل عن رسوم الخدمات والمتأخرات.</li><li><b>توقيع العقد F.</b> يعرّف دليل ريرا العقد F بأنه اتفاقية بيع بين البائع والمشتري (ويسمى عادة مذكرة التفاهم). يسجل السعر والعربون وموعد النقل وما يحدث إذا لم يُكمل أحد الطرفين. يدفع المشتري عادة عربوناً في هذه المرحلة.</li><li><b>عدم ممانعة المطوّر.</b> يطلب البائع شهادة عدم ممانعة من المطوّر تؤكد عادة عدم وجود رسوم خدمات غير مدفوعة. ونموذج العقد F لدى الدائرة فيه خانة لها.</li><li><b>الرهن (إن وجد).</b> يقيّم البنك العقار ويصدر العرض النهائي. لا يصح الرهن ما لم يُسجَّل لدى الدائرة. وإن كان على عقار البائع رهن فيُسدَّد عند النقل.</li><li><b>النقل في مكتب أمين التسجيل.</b> يحضر البائع والمشتري (أو ممثلوهما)، وتُدفع رسوم تسجيل الدائرة (بحسب توزيعها في العقد F) ورسوم الأمين، ويصدر سند الملكية الجديد باسم المشتري.</li><li><b>بعد النقل.</b> انقل الخدمات وبطاقات الدخول إلى اسمك ورتّب دفع رسوم الخدمات. وإن أجّرت العقار فيجب تسجيل عقد الإيجار.</li></ol>"
     },
     {
      "id": "checklist",

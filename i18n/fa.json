@@ -466,7 +466,13 @@
 "Buyer and seller sign the sale contract (RERA Form F, also called the MOU), and the buyer usually leaves a deposit. The developer issues a No Objection Certificate, then the transfer is registered at a DLD Trustee office: the 4% DLD fee plus title deed and service fees. The new title deed is issued on transfer.": "خریدار و فروشنده قرارداد فروش (فرم F رِرا، که به آن MOU هم می‌گویند) را امضا می‌کنند و خریدار معمولاً یک ودیعه می‌گذارد. سازنده نامه‌ی عدم مانع (NOC) صادر می‌کند و بعد انتقال در یکی از دفاتر ثبت (Trustee) اداره‌ی اراضی دبی ثبت می‌شود: ۴٪ هزینه‌ی DLD به‌علاوه‌ی هزینه‌ی سند و خدمات. سند جدید هنگام انتقال صادر می‌شود.",
 "Golden Visa (10 years): property bought for AED 2M or more, wholly owned. 2-year investor residence: conditions on DLD’s service page. The authorities confirm eligibility when you apply.": "گلدن ویزا (۱۰ ساله): ملک خریداری‌شده به ارزش ۲ میلیون درهم یا بیشتر، تماماً به نام شما. اقامت ۲ ساله‌ی سرمایه‌گذار: شرایط در صفحه‌ی خدمات DLD. واجد شرایط بودن را مراجع رسمی هنگام درخواست تأیید می‌کنند.",
 "Buyer and seller sign Contract F, the DLD unified sale contract between seller and buyer (often called the MOU), and the buyer usually leaves a deposit. The developer issues a No Objection Certificate, then the transfer is registered at a DLD Trustee office: the 4% DLD fee plus title deed and service fees. The new title deed is issued on transfer.": "خریدار و فروشنده «قرارداد F» را امضا می‌کنند، قرارداد یکسان فروش اداره‌ی اراضی دبی بین فروشنده و خریدار (که معمولاً MOU نامیده می‌شود)، و خریدار معمولاً یک ودیعه می‌گذارد. سازنده نامه‌ی عدم مانع (NOC) صادر می‌کند و بعد انتقال در یکی از دفاتر ثبت (Trustee) اداره‌ی اراضی دبی ثبت می‌شود: ۴٪ هزینه‌ی DLD به‌علاوه‌ی هزینه‌ی سند و خدمات. سند جدید هنگام انتقال صادر می‌شود.",
-"Contract F → NOC → 4% DLD → Title deed": "قرارداد F ← NOC ← ۴٪ DLD ← سند"
+"Contract F → NOC → 4% DLD → Title deed": "قرارداد F ← NOC ← ۴٪ DLD ← سند",
+"Registration fees (Dubai DLD 4% total, Abu Dhabi DARI estimate), VAT on commercial property and running costs.": "هزینه‌های ثبت (DLD دبی جمعاً ۴٪، برآورد DARI ابوظبی)، مالیات ملک تجاری و هزینه‌های جاری.",
+"Booking, the sale agreement and the DLD registration fee, Oqood registration, instalments and handover.": "رزرو، قرارداد خرید و هزینه‌ی ثبت DLD، ثبت اوقود، اقساط و تحویل.",
+"DLD registration (2% buyer + 2% seller), Abu Dhabi’s DARI estimate, VAT, broker and running costs.": "ثبت DLD (۲٪ خریدار + ۲٪ فروشنده)، برآورد DARI ابوظبی، مالیات، کمیسیون و هزینه‌های جاری.",
+"The AED 2M Golden Residency reference, Dubai’s Golden Visa and Taskeen routes, and Abu Dhabi’s investor route.": "مرجع ۲ میلیون درهمی اقامت طلایی، مسیرهای گلدن ویزا و تسکین دبی، و مسیر سرمایه‌گذار ابوظبی.",
+"DLD total · 2%+2%": "DLD جمعاً · ۲٪+۲٪",
+"The AED 2 million figure is the UAE Golden Residency reference for property investors (ICP), not an automatic approval. Abu Dhabi applies it through its own Residents Office route, with its own documents. Taskeen is a Dubai-only service.": "رقم ۲ میلیون درهم، مرجع اقامت طلایی امارات برای سرمایه‌گذاران ملکی (ICP) است، نه تأیید خودکار. ابوظبی آن را از مسیر دفتر اقامت خودش و با مدارک خودش اجرا می‌کند. تسکین فقط خدمت دبی است."
 },
 "attr": {
 "Your name": "نام شما",
@@ -503,8 +509,8 @@
 "$1 (پیش‌بینی)"
 ],
 [
-"^\\* 1 AED = 0\\.2740 USD \\(fixed peg\\) · 1 AED ≈ ([\\d,]+) Toman \\(bonbast\\.com — updated ([\\d-]+)\\)\\. DLD fee = 4% of the sale value\\. Trustee office and title deed fees are extra\\.$",
-"* هر درهم = 0.2740 دلار (نرخ ثابت) · هر درهم ≈ $1 تومان (bonbast.com — به‌روزرسانی $2). هزینه‌ی DLD برابر ۴٪ ارزش معامله است. هزینه‌ی دفتر ثبت (Trustee) و سند جداگانه است."
+"^\\* 1 AED = 0\\.2740 USD \\(fixed peg\\) · 1 AED ≈ ([\\d,]+) Toman \\(bonbast\\.com — updated ([\\d-]+)\\)\\. Dubai DLD registration = 4% of the sale value in total \\(2% buyer \\+ 2% seller\\)\\. Trustee office and title deed fees are extra\\.$",
+"* هر درهم = 0.2740 دلار (نرخ ثابت) · هر درهم ≈ $1 تومان (bonbast.com — به‌روزرسانی $2). هزینه‌ی ثبت DLD دبی جمعاً ۴٪ ارزش معامله است (۲٪ خریدار + ۲٪ فروشنده). هزینه‌ی دفتر ثبت (Trustee) و سند جداگانه است."
 ],
 [
 "^([+-]?\\d+)% vs market avg$",

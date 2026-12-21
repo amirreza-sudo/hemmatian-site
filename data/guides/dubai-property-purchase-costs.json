@@ -1,22 +1,8 @@
 {
  "slug": "dubai-property-purchase-costs",
  "published": "2026-12-20",
- "reviewed": "2026-12-20",
+ "reviewed": "2026-12-21",
  "sources": [
-  {
-   "name": {
-    "en": "Dubai Land Department — Real estate legislation, fee schedule",
-    "fa": "اداره‌ی اراضی دبی — قوانین املاک، جدول تعرفه‌ها",
-    "ar": "دائرة الأراضي والأملاك — التشريعات العقارية، جدول الرسوم"
-   },
-   "url": "https://rdc.dubailand.gov.ae/Assets/img/Real_Estate_Legislation_en.pdf",
-   "note": {
-    "en": "Registering a real property sale contract: 4% of the sale contract value, shared equally by seller and buyer unless agreed otherwise",
-    "fa": "ثبت قرارداد فروش ملک: ۴٪ ارزش قرارداد؛ مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌شود",
-    "ar": "تسجيل عقد بيع عقار: 4% من قيمة العقد، تُقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
-   },
-   "checked": "2026-12-20"
-  },
   {
    "name": {
     "en": "Federal Tax Authority — FAQ “How will real estate be treated?”",
@@ -58,12 +44,68 @@
     "ar": "العقود الذكية A (البائع والوسيط) وB (المشتري والوسيط) وF (اتفاقية بيع بين البائع والمشتري)"
    },
    "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "DLD — Property sale registration service",
+    "fa": "DLD — خدمت ثبت فروش ملک",
+    "ar": "الدائرة — خدمة تسجيل بيع العقار"
+   },
+   "url": "https://dubailand.gov.ae/en/eservices/property-sale-registration/",
+   "note": {
+    "en": "Seller 2% and buyer 2% of the sale value; fixed fees listed separately (page updated 17 Dec 2026)",
+    "fa": "فروشنده ۲٪ و خریدار ۲٪ ارزش معامله؛ هزینه‌های ثابت جداگانه (به‌روزرسانی ۱۷ دسامبر ۲۰۲۶)",
+    "ar": "البائع 2% والمشتري 2% من قيمة البيع؛ والرسوم الثابتة منفصلة (تحديث 17 ديسمبر 2026)"
+   },
+   "checked": "2026-12-21"
+  },
+  {
+   "name": {
+    "en": "DLD — Registering the initial (off-plan) sale",
+    "fa": "DLD — ثبت فروش اولیه (پیش‌فروش)",
+    "ar": "الدائرة — تسجيل البيع الأولي (على المخطط)"
+   },
+   "url": "https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/",
+   "note": {
+    "en": "Seller 2% and purchaser 2% of the sale value; registered by the developer on Oqood (page updated 17 Dec 2026)",
+    "fa": "فروشنده ۲٪ و خریدار ۲٪ ارزش معامله؛ ثبت توسط سازنده در اوقود (به‌روزرسانی ۱۷ دسامبر ۲۰۲۶)",
+    "ar": "البائع 2% والمشتري 2% من قيمة البيع؛ يسجلها المطوّر عبر أوقود (تحديث 17 ديسمبر 2026)"
+   },
+   "checked": "2026-12-21"
+  },
+  {
+   "name": {
+    "en": "ADREC — Registration fees (Resolution No. 49 of 2018)",
+    "fa": "ADREC — هزینه‌های ثبت (مصوبه‌ی ۴۹ سال ۲۰۱۸)",
+    "ar": "مركز أبوظبي العقاري — رسوم التسجيل (القرار رقم 49 لسنة 2018)"
+   },
+   "url": "https://adrec.gov.ae/en/rules_and_regulations/registration",
+   "note": {
+    "en": "Sale fee set between 1% and 4%, divided equally between seller and buyer unless agreed otherwise",
+    "fa": "هزینه‌ی فروش بین ۱٪ و ۴٪، مگر با توافق دیگر بین فروشنده و خریدار نصف می‌شود",
+    "ar": "رسوم البيع بين 1% و4% تقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
+   },
+   "checked": "2026-12-21"
+  },
+  {
+   "name": {
+    "en": "Modon — Conveyancing fees in Abu Dhabi (12 Nov 2026)",
+    "fa": "Modon — هزینه‌های انتقال ملک در ابوظبی (۱۲ نوامبر ۲۰۲۶)",
+    "ar": "مدن — رسوم نقل الملكية في أبوظبي (12 نوفمبر 2026)"
+   },
+   "url": "https://www.modon.com/real-estate/blog/details/blog/2026/11/12/conveyancing-fees-in-abu-dhabi-what-they-are-and-what-you-pay",
+   "note": {
+    "en": "DARI 2% on price or valuation (higher), 1% each by default; off-plan payer set by developer; Al Reem register moved to ADGM (AccessRP) on 1 Jan 2025",
+    "fa": "DARI ۲٪ بر اساس قیمت یا ارزش‌گذاری (هر کدام بیشتر)، پیش‌فرض ۱٪ هر طرف؛ پرداخت‌کننده‌ی پیش‌فروش را سازنده تعیین می‌کند؛ ثبت الریم از ۱ ژانویه ۲۰۲۵ به ADGM (AccessRP) منتقل شد",
+    "ar": "داري 2% على السعر أو التقييم (الأعلى)، 1% على كل طرف افتراضياً؛ يحدد المطوّر الدافع في البيع على المخطط؛ انتقل سجل الريم إلى سوق أبوظبي العالمي (AccessRP) في 1 يناير 2025"
+   },
+   "checked": "2026-12-21"
   }
  ],
  "text": {
   "en": {
    "title": "Dubai Property Purchase and Ownership Costs: DLD Fee, VAT, Fees | AmirReza Hemmatian",
-   "desc": "What buying and owning property in Dubai costs beyond the price: the 4% DLD fee, VAT on commercial vs residential property, registration and broker fees, mortgage costs, service charges, and company vs personal ownership. Dated official sources.",
+   "desc": "What buying and owning property costs beyond the price: the DLD registration fee (4% total, 2% buyer + 2% seller), Abu Dhabi’s DARI estimate, VAT, broker and running costs.",
    "h1": "Dubai property costs: what you pay beyond the price",
    "short": "Purchase and ownership costs",
    "intro": "The price is the biggest number, but not the only one. This page lists the costs of buying and owning property in Dubai and who sets each of them, with the official source and the date we checked it. Amounts we could not confirm from an official source are described, not guessed.",
@@ -71,12 +113,17 @@
     {
      "id": "purchase",
      "h": "Costs when you buy",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How much</th><th scope=\"col\">Notes</th></tr></thead><tbody><tr><td>DLD registration fee</td><td>4% of the sale value</td><td>DLD’s fee schedule shares it equally between seller and buyer unless agreed otherwise; many contracts put it on the buyer.</td></tr><tr><td>Off-plan initial registration (Oqood)</td><td>AED 540 per unit</td><td>As listed in DLD’s FAQ.</td></tr><tr><td>Trustee office and title deed fees</td><td>Set by the Trustee office and DLD</td><td>Ask for the current amounts when you book the transfer.</td></tr><tr><td>Broker fee</td><td>Agreed in writing</td><td>For a buyer, in Contract B with the broker.</td></tr><tr><td>Mortgage costs</td><td>Set by the bank and DLD</td><td>Bank fees, valuation and DLD registration of the mortgage (a mortgage is not valid unless registered).</td></tr><tr><td>VAT</td><td>Commercial: 5%. Residential: generally exempt</td><td>See below.</td></tr></tbody></table></div>"
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How much</th><th scope=\"col\">Notes</th></tr></thead><tbody><tr><td>DLD registration fee (Dubai)</td><td>4% of the sale value in total</td><td>DLD lists 2% for the buyer and 2% for the seller, for resale and for initial (off-plan) sales. Contracts and developers can allocate it differently.</td></tr><tr><td>Off-plan initial registration (Oqood)</td><td>AED 540 per unit</td><td>As listed in DLD’s FAQ.</td></tr><tr><td>Trustee office and title deed fees</td><td>Set by the Trustee office and DLD</td><td>Ask for the current amounts when you book the transfer.</td></tr><tr><td>Broker fee</td><td>Agreed in writing</td><td>For a buyer, in Contract B with the broker.</td></tr><tr><td>Mortgage costs</td><td>Set by the bank and DLD</td><td>Bank fees, valuation and DLD registration of the mortgage (a mortgage is not valid unless registered).</td></tr><tr><td>VAT</td><td>Commercial: 5%. Residential: generally exempt</td><td>See below.</td></tr></tbody></table></div>"
     },
     {
      "id": "vat",
      "h": "VAT: commercial versus residential",
      "html": "<p>The Federal Tax Authority says sales and leases of commercial property are taxed at the standard 5% rate. Residential property is generally exempt, and the first supply of a residential property within three years of its completion is zero-rated. In practice, buying a new home from a developer does not add VAT to your price, while buying an office or shop does. Whether a business can recover VAT it pays depends on its own VAT registration; ask a tax adviser.</p>"
+    },
+    {
+     "id": "abu-dhabi",
+     "h": "Abu Dhabi works differently",
+     "html": "<ul><li><b>DARI registration:</b> Modon’s conveyancing guide (12 Nov 2026) gives a standard 2% registration fee, calculated by DARI on the price or the valuation, whichever is higher, split 1% and 1% by default unless the parties agree otherwise. ADREC’s fee resolution sets the range at 1% to 4%, divided equally unless agreed otherwise, so treat 2% as a standard estimate.</li><li><b>Off-plan:</b> the DARI registration form asks the developer to state who pays the fee.</li><li><b>Al Reem (ADGM):</b> the island’s register moved to the ADGM Registration Authority on 1 January 2025 and transfers use AccessRP, with their own schedule. Do not apply the DARI or DLD figures there; ask for the applicable fee.</li><li>These are estimates for planning, not confirmed figures for a transaction.</li></ul>"
     },
     {
      "id": "owning",
@@ -91,7 +138,7 @@
     {
      "id": "plan",
      "h": "Plan the cash",
-     "html": "<p>The <a href=\"/#calc\">payment calculator</a> keeps the DLD fee, other fees and any VAT apart from the price and shows what you pay in each calendar year.</p>"
+     "html": "<p>The <a href=\"/#calc\">payment calculator</a> keeps the registration fee (total and your share), other fees and any VAT apart from the price and shows what you pay in each calendar year.</p>"
     }
    ],
    "ctaH": "Talk it through with AmirReza",
@@ -118,7 +165,7 @@
   },
   "fa": {
    "title": "هزینه‌های خرید و مالکیت ملک در دبی: DLD، مالیات بر ارزش افزوده، کارمزدها | امیررضا همتیان",
-   "desc": "هزینه‌های خرید و نگهداری ملک در دبی جدا از قیمت: ۴٪ DLD، مالیات بر ارزش افزوده‌ی ملک تجاری و مسکونی، هزینه‌های ثبت و کمیسیون، هزینه‌های وام، شارژ ساختمان، و مالکیت شخصی یا شرکتی. با منابع رسمی تاریخ‌دار.",
+   "desc": "هزینه‌های خرید و نگهداری ملک جدا از قیمت: هزینه‌ی ثبت DLD (جمعاً ۴٪، ۲٪ خریدار + ۲٪ فروشنده)، برآورد DARI ابوظبی، مالیات بر ارزش افزوده، کمیسیون و هزینه‌های جاری.",
    "h1": "هزینه‌های ملک در دبی: آنچه جدا از قیمت می‌پردازید",
    "short": "هزینه‌های خرید و مالکیت",
    "intro": "قیمت بزرگ‌ترین عدد است، ولی تنها عدد نیست. در این صفحه هزینه‌های خرید و نگهداری ملک در دبی و مرجع تعیین هر کدام، با منبع رسمی و تاریخ بررسی، آمده است. مبلغ‌هایی که از منبع رسمی تأیید نشد توضیح داده شده‌اند، نه حدس زده.",
@@ -126,12 +173,17 @@
     {
      "id": "purchase",
      "h": "هزینه‌های زمان خرید",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">هزینه</th><th scope=\"col\">مقدار</th><th scope=\"col\">توضیح</th></tr></thead><tbody><tr><td>هزینه‌ی ثبت DLD</td><td>۴٪ ارزش معامله</td><td>جدول تعرفه‌ی DLD آن را، مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌کند؛ بسیاری از قراردادها آن را به عهده‌ی خریدار می‌گذارند.</td></tr><tr><td>ثبت اولیه‌ی پیش‌فروش (اوقود)</td><td>۵۴۰ درهم برای هر واحد</td><td>طبق پرسش‌های متداول DLD.</td></tr><tr><td>هزینه‌های دفتر ثبت و سند</td><td>توسط دفتر ثبت و DLD تعیین می‌شود</td><td>مبلغ فعلی را هنگام گرفتن وقت انتقال بپرسید.</td></tr><tr><td>کمیسیون مشاور</td><td>طبق توافق کتبی</td><td>برای خریدار، در قرارداد B با مشاور.</td></tr><tr><td>هزینه‌های وام</td><td>توسط بانک و DLD تعیین می‌شود</td><td>کارمزد بانک، ارزیابی و ثبت رهن در DLD (رهن ثبت‌نشده معتبر نیست).</td></tr><tr><td>مالیات بر ارزش افزوده</td><td>تجاری: ۵٪. مسکونی: معمولاً معاف</td><td>پایین را ببینید.</td></tr></tbody></table></div>"
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">هزینه</th><th scope=\"col\">مقدار</th><th scope=\"col\">توضیح</th></tr></thead><tbody><tr><td>هزینه‌ی ثبت DLD (دبی)</td><td>جمعاً ۴٪ ارزش معامله</td><td>DLD برای فروش مجدد و فروش اولیه (پیش‌فروش)، ۲٪ برای خریدار و ۲٪ برای فروشنده اعلام کرده است. قرارداد و سازنده می‌توانند تقسیم دیگری تعیین کنند.</td></tr><tr><td>ثبت اولیه‌ی پیش‌فروش (اوقود)</td><td>۵۴۰ درهم برای هر واحد</td><td>طبق پرسش‌های متداول DLD.</td></tr><tr><td>هزینه‌های دفتر ثبت و سند</td><td>توسط دفتر ثبت و DLD تعیین می‌شود</td><td>مبلغ فعلی را هنگام گرفتن وقت انتقال بپرسید.</td></tr><tr><td>کمیسیون مشاور</td><td>طبق توافق کتبی</td><td>برای خریدار، در قرارداد B با مشاور.</td></tr><tr><td>هزینه‌های وام</td><td>توسط بانک و DLD تعیین می‌شود</td><td>کارمزد بانک، ارزیابی و ثبت رهن در DLD (رهن ثبت‌نشده معتبر نیست).</td></tr><tr><td>مالیات بر ارزش افزوده</td><td>تجاری: ۵٪. مسکونی: معمولاً معاف</td><td>پایین را ببینید.</td></tr></tbody></table></div>"
     },
     {
      "id": "vat",
      "h": "مالیات بر ارزش افزوده: تجاری در برابر مسکونی",
      "html": "<p>سازمان مالیات فدرال می‌گوید فروش و اجاره‌ی ملک تجاری مشمول نرخ استاندارد ۵٪ است. ملک مسکونی معمولاً معاف است و نخستین عرضه‌ی ملک مسکونی تا سه سال پس از تکمیل، نرخ صفر دارد. در عمل، خرید خانه‌ی نوساز از سازنده مالیات به قیمت اضافه نمی‌کند، ولی خرید دفتر یا مغازه اضافه می‌کند. اینکه یک شرکت بتواند مالیات پرداختی را پس بگیرد به ثبت مالیاتی خودش بستگی دارد؛ از مشاور مالیاتی بپرسید.</p>"
+    },
+    {
+     "id": "abu-dhabi",
+     "h": "ابوظبی متفاوت است",
+     "html": "<ul><li><b>ثبت در DARI:</b> راهنمای انتقال ملک Modon (۱۲ نوامبر ۲۰۲۶) هزینه‌ی استاندارد ثبت را ۲٪ می‌داند که DARI بر اساس قیمت یا ارزش‌گذاری، هر کدام بیشتر باشد، حساب می‌کند و به‌طور پیش‌فرض ۱٪ و ۱٪ تقسیم می‌شود، مگر طرفین توافق دیگری کنند. مصوبه‌ی هزینه‌های ADREC بازه را ۱٪ تا ۴٪ و، مگر با توافق دیگر، نصف‌نصف تعیین کرده؛ پس ۲٪ را برآورد استاندارد بدانید.</li><li><b>پیش‌فروش:</b> در فرم ثبت DARI، سازنده باید مشخص کند چه کسی هزینه را می‌پردازد.</li><li><b>الریم (ADGM):</b> ثبت املاک این جزیره از ۱ ژانویه ۲۰۲۵ به مرجع ثبت ADGM منتقل شده و انتقال‌ها با AccessRP و جدول هزینه‌ی خودش انجام می‌شود. عددهای DARI یا DLD را آنجا به کار نبرید؛ هزینه‌ی مربوط را بپرسید.</li><li>این‌ها برآورد برای برنامه‌ریزی است، نه عدد تأییدشده‌ی یک معامله.</li></ul>"
     },
     {
      "id": "owning",
@@ -146,7 +198,7 @@
     {
      "id": "plan",
      "h": "برنامه‌ریزی پول",
-     "html": "<p><a href=\"/#calc\">ماشین‌حساب پرداخت</a> هزینه‌ی DLD، سایر هزینه‌ها و مالیات را جدا از قیمت نگه می‌دارد و نشان می‌دهد در هر سال میلادی چقدر می‌پردازید.</p>"
+     "html": "<p><a href=\"/#calc\">ماشین‌حساب پرداخت</a> هزینه‌ی ثبت (جمع و سهم شما)، سایر هزینه‌ها و مالیات را جدا از قیمت نگه می‌دارد و نشان می‌دهد در هر سال میلادی چقدر می‌پردازید.</p>"
     }
    ],
    "ctaH": "با امیررضا صحبت کنید",
@@ -173,7 +225,7 @@
   },
   "ar": {
    "title": "تكاليف شراء العقار وتملكه في دبي: رسوم الدائرة والضريبة والرسوم | أمير رضا همتيان",
-   "desc": "ما تكلفة شراء العقار وتملكه في دبي بعد السعر: رسوم الدائرة 4%، الضريبة على التجاري مقابل السكني، رسوم التسجيل والوساطة، تكاليف الرهن، رسوم الخدمات، والتملك الشخصي أو عبر شركة. مصادر رسمية مؤرخة.",
+   "desc": "تكاليف شراء العقار وتملكه بعد السعر: رسوم تسجيل الدائرة (4% إجمالاً، 2% المشتري + 2% البائع)، تقدير داري في أبوظبي، الضريبة، الوساطة والتكاليف الجارية.",
    "h1": "تكاليف العقار في دبي: ما تدفعه بعد السعر",
    "short": "تكاليف الشراء والتملك",
    "intro": "السعر هو الرقم الأكبر لكنه ليس الوحيد. تعرض هذه الصفحة تكاليف شراء العقار وتملكه في دبي ومن يحدد كلاً منها، مع المصدر الرسمي وتاريخ المراجعة. المبالغ التي لم نؤكدها من مصدر رسمي موصوفة لا مقدّرة.",
@@ -181,12 +233,17 @@
     {
      "id": "purchase",
      "h": "تكاليف عند الشراء",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">التكلفة</th><th scope=\"col\">المقدار</th><th scope=\"col\">ملاحظات</th></tr></thead><tbody><tr><td>رسوم تسجيل الدائرة</td><td>4% من قيمة البيع</td><td>يقسمها جدول رسوم الدائرة مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك؛ وكثير من العقود تضعها على المشتري.</td></tr><tr><td>التسجيل المبدئي على المخطط (أوقود)</td><td>540 درهماً للوحدة</td><td>كما في الأسئلة الشائعة للدائرة.</td></tr><tr><td>رسوم أمين التسجيل وسند الملكية</td><td>يحددها مكتب الأمين والدائرة</td><td>اسأل عن المبالغ الحالية عند حجز موعد النقل.</td></tr><tr><td>عمولة الوسيط</td><td>باتفاق مكتوب</td><td>للمشتري، في العقد B مع الوسيط.</td></tr><tr><td>تكاليف الرهن</td><td>يحددها البنك والدائرة</td><td>رسوم البنك والتقييم وتسجيل الرهن لدى الدائرة (لا يصح الرهن ما لم يُسجَّل).</td></tr><tr><td>ضريبة القيمة المضافة</td><td>التجاري: 5%. السكني: معفى عموماً</td><td>انظر أدناه.</td></tr></tbody></table></div>"
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">التكلفة</th><th scope=\"col\">المقدار</th><th scope=\"col\">ملاحظات</th></tr></thead><tbody><tr><td>رسوم تسجيل الدائرة (دبي)</td><td>4% من قيمة البيع إجمالاً</td><td>تذكر الدائرة 2% على المشتري و2% على البائع، في إعادة البيع وفي البيع الأولي (على المخطط). ويمكن للعقود والمطورين توزيعها بشكل مختلف.</td></tr><tr><td>التسجيل المبدئي على المخطط (أوقود)</td><td>540 درهماً للوحدة</td><td>كما في الأسئلة الشائعة للدائرة.</td></tr><tr><td>رسوم أمين التسجيل وسند الملكية</td><td>يحددها مكتب الأمين والدائرة</td><td>اسأل عن المبالغ الحالية عند حجز موعد النقل.</td></tr><tr><td>عمولة الوسيط</td><td>باتفاق مكتوب</td><td>للمشتري، في العقد B مع الوسيط.</td></tr><tr><td>تكاليف الرهن</td><td>يحددها البنك والدائرة</td><td>رسوم البنك والتقييم وتسجيل الرهن لدى الدائرة (لا يصح الرهن ما لم يُسجَّل).</td></tr><tr><td>ضريبة القيمة المضافة</td><td>التجاري: 5%. السكني: معفى عموماً</td><td>انظر أدناه.</td></tr></tbody></table></div>"
     },
     {
      "id": "vat",
      "h": "الضريبة: التجاري مقابل السكني",
      "html": "<p>تقول الهيئة الاتحادية للضرائب إن بيع وتأجير العقار التجاري يخضعان للنسبة القياسية 5%. والعقار السكني معفى عموماً، والتوريد الأول لعقار سكني خلال ثلاث سنوات من إنجازه بنسبة صفر. عملياً، شراء منزل جديد من مطوّر لا يضيف ضريبة على السعر، بينما شراء مكتب أو محل يضيفها. واسترداد الشركة للضريبة المدفوعة يعتمد على تسجيلها الضريبي؛ استشر مستشاراً ضريبياً.</p>"
+    },
+    {
+     "id": "abu-dhabi",
+     "h": "أبوظبي تعمل بشكل مختلف",
+     "html": "<ul><li><b>التسجيل عبر داري:</b> يذكر دليل نقل الملكية من مدن (12 نوفمبر 2026) رسوم تسجيل معيارية 2% تحتسبها داري على السعر أو التقييم أيهما أعلى، وتقسم 1% و1% افتراضياً ما لم يتفق الطرفان على غير ذلك. ويحدد قرار رسوم مركز أبوظبي العقاري النطاق بين 1% و4% مناصفة ما لم يُتفق على غير ذلك، فاعتبر 2% تقديراً معيارياً.</li><li><b>على المخطط:</b> يطلب نموذج تسجيل داري من المطوّر تحديد من يدفع الرسوم.</li><li><b>الريم (سوق أبوظبي العالمي):</b> انتقل سجل الجزيرة إلى سلطة التسجيل في سوق أبوظبي العالمي في 1 يناير 2025، وتتم عمليات النقل عبر AccessRP بجدولها الخاص. لا تطبّق أرقام داري أو الدائرة هناك؛ اسأل عن الرسوم المنطبقة.</li><li>هذه تقديرات للتخطيط وليست أرقاماً مؤكدة لمعاملة.</li></ul>"
     },
     {
      "id": "owning",
@@ -201,7 +258,7 @@
     {
      "id": "plan",
      "h": "خطّط للنقد",
-     "html": "<p>تُبقي <a href=\"/#calc\">حاسبة الدفعات</a> رسوم الدائرة والرسوم الأخرى والضريبة منفصلة عن السعر وتعرض ما تدفعه في كل سنة ميلادية.</p>"
+     "html": "<p>تُبقي <a href=\"/#calc\">حاسبة الدفعات</a> رسوم التسجيل (الإجمالي وحصتك) والرسوم الأخرى والضريبة منفصلة عن السعر وتعرض ما تدفعه في كل سنة ميلادية.</p>"
     }
    ],
    "ctaH": "ناقش خطتك مع أمير رضا",
