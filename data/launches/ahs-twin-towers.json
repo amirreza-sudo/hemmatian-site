@@ -711,5 +711,101 @@
    "fa": "Twin Crown، دو برج · ۱۴٬۳۲۱ تا ۲۰٬۴۲۳ فوت",
    "ar": "Twin Crown، البرجان · 14,321 – 20,423 قدم"
   }
- ]
+ ],
+ "calc": {
+  "emirate": "dubai",
+  "regime": "dld",
+  "buyerSharePct": 100,
+  "buyerShareSource": "AHS payment plan: \u201c20% + 4% DLD\u201d on signing",
+  "mode": "offplan",
+  "vat": true,
+  "startPrice": 4780000,
+  "startPriceDate": "2026-11-26",
+  "startPriceNote": {
+   "en": "Smallest office “from” price in the AHS availability guide of 26 Nov 2026 — an editable estimate, not a quote or confirmed availability.",
+   "fa": "قیمت «از» کوچک‌ترین دفتر در راهنمای واحدهای AHS، ۲۶ نوامبر ۲۰۲۶ — برآوردی قابل ویرایش، نه پیشنهاد قیمت یا تأیید موجودی.",
+   "ar": "سعر «ابتداءً من» لأصغر مكتب في دليل وحدات AHS بتاريخ 26 نوفمبر 2026 — تقدير قابل للتعديل، لا عرض سعر ولا تأكيد توفر."
+  },
+  "plans": [
+   {
+    "id": "ahs",
+    "name": {
+     "en": "AHS Twin Towers — availability guide, 26 Nov 2026",
+     "fa": "AHS Twin Towers — راهنمای واحدها، ۲۶ نوامبر ۲۰۲۶",
+     "ar": "أبراج AHS التوأم — دليل الوحدات، 26 نوفمبر 2026"
+    },
+    "feeRow": 1,
+    "rows": [
+     [
+      "booking",
+      "o",
+      0,
+      5,
+      {
+       "en": "Reservation",
+       "fa": "رزرو",
+       "ar": "الحجز"
+      }
+     ],
+     [
+      "other",
+      "t",
+      "",
+      20,
+      {
+       "en": "On signing the sale agreement",
+       "fa": "هنگام امضای قرارداد",
+       "ar": "عند توقيع اتفاقية البيع"
+      }
+     ],
+     [
+      "inst",
+      "m",
+      "2027-04",
+      5,
+      null
+     ],
+     [
+      "inst",
+      "m",
+      "2027-07",
+      5,
+      null
+     ],
+     [
+      "inst",
+      "m",
+      "2027-10",
+      5,
+      null
+     ],
+     [
+      "inst",
+      "m",
+      "2028-01",
+      5,
+      null
+     ],
+     [
+      "inst",
+      "m",
+      "2028-04",
+      5,
+      null
+     ],
+     [
+      "handover",
+      "m",
+      "2028-06",
+      50,
+      {
+       "en": "Handover (30 June 2028)",
+       "fa": "تحویل (۳۰ ژوئن ۲۰۲۸)",
+       "ar": "التسليم (30 يونيو 2028)"
+      }
+     ]
+    ]
+   }
+  ]
+ }
 }

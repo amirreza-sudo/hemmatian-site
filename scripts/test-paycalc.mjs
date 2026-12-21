@@ -99,5 +99,26 @@ eq('AHS: DLD on signing line (TBD), not in 2027', [aed(r.years[0].fees), aed(r.t
 eq('AHS: cash = price + 4% + 5% VAT', aed(r.totals.cash), 4780000 + 191200 + 239000);
 eq('fee row out of range -> error', keys(P.compute({ mode: 'exact', price: 1e6, items: [items[0]], fees: { dldPct: 4, dldWhen: 'row:5' }, today: 0 }).errors).includes('badFeeRow'), true);
 
+
+// 11) Registration fee model: total for all parties vs buyer's share (no double counting)
+const ref2m = { price: 2000000, items: [{ kind: 'booking', when: { t: 'm', v: M('2027-01') }, pct: 100 }], today: M('2026-12') };
+const regRun = f => P.compute({ mode: 'exact', ...ref2m, fees: f });
+r = regRun({ regPct: 4, buyerSharePct: 50, regWhen: 'booking', otherAed: 0 });
+eq('Dubai DLD standard: AED 2M -> total 80,000, buyer share 40,000', [aed(r.totals.regTotal), aed(r.totals.regBuyer)], [80000, 40000]);
+eq('Dubai: only buyer share is in cash', aed(r.totals.cash), 2040000);
+r = regRun({ regPct: 2, buyerSharePct: 50, regWhen: 'booking', otherAed: 0 });
+eq('Abu Dhabi DARI standard: AED 2M -> total 40,000, buyer share 20,000', [aed(r.totals.regTotal), aed(r.totals.regBuyer)], [40000, 20000]);
+r = regRun({ regPct: 4, buyerSharePct: 100, regWhen: 'booking', otherAed: 0 });
+eq('override: contract puts all 4% on buyer -> 80,000', aed(r.totals.regBuyer), 80000);
+r = regRun({ regPct: 4, buyerSharePct: 50, regWhen: 'booking', otherAed: 4000 });
+eq('other fees separate, not added to registration', [aed(r.totals.regBuyer), aed(r.totals.other), aed(r.totals.fees)], [40000, 4000, 44000]);
+r = regRun({ regPct: 4, buyerSharePct: 50, regWhen: 'booking', otherAed: 0, vatPct: 5 });
+eq('VAT only on price instalments, not on registration', aed(r.totals.vat), 100000);
+r = regRun({ regPct: 4, buyerSharePct: 50, regWhen: 'none', otherAed: 4000 });
+eq('registration left out -> 0 (and other fees too)', [aed(r.totals.regTotal), aed(r.totals.fees)], [0, 0]);
+r = regRun({ regPct: '', buyerSharePct: 50, regWhen: 'booking' });
+eq('ADGM manual field empty -> 0, not a guessed figure', aed(r.totals.regTotal), 0);
+eq('buyer share 120% -> error', keys(regRun({ regPct: 4, buyerSharePct: 120, regWhen: 'booking' }).errors).includes('badPct'), true);
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

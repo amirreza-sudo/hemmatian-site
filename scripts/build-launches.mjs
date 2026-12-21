@@ -125,6 +125,7 @@ function budgetLabel([a, b], l) {
   return `${m(a)} – ${m(b)}`;
 }
 
+
 function page(d, l) {
   const u = UI[l], n = tr(d.name, l);
   const url = `${SITE}${PFX[l]}/launches/${d.slug}/`;
@@ -363,4 +364,16 @@ for (const l of ['fa', 'ar']) {
   }
   fs.writeFileSync(path.join(ROOT, 'launches', 'data.json'), JSON.stringify(all));
   console.log(`[launches] launches/data.json: ${all.length} launches`);
+}
+
+// calculator presets (js/paycalc.js reads /launches/calc.json): only open launches that carry dated, documented "calc" inputs
+{
+  const out = [];
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    if (!d.calc || !(Date.now() < Date.parse(d.campaignEnd))) continue;
+    out.push({ slug: d.slug, name: d.short || d.name, ...d.calc });
+  }
+  fs.writeFileSync(path.join(ROOT, 'launches', 'calc.json'), JSON.stringify(out));
+  console.log(`[launches] launches/calc.json: ${out.length} active calculator presets`);
 }

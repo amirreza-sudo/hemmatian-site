@@ -83,10 +83,15 @@
     if (!(price > 0) || !isFinite(price)) { msgs.errors.push(['badPrice']); return { ok: false, errors: msgs.errors, warnings: msgs.warnings }; }
     var priceF = toFils(price);
     var fees = input.fees || {};
-    var vatPct = num(fees.vatPct) || 0, otherOff = fees.dldWhen === 'none', dldPct = fees.dldWhen === 'none' ? 0 : (isNaN(num(fees.dldPct)) ? 0 : num(fees.dldPct));
+    // registration: regPct = total fee for all parties (e.g. Dubai DLD 4%), buyerSharePct = buyer's part of it (DLD lists 2% + 2% -> 50)
+    var when = fees.regWhen || fees.dldWhen;
+    var vatPct = num(fees.vatPct) || 0, otherOff = when === 'none';
+    var regPct = when === 'none' ? 0 : (isNaN(num(fees.regPct != null ? fees.regPct : fees.dldPct)) ? 0 : num(fees.regPct != null ? fees.regPct : fees.dldPct));
+    var share = fees.buyerSharePct == null || fees.buyerSharePct === '' ? 100 : num(fees.buyerSharePct);
     var otherF = otherOff ? 0 : toFils(num(fees.otherAed) || 0);
     if (vatPct < 0 || vatPct > 100) msgs.errors.push(['badPct', 'vat']);
-    if (dldPct < 0 || dldPct > 100) msgs.errors.push(['badPct', 'dld']);
+    if (regPct < 0 || regPct > 100) msgs.errors.push(['badPct', 'dld']);
+    if (!(share >= 0 && share <= 100)) msgs.errors.push(['badPct', 'share']);
     if (otherF < 0) msgs.errors.push(['negative', 'other']);
 
     var bookings = 0, handovers = 0, hoKey = null, bookKey = null;
@@ -132,8 +137,9 @@
     if (roundingF !== 0) msgs.warnings.push(['rounding', roundingF]);
 
     // fees and VAT, kept apart from principal
-    var dldF = Math.round(priceF * dldPct / 100);
-    var feeRow = String(fees.dldWhen || '').indexOf('row:') === 0 ? +String(fees.dldWhen).slice(4) : null;
+    var regTotalF = Math.round(priceF * regPct / 100);
+    var dldF = Math.round(regTotalF * (share >= 0 && share <= 100 ? share : 0) / 100);   // buyer's share only
+    var feeRow = String(when || '').indexOf('row:') === 0 ? +String(when).slice(4) : null;
     if (feeRow != null && !rows[feeRow]) { msgs.errors.push(['badFeeRow']); feeRow = null; }
     rows.forEach(function (r) {
       r.vat = Math.round(r.fils * vatPct / 100);
@@ -173,7 +179,7 @@
       priceF: priceF, rows: timed, tbd: tbd, years: years,
       totals: {
         scheduled: schedF, unallocated: unallocF, rounding: roundingF, pctSum: round4(pctSum),
-        dld: dldF, other: otherF, vat: rows.reduce(function (s, r) { return s + r.vat; }, 0),
+        dld: dldF, regTotal: regTotalF, regBuyer: dldF, other: otherF, vat: rows.reduce(function (s, r) { return s + r.vat; }, 0),
         fees: dldF + otherF, cash: schedF + dldF + otherF + rows.reduce(function (s, r) { return s + r.vat; }, 0),
         tbdPrincipal: tbd.reduce(function (s, r) { return s + r.fils; }, 0), tbdFees: tbd.reduce(function (s, r) { return s + r.fee + r.vat; }, 0)
       },
@@ -194,7 +200,9 @@
   if (['en', 'fa', 'ar'].indexOf(LANG) < 0) LANG = 'en';
   var T = {
     en: {
-      quick: 'Quick estimate', exact: 'Exact developer schedule',
+      quick: 'Quick estimate',
+      project: 'Project (optional)', projNone: 'Custom — no project', priceNote: 'Editable estimate', emirate: 'Emirate', eDXB: 'Dubai', eAUH: 'Abu Dhabi', regime: 'Registration system', rDLD: 'DLD — Dubai Land Department', rDARI: 'DARI / ADREC — Abu Dhabi standard', rADGM: 'ADGM — AccessRP (Al Reem); enter the figure yourself', rUnk: 'Not sure — show a standard estimate', pmode: 'Property', mReady: 'Ready / resale', mOff: 'Off-plan', regPct: 'Registration fee, total for all parties (%)', share: 'Buyer’s share of that fee (%)', shareHint: 'Change it if your contract or the developer says otherwise', reset: 'Reset to standard', regWhen: 'Buyer’s registration share paid', regTotalC: 'Registration — total, all parties', regBuyerC: 'Your share (buyer)', otherHint: 'Trustee, admin or NOC fees you were quoted. Do not include the registration % here.',
+  nDLD: 'Standard Dubai estimate: DLD lists 2% for the buyer and 2% for the seller (4% total) on its sale and initial-sale registration services.', nDARI: 'Standard Abu Dhabi estimate: 2% total on DARI, on the price or valuation, whichever is higher; 1% each by default. The legal range is 1–4%. On off-plan sales the developer states who pays.', nADGM: 'ADGM (AccessRP) follows its own fee schedule, basis and payer. No standard figure is used: enter it from the schedule that applies to your transaction.', nUnk: 'Standard estimate only — the registration system for this property is not confirmed.', needManual: 'Enter the AccessRP registration figure to include it.', exact: 'Exact developer schedule',
       quickHint: 'Enter the plan as the developer described it. Nothing is changed or added for you.',
       exactHint: 'Copy the schedule from the developer’s payment plan or your sale agreement, line by line.',
       price: 'Property price (AED)', bookPct: 'Booking payment (%)', bookDate: 'Booking month', hoPct: 'Handover payment (%)', hoDate: 'Expected handover month', hoDateHint: 'Leave empty if not confirmed',
@@ -225,6 +233,7 @@
         overAllocated: 'The schedule adds up to {0}% — AED {1} more than the price. Check the percentages.', negative: 'Amounts cannot be negative ({0}).', badFeeRow: 'The line chosen for the DLD fee no longer exists.'
       },
       w: {
+        needManual: 'Enter the AccessRP registration figure to include it.',
         outOfOrder: 'Line {0} is earlier than the line above it. The schedule below is shown in date order.',
         afterHandover: 'Some instalments fall after the handover month. Check the plan; they are marked “after handover”.',
         hasTbd: 'Some payments have no confirmed date. They are counted in the totals but not in any year.',
@@ -232,10 +241,12 @@
         rounding: 'Rounding the percentages to the fil changes the total by AED {0}.',
         evenEstimate: 'Even estimate: {1} instalments of {0}% each. This is a calculation, not the developer’s plan.'
       },
-      fields: { booking: 'booking', handover: 'handover', first: 'first instalment', last: 'last instalment', instalment: 'instalment', vat: 'VAT', dld: 'DLD fee', other: 'other fees' }
+      fields: { booking: 'booking', handover: 'handover', first: 'first instalment', last: 'last instalment', instalment: 'instalment', vat: 'VAT', dld: 'registration fee', share: 'buyer share', other: 'other fees' }
     },
     fa: {
-      quick: 'برآورد سریع', exact: 'برنامه‌ی دقیق سازنده',
+      quick: 'برآورد سریع',
+      project: 'پروژه (اختیاری)', projNone: 'دلخواه — بدون پروژه', priceNote: 'برآورد قابل ویرایش', emirate: 'امارت', eDXB: 'دبی', eAUH: 'ابوظبی', regime: 'سامانه‌ی ثبت', rDLD: 'DLD — اداره‌ی اراضی دبی', rDARI: 'DARI / ADREC — استاندارد ابوظبی', rADGM: 'ADGM — AccessRP (الریم)؛ عدد را خودتان وارد کنید', rUnk: 'مطمئن نیستم — برآورد استاندارد نشان بده', pmode: 'نوع ملک', mReady: 'آماده / دست‌دوم', mOff: 'پیش‌فروش', regPct: 'هزینه‌ی ثبت، جمع برای همه‌ی طرفین (٪)', share: 'سهم خریدار از این هزینه (٪)', shareHint: 'اگر قرارداد یا سازنده چیز دیگری گفته، تغییرش دهید', reset: 'بازگشت به استاندارد', regWhen: 'زمان پرداخت سهم خریدار از هزینه‌ی ثبت', regTotalC: 'هزینه‌ی ثبت — جمع همه‌ی طرفین', regBuyerC: 'سهم شما (خریدار)', otherHint: 'هزینه‌های دفتر ثبت، اداری یا NOC که به شما اعلام شده. درصد ثبت را اینجا وارد نکنید.',
+  nDLD: 'برآورد استاندارد دبی: DLD در خدمات ثبت فروش و فروش اولیه، ۲٪ برای خریدار و ۲٪ برای فروشنده (جمعاً ۴٪) اعلام کرده است.', nDARI: 'برآورد استاندارد ابوظبی: جمعاً ۲٪ در DARI، بر اساس قیمت یا ارزش‌گذاری، هر کدام بیشتر باشد؛ به‌طور پیش‌فرض ۱٪ برای هر طرف. بازه‌ی قانونی ۱ تا ۴٪ است. در پیش‌فروش، سازنده مشخص می‌کند چه کسی می‌پردازد.', nADGM: 'ADGM (AccessRP) جدول هزینه، مبنا و پرداخت‌کننده‌ی خودش را دارد. هیچ عدد استانداردی استفاده نمی‌شود: عدد را از جدول مربوط به معامله‌ی خودتان وارد کنید.', nUnk: 'فقط برآورد استاندارد — سامانه‌ی ثبت این ملک تأیید نشده است.', needManual: 'برای حساب شدن، عدد ثبت AccessRP را وارد کنید.', exact: 'برنامه‌ی دقیق سازنده',
       quickHint: 'برنامه را همان‌طور که سازنده گفته وارد کنید. چیزی برایتان تغییر یا اضافه نمی‌شود.',
       exactHint: 'برنامه را خط به خط از طرح پرداخت سازنده یا قرارداد خریدتان وارد کنید.',
       price: 'قیمت ملک (درهم)', bookPct: 'پرداخت رزرو (٪)', bookDate: 'ماه رزرو', hoPct: 'پرداخت تحویل (٪)', hoDate: 'ماه پیش‌بینی‌شده‌ی تحویل', hoDateHint: 'اگر قطعی نیست خالی بگذارید',
@@ -266,6 +277,7 @@
         overAllocated: 'جمع برنامه {0}٪ است — {1} درهم بیشتر از قیمت. درصدها را بررسی کنید.', negative: 'مبلغ نمی‌تواند منفی باشد ({0}).', badFeeRow: 'خطی که برای هزینه‌ی DLD انتخاب شده دیگر وجود ندارد.'
       },
       w: {
+        needManual: 'برای حساب شدن، عدد ثبت AccessRP را وارد کنید.',
         outOfOrder: 'خط {0} از خط بالایی‌اش زودتر است. برنامه‌ی پایین به ترتیب تاریخ نشان داده شده.',
         afterHandover: 'بعضی اقساط بعد از ماه تحویل هستند. طرح را بررسی کنید؛ با برچسب «بعد از تحویل» آمده‌اند.',
         hasTbd: 'بعضی پرداخت‌ها تاریخ قطعی ندارند. در جمع کل حساب شده‌اند ولی در هیچ سالی نه.',
@@ -273,10 +285,12 @@
         rounding: 'گرد کردن درصدها به فلس، جمع را {0} درهم تغییر می‌دهد.',
         evenEstimate: 'برآورد مساوی: {1} قسط، هر کدام {0}٪. این یک محاسبه است، نه طرح سازنده.'
       },
-      fields: { booking: 'رزرو', handover: 'تحویل', first: 'اولین قسط', last: 'آخرین قسط', instalment: 'قسط', vat: 'مالیات', dld: 'هزینه‌ی DLD', other: 'سایر هزینه‌ها' }
+      fields: { booking: 'رزرو', handover: 'تحویل', first: 'اولین قسط', last: 'آخرین قسط', instalment: 'قسط', vat: 'مالیات', dld: 'هزینه‌ی ثبت', share: 'سهم خریدار', other: 'سایر هزینه‌ها' }
     },
     ar: {
-      quick: 'تقدير سريع', exact: 'جدول المطوّر الدقيق',
+      quick: 'تقدير سريع',
+      project: 'المشروع (اختياري)', projNone: 'مخصص — بدون مشروع', priceNote: 'تقدير قابل للتعديل', emirate: 'الإمارة', eDXB: 'دبي', eAUH: 'أبوظبي', regime: 'نظام التسجيل', rDLD: 'دائرة الأراضي والأملاك في دبي', rDARI: 'داري / مركز أبوظبي العقاري — المعيار في أبوظبي', rADGM: 'سوق أبوظبي العالمي — AccessRP (الريم)؛ أدخل الرقم بنفسك', rUnk: 'غير متأكد — اعرض تقديراً معيارياً', pmode: 'العقار', mReady: 'جاهز / إعادة بيع', mOff: 'على المخطط', regPct: 'رسوم التسجيل، الإجمالي لكل الأطراف (%)', share: 'حصة المشتري من هذه الرسوم (%)', shareHint: 'غيّرها إذا نص العقد أو المطوّر على غير ذلك', reset: 'العودة إلى المعيار', regWhen: 'موعد دفع حصة المشتري من التسجيل', regTotalC: 'التسجيل — الإجمالي لكل الأطراف', regBuyerC: 'حصتك (المشتري)', otherHint: 'رسوم أمين التسجيل أو الإدارية أو عدم الممانعة المعلنة لك. لا تُدخل نسبة التسجيل هنا.',
+  nDLD: 'تقدير معياري لدبي: تذكر الدائرة في خدمتي تسجيل البيع والبيع الأولي 2% على المشتري و2% على البائع (4% إجمالاً).', nDARI: 'تقدير معياري لأبوظبي: 2% إجمالاً عبر داري، على السعر أو التقييم أيهما أعلى؛ 1% على كل طرف افتراضياً. والنطاق القانوني 1–4%. في البيع على المخطط يحدد المطوّر من يدفع.', nADGM: 'لسوق أبوظبي العالمي (AccessRP) جدول رسوم وأساس ودافع خاص به. لا يُستخدم رقم معياري: أدخله من الجدول المنطبق على معاملتك.', nUnk: 'تقدير معياري فقط — نظام التسجيل لهذا العقار غير مؤكد.', needManual: 'أدخل رقم تسجيل AccessRP لاحتسابه.', exact: 'جدول المطوّر الدقيق',
       quickHint: 'أدخل الخطة كما وصفها المطوّر. لا يُغيَّر أو يُضاف شيء نيابة عنك.',
       exactHint: 'انسخ الجدول سطراً سطراً من خطة سداد المطوّر أو من اتفاقية البيع.',
       price: 'سعر العقار (درهم)', bookPct: 'دفعة الحجز (%)', bookDate: 'شهر الحجز', hoPct: 'دفعة التسليم (%)', hoDate: 'شهر التسليم المتوقع', hoDateHint: 'اتركه فارغاً إن لم يتأكد',
@@ -307,6 +321,7 @@
         overAllocated: 'مجموع الجدول {0}% — أي {1} درهم أكثر من السعر. راجع النسب.', negative: 'لا يمكن أن تكون المبالغ سالبة ({0}).', badFeeRow: 'السطر المختار لرسوم الدائرة لم يعد موجوداً.'
       },
       w: {
+        needManual: 'أدخل رقم تسجيل AccessRP لاحتسابه.',
         outOfOrder: 'السطر {0} أبكر من السطر الذي فوقه. يظهر الجدول أدناه مرتباً حسب التاريخ.',
         afterHandover: 'بعض الأقساط بعد شهر التسليم. راجع الخطة؛ هي معلَّمة «بعد التسليم».',
         hasTbd: 'بعض الدفعات بلا تاريخ مؤكد. محسوبة في الإجمالي وليست في أي سنة.',
@@ -314,23 +329,13 @@
         rounding: 'تقريب النسب إلى الفلس يغيّر الإجمالي بمقدار {0} درهم.',
         evenEstimate: 'تقدير متساوٍ: {1} أقساط بنسبة {0}% لكل منها. هذا حساب وليس خطة المطوّر.'
       },
-      fields: { booking: 'الحجز', handover: 'التسليم', first: 'القسط الأول', last: 'القسط الأخير', instalment: 'القسط', vat: 'الضريبة', dld: 'رسوم الدائرة', other: 'رسوم أخرى' }
+      fields: { booking: 'الحجز', handover: 'التسليم', first: 'القسط الأول', last: 'القسط الأخير', instalment: 'القسط', vat: 'الضريبة', dld: 'رسوم التسجيل', share: 'حصة المشتري', other: 'رسوم أخرى' }
     }
   }[LANG];
 
-  /* Published plans (verified, dated). Edit only from developer material with a date. */
-  var PRESETS = [
-    { id: 'ahs', dld: 'row:1', vat: true, name: { en: 'AHS Twin Towers — availability guide, 26 Nov 2026', fa: 'AHS Twin Towers — راهنمای واحدها، ۲۶ نوامبر ۲۰۲۶', ar: 'أبراج AHS التوأم — دليل الوحدات، 26 نوفمبر 2026' },
-      rows: [['booking', 'o', 0, 5, { en: 'Reservation', fa: 'رزرو', ar: 'الحجز' }], ['other', 't', '', 20, { en: 'On signing the sale agreement', fa: 'هنگام امضای قرارداد', ar: 'عند توقيع اتفاقية البيع' }],
-        ['inst', 'm', '2027-04', 5, null], ['inst', 'm', '2027-07', 5, null], ['inst', 'm', '2027-10', 5, null], ['inst', 'm', '2028-01', 5, null], ['inst', 'm', '2028-04', 5, null],
-        ['handover', 'm', '2028-06', 50, { en: 'Handover (30 June 2028)', fa: 'تحویل (۳۰ ژوئن ۲۰۲۸)', ar: 'التسليم (30 يونيو 2028)' }]] },
-    { id: 'rkA', vat: true, name: { en: 'Rockefeller Business Tower — Plan A, developer catalog Dec 2026', fa: 'برج راکفلر — طرح A، کاتالوگ سازنده دسامبر ۲۰۲۶', ar: 'برج روكفلر — الخطة A، كتالوج المطوّر ديسمبر 2026' },
-      rows: [['booking', 'o', 0, 10, null], ['inst', 'o', 1, 10, null], ['inst', 'o', 15, 5, null], ['inst', 'o', 21, 5, null], ['inst', 'o', 27, 5, null], ['inst', 'o', 33, 5, null], ['inst', 'o', 39, 5, null], ['inst', 'o', 45, 5, null],
-        ['handover', 'q', '2031-Q2', 50, { en: 'Handover (expected Q2 2031)', fa: 'تحویل (پیش‌بینی: سه‌ماهه‌ی دوم ۲۰۳۱)', ar: 'التسليم (متوقع الربع الثاني 2031)' }]] },
-    { id: 'rkB', vat: true, name: { en: 'Rockefeller Business Tower — Plan B, developer catalog Dec 2026', fa: 'برج راکفلر — طرح B، کاتالوگ سازنده دسامبر ۲۰۲۶', ar: 'برج روكفلر — الخطة B، كتالوج المطوّر ديسمبر 2026' },
-      rows: [['booking', 'o', 0, 20, null], ['inst', 'o', 15, 5, null], ['inst', 'o', 21, 5, null], ['inst', 'o', 27, 5, null], ['inst', 'o', 33, 5, null], ['inst', 'o', 39, 5, null], ['inst', 'o', 45, 5, null],
-        ['handover', 'q', '2031-Q2', 50, { en: 'Handover (expected Q2 2031)', fa: 'تحویل (پیش‌بینی: سه‌ماهه‌ی دوم ۲۰۳۱)', ar: 'التسليم (متوقع الربع الثاني 2031)' }]] }
-  ];
+  /* Presets come only from /launches/calc.json (built from data/launches/*.json: open launches with dated, documented inputs). */
+  var PROJECTS = [], PRESETS = [];
+  var STD = { dubai: { dld: 4, unknown: 4, share: 50 }, abudhabi: { dari: 2, adgm: null, unknown: 2, share: 50 } };   // standard estimates; see FEES notes
 
   var el = document.getElementById('paycalc');
   if (!el) return;
@@ -343,7 +348,7 @@
   var now = new Date(); var thisMonth = now.getFullYear() * 12 + now.getMonth();
   var defBook = monthStr(thisMonth + 1);
 
-  function field(id, label, input, hint) { return '<div class="pcx-f"><label for="' + id + '">' + esc(label) + '</label>' + input + (hint ? '<small id="' + id + '-h">' + esc(hint) + '</small>' : '') + '</div>'; }
+  function field(id, label, input, hint) { return '<div class="pcx-f"><label for="' + id + '">' + esc(label) + '</label>' + input + (hint && hint.trim() ? '<small id="' + id + '-h">' + esc(hint) + '</small>' : '') + '</div>'; }
   function inp(id, type, val, extra) { return '<input id="' + id + '" name="' + id + '" type="' + type + '" value="' + esc(val == null ? '' : val) + '"' + (extra || '') + '>'; }
   function sel(id, opts, v) { return '<select id="' + id + '" name="' + id + '">' + opts.map(function (o) { return '<option value="' + o[0] + '"' + (String(o[0]) === String(v) ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('') + '</select>'; }
   var NUM = ' inputmode="decimal" step="any" min="0"';
@@ -353,7 +358,7 @@
     '<button type="button" role="tab" id="pcx-t-q" aria-selected="true" aria-controls="pcx-q">' + esc(T.quick) + '</button>' +
     '<button type="button" role="tab" id="pcx-t-x" aria-selected="false" aria-controls="pcx-x">' + esc(T.exact) + '</button></div>' +
     '<form id="pcx-form" novalidate>' +
-    '<div class="pcx-g">' + field('pcx-price', T.price, inp('pcx-price', 'text', '2,000,000', ' inputmode="numeric" autocomplete="off"')) + '</div>' +
+    '<div class="pcx-g">' + field('pcx-proj', T.project, sel('pcx-proj', [['', T.projNone]], '')) + field('pcx-price', T.price, inp('pcx-price', 'text', '2,000,000', ' inputmode="numeric" autocomplete="off"'), ' ') + '</div><p class="pcx-note" id="pcx-pnote" hidden></p>' +
     '<div id="pcx-q" role="tabpanel" aria-labelledby="pcx-t-q"><p class="pcx-hint">' + esc(T.quickHint) + '</p><div class="pcx-g">' +
       field('pcx-bp', T.bookPct, inp('pcx-bp', 'number', '10', NUM)) + field('pcx-bd', T.bookDate, inp('pcx-bd', 'month', defBook, ' placeholder="YYYY-MM"')) +
       field('pcx-hp', T.hoPct, inp('pcx-hp', 'number', '50', NUM)) + field('pcx-hd', T.hoDate, inp('pcx-hd', 'month', '', ' placeholder="YYYY-MM"'), T.hoDateHint) +
@@ -364,13 +369,16 @@
       '<div class="pcx-onc">' + field('pcx-ip', T.instPct, inp('pcx-ip', 'number', '5', NUM)) + '</div><div class="pcx-onc">' + field('pcx-ic', T.count, inp('pcx-ic', 'number', '8', ' inputmode="numeric" step="1" min="1"')) + '</div>' +
       '<div class="pcx-one" hidden>' + field('pcx-ld', T.last, inp('pcx-ld', 'month', '', ' placeholder="YYYY-MM"')) + '</div></div></fieldset></div>' +
     '<div id="pcx-x" role="tabpanel" aria-labelledby="pcx-t-x" hidden><p class="pcx-hint">' + esc(T.exactHint) + '</p>' +
-      '<div class="pcx-g">' + field('pcx-pre', T.preset, sel('pcx-pre', [['', T.presetNone]].concat(PRESETS.map(function (p) { return [p.id, p.name[LANG]]; })), '')) + field('pcx-xbd', T.bookDate, inp('pcx-xbd', 'month', defBook, ' placeholder="YYYY-MM"')) + '</div>' +
+      '<div class="pcx-g">' + field('pcx-pre', T.preset, sel('pcx-pre', [['', T.presetNone]], '')) + field('pcx-xbd', T.bookDate, inp('pcx-xbd', 'month', defBook, ' placeholder="YYYY-MM"')) + '</div>' +
       '<div id="pcx-rows"></div><button type="button" class="pcx-b2" id="pcx-add">+ ' + esc(T.addRow) + '</button></div>' +
     '<fieldset class="pcx-fs"><legend>' + esc(T.fees) + '</legend><div class="pcx-g">' +
-      field('pcx-dld', T.dldPct, inp('pcx-dld', 'number', '4', NUM)) + field('pcx-dw', T.dldWhen, sel('pcx-dw', [['booking', T.dldB], ['none', T.dldN]], 'booking')) +
-      field('pcx-oth', T.other, inp('pcx-oth', 'number', '0', NUM)) +
+      field('pcx-em', T.emirate, sel('pcx-em', [['dubai', T.eDXB], ['abudhabi', T.eAUH]], 'dubai')) + field('pcx-rg', T.regime, sel('pcx-rg', [['dld', T.rDLD], ['unknown', T.rUnk]], 'dld')) +
+      field('pcx-md', T.pmode, sel('pcx-md', [['offplan', T.mOff], ['ready', T.mReady]], 'offplan')) +
+      field('pcx-dld', T.regPct, inp('pcx-dld', 'number', '4', NUM)) + field('pcx-sh', T.share, inp('pcx-sh', 'number', '50', NUM), T.shareHint) +
+      field('pcx-dw', T.regWhen, sel('pcx-dw', [['booking', T.dldB], ['none', T.dldN]], 'booking')) +
+      field('pcx-oth', T.other, inp('pcx-oth', 'number', '0', NUM), T.otherHint) +
       '<div class="pcx-f"><label class="pcx-r"><input type="checkbox" id="pcx-vat"> ' + esc(T.vat) + '</label>' + inp('pcx-vr', 'number', '5', NUM + ' aria-label="' + esc(T.vatPct) + '" disabled') + '</div>' +
-    '</div></fieldset>' +
+    '</div><p class="pcx-note" id="pcx-rnote"></p><button type="button" class="pcx-b2" id="pcx-reset">' + esc(T.reset) + '</button></fieldset>' +
     '<div class="pcx-act"><button type="submit" class="pcx-b1">' + esc(T.calc) + '</button><button type="button" class="pcx-b2" id="pcx-print">' + esc(T.print) + '</button><button type="button" class="pcx-b2" id="pcx-csv">' + esc(T.csv) + '</button></div>' +
     '</form><div id="pcx-out" aria-live="polite"></div>';
 
@@ -413,7 +421,7 @@
     rowsEl.innerHTML = ''; rid = 0;
     if (!p) { blank(); run(); return; }
     p.rows.forEach(function (r) { addRow({ kind: r[0], t: r[1], v: r[2], val: r[3], label: r[4] ? r[4][LANG] : '' }); });
-    feeOptions(); $('pcx-dw').value = p.dld || 'booking'; $('pcx-vat').checked = !!p.vat; $('pcx-vr').disabled = !p.vat;
+    feeOptions(); $('pcx-dw').value = p.feeRow != null ? 'row:' + p.feeRow : 'booking'; var vat = p.vat != null ? !!p.vat : !!(p._proj && p._proj.vat); $('pcx-vat').checked = vat; $('pcx-vr').disabled = !vat;
     run();
   };
 
@@ -465,7 +473,8 @@
       method: $('pcx-m-e').checked ? 'even' : 'count', freq: $('pcx-fq').value, firstDate: $('pcx-fd').value, instPct: $('pcx-ip').value, count: $('pcx-ic').value, lastDate: $('pcx-ld').value
     }, msgs) : readExact(msgs);
     var res = compute({ mode: mode, price: $('pcx-price').value, items: items, today: thisMonth,
-      fees: { dldPct: $('pcx-dld').value, dldWhen: $('pcx-dw').value, otherAed: $('pcx-oth').value, vatPct: $('pcx-vat').checked ? $('pcx-vr').value : 0 } }, msgs);
+      fees: { regPct: $('pcx-dld').value, buyerSharePct: $('pcx-sh').value, regWhen: $('pcx-dw').value, otherAed: $('pcx-oth').value, vatPct: $('pcx-vat').checked ? $('pcx-vr').value : 0 } }, msgs);
+    if ($('pcx-rg').value === 'adgm' && $('pcx-dld').value === '' && $('pcx-dw').value !== 'none') res.warnings.push(['needManual']);
     last = res; render(res);
   }
 
@@ -488,7 +497,7 @@
     h += '<div class="pcx-sum">' +
       card(T.sTotal, fmt(r.priceF)) + card(T.sSched, fmt(t.scheduled) + ' · ' + pctTxt(t.pctSum)) +
       (t.unallocated ? card(T.sUnal, fmt(t.unallocated), 'w') : '') +
-      card(T.sFees, fmt(t.fees)) + (t.vat ? card(T.sVat, fmt(t.vat)) : '') + card(T.sCash, fmt(t.cash), 'b') +
+      card(T.regTotalC, fmt(t.regTotal)) + card(T.regBuyerC, fmt(t.regBuyer)) + (t.other ? card(T.sFees, fmt(t.other)) : '') + (t.vat ? card(T.sVat, fmt(t.vat)) : '') + card(T.sCash, fmt(t.cash), 'b') +
       (r.biggest ? card(T.sBig, fmt(r.biggest.fils) + ' — ' + stripTags(itemTxt(r.biggest)) + ', ' + whenTxt(r.biggest)) : '') +
       (r.next ? card(T.sNext, fmt(r.next.fils) + ' — ' + whenTxt(r.next)) : '') +
       (r.paidToDate ? card(T.sPaid, fmt(r.paidToDate)) : '') +
@@ -502,6 +511,7 @@
     h += '<details class="pcx-det"><summary>' + esc(T.sched) + '</summary><div class="pcx-scroll"><table class="pcx-t"><thead><tr><th scope="col">' + esc(T.date) + '</th><th scope="col">' + esc(T.item) + '</th><th scope="col">' + esc(T.share) + '</th><th scope="col">' + esc(T.amount) + '</th><th scope="col">' + esc(T.feeC) + '</th><th scope="col">' + esc(T.vatC) + '</th><th scope="col">' + esc(T.cumC) + '</th><th scope="col">' + esc(T.balC) + '</th></tr></thead><tbody>' +
       r.rows.map(function (x) { return '<tr><td>' + esc(whenTxt(x)) + '</td><td>' + itemTxt(x) + '</td><td class="n">' + pctTxt(x.pct) + '</td><td class="n">' + fmtExact(x.fils) + '</td><td class="n">' + (x.fee ? fmt(x.fee) : '—') + '</td><td class="n">' + (x.vat ? fmt(x.vat) : '—') + '</td><td class="n">' + fmt(x.cum) + '</td><td class="n">' + fmt(x.balance) + '</td></tr>'; }).join('') +
       '</tbody></table></div></details>';
+    var rn = $('pcx-rnote'); h += rn && rn.textContent ? '<p class="pcx-note">' + esc(rn.textContent) + '</p>' : '';
     if (typeof AED_USD !== 'undefined' && typeof AED_TMN !== 'undefined') { var tm = t.cash / 100 * AED_TMN; h += '<p class="pcx-note">≈ $' + Math.round(t.cash / 100 * AED_USD).toLocaleString('en-US') + ' · ≈ ' + (tm >= 1e9 ? (tm / 1e9).toFixed(2) + 'B' : Math.round(tm / 1e6).toLocaleString('en-US') + 'M') + ' Toman</p>'; }
     h += '<p class="pcx-note">' + esc(T.illus) + '</p>';
     o.innerHTML = h;
@@ -520,6 +530,48 @@
     var blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
     var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'payment-schedule.csv'; document.body.appendChild(a); a.click(); a.remove();
   };
+  function regimeUI(keep) {
+    var em = $('pcx-em').value, cur = $('pcx-rg').value;
+    var opts = em === 'dubai' ? [['dld', T.rDLD], ['unknown', T.rUnk]] : [['dari', T.rDARI], ['adgm', T.rADGM], ['unknown', T.rUnk]];
+    $('pcx-rg').innerHTML = opts.map(function (o) { return '<option value="' + o[0] + '">' + esc(o[1]) + '</option>'; }).join('');
+    $('pcx-rg').value = keep && opts.some(function (o) { return o[0] === cur; }) ? cur : opts[0][0];
+  }
+  function applyStandard() {
+    var em = $('pcx-em').value, rg = $('pcx-rg').value, st = STD[em];
+    var v = st[rg]; $('pcx-dld').value = v == null ? '' : v; $('pcx-sh').value = st.share;
+    regNote();
+  }
+  function regNote() {
+    var rg = $('pcx-rg').value; $('pcx-rnote').textContent = rg === 'dld' ? T.nDLD : rg === 'dari' ? T.nDARI : rg === 'adgm' ? T.nADGM : T.nUnk + ' ' + ($('pcx-em').value === 'dubai' ? T.nDLD : T.nDARI);
+  }
+  $('pcx-em').onchange = function () { regimeUI(false); applyStandard(); run(); };
+  $('pcx-rg').onchange = function () { applyStandard(); run(); };
+  $('pcx-reset').onclick = function () { applyStandard(); run(); };
+  function fillPresetSelect(slug) {
+    var list = slug ? PRESETS.filter(function (p) { return p._proj && p._proj.slug === slug; }) : PRESETS;
+    $('pcx-pre').innerHTML = [['', T.presetNone]].concat(list.map(function (p) { return [p.id, p.name[LANG] || p.name.en]; })).map(function (o) { return '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>'; }).join('');
+    if (slug !== undefined) return;
+    $('pcx-proj').innerHTML = [['', T.projNone]].concat(PROJECTS.map(function (p) { return [p.slug, (p.name && (p.name[LANG] || p.name.en)) || p.slug]; })).map(function (o) { return '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>'; }).join('');
+  }
+  $('pcx-proj').onchange = function () {
+    var p = PROJECTS.filter(function (x) { return x.slug === $('pcx-proj').value; })[0], n = $('pcx-pnote');
+    fillPresetSelect($('pcx-proj').value || null);
+    if (!p) { n.hidden = true; n.textContent = ''; run(); return; }
+    $('pcx-price').value = Number(p.startPrice).toLocaleString('en-US');
+    n.textContent = T.priceNote + ': ' + ((p.startPriceNote && (p.startPriceNote[LANG] || p.startPriceNote.en)) || '');
+    n.hidden = false;
+    $('pcx-em').value = p.emirate; regimeUI(false); $('pcx-rg').value = p.regime; applyStandard(); if (p.buyerSharePct != null) $('pcx-sh').value = p.buyerSharePct; $('pcx-md').value = p.mode || 'offplan';
+    $('pcx-vat').checked = !!p.vat; $('pcx-vr').disabled = !p.vat;
+    if (p.plans && p.plans.length) { setMode('exact'); $('pcx-pre').value = p.plans[0].id; $('pcx-pre').onchange(); } else run();
+  };
+  regimeUI(true); regNote();
+  try {
+    fetch('/launches/calc.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+      PROJECTS = (list || []).filter(function (p) { return p && p.startPrice > 0; });
+      PRESETS = []; PROJECTS.forEach(function (p) { (p.plans || []).forEach(function (pl) { pl._proj = p; PRESETS.push(pl); }); });
+      fillPresetSelect();
+    }).catch(function () {});
+  } catch (e) {}
   methodUI();
   // sensible illustrative defaults for the quick mode (the user changes all of them)
   $('pcx-fd').value = monthStr(thisMonth + 7); $('pcx-hd').value = '';

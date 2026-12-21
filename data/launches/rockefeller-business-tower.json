@@ -753,5 +753,171 @@
    "fa": "طبقه‌ی کامل · ۱۱٬۵۰۰ تا ۱۳٬۴۰۰ فوت",
    "ar": "طابق كامل · 11,500 – 13,400 قدم"
   }
- ]
+ ],
+ "calc": {
+  "emirate": "dubai",
+  "regime": "dld",
+  "buyerSharePct": 100,
+  "buyerShareSource": "Rockefeller payment plan: \u201cthe 4% DLD fee is added\u201d",
+  "mode": "offplan",
+  "vat": true,
+  "startPrice": 4310000,
+  "startPriceDate": "2026-12-14",
+  "startPriceNote": {
+   "en": "About AED 4.31M for the smallest (Core) office in the developer’s pre-launch catalog (Dec 2026). Phase Two prices are not published yet — an editable estimate, not a quote.",
+   "fa": "حدود ۴٫۳۱ میلیون درهم برای کوچک‌ترین دفتر (Core) در کاتالوگ پیش‌فروش سازنده (دسامبر ۲۰۲۶). قیمت‌های فاز دوم هنوز منتشر نشده — برآوردی قابل ویرایش، نه پیشنهاد قیمت.",
+   "ar": "نحو 4.31 مليون درهم لأصغر مكتب (Core) في كتالوج ما قبل الإطلاق (ديسمبر 2026). لم تُنشر أسعار المرحلة الثانية بعد — تقدير قابل للتعديل، لا عرض سعر."
+  },
+  "plans": [
+   {
+    "id": "rkA",
+    "name": {
+     "en": "Rockefeller — Plan A, developer catalog Dec 2026",
+     "fa": "راکفلر — طرح A، کاتالوگ سازنده دسامبر ۲۰۲۶",
+     "ar": "روكفلر — الخطة A، كتالوج المطوّر ديسمبر 2026"
+    },
+    "feeRow": 0,
+    "rows": [
+     [
+      "booking",
+      "o",
+      0,
+      10,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      1,
+      10,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      15,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      21,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      27,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      33,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      39,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      45,
+      5,
+      null
+     ],
+     [
+      "handover",
+      "q",
+      "2031-Q2",
+      50,
+      {
+       "en": "Handover (expected Q2 2031)",
+       "fa": "تحویل (پیش‌بینی: سه‌ماهه‌ی دوم ۲۰۳۱)",
+       "ar": "التسليم (متوقع الربع الثاني 2031)"
+      }
+     ]
+    ]
+   },
+   {
+    "id": "rkB",
+    "name": {
+     "en": "Rockefeller — Plan B, developer catalog Dec 2026",
+     "fa": "راکفلر — طرح B، کاتالوگ سازنده دسامبر ۲۰۲۶",
+     "ar": "روكفلر — الخطة B، كتالوج المطوّر ديسمبر 2026"
+    },
+    "feeRow": 0,
+    "rows": [
+     [
+      "booking",
+      "o",
+      0,
+      20,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      15,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      21,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      27,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      33,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      39,
+      5,
+      null
+     ],
+     [
+      "inst",
+      "o",
+      45,
+      5,
+      null
+     ],
+     [
+      "handover",
+      "q",
+      "2031-Q2",
+      50,
+      {
+       "en": "Handover (expected Q2 2031)",
+       "fa": "تحویل (پیش‌بینی: سه‌ماهه‌ی دوم ۲۰۳۱)",
+       "ar": "التسليم (متوقع الربع الثاني 2031)"
+      }
+     ]
+    ]
+   }
+  ]
+ }
 }
