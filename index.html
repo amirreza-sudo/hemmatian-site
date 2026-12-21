@@ -1328,6 +1328,21 @@ body.fa .n-sub,body.ar .n-sub{left:auto;right:0}
 @media print{body.pcx-printing>*:not(#calc){display:none!important}body.pcx-printing #calc{background:#fff!important}body.pcx-printing #calc *{color:#000!important;background:transparent!important;border-color:#ccc!important}body.pcx-printing #pcx-form,body.pcx-printing .pcx-how,body.pcx-printing #mob-tabs{display:none!important}body.pcx-printing details{display:block}body.pcx-printing .pcx-det>*{display:block}}
 </style>
 <script src="/js/paycalc.js" defer></script>
+<style>
+.gx-w{max-width:1100px;margin:0 auto}
+.gx-tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:0 0 6px;opacity:.7}
+.gx-h2{font-size:clamp(22px,2.6vw,30px);font-weight:600;margin:0 0 6px}
+.gx-sub{font-size:14.5px;opacity:.8;margin:0 0 22px;max-width:720px;line-height:1.7}
+.gx-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.gx-c{border:1px solid currentColor;border-color:rgba(127,127,127,.3);padding:18px;display:flex;flex-direction:column}
+.gx-k{font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.65;margin-bottom:6px}
+.gx-c h3{font-size:16px;font-weight:600;margin:0 0 6px;line-height:1.4}.gx-c h3 a{color:inherit;text-decoration:none}
+.gx-c p{font-size:13.5px;line-height:1.6;opacity:.8;margin:0 0 12px;flex:1}
+.gx-l{font-weight:600;font-size:14px;text-decoration:none}
+#guide .gx-l,#guide .gx-tools a{color:#1a7a4a}#roi .gx-l,#roi .gx-tools a{color:#7bd389}
+.gx-tools{margin-top:18px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.gx-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}
+</style>
 </head>
 <body>
 <nav>
@@ -1472,13 +1487,13 @@ document.getElementById('lf-ok').style.display='block';
 <span style="font-size:20px;font-weight:800;color:#111;font-family:Inter,sans-serif;line-height:1">AED 2M+</span>
 <span style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Golden Visa</span>
 </a>
-<a href="#roi" style="padding:20px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:inherit;border-right:1px solid rgba(0,0,0,.07);transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.9)'" onmouseout="this.style.background='transparent'">
-<span style="font-size:20px;font-weight:800;color:#111;font-family:Inter,sans-serif;line-height:1">6–13%</span>
-<span style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Rental Yield</span>
+<a href="/guides/gross-vs-net-rental-yield/" style="padding:20px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:inherit;border-right:1px solid rgba(0,0,0,.07);transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.9)'" onmouseout="this.style.background='transparent'">
+<span style="font-size:20px;font-weight:800;color:#111;font-family:Inter,sans-serif;line-height:1">Gross vs net</span>
+<span style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Yield guide</span>
 </a>
-<a href="#roi" style="padding:20px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:inherit;transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.9)'" onmouseout="this.style.background='transparent'">
-<span style="font-size:20px;font-weight:800;color:#111;font-family:Inter,sans-serif;line-height:1">0%</span>
-<span style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Income Tax</span>
+<a href="/guides/dubai-property-purchase-costs/" style="padding:20px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:inherit;transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.9)'" onmouseout="this.style.background='transparent'">
+<span style="font-size:20px;font-weight:800;color:#111;font-family:Inter,sans-serif;line-height:1">4%</span>
+<span style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">DLD fee</span>
 </a>
 </div>
 <div style="position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr 1fr;background:rgba(0,0,0,.82);backdrop-filter:blur(6px);z-index:3">
@@ -1486,13 +1501,13 @@ document.getElementById('lf-ok').style.display='block';
 <span style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;line-height:1">AED 2M+</span>
 <span style="font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6)">Golden Visa</span>
 </a>
-<a href="#roi" style="padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#fff;border-right:1px solid rgba(255,255,255,.1);transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.08)'" onmouseout="this.style.background='transparent'">
-<span style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;line-height:1">6–13%</span>
-<span style="font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6)">Rental Yield</span>
+<a href="/guides/gross-vs-net-rental-yield/" style="padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#fff;border-right:1px solid rgba(255,255,255,.1);transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.08)'" onmouseout="this.style.background='transparent'">
+<span style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;line-height:1">Gross vs net</span>
+<span style="font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6)">Yield guide</span>
 </a>
-<a href="#roi" style="padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#fff;transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.08)'" onmouseout="this.style.background='transparent'">
-<span style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;line-height:1">0%</span>
-<span style="font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6)">Income Tax</span>
+<a href="/guides/dubai-property-purchase-costs/" style="padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#fff;transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.08)'" onmouseout="this.style.background='transparent'">
+<span style="font-family:Inter,sans-serif;font-size:15px;font-weight:700;line-height:1">4%</span>
+<span style="font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6)">DLD fee</span>
 </a>
 </div>
 <div class="b-soc">
@@ -1654,188 +1669,22 @@ body.fa #launches .lc-badge,body.ar #launches .lc-badge{left:auto;right:12px}
 </div>
 </div>
 <div style="text-align:center;margin-top:32px">
-<a class="btn btn-wa" href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%20want%20the%20full%20residency%20guide.%20RESIDENCY" target="_blank" id="v-wb" style="display:inline-flex;align-items:center;gap:8px">
-<svg style="width:14px;height:14px;fill:currentColor;flex-shrink:0" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-Get Full Residency Guide
-</a>
+<a class="gx-btn" href="/guides/property-investor-residence/" style="background:#111;color:#fff">Read the residency guide →</a>
 </div>
 </div>
 </section>
-<section id="roi" style="background:#0d0d0d;padding:52px 48px;border-top:1px solid rgba(255,255,255,.06)">
-<div style="max-width:1160px;margin:0 auto">
-<p class="sec-tag" id="r-tag" style="color:rgba(255,255,255,.4)">Market Comparison</p>
-<h2 class="sh2" id="r-h2" style="color:#fff;margin-bottom:12px">Why Investors<br><em style="color:rgba(255,255,255,.5)">Choose Dubai.</em></h2>
-<p class="ssub" id="r-sub" style="color:rgba(255,255,255,.5);margin-bottom:40px;max-width:560px">Gross rental yields and buying rules compared across major cities. Net yield is always lower than gross once service charges, maintenance, empty months and management are paid.</p>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:118px;gap:10px" id="r-bento">
-<div style="grid-column:span 2;grid-row:span 2;position:relative;overflow:hidden;border-radius:10px;border:2px solid rgba(245,158,11,.6);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/ae.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:28px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<span style="display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:8px;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;border-radius:2px;margin-bottom:10px;font-family:Inter,sans-serif">★ Best Market</span><br><div style="font-size:16px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Dubai, UAE</div>
-<div style="font-size:52px;font-weight:900;color:#fbbf24;line-height:1;font-family:Inter,sans-serif">6–13%</div>
-<div style="font-size:13px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">Gross yield range</div>
-<div style="margin-top:12px;font-size:11px;color:rgba(255,255,255,.7);line-height:1.6">Gross yields vary by area and unit.<br>See each area page for dated figures.</div>
+<section id="roi" style="background:#0d0d0d;color:#fff;padding:52px 24px;border-top:1px solid rgba(255,255,255,.06)">
+<div class="gx-w">
+<p class="gx-tag" id="r-tag">Markets &amp; insights</p>
+<h2 class="gx-h2" id="r-h2">Understand the numbers before you buy</h2>
+<p class="gx-sub" id="r-sub">Area prices, rents and yields on this site come from recorded transactions and carry the month of the data. They describe the past, not a forecast. These guides explain how to read them.</p>
+<div class="gx-g">
+<article class="gx-c"><div class="gx-k">Areas</div><h3><a href="#areas">Dubai areas, with dated data</a></h3><p>Prices, rents and gross yields for each area, with the month of the data and the top projects.</p><a class="gx-l" href="#areas">See the areas →</a></article>
+<article class="gx-c"><div class="gx-k">Yield</div><h3><a href="/guides/gross-vs-net-rental-yield/">Gross vs net rental yield</a></h3><p>What service charge, maintenance, management and empty months do to a yield, with a worked example.</p><a class="gx-l" href="/guides/gross-vs-net-rental-yield/">Read the guide →</a></article>
+<article class="gx-c"><div class="gx-k">Costs</div><h3><a href="/guides/dubai-property-purchase-costs/">Purchase and ownership costs</a></h3><p>The 4% DLD fee, VAT on commercial property, registration and running costs.</p><a class="gx-l" href="/guides/dubai-property-purchase-costs/">Read the guide →</a></article>
+<article class="gx-c"><div class="gx-k">Tool</div><h3><a href="#pricechecker">Price Check</a></h3><p>Compare an asking price with recent sales in the same building or area.</p><a class="gx-l" href="#pricechecker">Check a price →</a></article>
 </div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/gb.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">London, UK</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">20–45% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/de.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Germany</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">2.5–4%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">25–45% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/fr.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">France</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">30–45% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/es.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Spain</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">19–47% tax</div>
-</div>
-</div>
-<div style="grid-column:span 2;position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/us.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:18px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">New York</div>
-<div style="font-size:32px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">2.5–3.5%</div>
-<div style="font-size:11px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">~47% combined</div>
-</div>
-</div>
-<div style="grid-column:span 2;position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/us.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:18px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Miami, FL</div>
-<div style="font-size:32px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">6–8%</div>
-<div style="font-size:11px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">25–37% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/ca.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Toronto</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–4.5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">26–53% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/au.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Sydney</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–4.5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">45% + CGT</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/sg.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Singapore</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">2.5–3.5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">20% ABSD</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/jp.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Tokyo</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">20–55% tax</div>
-</div>
-</div>
-<div style="grid-column:span 2;position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/tr.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:18px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Istanbul</div>
-<div style="font-size:32px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">4–7%</div>
-<div style="font-size:11px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">15–35% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/pt.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Lisbon</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">28% NHR rate</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/gr.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Athens</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">3–5%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">15–45% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/cy.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Limassol</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">4–6%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">17–35% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/ch.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Zurich</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">1.5–3%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">20–40% tax</div>
-</div>
-</div>
-<div style="position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/th.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:16px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Bangkok</div>
-<div style="font-size:26px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">5–8%</div>
-<div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">35% tax</div>
-</div>
-</div>
-<div style="grid-column:span 2;position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.06);cursor:default;transition:transform .25s,box-shadow .25s" onmouseover="this.style.transform='scale(1.02)';this.style.zIndex='2';this.style.boxShadow='0 12px 40px rgba(0,0,0,.25)'" onmouseout="this.style.transform='scale(1)';this.style.zIndex='1';this.style.boxShadow='none'">
-<div style="position:absolute;inset:0;background-image:url('https://flagcdn.com/w640/za.png');background-size:cover;background-position:center;filter:saturate(1.15)"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.4) 100%)"></div>
-<div style="position:relative;z-index:1;padding:18px;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
-<div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:4px;font-family:Inter,sans-serif">Cape Town</div>
-<div style="font-size:32px;font-weight:900;color:#fff;line-height:1;font-family:Inter,sans-serif">5–7%</div>
-<div style="font-size:11px;color:rgba(255,255,255,.55);margin-top:4px;font-family:Inter,sans-serif">45% marginal</div>
-</div>
-</div>
-</div>
-<div style="text-align:center;margin-top:36px">
-<h4 id="r-ch" style="font-size:16px;margin-bottom:8px;color:#fff;font-weight:600">Want a personalized yield analysis?</h4>
-<p id="r-cp" style="font-size:12px;color:rgba(255,255,255,.45);margin-bottom:16px">Tell me your budget — I'll calculate your net yield and recommend the best areas.</p>
-<a href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%20want%20a%20yield%20analysis.%20YIELD" target="_blank" id="r-wb" style="display:inline-flex;align-items:center;gap:8px;background:#fff;color:#111;padding:12px 24px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif;transition:background .2s" onmouseover="this.style.background='#f0f0ee'" onmouseout="this.style.background='#fff'">Get Yield Analysis →</a>
-</div>
+<div class="gx-tools"><span style="opacity:.8">Want a net-yield estimate for a specific unit?</span><a class="gx-btn" style="background:#fff;color:#111" href="#contact">Free consultation</a><a id="r-wb" href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%20want%20a%20yield%20analysis.%20YIELD" target="_blank" rel="noopener">WhatsApp</a></div>
 </div>
 </section>
 <section class="sec sec-line" id="areas" style="position:relative;z-index:0">
@@ -2527,99 +2376,20 @@ if(e.key==='ArrowLeft')asLbNav(-1);
 if(e.key==='ArrowRight')asLbNav(1);
 });
 </script>
-<section id="guide" style="background:#f9f9f7;border-top:1px solid rgba(0,0,0,.07);padding:40px 48px">
-<div style="max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap">
-<div style="display:flex;align-items:center;gap:28px;flex:1;min-width:280px">
-<div style="flex-shrink:0"><svg width="120" height="100" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M60 10 L100 40 L100 90 L20 90 L20 40 Z" fill="#f0f0ee" stroke="#111" stroke-width="2"/>
-<path d="M45 90 L45 60 L75 60 L75 90" fill="#e0e0de" stroke="#111" stroke-width="1.5"/>
-<rect x="50" y="35" width="20" height="16" rx="1" fill="#fff" stroke="#111" stroke-width="1.5"/>
-<circle cx="10" cy="20" r="4" fill="#111"/>
-<circle cx="10" cy="40" r="4" fill="#111"/>
-<circle cx="10" cy="60" r="4" fill="#111"/>
-<circle cx="10" cy="80" r="4" fill="#d97706"/>
-<line x1="10" y1="24" x2="10" y2="36" stroke="#111" stroke-width="1.5" stroke-dasharray="2,2"/>
-<line x1="10" y1="44" x2="10" y2="56" stroke="#111" stroke-width="1.5" stroke-dasharray="2,2"/>
-<line x1="10" y1="64" x2="10" y2="76" stroke="#d97706" stroke-width="1.5" stroke-dasharray="2,2"/>
-<rect x="78" y="15" width="38" height="18" rx="3" fill="#111"/>
-<text x="97" y="27" text-anchor="middle" fill="#fff" font-size="8" font-family="Inter,sans-serif" font-weight="700">DLD</text>
-<circle cx="107" cy="75" r="7" fill="#d97706" opacity=".15" stroke="#d97706" stroke-width="1.5"/>
-<text x="107" y="79" text-anchor="middle" fill="#d97706" font-size="10">🔑</text>
-</svg></div>
-<div>
-<p style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#999;margin-bottom:6px;font-family:Inter,sans-serif" id="g-tag">Buying Process</p>
-<h2 style="font-size:clamp(22px,2.2vw,30px);font-weight:700;color:#111;line-height:1.15;margin-bottom:8px;font-family:Inter,sans-serif" id="g-h2">From Decision to<br><em style="font-weight:300;font-style:italic">Title Deed.</em></h2>
-<p style="font-size:12px;color:#888;max-width:360px;line-height:1.55;font-family:Inter,sans-serif" id="g-sub">6 clear steps from first inquiry to ownership and residency.</p>
+<section id="guide" style="background:#f9f9f7;color:#111;border-top:1px solid rgba(0,0,0,.07);padding:48px 24px">
+<div class="gx-w">
+<p class="gx-tag">Buying guide</p>
+<h2 class="gx-h2">Two ways to buy in Dubai</h2>
+<p class="gx-sub">A ready property and an off-plan purchase follow different steps, documents and payments. Choose your route; each guide uses dated Dubai Land Department sources.</p>
+<div class="gx-g">
+<article class="gx-c"><div class="gx-k">Ready / resale</div><h3><a href="/guides/buying-ready-property-dubai/">Buying a ready property</a></h3><p>From the broker agreement and Contract F to the developer NOC, the transfer and your title deed.</p><a class="gx-l" href="/guides/buying-ready-property-dubai/">Read the guide →</a></article>
+<article class="gx-c"><div class="gx-k">Off-plan</div><h3><a href="/guides/buying-off-plan-dubai/">Buying off-plan</a></h3><p>Booking, the sale agreement and 4% DLD fee, Oqood registration, instalments and handover.</p><a class="gx-l" href="/guides/buying-off-plan-dubai/">Read the guide →</a></article>
+<article class="gx-c"><div class="gx-k">Costs</div><h3><a href="/guides/dubai-property-purchase-costs/">Purchase and ownership costs</a></h3><p>DLD fee, VAT on commercial vs residential, registration, broker and running costs.</p><a class="gx-l" href="/guides/dubai-property-purchase-costs/">Read the guide →</a></article>
+<article class="gx-c"><div class="gx-k">Residence</div><h3><a href="/guides/property-investor-residence/">Property investor residence</a></h3><p>Golden Visa and the 2-year Taskeen permit: who qualifies, documents and fees.</p><a class="gx-l" href="/guides/property-investor-residence/">Read the guide →</a></article>
 </div>
-</div>
-<button onclick="openGuideModal()" style="display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;padding:14px 28px;border:none;border-radius:3px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;font-family:Inter,sans-serif;white-space:nowrap;transition:background .2s;flex-shrink:0" onmouseover="this.style.background='#333'" onmouseout="this.style.background='#111'" id="g-wb">
-<svg style="width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-View Buying Process
-</button>
+<div class="gx-tools"><a href="#calc">Payment calculator</a><a href="#pricechecker">Price Check</a><a class="gx-btn" style="background:#111;color:#fff" href="#contact">Free consultation</a></div>
 </div>
 </section>
-<div id="guide-modal" onclick="if(event.target===this)closeGuideModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:800;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)">
-<div style="background:#fff;border-radius:8px;width:100%;max-width:580px;max-height:88vh;overflow-y:auto;box-shadow:0 24px 64px rgba(0,0,0,.2)">
-<div style="padding:28px 32px 0;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;position:sticky;top:0;background:#fff;z-index:1;border-bottom:1px solid rgba(0,0,0,.07);padding-bottom:16px">
-<div>
-<div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#999;margin-bottom:4px;font-family:Inter,sans-serif">6 Steps</div>
-<div style="font-size:20px;font-weight:700;color:#111;font-family:Inter,sans-serif">Buying Process in Dubai</div>
-</div>
-<button onclick="closeGuideModal()" style="background:transparent;border:none;color:#aaa;font-size:22px;cursor:pointer;padding:4px;line-height:1;flex-shrink:0" onmouseover="this.style.color='#111'" onmouseout="this.style.color='#aaa'">✕</button>
-</div>
-<div style="padding:4px 32px 32px">
-<div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
-<div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">1</div>
-<div style="flex:1">
-<div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg1t">Define Goal & Budget</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg1d">Choose between pre-sale — lower price, staged payments, capital growth — or ready property — immediate rental income. Expat mortgage: max 75% LTV.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Pre-sale or Ready · Mortgage or Cash</span>
-</div>
-</div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
-<div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">2</div>
-<div style="flex:1">
-<div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg2t">Broker Agreement</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg2d">Ready: RERA Form B — 2% commission paid by buyer at DLD transfer. Pre-sale: Contract directly with developer — zero broker commission. I guide you for free.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Ready → 2% · Pre-sale → Zero commission</span>
-</div>
-</div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
-<div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">3</div>
-<div style="flex:1">
-<div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg3t">Reservation</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg3d">A booking amount holds the unit while the sale agreement is prepared. The developer sets it, or you agree it with the seller; it differs by project.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Amount set per project</span>
-</div>
-</div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
-<div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">4</div>
-<div style="flex:1">
-<div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg4t">SPA & Oqood — Pre-Sale</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg4d">Pay the booking instalment in the developer’s plan (it differs by project — for example 5%, 10% or 20%) plus the 4% DLD fee. You sign the sale agreement (SPA) and the developer registers it in Oqood, DLD’s off-plan register. Ask before you buy whether an off-plan unit counts for residency.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Plan instalment + 4% DLD → SPA → Oqood</span>
-</div>
-</div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
-<div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">5</div>
-<div style="flex:1">
-<div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg5t">MOU + NOC + Transfer — Ready</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg5d">Buyer and seller sign Contract F, the DLD unified sale contract between seller and buyer (often called the MOU), and the buyer usually leaves a deposit. The developer issues a No Objection Certificate, then the transfer is registered at a DLD Trustee office: the 4% DLD fee plus title deed and service fees. The new title deed is issued on transfer.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Contract F → NOC → 4% DLD → Title deed</span>
-</div>
-</div><div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.07)">
-<div style="width:36px;height:36px;background:#111;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0;font-family:Inter,sans-serif">6</div>
-<div style="flex:1">
-<div style="font-size:15px;font-weight:700;color:#111;margin-bottom:5px;font-family:Inter,sans-serif" id="gg6t">Residency Application</div>
-<p style="font-size:12px;color:#666;line-height:1.65;margin-bottom:6px;font-family:Inter,sans-serif" id="gg6d">Golden Visa (10 years): property bought for AED 2M or more, wholly owned. 2-year investor residence: conditions on DLD’s service page. The authorities confirm eligibility when you apply.</p>
-<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;font-family:Inter,sans-serif">Golden Visa AED 2M+ (DLD)</span>
-</div>
-</div>
-<div style="margin-top:24px;text-align:center">
-<a href="https://wa.me/971542347774?text=Hi%20AmirReza%2C%20I%20want%20the%20buying%20guide.%20GUIDE" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;padding:13px 24px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif" id="g-wa-btn">
-<svg style="width:14px;height:14px;fill:currentColor;flex-shrink:0" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-Get Complete Buying Guide
-</a>
-</div>
-</div>
-</div>
-</div>
 <section id="calc" style="position:relative;background:url('/img/site/calc-bg.webp') center/cover no-repeat;overflow:hidden">
 <div style="position:absolute;inset:0;background:rgba(0,0,0,.78);z-index:0"></div>
 <div class="pcx-w">
@@ -3045,7 +2815,6 @@ fa:{
 'lt-badge':'لانچ بعدی · به‌زودی','lt-h':'نشانی بعدی که همهٔ دبی درباره‌اش حرف خواهند زد، تقریباً آماده است.','lt-p':'هنوز نمی‌توانیم بگوییم چیست — یا کجاست. فقط این را بدانید که دسترسی زودهنگام، اول به کسانی می‌رسد که از قبل در لیست هستند.','lt-tg':'دسترسی زودهنگام در تلگرام','lt-wa':'در واتساپ از من بپرسید','lt-note':'جزئیات اول برای اعضای لیست منتشر می‌شود',
 'v-btn1':'درباره ویزای طلایی بپرسید ←',
 'v-btn3':'شروع درخواست ←',
-'v-wb':'راهنمای کامل اقامت را دریافت کن',
 'lf-b0':'محدوده بودجه را انتخاب کنید','lf-b1':'زیر ۲۲۰٬۰۰۰ دلار','lf-b2':'۲۲۰٬۰۰۰ تا ۵۵۰٬۰۰۰ دلار',
 'lf-b3':'۵۵۰٬۰۰۰ تا ۱٬۰۰۰٬۰۰۰ دلار','lf-b4':'۱٬۰۰۰٬۰۰۰ تا ۲٬۰۰۰٬۰۰۰ دلار','lf-b5':'بیش از ۲٬۰۰۰٬۰۰۰ دلار',
 'lf-g0':'هدف را انتخاب کنید','lf-g1':'درآمد اجاره','lf-g2':'رشد سرمایه',
@@ -3056,7 +2825,6 @@ ar:{
 'lt-badge':'الإطلاق القادم · قريباً','lt-h':'العنوان القادم الذي ستتحدث عنه دبي بأكملها أصبح شبه جاهز.','lt-p':'لا يمكننا الكشف عن ماهيته بعد — ولا عن موقعه. كل ما نستطيع قوله أن الأولوية في الوصول المبكر لمن هم على القائمة مسبقاً.','lt-tg':'احصل على وصول مبكر عبر تيليجرام','lt-wa':'اسألني على واتساب','lt-note':'التفاصيل تُعلن أولاً لأعضاء القائمة',
 'v-btn1':'اسأل عن التأشيرة الذهبية →',
 'v-btn3':'ابدأ طلبي →',
-'v-wb':'احصل على دليل الإقامة الكامل',
 'lf-b0':'اختر النطاق','lf-b1':'أقل من $220,000','lf-b2':'$220,000 – $550,000',
 'lf-b3':'$550,000 – $1,000,000','lf-b4':'$1,000,000 – $2,000,000','lf-b5':'أكثر من $2,000,000',
 'lf-g0':'اختر الهدف','lf-g1':'دخل الإيجار','lf-g2':'نمو رأس المال',

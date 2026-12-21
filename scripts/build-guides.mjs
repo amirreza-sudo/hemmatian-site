@@ -67,7 +67,7 @@ function page(d, l, langs) {
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: u.home, item: `${SITE}${PFX[l]}/` },
-      { '@type': 'ListItem', position: 2, name: u.guides, item: `${SITE}${PFX[l]}/#office-guides` },
+      { '@type': 'ListItem', position: 2, name: u.guides, item: `${SITE}${PFX[l]}/${d.crumb || '#office-guides'}` },
       { '@type': 'ListItem', position: 3, name: t.short, item: url }] },
     { '@context': 'https://schema.org', '@type': 'Article', headline: t.h1, description: t.desc, inLanguage: l, dateModified: d.reviewed, datePublished: d.published,
       mainEntityOfPage: url, author: { '@type': 'Person', name: 'AmirReza Hemmatian', url: `${SITE}/` }, publisher: { '@type': 'Organization', name: 'DXB Property Expert', url: `${SITE}/` } },
@@ -96,7 +96,7 @@ ${alt}
   <div class="nr"><div class="lg">${langs.map(x => `<a href="${PFX[x]}/guides/${d.slug}/" hreflang="${x}" lang="${x}"${x === l ? ' aria-current="page"' : ''}>${LBL[x]}</a>`).join('')}</div><a class="c" href="${PFX[l]}/#contact">${u.cta}</a></div>
 </div></nav>
 <header class="hero"><div class="w art">
-  <nav class="crumb" aria-label="Breadcrumb"><a href="${PFX[l]}/">${u.home}</a> › <a href="${PFX[l]}/#office-guides">${u.guides}</a> › ${esc(t.short)}</nav>
+  <nav class="crumb" aria-label="Breadcrumb"><a href="${PFX[l]}/">${u.home}</a> › <a href="${PFX[l]}/${d.crumb || '#office-guides'}">${u.guides}</a> › ${esc(t.short)}</nav>
   <h1>${esc(t.h1)}</h1>
   <p class="meta">${u.upd}: <time datetime="${d.reviewed}">${fmtDate(d.reviewed, l)}</time></p>
   <p>${loc(t.intro)}</p>

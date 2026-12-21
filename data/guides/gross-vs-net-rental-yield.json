@@ -1,0 +1,188 @@
+{
+ "slug": "gross-vs-net-rental-yield",
+ "published": "2026-12-20",
+ "reviewed": "2026-12-20",
+ "sources": [
+  {
+   "name": {
+    "en": "Dubai Land Department — Frequently asked questions",
+    "fa": "اداره‌ی اراضی دبی — پرسش‌های متداول",
+    "ar": "دائرة الأراضي والأملاك — الأسئلة الشائعة"
+   },
+   "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+   "note": {
+    "en": "Escrow accounts, project status service, completion confirmation before instalments, NOC for off-plan resale, unregistered transactions invalid, mortgages must be registered, service charge definition, initial off-plan registration AED 540 per unit",
+    "fa": "حساب امانی، سرویس وضعیت پروژه، تأیید مرحله‌ی ساخت پیش از قسط، NOC برای فروش مجدد پیش‌فروش، بی‌اعتباری معامله‌ی ثبت‌نشده، لزوم ثبت رهن، تعریف شارژ ساختمان، ثبت اولیه‌ی پیش‌فروش ۵۴۰ درهم برای هر واحد",
+    "ar": "حسابات الضمان، خدمة حالة المشروع، تأكيد مرحلة الإنجاز قبل القسط، عدم الممانعة لإعادة بيع الوحدات على المخطط، بطلان التصرفات غير المسجلة، وجوب تسجيل الرهن، تعريف رسوم الخدمات، التسجيل المبدئي 540 درهماً للوحدة"
+   },
+   "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "Dubai Land Department — Real estate legislation, fee schedule",
+    "fa": "اداره‌ی اراضی دبی — قوانین املاک، جدول تعرفه‌ها",
+    "ar": "دائرة الأراضي والأملاك — التشريعات العقارية، جدول الرسوم"
+   },
+   "url": "https://rdc.dubailand.gov.ae/Assets/img/Real_Estate_Legislation_en.pdf",
+   "note": {
+    "en": "Registering a real property sale contract: 4% of the sale contract value, shared equally by seller and buyer unless agreed otherwise",
+    "fa": "ثبت قرارداد فروش ملک: ۴٪ ارزش قرارداد؛ مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌شود",
+    "ar": "تسجيل عقد بيع عقار: 4% من قيمة العقد، تُقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
+   },
+   "checked": "2026-12-20"
+  }
+ ],
+ "text": {
+  "en": {
+   "title": "Gross vs Net Rental Yield in Dubai, with a Worked Example | AmirReza Hemmatian",
+   "desc": "The difference between gross and net rental yield on Dubai property, the costs that reduce it (service charge, maintenance, management, empty months, purchase fees) and an illustrative worked example.",
+   "h1": "Gross vs net rental yield, with a worked example",
+   "short": "Gross vs net rental yield",
+   "intro": "Most yields quoted for Dubai areas are gross: rent divided by price. What you keep is the net yield, after the costs of owning and letting the property. This page explains both and works through one example. The numbers in the example are invented for illustration; they are not a forecast for any area or building.",
+   "sections": [
+    {
+     "id": "formulas",
+     "h": "Two formulas",
+     "html": "<p><b>Gross yield</b> = annual rent ÷ purchase price.</p><p><b>Net yield</b> = (annual rent − running costs − allowance for empty months) ÷ (purchase price + purchase costs).</p><p>Net is always lower than gross. How much lower depends on the building’s service charge, the size of the unit, how you manage it and how often it is empty.</p>"
+    },
+    {
+     "id": "costs",
+     "h": "Costs that reduce the yield",
+     "html": "<ul><li><b>Service charge</b> per square foot, approved by the Real Estate Regulatory Agency for the building.</li><li><b>Maintenance</b> and repairs inside the unit, and <b>insurance</b>.</li><li><b>Management</b> fee if an agent manages the letting.</li><li><b>Empty months</b> between tenants.</li><li><b>Purchase costs</b> added to what you invested: the 4% DLD fee and the registration, broker and mortgage costs. See <a href=\"/guides/dubai-property-purchase-costs/\">purchase and ownership costs</a>.</li><li><b>Finance:</b> if you borrow, interest reduces the cash return; it is left out of the example below.</li></ul>"
+    },
+    {
+     "id": "example",
+     "h": "Worked example (illustrative)",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">Amount</th></tr></thead><tbody><tr><td>Purchase price</td><td class=\"num\">AED 1,000,000</td></tr><tr><td>DLD fee (4%)</td><td class=\"num\">AED 40,000</td></tr><tr><td>Total invested</td><td class=\"num\">AED 1,040,000</td></tr><tr><td>Annual rent</td><td class=\"num\">AED 80,000</td></tr><tr><td>Gross yield = 80,000 ÷ 1,000,000</td><td class=\"num\">8.0%</td></tr><tr><td>Service charge (800 sq ft × AED 15)</td><td class=\"num\">− AED 12,000</td></tr><tr><td>Maintenance and insurance</td><td class=\"num\">− AED 3,000</td></tr><tr><td>Management (5% of rent)</td><td class=\"num\">− AED 4,000</td></tr><tr><td>One empty month</td><td class=\"num\">− AED 6,667</td></tr><tr><td>Net income</td><td class=\"num\">AED 54,333</td></tr><tr><td>Net yield = 54,333 ÷ 1,040,000</td><td class=\"num\">5.2%</td></tr></tbody></table></div><p class=\"note\">All figures are invented for illustration. Use the real rent, service charge and costs of the unit you are looking at. The area pages show dated rents and gross yields from transaction data.</p>"
+    },
+    {
+     "id": "use",
+     "h": "How to use this",
+     "html": "<p>Ask for the building’s current service charge, a realistic rent from recent contracts in the same building, and decide how many empty months to allow. Then compare units on net yield, not the headline gross figure. For dated area figures, start from the <a href=\"/#areas\">Dubai areas</a> section.</p>"
+    }
+   ],
+   "ctaH": "Talk it through with AmirReza",
+   "ctaP": "Send your budget and plans; AmirReza replies personally. No payment is taken through this site.",
+   "ctaBtn": "Free consultation",
+   "waText": "Hi AmirReza, I want a net yield estimate for a specific unit.",
+   "related": [
+    [
+     "Purchase and ownership costs",
+     "DLD fee, VAT and running costs",
+     "/guides/dubai-property-purchase-costs/"
+    ],
+    [
+     "Buying a ready property",
+     "Step by step, Contract F to title deed",
+     "/guides/buying-ready-property-dubai/"
+    ],
+    [
+     "Buying off-plan",
+     "Booking, SPA, Oqood and handover",
+     "/guides/buying-off-plan-dubai/"
+    ]
+   ]
+  },
+  "fa": {
+   "title": "بازده ناخالص و خالص اجاره در دبی، با مثال عددی | امیررضا همتیان",
+   "desc": "تفاوت بازده ناخالص و خالص اجاره‌ی ملک در دبی، هزینه‌هایی که آن را کم می‌کنند (شارژ ساختمان، نگهداری، مدیریت، ماه‌های خالی، هزینه‌های خرید) و یک مثال عددی نمونه.",
+   "h1": "بازده ناخالص و خالص اجاره، با مثال عددی",
+   "short": "بازده ناخالص و خالص",
+   "intro": "بیشتر بازده‌هایی که برای مناطق دبی گفته می‌شود ناخالص است: اجاره تقسیم بر قیمت. چیزی که برایتان می‌ماند بازده خالص است، بعد از هزینه‌های نگهداری و اجاره دادن. این صفحه هر دو را توضیح می‌دهد و یک مثال را حساب می‌کند. عددهای مثال ساختگی و فقط برای توضیح‌اند؛ پیش‌بینی هیچ منطقه یا ساختمانی نیستند.",
+   "sections": [
+    {
+     "id": "formulas",
+     "h": "دو فرمول",
+     "html": "<p><b>بازده ناخالص</b> = اجاره‌ی سالانه ÷ قیمت خرید.</p><p><b>بازده خالص</b> = (اجاره‌ی سالانه − هزینه‌های جاری − ذخیره‌ی ماه‌های خالی) ÷ (قیمت خرید + هزینه‌های خرید).</p><p>بازده خالص همیشه کمتر از ناخالص است. اینکه چقدر کمتر باشد به شارژ ساختمان، متراژ واحد، نحوه‌ی مدیریت و دفعات خالی ماندن بستگی دارد.</p>"
+    },
+    {
+     "id": "costs",
+     "h": "هزینه‌هایی که بازده را کم می‌کنند",
+     "html": "<ul><li><b>شارژ ساختمان</b> برای هر فوت مربع، که سازمان تنظیم مقررات املاک برای ساختمان تأیید می‌کند.</li><li><b>نگهداری</b> و تعمیرات داخل واحد و <b>بیمه</b>.</li><li><b>کارمزد مدیریت</b> اگر یک مشاور اجاره را مدیریت کند.</li><li><b>ماه‌های خالی</b> بین مستأجرها.</li><li><b>هزینه‌های خرید</b> که به سرمایه اضافه می‌شود: ۴٪ DLD و هزینه‌های ثبت، کمیسیون و وام. <a href=\"/guides/dubai-property-purchase-costs/\">هزینه‌های خرید و مالکیت</a> را ببینید.</li><li><b>وام:</b> اگر وام می‌گیرید، بهره بازده نقدی را کم می‌کند؛ در مثال زیر حساب نشده.</li></ul>"
+    },
+    {
+     "id": "example",
+     "h": "مثال عددی (نمونه)",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">مورد</th><th scope=\"col\">مبلغ</th></tr></thead><tbody><tr><td>قیمت خرید</td><td class=\"num\">AED 1,000,000</td></tr><tr><td>هزینه‌ی DLD (۴٪)</td><td class=\"num\">AED 40,000</td></tr><tr><td>کل سرمایه</td><td class=\"num\">AED 1,040,000</td></tr><tr><td>اجاره‌ی سالانه</td><td class=\"num\">AED 80,000</td></tr><tr><td>بازده ناخالص = ۸۰٬۰۰۰ ÷ ۱٬۰۰۰٬۰۰۰</td><td class=\"num\">8.0%</td></tr><tr><td>شارژ ساختمان (۸۰۰ فوت × ۱۵ درهم)</td><td class=\"num\">− AED 12,000</td></tr><tr><td>نگهداری و بیمه</td><td class=\"num\">− AED 3,000</td></tr><tr><td>مدیریت (۵٪ اجاره)</td><td class=\"num\">− AED 4,000</td></tr><tr><td>یک ماه خالی</td><td class=\"num\">− AED 6,667</td></tr><tr><td>درآمد خالص</td><td class=\"num\">AED 54,333</td></tr><tr><td>بازده خالص = ۵۴٬۳۳۳ ÷ ۱٬۰۴۰٬۰۰۰</td><td class=\"num\">5.2%</td></tr></tbody></table></div><p class=\"note\">همه‌ی عددها ساختگی و برای توضیح‌اند. اجاره، شارژ و هزینه‌های واقعی واحد مورد نظرتان را استفاده کنید. صفحه‌های مناطق، اجاره و بازده ناخالص تاریخ‌دار از داده‌ی معاملات را نشان می‌دهند.</p>"
+    },
+    {
+     "id": "use",
+     "h": "چطور از آن استفاده کنید",
+     "html": "<p>شارژ فعلی ساختمان و اجاره‌ی واقعی از قراردادهای اخیر همان ساختمان را بپرسید و تصمیم بگیرید چند ماه خالی در نظر بگیرید. بعد واحدها را بر اساس بازده خالص مقایسه کنید، نه عدد ناخالص تبلیغاتی. برای عددهای تاریخ‌دار مناطق، از بخش <a href=\"/#areas\">مناطق دبی</a> شروع کنید.</p>"
+    }
+   ],
+   "ctaH": "با امیررضا صحبت کنید",
+   "ctaP": "بودجه و برنامه‌تان را بفرستید؛ امیررضا شخصاً پاسخ می‌دهد. از طریق این سایت هیچ پرداختی گرفته نمی‌شود.",
+   "ctaBtn": "مشاوره‌ی رایگان",
+   "waText": "سلام امیررضا، برای یک واحد مشخص برآورد بازده خالص می‌خواهم.",
+   "related": [
+    [
+     "هزینه‌های خرید و مالکیت",
+     "هزینه‌ی DLD، مالیات و هزینه‌های جاری",
+     "/guides/dubai-property-purchase-costs/"
+    ],
+    [
+     "خرید ملک آماده",
+     "قدم به قدم، از قرارداد F تا سند",
+     "/guides/buying-ready-property-dubai/"
+    ],
+    [
+     "خرید پیش‌فروش",
+     "رزرو، SPA، اوقود و تحویل",
+     "/guides/buying-off-plan-dubai/"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "العائد الإيجاري الإجمالي والصافي في دبي، مع مثال محسوب | أمير رضا همتيان",
+   "desc": "الفرق بين العائد الإيجاري الإجمالي والصافي لعقار في دبي، والتكاليف التي تخفضه (رسوم الخدمات، الصيانة، الإدارة، أشهر الشغور، رسوم الشراء) ومثال توضيحي محسوب.",
+   "h1": "العائد الإجمالي والصافي، مع مثال محسوب",
+   "short": "العائد الإجمالي والصافي",
+   "intro": "معظم العوائد المذكورة لمناطق دبي إجمالية: الإيجار مقسوماً على السعر. ما يبقى لك هو العائد الصافي بعد تكاليف التملك والتأجير. تشرح هذه الصفحة الاثنين وتحسب مثالاً واحداً. أرقام المثال مختلقة للتوضيح وليست توقعاً لأي منطقة أو مبنى.",
+   "sections": [
+    {
+     "id": "formulas",
+     "h": "معادلتان",
+     "html": "<p><b>العائد الإجمالي</b> = الإيجار السنوي ÷ سعر الشراء.</p><p><b>العائد الصافي</b> = (الإيجار السنوي − التكاليف الجارية − مخصص أشهر الشغور) ÷ (سعر الشراء + تكاليف الشراء).</p><p>الصافي أقل دائماً من الإجمالي، ويتوقف الفرق على رسوم خدمات المبنى ومساحة الوحدة وطريقة إدارتها وعدد مرات شغورها.</p>"
+    },
+    {
+     "id": "costs",
+     "h": "تكاليف تخفض العائد",
+     "html": "<ul><li><b>رسوم الخدمات</b> للقدم المربع، التي تعتمدها مؤسسة التنظيم العقاري للمبنى.</li><li><b>الصيانة</b> والإصلاحات داخل الوحدة و<b>التأمين</b>.</li><li><b>رسوم الإدارة</b> إن أدار وسيط التأجير.</li><li><b>أشهر الشغور</b> بين المستأجرين.</li><li><b>تكاليف الشراء</b> المضافة إلى ما استثمرته: رسوم الدائرة 4% وتكاليف التسجيل والوساطة والرهن. راجع <a href=\"/guides/dubai-property-purchase-costs/\">تكاليف الشراء والتملك</a>.</li><li><b>التمويل:</b> إن اقترضت فالفائدة تخفض العائد النقدي، وهي غير محسوبة في المثال.</li></ul>"
+    },
+    {
+     "id": "example",
+     "h": "مثال محسوب (توضيحي)",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">البند</th><th scope=\"col\">المبلغ</th></tr></thead><tbody><tr><td>سعر الشراء</td><td class=\"num\">AED 1,000,000</td></tr><tr><td>رسوم الدائرة (4%)</td><td class=\"num\">AED 40,000</td></tr><tr><td>إجمالي الاستثمار</td><td class=\"num\">AED 1,040,000</td></tr><tr><td>الإيجار السنوي</td><td class=\"num\">AED 80,000</td></tr><tr><td>العائد الإجمالي = 80,000 ÷ 1,000,000</td><td class=\"num\">8.0%</td></tr><tr><td>رسوم الخدمات (800 قدم × 15 درهماً)</td><td class=\"num\">− AED 12,000</td></tr><tr><td>الصيانة والتأمين</td><td class=\"num\">− AED 3,000</td></tr><tr><td>الإدارة (5% من الإيجار)</td><td class=\"num\">− AED 4,000</td></tr><tr><td>شهر شغور واحد</td><td class=\"num\">− AED 6,667</td></tr><tr><td>صافي الدخل</td><td class=\"num\">AED 54,333</td></tr><tr><td>العائد الصافي = 54,333 ÷ 1,040,000</td><td class=\"num\">5.2%</td></tr></tbody></table></div><p class=\"note\">كل الأرقام مختلقة للتوضيح. استخدم الإيجار ورسوم الخدمات والتكاليف الفعلية للوحدة التي تدرسها. تعرض صفحات المناطق إيجارات وعوائد إجمالية مؤرخة من بيانات الصفقات.</p>"
+    },
+    {
+     "id": "use",
+     "h": "كيف تستخدم ذلك",
+     "html": "<p>اسأل عن رسوم الخدمات الحالية للمبنى وإيجار واقعي من عقود حديثة في المبنى نفسه، وحدد عدد أشهر الشغور. ثم قارن الوحدات على العائد الصافي لا على الرقم الإجمالي المعلن. للأرقام المؤرخة للمناطق ابدأ من قسم <a href=\"/#areas\">مناطق دبي</a>.</p>"
+    }
+   ],
+   "ctaH": "ناقش خطتك مع أمير رضا",
+   "ctaP": "أرسل ميزانيتك وخططك وسيرد أمير رضا شخصياً. لا يتم أي دفع عبر هذا الموقع.",
+   "ctaBtn": "استشارة مجانية",
+   "waText": "مرحباً أمير رضا، أريد تقدير العائد الصافي لوحدة محددة.",
+   "related": [
+    [
+     "تكاليف الشراء والتملك",
+     "رسوم الدائرة والضريبة والتكاليف الجارية",
+     "/guides/dubai-property-purchase-costs/"
+    ],
+    [
+     "شراء عقار جاهز",
+     "خطوة بخطوة من العقد F إلى سند الملكية",
+     "/guides/buying-ready-property-dubai/"
+    ],
+    [
+     "الشراء على المخطط",
+     "الحجز واتفاقية البيع وأوقود والتسليم",
+     "/guides/buying-off-plan-dubai/"
+    ]
+   ]
+  }
+ },
+ "crumb": "#guide"
+}

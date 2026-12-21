@@ -1,0 +1,231 @@
+{
+ "slug": "dubai-property-purchase-costs",
+ "published": "2026-12-20",
+ "reviewed": "2026-12-20",
+ "sources": [
+  {
+   "name": {
+    "en": "Dubai Land Department — Real estate legislation, fee schedule",
+    "fa": "اداره‌ی اراضی دبی — قوانین املاک، جدول تعرفه‌ها",
+    "ar": "دائرة الأراضي والأملاك — التشريعات العقارية، جدول الرسوم"
+   },
+   "url": "https://rdc.dubailand.gov.ae/Assets/img/Real_Estate_Legislation_en.pdf",
+   "note": {
+    "en": "Registering a real property sale contract: 4% of the sale contract value, shared equally by seller and buyer unless agreed otherwise",
+    "fa": "ثبت قرارداد فروش ملک: ۴٪ ارزش قرارداد؛ مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌شود",
+    "ar": "تسجيل عقد بيع عقار: 4% من قيمة العقد، تُقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
+   },
+   "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "Federal Tax Authority — FAQ “How will real estate be treated?”",
+    "fa": "سازمان مالیات فدرال — پرسش «با ملک چگونه رفتار می‌شود؟»",
+    "ar": "الهيئة الاتحادية للضرائب — سؤال «كيف تعامل العقارات؟»"
+   },
+   "url": "https://tax.gov.ae/en/faq.aspx?keyword=How+will+real+estate+be+treated%3F",
+   "note": {
+    "en": "Commercial: standard 5% VAT; residential generally exempt; first residential supply within 3 years of completion zero-rated (FAQ updated 22 May 2024)",
+    "fa": "تجاری: ۵٪ استاندارد؛ مسکونی معمولاً معاف؛ نخستین عرضه‌ی مسکونی تا ۳ سال پس از تکمیل با نرخ صفر (به‌روزرسانی ۲۲ مه ۲۰۲۴)",
+    "ar": "التجاري: 5% بالنسبة القياسية؛ السكني معفى عموماً؛ التوريد السكني الأول خلال 3 سنوات من الإنجاز بنسبة صفر (تحديث 22 مايو 2024)"
+   },
+   "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "Dubai Land Department — Frequently asked questions",
+    "fa": "اداره‌ی اراضی دبی — پرسش‌های متداول",
+    "ar": "دائرة الأراضي والأملاك — الأسئلة الشائعة"
+   },
+   "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+   "note": {
+    "en": "Escrow accounts, project status service, completion confirmation before instalments, NOC for off-plan resale, unregistered transactions invalid, mortgages must be registered, service charge definition, initial off-plan registration AED 540 per unit",
+    "fa": "حساب امانی، سرویس وضعیت پروژه، تأیید مرحله‌ی ساخت پیش از قسط، NOC برای فروش مجدد پیش‌فروش، بی‌اعتباری معامله‌ی ثبت‌نشده، لزوم ثبت رهن، تعریف شارژ ساختمان، ثبت اولیه‌ی پیش‌فروش ۵۴۰ درهم برای هر واحد",
+    "ar": "حسابات الضمان، خدمة حالة المشروع، تأكيد مرحلة الإنجاز قبل القسط، عدم الممانعة لإعادة بيع الوحدات على المخطط، بطلان التصرفات غير المسجلة، وجوب تسجيل الرهن، تعريف رسوم الخدمات، التسجيل المبدئي 540 درهماً للوحدة"
+   },
+   "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "RERA — Real Estate Brokerage Practice Guide (2nd edition, Nov 2024)",
+    "fa": "رِرا — راهنمای عملی کارگزاری املاک (ویرایش دوم، نوامبر ۲۰۲۴)",
+    "ar": "مؤسسة التنظيم العقاري — دليل ممارسة الوساطة العقارية (الإصدار الثاني، نوفمبر 2024)"
+   },
+   "url": "https://dubailand.gov.ae/media/i31iv1n0/real_estate_brokerage_practice_guide_2024.pdf",
+   "note": {
+    "en": "Smart contracts A (seller–broker), B (buyer–broker) and F (agreement to sell between seller and buyer)",
+    "fa": "قراردادهای هوشمند A (فروشنده و مشاور)، B (خریدار و مشاور) و F (قرارداد فروش بین فروشنده و خریدار)",
+    "ar": "العقود الذكية A (البائع والوسيط) وB (المشتري والوسيط) وF (اتفاقية بيع بين البائع والمشتري)"
+   },
+   "checked": "2026-12-20"
+  }
+ ],
+ "text": {
+  "en": {
+   "title": "Dubai Property Purchase and Ownership Costs: DLD Fee, VAT, Fees | AmirReza Hemmatian",
+   "desc": "What buying and owning property in Dubai costs beyond the price: the 4% DLD fee, VAT on commercial vs residential property, registration and broker fees, mortgage costs, service charges, and company vs personal ownership. Dated official sources.",
+   "h1": "Dubai property costs: what you pay beyond the price",
+   "short": "Purchase and ownership costs",
+   "intro": "The price is the biggest number, but not the only one. This page lists the costs of buying and owning property in Dubai and who sets each of them, with the official source and the date we checked it. Amounts we could not confirm from an official source are described, not guessed.",
+   "sections": [
+    {
+     "id": "purchase",
+     "h": "Costs when you buy",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How much</th><th scope=\"col\">Notes</th></tr></thead><tbody><tr><td>DLD registration fee</td><td>4% of the sale value</td><td>DLD’s fee schedule shares it equally between seller and buyer unless agreed otherwise; many contracts put it on the buyer.</td></tr><tr><td>Off-plan initial registration (Oqood)</td><td>AED 540 per unit</td><td>As listed in DLD’s FAQ.</td></tr><tr><td>Trustee office and title deed fees</td><td>Set by the Trustee office and DLD</td><td>Ask for the current amounts when you book the transfer.</td></tr><tr><td>Broker fee</td><td>Agreed in writing</td><td>For a buyer, in Contract B with the broker.</td></tr><tr><td>Mortgage costs</td><td>Set by the bank and DLD</td><td>Bank fees, valuation and DLD registration of the mortgage (a mortgage is not valid unless registered).</td></tr><tr><td>VAT</td><td>Commercial: 5%. Residential: generally exempt</td><td>See below.</td></tr></tbody></table></div>"
+    },
+    {
+     "id": "vat",
+     "h": "VAT: commercial versus residential",
+     "html": "<p>The Federal Tax Authority says sales and leases of commercial property are taxed at the standard 5% rate. Residential property is generally exempt, and the first supply of a residential property within three years of its completion is zero-rated. In practice, buying a new home from a developer does not add VAT to your price, while buying an office or shop does. Whether a business can recover VAT it pays depends on its own VAT registration; ask a tax adviser.</p>"
+    },
+    {
+     "id": "owning",
+     "h": "Costs while you own",
+     "html": "<ul><li><b>Service charges:</b> the annual charges approved by the Real Estate Regulatory Agency to manage and maintain the shared parts of the building, split by the area on each owner’s title deed (DLD FAQ). Ask for the current rate per square foot before you buy.</li><li><b>Maintenance</b> of your own unit, and <b>insurance</b>.</li><li><b>Utilities and cooling</b>, depending on the building.</li><li>If you rent it out: <b>management</b>, <b>tenancy registration</b> and <b>empty months</b> between tenants. See <a href=\"/guides/gross-vs-net-rental-yield/\">gross vs net rental yield</a>.</li></ul>"
+    },
+    {
+     "id": "company",
+     "h": "Personal or company ownership",
+     "html": "<p>Foreign individuals can own property in Dubai’s freehold areas. DLD notes that foreign companies can own property only in areas specified by the Ruler of Dubai and must be registered in a Dubai free zone or in another emirate under the applicable rules. Company ownership can change VAT, financing and resale; take legal and tax advice for your case.</p>"
+    },
+    {
+     "id": "plan",
+     "h": "Plan the cash",
+     "html": "<p>The <a href=\"/#calc\">payment calculator</a> keeps the DLD fee, other fees and any VAT apart from the price and shows what you pay in each calendar year.</p>"
+    }
+   ],
+   "ctaH": "Talk it through with AmirReza",
+   "ctaP": "Send your budget and plans; AmirReza replies personally. No payment is taken through this site.",
+   "ctaBtn": "Free consultation",
+   "waText": "Hi AmirReza, I want to work out the full cost of a purchase.",
+   "related": [
+    [
+     "Gross vs net rental yield",
+     "With a worked example",
+     "/guides/gross-vs-net-rental-yield/"
+    ],
+    [
+     "Buying a ready property",
+     "Step by step, Contract F to title deed",
+     "/guides/buying-ready-property-dubai/"
+    ],
+    [
+     "Buying off-plan",
+     "Booking, SPA, Oqood and handover",
+     "/guides/buying-off-plan-dubai/"
+    ]
+   ]
+  },
+  "fa": {
+   "title": "هزینه‌های خرید و مالکیت ملک در دبی: DLD، مالیات بر ارزش افزوده، کارمزدها | امیررضا همتیان",
+   "desc": "هزینه‌های خرید و نگهداری ملک در دبی جدا از قیمت: ۴٪ DLD، مالیات بر ارزش افزوده‌ی ملک تجاری و مسکونی، هزینه‌های ثبت و کمیسیون، هزینه‌های وام، شارژ ساختمان، و مالکیت شخصی یا شرکتی. با منابع رسمی تاریخ‌دار.",
+   "h1": "هزینه‌های ملک در دبی: آنچه جدا از قیمت می‌پردازید",
+   "short": "هزینه‌های خرید و مالکیت",
+   "intro": "قیمت بزرگ‌ترین عدد است، ولی تنها عدد نیست. در این صفحه هزینه‌های خرید و نگهداری ملک در دبی و مرجع تعیین هر کدام، با منبع رسمی و تاریخ بررسی، آمده است. مبلغ‌هایی که از منبع رسمی تأیید نشد توضیح داده شده‌اند، نه حدس زده.",
+   "sections": [
+    {
+     "id": "purchase",
+     "h": "هزینه‌های زمان خرید",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">هزینه</th><th scope=\"col\">مقدار</th><th scope=\"col\">توضیح</th></tr></thead><tbody><tr><td>هزینه‌ی ثبت DLD</td><td>۴٪ ارزش معامله</td><td>جدول تعرفه‌ی DLD آن را، مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌کند؛ بسیاری از قراردادها آن را به عهده‌ی خریدار می‌گذارند.</td></tr><tr><td>ثبت اولیه‌ی پیش‌فروش (اوقود)</td><td>۵۴۰ درهم برای هر واحد</td><td>طبق پرسش‌های متداول DLD.</td></tr><tr><td>هزینه‌های دفتر ثبت و سند</td><td>توسط دفتر ثبت و DLD تعیین می‌شود</td><td>مبلغ فعلی را هنگام گرفتن وقت انتقال بپرسید.</td></tr><tr><td>کمیسیون مشاور</td><td>طبق توافق کتبی</td><td>برای خریدار، در قرارداد B با مشاور.</td></tr><tr><td>هزینه‌های وام</td><td>توسط بانک و DLD تعیین می‌شود</td><td>کارمزد بانک، ارزیابی و ثبت رهن در DLD (رهن ثبت‌نشده معتبر نیست).</td></tr><tr><td>مالیات بر ارزش افزوده</td><td>تجاری: ۵٪. مسکونی: معمولاً معاف</td><td>پایین را ببینید.</td></tr></tbody></table></div>"
+    },
+    {
+     "id": "vat",
+     "h": "مالیات بر ارزش افزوده: تجاری در برابر مسکونی",
+     "html": "<p>سازمان مالیات فدرال می‌گوید فروش و اجاره‌ی ملک تجاری مشمول نرخ استاندارد ۵٪ است. ملک مسکونی معمولاً معاف است و نخستین عرضه‌ی ملک مسکونی تا سه سال پس از تکمیل، نرخ صفر دارد. در عمل، خرید خانه‌ی نوساز از سازنده مالیات به قیمت اضافه نمی‌کند، ولی خرید دفتر یا مغازه اضافه می‌کند. اینکه یک شرکت بتواند مالیات پرداختی را پس بگیرد به ثبت مالیاتی خودش بستگی دارد؛ از مشاور مالیاتی بپرسید.</p>"
+    },
+    {
+     "id": "owning",
+     "h": "هزینه‌های دوران مالکیت",
+     "html": "<ul><li><b>شارژ ساختمان:</b> هزینه‌ی سالانه‌ای که سازمان تنظیم مقررات املاک برای مدیریت و نگهداری بخش‌های مشترک ساختمان تأیید می‌کند و بر اساس متراژ سند هر مالک تقسیم می‌شود (پرسش‌های متداول DLD). پیش از خرید، نرخ فعلی هر فوت مربع را بپرسید.</li><li><b>نگهداری</b> واحد خودتان و <b>بیمه</b>.</li><li><b>قبوض و سرمایش</b>، بسته به ساختمان.</li><li>اگر اجاره می‌دهید: <b>مدیریت</b>، <b>ثبت قرارداد اجاره</b> و <b>ماه‌های خالی</b> بین مستأجرها. <a href=\"/guides/gross-vs-net-rental-yield/\">بازده ناخالص و خالص اجاره</a> را ببینید.</li></ul>"
+    },
+    {
+     "id": "company",
+     "h": "مالکیت شخصی یا شرکتی",
+     "html": "<p>افراد خارجی می‌توانند در مناطق فری‌هولد دبی ملک بخرند. DLD می‌گوید شرکت‌های خارجی فقط در مناطقی که حاکم دبی تعیین کرده می‌توانند مالک شوند و باید در یکی از مناطق آزاد دبی یا امارتی دیگر، طبق مقررات، ثبت شده باشند. مالکیت شرکتی می‌تواند مالیات، وام و فروش بعدی را تغییر دهد؛ برای شرایط خودتان مشاوره‌ی حقوقی و مالیاتی بگیرید.</p>"
+    },
+    {
+     "id": "plan",
+     "h": "برنامه‌ریزی پول",
+     "html": "<p><a href=\"/#calc\">ماشین‌حساب پرداخت</a> هزینه‌ی DLD، سایر هزینه‌ها و مالیات را جدا از قیمت نگه می‌دارد و نشان می‌دهد در هر سال میلادی چقدر می‌پردازید.</p>"
+    }
+   ],
+   "ctaH": "با امیررضا صحبت کنید",
+   "ctaP": "بودجه و برنامه‌تان را بفرستید؛ امیررضا شخصاً پاسخ می‌دهد. از طریق این سایت هیچ پرداختی گرفته نمی‌شود.",
+   "ctaBtn": "مشاوره‌ی رایگان",
+   "waText": "سلام امیررضا، می‌خواهم هزینه‌ی کامل یک خرید را حساب کنم.",
+   "related": [
+    [
+     "بازده ناخالص و خالص اجاره",
+     "با یک مثال عددی",
+     "/guides/gross-vs-net-rental-yield/"
+    ],
+    [
+     "خرید ملک آماده",
+     "قدم به قدم، از قرارداد F تا سند",
+     "/guides/buying-ready-property-dubai/"
+    ],
+    [
+     "خرید پیش‌فروش",
+     "رزرو، SPA، اوقود و تحویل",
+     "/guides/buying-off-plan-dubai/"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "تكاليف شراء العقار وتملكه في دبي: رسوم الدائرة والضريبة والرسوم | أمير رضا همتيان",
+   "desc": "ما تكلفة شراء العقار وتملكه في دبي بعد السعر: رسوم الدائرة 4%، الضريبة على التجاري مقابل السكني، رسوم التسجيل والوساطة، تكاليف الرهن، رسوم الخدمات، والتملك الشخصي أو عبر شركة. مصادر رسمية مؤرخة.",
+   "h1": "تكاليف العقار في دبي: ما تدفعه بعد السعر",
+   "short": "تكاليف الشراء والتملك",
+   "intro": "السعر هو الرقم الأكبر لكنه ليس الوحيد. تعرض هذه الصفحة تكاليف شراء العقار وتملكه في دبي ومن يحدد كلاً منها، مع المصدر الرسمي وتاريخ المراجعة. المبالغ التي لم نؤكدها من مصدر رسمي موصوفة لا مقدّرة.",
+   "sections": [
+    {
+     "id": "purchase",
+     "h": "تكاليف عند الشراء",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">التكلفة</th><th scope=\"col\">المقدار</th><th scope=\"col\">ملاحظات</th></tr></thead><tbody><tr><td>رسوم تسجيل الدائرة</td><td>4% من قيمة البيع</td><td>يقسمها جدول رسوم الدائرة مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك؛ وكثير من العقود تضعها على المشتري.</td></tr><tr><td>التسجيل المبدئي على المخطط (أوقود)</td><td>540 درهماً للوحدة</td><td>كما في الأسئلة الشائعة للدائرة.</td></tr><tr><td>رسوم أمين التسجيل وسند الملكية</td><td>يحددها مكتب الأمين والدائرة</td><td>اسأل عن المبالغ الحالية عند حجز موعد النقل.</td></tr><tr><td>عمولة الوسيط</td><td>باتفاق مكتوب</td><td>للمشتري، في العقد B مع الوسيط.</td></tr><tr><td>تكاليف الرهن</td><td>يحددها البنك والدائرة</td><td>رسوم البنك والتقييم وتسجيل الرهن لدى الدائرة (لا يصح الرهن ما لم يُسجَّل).</td></tr><tr><td>ضريبة القيمة المضافة</td><td>التجاري: 5%. السكني: معفى عموماً</td><td>انظر أدناه.</td></tr></tbody></table></div>"
+    },
+    {
+     "id": "vat",
+     "h": "الضريبة: التجاري مقابل السكني",
+     "html": "<p>تقول الهيئة الاتحادية للضرائب إن بيع وتأجير العقار التجاري يخضعان للنسبة القياسية 5%. والعقار السكني معفى عموماً، والتوريد الأول لعقار سكني خلال ثلاث سنوات من إنجازه بنسبة صفر. عملياً، شراء منزل جديد من مطوّر لا يضيف ضريبة على السعر، بينما شراء مكتب أو محل يضيفها. واسترداد الشركة للضريبة المدفوعة يعتمد على تسجيلها الضريبي؛ استشر مستشاراً ضريبياً.</p>"
+    },
+    {
+     "id": "owning",
+     "h": "تكاليف أثناء التملك",
+     "html": "<ul><li><b>رسوم الخدمات:</b> الرسوم السنوية التي تعتمدها مؤسسة التنظيم العقاري لإدارة الأجزاء المشتركة وصيانتها، وتُوزَّع حسب مساحة كل مالك في سند الملكية (الأسئلة الشائعة للدائرة). اسأل عن السعر الحالي للقدم المربع قبل الشراء.</li><li><b>صيانة</b> وحدتك و<b>التأمين</b>.</li><li><b>الخدمات والتبريد</b> حسب المبنى.</li><li>عند التأجير: <b>الإدارة</b> و<b>تسجيل عقد الإيجار</b> و<b>أشهر الشغور</b>. راجع <a href=\"/guides/gross-vs-net-rental-yield/\">العائد الإجمالي والصافي</a>.</li></ul>"
+    },
+    {
+     "id": "company",
+     "h": "التملك الشخصي أو عبر شركة",
+     "html": "<p>يمكن للأفراد الأجانب التملك في مناطق التملك الحر في دبي. وتذكر الدائرة أن الشركات الأجنبية لا تتملك إلا في المناطق التي يحددها حاكم دبي، وأن تكون مسجلة في منطقة حرة في دبي أو في إمارة أخرى وفق القواعد. قد يغيّر التملك عبر شركة الضريبة والتمويل وإعادة البيع؛ استشر مستشاراً قانونياً وضريبياً لحالتك.</p>"
+    },
+    {
+     "id": "plan",
+     "h": "خطّط للنقد",
+     "html": "<p>تُبقي <a href=\"/#calc\">حاسبة الدفعات</a> رسوم الدائرة والرسوم الأخرى والضريبة منفصلة عن السعر وتعرض ما تدفعه في كل سنة ميلادية.</p>"
+    }
+   ],
+   "ctaH": "ناقش خطتك مع أمير رضا",
+   "ctaP": "أرسل ميزانيتك وخططك وسيرد أمير رضا شخصياً. لا يتم أي دفع عبر هذا الموقع.",
+   "ctaBtn": "استشارة مجانية",
+   "waText": "مرحباً أمير رضا، أريد حساب التكلفة الكاملة لعملية شراء.",
+   "related": [
+    [
+     "العائد الإجمالي والصافي",
+     "مع مثال محسوب",
+     "/guides/gross-vs-net-rental-yield/"
+    ],
+    [
+     "شراء عقار جاهز",
+     "خطوة بخطوة من العقد F إلى سند الملكية",
+     "/guides/buying-ready-property-dubai/"
+    ],
+    [
+     "الشراء على المخطط",
+     "الحجز واتفاقية البيع وأوقود والتسليم",
+     "/guides/buying-off-plan-dubai/"
+    ]
+   ]
+  }
+ },
+ "crumb": "#guide"
+}

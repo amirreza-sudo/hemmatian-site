@@ -1,0 +1,187 @@
+{
+ "slug": "buying-ready-property-dubai",
+ "published": "2026-12-20",
+ "reviewed": "2026-12-20",
+ "sources": [
+  {
+   "name": {
+    "en": "RERA — Real Estate Brokerage Practice Guide (2nd edition, Nov 2024)",
+    "fa": "رِرا — راهنمای عملی کارگزاری املاک (ویرایش دوم، نوامبر ۲۰۲۴)",
+    "ar": "مؤسسة التنظيم العقاري — دليل ممارسة الوساطة العقارية (الإصدار الثاني، نوفمبر 2024)"
+   },
+   "url": "https://dubailand.gov.ae/media/i31iv1n0/real_estate_brokerage_practice_guide_2024.pdf",
+   "note": {
+    "en": "Smart contracts A (seller–broker), B (buyer–broker) and F (agreement to sell between seller and buyer)",
+    "fa": "قراردادهای هوشمند A (فروشنده و مشاور)، B (خریدار و مشاور) و F (قرارداد فروش بین فروشنده و خریدار)",
+    "ar": "العقود الذكية A (البائع والوسيط) وB (المشتري والوسيط) وF (اتفاقية بيع بين البائع والمشتري)"
+   },
+   "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "Dubai Land Department — Real estate legislation, fee schedule",
+    "fa": "اداره‌ی اراضی دبی — قوانین املاک، جدول تعرفه‌ها",
+    "ar": "دائرة الأراضي والأملاك — التشريعات العقارية، جدول الرسوم"
+   },
+   "url": "https://rdc.dubailand.gov.ae/Assets/img/Real_Estate_Legislation_en.pdf",
+   "note": {
+    "en": "Registering a real property sale contract: 4% of the sale contract value, shared equally by seller and buyer unless agreed otherwise",
+    "fa": "ثبت قرارداد فروش ملک: ۴٪ ارزش قرارداد؛ مگر با توافق دیگر، بین فروشنده و خریدار نصف می‌شود",
+    "ar": "تسجيل عقد بيع عقار: 4% من قيمة العقد، تُقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
+   },
+   "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "Dubai Land Department — Frequently asked questions",
+    "fa": "اداره‌ی اراضی دبی — پرسش‌های متداول",
+    "ar": "دائرة الأراضي والأملاك — الأسئلة الشائعة"
+   },
+   "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+   "note": {
+    "en": "Escrow accounts, project status service, completion confirmation before instalments, NOC for off-plan resale, unregistered transactions invalid, mortgages must be registered, service charge definition, initial off-plan registration AED 540 per unit",
+    "fa": "حساب امانی، سرویس وضعیت پروژه، تأیید مرحله‌ی ساخت پیش از قسط، NOC برای فروش مجدد پیش‌فروش، بی‌اعتباری معامله‌ی ثبت‌نشده، لزوم ثبت رهن، تعریف شارژ ساختمان، ثبت اولیه‌ی پیش‌فروش ۵۴۰ درهم برای هر واحد",
+    "ar": "حسابات الضمان، خدمة حالة المشروع، تأكيد مرحلة الإنجاز قبل القسط، عدم الممانعة لإعادة بيع الوحدات على المخطط، بطلان التصرفات غير المسجلة، وجوب تسجيل الرهن، تعريف رسوم الخدمات، التسجيل المبدئي 540 درهماً للوحدة"
+   },
+   "checked": "2026-12-20"
+  }
+ ],
+ "text": {
+  "en": {
+   "title": "Buying a Ready (Resale) Property in Dubai: Step by Step | AmirReza Hemmatian",
+   "desc": "How to buy a ready or resale property in Dubai: broker agreement, Contract F, deposit, developer NOC, mortgage, transfer at a DLD Trustee office and the title deed. With a buyer checklist and dated DLD sources.",
+   "h1": "Buying a ready (resale) property in Dubai, step by step",
+   "short": "Buying a ready property",
+   "intro": "This is the journey for a property that is already built and has a title deed, usually bought from its current owner. Each step says what the document or payment is for and when it applies. Timelines depend on the parties, the bank and the developer, so none of them is guaranteed. For a property bought from a developer before completion, read <a href=\"/guides/buying-off-plan-dubai/\">buying off-plan</a> instead.",
+   "sections": [
+    {
+     "id": "steps",
+     "h": "The steps",
+     "html": "<ol><li><b>Budget and finance.</b> Work out the full cost: price, the 4% DLD registration fee, Trustee and title deed fees, the broker fee and, if you borrow, bank and mortgage registration costs. See <a href=\"/guides/dubai-property-purchase-costs/\">purchase and ownership costs</a>. If you need a mortgage, get the bank’s pre-approval before you make an offer.</li><li><b>Buyer’s broker agreement (Contract B).</b> If you use a broker, RERA’s brokerage guide makes Contract B the agreement between buyer and broker; it sets the broker’s fee in writing.</li><li><b>Check the price.</b> Compare with recent transactions in the same building or community — the <a href=\"/#pricechecker\">Price Check</a> helps — and ask for the service charge and any arrears.</li><li><b>Sign Contract F.</b> RERA’s guide defines Contract F as the agreement to sell between seller and buyer (often called the MOU). It records the price, the deposit, the transfer date and what happens if either side does not complete. The buyer usually gives a deposit at this stage.</li><li><b>Developer NOC.</b> The seller asks the developer for a No Objection Certificate, which typically confirms there are no unpaid service charges. DLD’s Contract F template has a field for it.</li><li><b>Mortgage (if any).</b> The bank values the property and issues the final offer. A mortgage is not valid unless it is registered with DLD. If the seller has a mortgage, it is settled at transfer.</li><li><b>Transfer at a DLD Trustee office.</b> Buyer and seller (or their representatives) attend, the 4% DLD fee and the Trustee fees are paid, and the new title deed is issued to the buyer.</li><li><b>After transfer.</b> Move utilities and access cards into your name and set up service-charge payments. If you will rent the property out, the tenancy must be registered.</li></ol>"
+    },
+    {
+     "id": "checklist",
+     "h": "Buyer checklist",
+     "html": "<ul class=\"chk\"><li>Full cost of purchase worked out, not just the price</li><li>Mortgage pre-approval in hand (if borrowing)</li><li>Contract B signed with your broker, fee in writing</li><li>Title deed and seller identity checked</li><li>Service charges and arrears confirmed</li><li>Contract F read: price, deposit, transfer date, penalties</li><li>Developer NOC issued</li><li>Transfer appointment booked; funds and cheques ready</li></ul>"
+    },
+    {
+     "id": "tools",
+     "h": "Useful tools on this site",
+     "html": "<p>Use <a href=\"/#pricechecker\">Price Check</a> to compare an asking price with recent sales, the <a href=\"/#calc\">payment calculator</a> to plan cash by year, or book a <a href=\"/#contact\">free consultation</a> to talk through a specific unit.</p>"
+    }
+   ],
+   "ctaH": "Talk it through with AmirReza",
+   "ctaP": "Send your budget and plans; AmirReza replies personally. No payment is taken through this site.",
+   "ctaBtn": "Free consultation",
+   "waText": "Hi AmirReza, I want to buy a ready property in Dubai.",
+   "related": [
+    [
+     "Purchase and ownership costs",
+     "DLD fee, VAT and running costs",
+     "/guides/dubai-property-purchase-costs/"
+    ],
+    [
+     "Buying off-plan",
+     "Booking, SPA, Oqood and handover",
+     "/guides/buying-off-plan-dubai/"
+    ],
+    [
+     "Property investor residence",
+     "Golden Visa and Taskeen compared",
+     "/guides/property-investor-residence/"
+    ]
+   ]
+  },
+  "fa": {
+   "title": "خرید ملک آماده (دست‌دوم) در دبی: قدم به قدم | امیررضا همتیان",
+   "desc": "خرید ملک آماده یا دست‌دوم در دبی: قرارداد با مشاور، قرارداد F، ودیعه، NOC سازنده، وام، انتقال در دفتر ثبت DLD و سند. همراه با چک‌لیست و منابع تاریخ‌دار DLD.",
+   "h1": "خرید ملک آماده (دست‌دوم) در دبی، قدم به قدم",
+   "short": "خرید ملک آماده",
+   "intro": "این مسیر برای ملکی است که ساخته شده و سند دارد و معمولاً از مالک فعلی خریده می‌شود. در هر قدم آمده که هر مدرک یا پرداخت برای چیست و کی لازم می‌شود. زمان‌ها به طرفین، بانک و سازنده بستگی دارد و هیچ‌کدام تضمینی نیست. اگر ملک را پیش از تکمیل از سازنده می‌خرید، <a href=\"/guides/buying-off-plan-dubai/\">خرید پیش‌فروش</a> را بخوانید.",
+   "sections": [
+    {
+     "id": "steps",
+     "h": "قدم‌ها",
+     "html": "<ol><li><b>بودجه و تأمین مالی.</b> هزینه‌ی کامل را حساب کنید: قیمت، ۴٪ هزینه‌ی ثبت DLD، هزینه‌های دفتر ثبت و سند، کمیسیون مشاور و اگر وام می‌گیرید، هزینه‌های بانک و ثبت رهن. <a href=\"/guides/dubai-property-purchase-costs/\">هزینه‌های خرید و مالکیت</a> را ببینید. اگر وام لازم دارید، پیش از پیشنهاد قیمت، پیش‌تأیید بانک را بگیرید.</li><li><b>قرارداد با مشاور خریدار (قرارداد B).</b> اگر با مشاور کار می‌کنید، طبق راهنمای کارگزاری رِرا قرارداد B بین خریدار و مشاور است و کمیسیون را کتبی مشخص می‌کند.</li><li><b>قیمت را بسنجید.</b> با معاملات اخیر همان ساختمان یا منطقه مقایسه کنید — <a href=\"/#pricechecker\">بررسی قیمت</a> کمک می‌کند — و شارژ ساختمان و بدهی‌های معوق را بپرسید.</li><li><b>امضای قرارداد F.</b> راهنمای رِرا قرارداد F را قرارداد فروش بین فروشنده و خریدار تعریف می‌کند (که معمولاً MOU نامیده می‌شود). قیمت، ودیعه، تاریخ انتقال و پیامد انجام نشدن تعهد هر طرف در آن ثبت می‌شود. خریدار معمولاً در این مرحله ودیعه می‌دهد.</li><li><b>NOC سازنده.</b> فروشنده از سازنده نامه‌ی عدم مانع می‌گیرد که معمولاً نبود بدهی شارژ را تأیید می‌کند. فرم قرارداد F در DLD جای آن را دارد.</li><li><b>وام (اگر هست).</b> بانک ملک را ارزیابی و پیشنهاد نهایی را صادر می‌کند. رهن تا در DLD ثبت نشود معتبر نیست. اگر ملک فروشنده رهن دارد، هنگام انتقال تسویه می‌شود.</li><li><b>انتقال در دفتر ثبت (Trustee) DLD.</b> خریدار و فروشنده (یا نماینده‌هایشان) حاضر می‌شوند، ۴٪ DLD و هزینه‌های دفتر ثبت پرداخت می‌شود و سند جدید به نام خریدار صادر می‌شود.</li><li><b>بعد از انتقال.</b> قبوض و کارت‌های ورود را به نام خود کنید و پرداخت شارژ را تنظیم کنید. اگر ملک را اجاره می‌دهید، قرارداد اجاره باید ثبت شود.</li></ol>"
+    },
+    {
+     "id": "checklist",
+     "h": "چک‌لیست خریدار",
+     "html": "<ul class=\"chk\"><li>هزینه‌ی کامل خرید حساب شده، نه فقط قیمت</li><li>پیش‌تأیید وام در دست (اگر وام می‌گیرید)</li><li>قرارداد B با مشاور امضا شده و کمیسیون کتبی است</li><li>سند و هویت فروشنده بررسی شده</li><li>شارژ ساختمان و بدهی‌ها تأیید شده</li><li>قرارداد F خوانده شده: قیمت، ودیعه، تاریخ انتقال، جریمه‌ها</li><li>NOC سازنده صادر شده</li><li>وقت انتقال گرفته شده؛ پول و چک‌ها آماده است</li></ul>"
+    },
+    {
+     "id": "tools",
+     "h": "ابزارهای مفید در این سایت",
+     "html": "<p>با <a href=\"/#pricechecker\">بررسی قیمت</a> قیمت پیشنهادی را با فروش‌های اخیر مقایسه کنید، با <a href=\"/#calc\">ماشین‌حساب پرداخت</a> پول لازم هر سال را برنامه‌ریزی کنید، یا برای بررسی یک واحد مشخص <a href=\"/#contact\">مشاوره‌ی رایگان</a> بگیرید.</p>"
+    }
+   ],
+   "ctaH": "با امیررضا صحبت کنید",
+   "ctaP": "بودجه و برنامه‌تان را بفرستید؛ امیررضا شخصاً پاسخ می‌دهد. از طریق این سایت هیچ پرداختی گرفته نمی‌شود.",
+   "ctaBtn": "مشاوره‌ی رایگان",
+   "waText": "سلام امیررضا، می‌خواهم در دبی ملک آماده بخرم.",
+   "related": [
+    [
+     "هزینه‌های خرید و مالکیت",
+     "هزینه‌ی DLD، مالیات و هزینه‌های جاری",
+     "/guides/dubai-property-purchase-costs/"
+    ],
+    [
+     "خرید پیش‌فروش",
+     "رزرو، SPA، اوقود و تحویل",
+     "/guides/buying-off-plan-dubai/"
+    ],
+    [
+     "اقامت از طریق خرید ملک",
+     "گلدن ویزا و تسکین",
+     "/guides/property-investor-residence/"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "شراء عقار جاهز (إعادة بيع) في دبي: خطوة بخطوة | أمير رضا همتيان",
+   "desc": "كيف تشتري عقاراً جاهزاً أو معاد بيعه في دبي: اتفاقية الوسيط، العقد F، العربون، عدم ممانعة المطوّر، الرهن، النقل في مكتب أمين التسجيل وسند الملكية. مع قائمة تحقق ومصادر مؤرخة من الدائرة.",
+   "h1": "شراء عقار جاهز (إعادة بيع) في دبي خطوة بخطوة",
+   "short": "شراء عقار جاهز",
+   "intro": "هذا مسار العقار المكتمل الذي له سند ملكية، ويُشترى عادة من مالكه الحالي. تبيّن كل خطوة الغرض من المستند أو الدفعة ومتى يلزم. تعتمد المدد على الأطراف والبنك والمطوّر ولا يُضمن أيٌّ منها. إذا كنت تشتري من مطوّر قبل الإنجاز فاقرأ <a href=\"/guides/buying-off-plan-dubai/\">الشراء على المخطط</a>.",
+   "sections": [
+    {
+     "id": "steps",
+     "h": "الخطوات",
+     "html": "<ol><li><b>الميزانية والتمويل.</b> احسب التكلفة الكاملة: السعر، ورسوم تسجيل الدائرة 4%، ورسوم أمين التسجيل والسند، وعمولة الوسيط، وتكاليف البنك وتسجيل الرهن إن اقترضت. راجع <a href=\"/guides/dubai-property-purchase-costs/\">تكاليف الشراء والتملك</a>. إن احتجت تمويلاً فاحصل على موافقة مبدئية قبل تقديم العرض.</li><li><b>اتفاقية وسيط المشتري (العقد B).</b> إذا استعنت بوسيط، فدليل ريرا يجعل العقد B الاتفاق بين المشتري والوسيط، ويحدد العمولة كتابةً.</li><li><b>تحقق من السعر.</b> قارن بالصفقات الأخيرة في المبنى أو المجتمع نفسه — <a href=\"/#pricechecker\">فحص السعر</a> يساعد — واسأل عن رسوم الخدمات والمتأخرات.</li><li><b>توقيع العقد F.</b> يعرّف دليل ريرا العقد F بأنه اتفاقية بيع بين البائع والمشتري (ويسمى عادة مذكرة التفاهم). يسجل السعر والعربون وموعد النقل وما يحدث إذا لم يُكمل أحد الطرفين. يدفع المشتري عادة عربوناً في هذه المرحلة.</li><li><b>عدم ممانعة المطوّر.</b> يطلب البائع شهادة عدم ممانعة من المطوّر تؤكد عادة عدم وجود رسوم خدمات غير مدفوعة. ونموذج العقد F لدى الدائرة فيه خانة لها.</li><li><b>الرهن (إن وجد).</b> يقيّم البنك العقار ويصدر العرض النهائي. لا يصح الرهن ما لم يُسجَّل لدى الدائرة. وإن كان على عقار البائع رهن فيُسدَّد عند النقل.</li><li><b>النقل في مكتب أمين التسجيل.</b> يحضر البائع والمشتري (أو ممثلوهما)، وتُدفع رسوم الدائرة 4% ورسوم الأمين، ويصدر سند الملكية الجديد باسم المشتري.</li><li><b>بعد النقل.</b> انقل الخدمات وبطاقات الدخول إلى اسمك ورتّب دفع رسوم الخدمات. وإن أجّرت العقار فيجب تسجيل عقد الإيجار.</li></ol>"
+    },
+    {
+     "id": "checklist",
+     "h": "قائمة تحقق المشتري",
+     "html": "<ul class=\"chk\"><li>حُسبت التكلفة الكاملة لا السعر فقط</li><li>موافقة مبدئية على التمويل (إن اقترضت)</li><li>العقد B موقّع مع الوسيط والعمولة مكتوبة</li><li>فُحص سند الملكية وهوية البائع</li><li>تأكدت رسوم الخدمات والمتأخرات</li><li>قُرئ العقد F: السعر والعربون وموعد النقل والغرامات</li><li>صدرت عدم ممانعة المطوّر</li><li>حُجز موعد النقل والأموال والشيكات جاهزة</li></ul>"
+    },
+    {
+     "id": "tools",
+     "h": "أدوات مفيدة في هذا الموقع",
+     "html": "<p>استخدم <a href=\"/#pricechecker\">فحص السعر</a> لمقارنة السعر المطلوب بالمبيعات الأخيرة، و<a href=\"/#calc\">حاسبة الدفعات</a> لتخطيط النقد سنة بسنة، أو احجز <a href=\"/#contact\">الاستشارة المجانية</a> لمناقشة وحدة محددة.</p>"
+    }
+   ],
+   "ctaH": "ناقش خطتك مع أمير رضا",
+   "ctaP": "أرسل ميزانيتك وخططك وسيرد أمير رضا شخصياً. لا يتم أي دفع عبر هذا الموقع.",
+   "ctaBtn": "استشارة مجانية",
+   "waText": "مرحباً أمير رضا، أريد شراء عقار جاهز في دبي.",
+   "related": [
+    [
+     "تكاليف الشراء والتملك",
+     "رسوم الدائرة والضريبة والتكاليف الجارية",
+     "/guides/dubai-property-purchase-costs/"
+    ],
+    [
+     "الشراء على المخطط",
+     "الحجز واتفاقية البيع وأوقود والتسليم",
+     "/guides/buying-off-plan-dubai/"
+    ],
+    [
+     "الإقامة عبر تملك العقار",
+     "الإقامة الذهبية وتسكين",
+     "/guides/property-investor-residence/"
+    ]
+   ]
+  }
+ },
+ "crumb": "#guide"
+}
