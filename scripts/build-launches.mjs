@@ -141,7 +141,8 @@ function intakeBadge(d, l) {
   const consult = `${PFX[l]}/#contact`;
   if (end < day) return `<p class="ib ib-closed"><a href="${consult}">${IB[l].closed}</a></p>`;
   const txt = new Date(v + 'T12:00:00Z').toLocaleDateString({ en: 'en-GB', fa: 'fa-IR-u-ca-gregory', ar: 'ar-AE-u-ca-gregory' }[l], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-  return `<p class="ib" data-intake="${v}" data-lang="${l}" data-consult="${consult}"><span class="ib-d"></span> <span>${IB[l].until} <time datetime="${v}">${txt}</time></span></p><script src="/js/intake-badge.js" defer></script>`;
+  // live countdown (days/hours/minutes/seconds) to the end of the office-request day in Dubai; static text stays for crawlers and no-JS
+  return `<div class="cdn" data-cd-end="${v}T23:59:59+04:00" data-lang="${l}" data-consult="${consult}" data-cd-note="${IB[l].until} ${txt}"><p class="ib"><span>${IB[l].until} <time datetime="${v}">${txt}</time></span></p></div><script src="/js/intake-badge.js" defer></script>`;
 }
 
 function page(d, l) {

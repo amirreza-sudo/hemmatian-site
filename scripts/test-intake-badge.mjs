@@ -27,4 +27,14 @@ eq('labels: days only, no hours', [T.en.left(1), T.en.left(12), T.fa.left(12)], 
   ];
   for (const [n, got, want] of cases) { eq(n, got, want); }
 }
+// live countdown parts (d/h/m/s) to an explicit Dubai end instant
+{
+  const { parts, endOfDubaiDay } = createRequire(import.meta.url)('../js/intake-badge.js');
+  const end = endOfDubaiDay('2027-01-25');
+  eq('end of Dubai day', new Date(end).toISOString(), '2027-01-25T19:59:59.000Z');
+  eq('35 d 9 h 59 m 59 s at 14:00 Dubai on 21 Dec', parts(end, Date.parse('2026-12-21T14:00:00+04:00')), [35, 9, 59, 59]);
+  eq('1 second before end', parts(end, end - 1000), [0, 0, 0, 1]);
+  eq('at end -> closed (null)', parts(end, end), null);
+  eq('Muheira 28 Dec 23:59:59 Dubai, from 21 Dec 14:30', parts(endOfDubaiDay('2026-12-28'), Date.parse('2026-12-21T14:30:00+04:00')), [7, 9, 29, 59]);
+}
 console.log(f ? `${f} failed` : 'all passed'); process.exit(f ? 1 : 0);
