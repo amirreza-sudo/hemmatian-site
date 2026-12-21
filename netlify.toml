@@ -2,7 +2,7 @@
 # index.html stays the only file to edit; see scripts/build-i18n.mjs.
 [build]
   publish = "."
-  command = "node scripts/build-i18n.mjs && node scripts/build-areas.mjs && node scripts/build-launches.mjs && node scripts/build-guides.mjs"
+  command = "node scripts/build-i18n.mjs && node scripts/build-areas.mjs && node scripts/build-launches.mjs && node scripts/build-guides.mjs && node scripts/build-abudhabi.mjs"
   functions = "netlify/functions"
 
 # Image folders that Google found in the page's scripts and reported as 404 (Search Console, Dec 2026).
