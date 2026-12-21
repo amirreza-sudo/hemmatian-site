@@ -34,6 +34,7 @@ html[dir=rtl] .gnav button{transform:scaleX(-1)}
 .am{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.am div{border:1px solid var(--line);border-radius:14px;padding:16px 18px}.am b{display:block;font-size:15px;margin-bottom:2px}.am span{color:var(--ink2);font-size:14px}
 @media(max-width:760px){.am{grid-template-columns:1fr}}
 .loc{list-style:none;margin:0;padding:0;max-width:620px}.loc li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}.loc li b{font:400 14.5px Inter,sans-serif;white-space:nowrap}
+.ib{margin:10px 0 0;font-size:14px;color:var(--ink2)}.ib .ib-d{display:inline-block;font:500 13px Inter,var(--f);padding:2px 10px;border:1px solid var(--line);border-radius:999px;margin-inline-end:6px}.ib-closed a{color:var(--g2)}
 .bn .bar i{background:rgba(245,245,243,.28)}.bn .bar.me i{background:var(--g2)}.bn .bar.me span,.bn .bar.me b{color:var(--ink)}
 form.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;max-width:820px}
 .f .full{grid-column:1/-1}
@@ -126,6 +127,23 @@ function budgetLabel([a, b], l) {
 }
 
 
+// Optional office-intake badge (days only). d.intakeDeadline = "YYYY-MM-DD" (AmirReza's office intake date, not a developer deadline); null = off.
+const IB = {
+  en: { until: 'Office intake until', closed: 'Office intake closed — book a consultation' },
+  fa: { until: 'مهلت ثبت درخواست در دفتر امیررضا تا', closed: 'مهلت ثبت درخواست دفتر تمام شد — مشاوره بگیرید' },
+  ar: { until: 'استقبال الطلبات في المكتب حتى', closed: 'انتهت فترة استقبال الطلبات — احجز استشارة' },
+};
+function intakeBadge(d, l) {
+  const v = d.intakeDeadline;
+  if (!v || !/^\d{4}-\d{2}-\d{2}$/.test(v)) return '';
+  if (!(Date.now() < Date.parse(d.campaignEnd))) return '';   // never on a closed launch
+  const day = Math.floor((Date.now() + 4 * 3600e3) / 86400e3), end = Date.parse(v + 'T00:00:00Z') / 86400e3;
+  const consult = `${PFX[l]}/#contact`;
+  if (end < day) return `<p class="ib ib-closed"><a href="${consult}">${IB[l].closed}</a></p>`;
+  const txt = new Date(v + 'T12:00:00Z').toLocaleDateString({ en: 'en-GB', fa: 'fa-IR-u-ca-gregory', ar: 'ar-AE-u-ca-gregory' }[l], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return `<p class="ib" data-intake="${v}" data-lang="${l}" data-consult="${consult}"><span class="ib-d"></span> <span>${IB[l].until} <time datetime="${v}">${txt}</time></span></p><script src="/js/intake-badge.js" defer></script>`;
+}
+
 function page(d, l) {
   const u = UI[l], n = tr(d.name, l);
   const url = `${SITE}${PFX[l]}/launches/${d.slug}/`;
@@ -193,7 +211,7 @@ ${alt}
   <div class="src">${esc(tr(d.kpiSrc, l))}</div>
 </div></header>
 
-<section><div class="w"><div class="st"><b>${esc(tr(d.status[0], l))}</b><p>${esc(tr(d.status[1], l))}</p></div></div></section>
+<section><div class="w"><div class="st"><b>${esc(tr(d.status[0], l))}</b><p>${esc(tr(d.status[1], l))}</p>${intakeBadge(d, l)}</div></div></section>
 
 <section><div class="w">
   <span class="eb">${u.galEb}</span>
