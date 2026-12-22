@@ -1,5 +1,6 @@
 {
  "slug": "buying-ready-property-dubai",
+ "image": "/img/site/market-buy.jpg",
  "published": "2026-12-20",
  "reviewed": "2026-12-21",
  "sources": [
@@ -48,7 +49,7 @@
  ],
  "text": {
   "en": {
-   "title": "Buying a Ready (Resale) Property in Dubai: Step by Step | AmirReza Hemmatian",
+   "title": "Buying a Ready (Resale) Property in Dubai: Step by Step",
    "desc": "How to buy a ready or resale property in Dubai: broker agreement, Contract F, deposit, developer NOC, mortgage, transfer at a DLD Trustee office and the title deed. With a buyer checklist and dated DLD sources.",
    "h1": "Buying a ready (resale) property in Dubai, step by step",
    "short": "Buying a ready property",
@@ -93,7 +94,7 @@
    ]
   },
   "fa": {
-   "title": "خرید ملک آماده (دست‌دوم) در دبی: قدم به قدم | امیررضا همتیان",
+   "title": "خرید ملک آماده (دست‌دوم) در دبی: قدم به قدم",
    "desc": "خرید ملک آماده یا دست‌دوم در دبی: قرارداد با مشاور، قرارداد F، ودیعه، NOC سازنده، وام، انتقال در دفتر ثبت DLD و سند. همراه با چک‌لیست و منابع تاریخ‌دار DLD.",
    "h1": "خرید ملک آماده (دست‌دوم) در دبی، قدم به قدم",
    "short": "خرید ملک آماده",
@@ -138,7 +139,7 @@
    ]
   },
   "ar": {
-   "title": "شراء عقار جاهز (إعادة بيع) في دبي: خطوة بخطوة | أمير رضا همتيان",
+   "title": "شراء عقار جاهز (إعادة بيع) في دبي: خطوة بخطوة",
    "desc": "كيف تشتري عقاراً جاهزاً أو معاد بيعه في دبي: اتفاقية الوسيط، العقد F، العربون، عدم ممانعة المطوّر، الرهن، النقل في مكتب أمين التسجيل وسند الملكية. مع قائمة تحقق ومصادر مؤرخة من الدائرة.",
    "h1": "شراء عقار جاهز (إعادة بيع) في دبي خطوة بخطوة",
    "short": "شراء عقار جاهز",

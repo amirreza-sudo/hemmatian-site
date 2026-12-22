@@ -1,5 +1,6 @@
 {
  "slug": "buying-off-plan-dubai",
+ "image": "/dubai-islands.jpg",
  "published": "2026-12-20",
  "reviewed": "2026-12-21",
  "sources": [
@@ -62,7 +63,7 @@
  ],
  "text": {
   "en": {
-   "title": "Buying Off-Plan Property in Dubai: Booking, SPA, Oqood, Handover | AmirReza Hemmatian",
+   "title": "Buying Off-Plan Property in Dubai: Booking, SPA, Oqood, Handover",
    "desc": "How buying off-plan in Dubai works: checking the project and escrow, booking, the sale agreement, the DLD registration fee, Oqood registration, instalments, resale NOC and handover. With dated DLD sources.",
    "h1": "Buying off-plan property in Dubai, step by step",
    "short": "Buying off-plan",
@@ -107,7 +108,7 @@
    ]
   },
   "fa": {
-   "title": "خرید ملک پیش‌فروش در دبی: رزرو، SPA، اوقود و تحویل | امیررضا همتیان",
+   "title": "خرید ملک پیش‌فروش در دبی: رزرو، SPA، اوقود و تحویل",
    "desc": "خرید پیش‌فروش در دبی چطور انجام می‌شود: بررسی پروژه و حساب امانی، رزرو، قرارداد فروش، هزینه‌ی ثبت DLD، ثبت اوقود، اقساط، NOC فروش مجدد و تحویل. با منابع تاریخ‌دار DLD.",
    "h1": "خرید ملک پیش‌فروش در دبی، قدم به قدم",
    "short": "خرید پیش‌فروش",
@@ -152,7 +153,7 @@
    ]
   },
   "ar": {
-   "title": "شراء عقار على المخطط في دبي: الحجز واتفاقية البيع وأوقود والتسليم | أمير رضا همتيان",
+   "title": "شراء عقار على المخطط في دبي: الحجز واتفاقية البيع وأوقود والتسليم",
    "desc": "كيف يتم الشراء على المخطط في دبي: فحص المشروع وحساب الضمان، الحجز، اتفاقية البيع، رسوم تسجيل الدائرة، تسجيل أوقود، الأقساط، عدم الممانعة لإعادة البيع والتسليم. مع مصادر مؤرخة من الدائرة.",
    "h1": "شراء عقار على المخطط في دبي خطوة بخطوة",
    "short": "الشراء على المخطط",

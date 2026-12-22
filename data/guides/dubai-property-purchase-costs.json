@@ -1,5 +1,6 @@
 {
  "slug": "dubai-property-purchase-costs",
+ "image": "/downtown.jpg",
  "published": "2026-12-20",
  "reviewed": "2026-12-21",
  "sources": [
@@ -104,7 +105,7 @@
  ],
  "text": {
   "en": {
-   "title": "Dubai Property Purchase and Ownership Costs: DLD Fee, VAT, Fees | AmirReza Hemmatian",
+   "title": "Dubai Property Purchase and Ownership Costs: DLD Fee, VAT, Fees",
    "desc": "What buying and owning property costs beyond the price: the DLD registration fee (4% total, 2% buyer + 2% seller), Abu Dhabi’s DARI estimate, VAT, broker and running costs.",
    "h1": "Dubai property costs: what you pay beyond the price",
    "short": "Purchase and ownership costs",
@@ -164,7 +165,7 @@
    ]
   },
   "fa": {
-   "title": "هزینه‌های خرید و مالکیت ملک در دبی: DLD، مالیات بر ارزش افزوده، کارمزدها | امیررضا همتیان",
+   "title": "هزینه‌های خرید و مالکیت ملک در دبی: DLD، مالیات و کارمزد",
    "desc": "هزینه‌های خرید و نگهداری ملک جدا از قیمت: هزینه‌ی ثبت DLD (جمعاً ۴٪، ۲٪ خریدار + ۲٪ فروشنده)، برآورد DARI ابوظبی، مالیات بر ارزش افزوده، کمیسیون و هزینه‌های جاری.",
    "h1": "هزینه‌های ملک در دبی: آنچه جدا از قیمت می‌پردازید",
    "short": "هزینه‌های خرید و مالکیت",
@@ -224,7 +225,7 @@
    ]
   },
   "ar": {
-   "title": "تكاليف شراء العقار وتملكه في دبي: رسوم الدائرة والضريبة والرسوم | أمير رضا همتيان",
+   "title": "تكاليف شراء العقار وتملكه في دبي: رسوم الدائرة والضريبة والرسوم",
    "desc": "تكاليف شراء العقار وتملكه بعد السعر: رسوم تسجيل الدائرة (4% إجمالاً، 2% المشتري + 2% البائع)، تقدير داري في أبوظبي، الضريبة، الوساطة والتكاليف الجارية.",
    "h1": "تكاليف العقار في دبي: ما تدفعه بعد السعر",
    "short": "تكاليف الشراء والتملك",
