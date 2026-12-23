@@ -530,7 +530,8 @@
 "Please upload the Statement of Account (SOA) from the developer.": "يرجى تحميل كشف الحساب (SOA) من المطوّر.",
 "File too large — max 4MB.": "الملف كبير جداً — الحد الأقصى 4 ميغابايت.",
 "Project / Building Name *": "اسم المشروع / المبنى *",
-"Please enter the project / building name.": "يرجى إدخال اسم المشروع / المبنى."
+"Please enter the project / building name.": "يرجى إدخال اسم المشروع / المبنى.",
+"1-yr growth": "نمو سنة واحدة"
 },
 "attr": {
 "Your name": "اسمك",

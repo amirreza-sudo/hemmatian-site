@@ -1,0 +1,253 @@
+{
+ "slug": "mina-rashid",
+ "image": "/img/areas/mina-rashid-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "pf",
+ "kpi": {
+  "yield": "4.1%",
+  "psf": "AED 2,201",
+  "growth3y": "+19.1%",
+  "deals12m": "346"
+ },
+ "growthLabel": {
+  "en": "Price growth since early 2024",
+  "fa": "رشد قیمت از اوایل ۲۰۲۴",
+  "ar": "نمو الأسعار منذ مطلع 2024"
+ },
+ "priceHead": {
+  "en": "Prices are up 19.1% since early 2024",
+  "fa": "قیمت از اوایل ۲۰۲۴، ۱۹٫۱٪ بالا رفته",
+  "ar": "ارتفعت الأسعار 19.1% منذ مطلع 2024"
+ },
+ "priceBars": [
+  [
+   "2024-Q1",
+   2003
+  ],
+  [
+   "2025-Q1",
+   2662
+  ],
+  [
+   "2026-Q1",
+   2675
+  ],
+  [
+   "2026-Q3",
+   2386
+  ]
+ ],
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter:",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل:",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع:"
+ },
+ "offplan": [
+  {
+   "n": "Fior 1",
+   "dev": "Emaar Properties",
+   "c": 72,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "2.18M – 6.21M",
+   "f": "2,947"
+  },
+  {
+   "n": "Sera 1 Tower A",
+   "dev": "Emaar Properties",
+   "c": 36,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "2.12M – 3.69M",
+   "f": "2,813"
+  },
+  {
+   "n": "Aurea",
+   "dev": "Emaar Properties",
+   "c": 33,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "2.31M – 6.93M",
+   "f": "2,898"
+  },
+  {
+   "n": "Sera 2 Tower B",
+   "dev": "Emaar Properties",
+   "c": 22,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "2.07M – 4.57M",
+   "f": "2,747"
+  }
+ ],
+ "ready": [
+  {
+   "n": "Seagate Building 1",
+   "dev": "Emaar Properties",
+   "c": 11,
+   "beds": [
+    2,
+    2
+   ],
+   "p": "2.25M – 3.25M",
+   "f": "2,304"
+  },
+  {
+   "n": "Seagate Building 2",
+   "dev": "Emaar Properties",
+   "c": 8,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "1.75M – 9.00M",
+   "f": "3,139"
+  },
+  {
+   "n": "Seagate Building 3",
+   "dev": "Emaar Properties",
+   "c": 6,
+   "beds": [
+    2,
+    2
+   ],
+   "p": "2.02M – 2.50M",
+   "f": "1,979"
+  },
+  {
+   "n": "Sundridge",
+   "dev": "Emaar Properties",
+   "c": 4,
+   "beds": [
+    1,
+    1
+   ],
+   "p": "1.10M – 1.70M",
+   "f": "1,605"
+  }
+ ],
+ "topPeriod": {
+  "from": "2025-12-23",
+  "to": "2026-12-16"
+ },
+ "rents": [
+  [
+   "1br",
+   75000,
+   0,
+   55
+  ],
+  [
+   "2br",
+   110000,
+   0,
+   83
+  ],
+  [
+   "3br",
+   165000,
+   0,
+   17
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 2.43M",
+  "districts": {
+   "en": "Fior, Sera, Seagate",
+   "fa": "فیور، سرا، سی‌گیت",
+   "ar": "فيور، سيرا، سيجيت"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Mina Rashid",
+   "short": "Mina Rashid",
+   "title": "Mina Rashid Property: Prices, Yield & Rents",
+   "desc": "Mina Rashid property guide from DLD data: price per sq ft, prices up 19% since early 2024, rents, and the best-selling Emaar projects such as Fior, Sera and Seagate.",
+   "h1": "Buy & rent in <em>Mina Rashid</em>",
+   "intro": "Dubai's historic port, reborn as a waterfront community by Emaar around a marina and the Queen Elizabeth 2 ship, minutes from Bur Dubai and Downtown. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Sea-view apartment buildings by Emaar, a few already completed and most still under construction, with a marina, beach and promenade. Most sales are off-plan, so it suits buyers who want a central sea-front address with Emaar's payment plans and are happy to wait for handover.",
+   "faq": [
+    [
+     "Can foreigners buy property in Mina Rashid?",
+     "Yes. Mina Rashid is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent in Mina Rashid?",
+     "Only a few buildings are finished, so leases are still few: new one-bedroom leases registered in November 2026 had a median of about AED 75,000 a year and two-bedrooms about AED 110,000."
+    ],
+    [
+     "Off-plan or ready in Mina Rashid?",
+     "In the last 12 months more than nine in ten sales were off-plan, mostly in Emaar's Fior, Sera and Aurea towers. Ready resales are limited to the completed Seagate and Sundridge buildings."
+    ],
+    [
+     "Does buying in Mina Rashid qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price here over the last 12 months is about AED 2.43 million, so most one-bedroom and larger apartments reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "مینا راشد",
+   "short": "مینا راشد",
+   "title": "ملک در مینا راشد: قیمت، بازده و اجاره",
+   "desc": "راهنمای ملک در مینا راشد با داده‌های DLD: قیمت هر فوت، رشد ۱۹٪ قیمت از اوایل ۲۰۲۴، اجاره و پرفروش‌ترین پروژه‌های امار مثل فیور، سرا و سی‌گیت.",
+   "h1": "خرید و اجاره در <em>مینا راشد</em>",
+   "intro": "بندر تاریخی دبی که امار آن را به یک منطقه‌ی ساحلی دور مارینا و کشتی کوئین الیزابت ۲ تبدیل کرده، چند دقیقه تا بر دبی و داون‌تاون. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "ساختمان‌های آپارتمانی رو به دریای امار؛ چند ساختمان تحویل شده و بیشتر هنوز در حال ساخت است، با مارینا، ساحل و پیاده‌رو کنار دریا. بیشتر معاملات آف‌پلن است؛ مناسب کسانی که یک آدرس مرکزی کنار دریا با طرح پرداخت امار می‌خواهند و منتظر تحویل می‌مانند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در مینا راشد ملک بخرند؟",
+     "بله. مینا راشد منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره در مینا راشد چقدر است؟",
+     "فقط چند ساختمان تمام شده و قراردادها هنوز کم است: میانه‌ی قراردادهای جدید یک‌خوابه در نوامبر ۲۰۲۶ حدود ۷۵ هزار درهم در سال و دوخوابه حدود ۱۱۰ هزار درهم بوده."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "در ۱۲ ماه اخیر بیش از ۹ از هر ۱۰ معامله آف‌پلن بوده، بیشتر در برج‌های فیور، سرا و اورئای امار. واحد آماده فقط در ساختمان‌های تحویل‌شده‌ی سی‌گیت و ساندریج معامله می‌شود."
+    ],
+    [
+     "با خرید در مینا راشد ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات اینجا در ۱۲ ماه اخیر حدود ۲٫۴۳ میلیون درهم است؛ بیشتر آپارتمان‌های یک‌خوابه و بزرگ‌تر به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "ميناء راشد",
+   "short": "ميناء راشد",
+   "title": "عقارات ميناء راشد: الأسعار والعائد والإيجارات",
+   "desc": "دليل العقارات في ميناء راشد من بيانات دائرة الأراضي: سعر القدم المربع، ارتفاع الأسعار 19% منذ مطلع 2024، الإيجارات، وأكثر مشاريع إعمار مبيعاً مثل فيور وسيرا وسيجيت.",
+   "h1": "شراء وإيجار في <em>ميناء راشد</em>",
+   "intro": "ميناء دبي التاريخي الذي حوّلته إعمار إلى مجتمع على الواجهة البحرية حول مرسى وسفينة الملكة إليزابيث 2، على بعد دقائق من بر دبي وداون تاون. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "مبانٍ سكنية مطلة على البحر من إعمار، بعضها مكتمل ومعظمها قيد الإنشاء، مع مرسى وشاطئ وممشى. معظم المبيعات على الخارطة، لذا تناسب من يريد عنواناً مركزياً على البحر بخطط سداد إعمار ولا يمانع انتظار التسليم.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في ميناء راشد؟",
+     "نعم. ميناء راشد منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم الإيجار في ميناء راشد؟",
+     "عدد المباني المكتملة قليل، لذا فالعقود ما زالت قليلة: بلغ وسيط عقود الإيجار الجديدة لغرفة واحدة في نوفمبر 2026 نحو 75,000 درهم سنوياً، وغرفتين نحو 110,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "في الأشهر الاثني عشر الأخيرة كانت أكثر من تسع من كل عشر صفقات على الخارطة، معظمها في أبراج فيور وسيرا وأوريا من إعمار. أما إعادة البيع الجاهز فتقتصر على مباني سيجيت وساندريدج المكتملة."
+    ],
+    [
+     "هل يؤهل الشراء في ميناء راشد للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر البيع هنا خلال 12 شهراً نحو 2.43 مليون درهم، لذا تبلغها معظم شقق الغرفة الواحدة فما فوق."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "dubai-marina",
+ "image": "/img/areas/dubai-marina-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "5.9%",
+  "psf": "AED 1,759",
+  "growth3y": "+23.3%",
+  "deals12m": "2,038"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   1427
+  ],
+  [
+   "2026-11",
+   1759
+  ]
+ ],
+ "offplan": [
+  {
+   "n": "Marina Shores",
+   "dev": "Emaar Properties",
+   "c": 19,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "1.66M – 6.82M",
+   "f": "2,797"
+  },
+  {
+   "n": "Al Habtoor Grand Resort Autograph Collection",
+   "dev": "Al Habtoor Group",
+   "c": 7,
+   "beds": [
+    2,
+    3
+   ],
+   "p": "10.97M – 18.64M",
+   "f": "5,550"
+  },
+  {
+   "n": "Liv Lux",
+   "c": 6,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.95M – 4.64M",
+   "f": "2,554"
+  },
+  {
+   "n": "Kempinski Marina Residences",
+   "dev": "ABA Group",
+   "c": 6,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "2.20M – 3.20M",
+   "f": "2,099"
+  }
+ ],
+ "ready": [
+  {
+   "n": "LIV Waterside",
+   "c": 34,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "2.29M – 20.70M",
+   "f": "3,300"
+  },
+  {
+   "n": "Jumeirah Living Marina Gate",
+   "dev": "Select Group",
+   "c": 14,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "2.33M – 6.65M",
+   "f": "2,483"
+  },
+  {
+   "n": "Elite Residence",
+   "dev": "Tameer Holding",
+   "c": 13,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.06M – 4.78M",
+   "f": "1,481"
+  },
+  {
+   "n": "Marina Pinnacle",
+   "dev": "Tiger Properties",
+   "c": 12,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "0.60M – 2.03M",
+   "f": "1,126"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-09-16",
+  "to": "2026-12-22"
+ },
+ "rents": [
+  [
+   "studio",
+   61812,
+   56350,
+   1193
+  ],
+  [
+   "1br",
+   82099,
+   88992,
+   7170
+  ],
+  [
+   "2br",
+   125105,
+   138187,
+   5325
+  ],
+  [
+   "3br",
+   213876,
+   211116,
+   1543
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 2.03M",
+  "districts": {
+   "en": "LIV Waterside, Marina Gate, Elite Residence",
+   "fa": "لیو واترساید، مارینا گیت، الیت رزیدنس",
+   "ar": "ليف ووترسايد، مارينا جيت، إيليت ريزيدنس"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Dubai Marina",
+   "short": "Dubai Marina",
+   "title": "Dubai Marina Property: Prices, 5.9% Yield & Rents",
+   "desc": "Dubai Marina property guide from DLD data: price per sq ft, 5.9% rental yield, rents from studios to three-bedrooms, and the best-selling projects such as Marina Shores and LIV Waterside.",
+   "h1": "Buy & rent in <em>Dubai Marina</em>",
+   "intro": "A waterfront district of towers around a man-made marina, next to JBR beach, Bluewaters and the Palm, with tram and metro links. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Mostly apartments, from older towers with lower entry prices to new branded residences on the water, with the Marina Walk, beach and restaurants on foot. It is one of Dubai's most established rental markets, popular with long-term tenants and holiday-home investors alike.",
+   "faq": [
+    [
+     "Can foreigners buy property in Dubai Marina?",
+     "Yes. Dubai Marina is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent in Dubai Marina?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 82,000 a year; studios about AED 62,000 and two-bedrooms about AED 125,000."
+    ],
+    [
+     "Off-plan or ready in Dubai Marina?",
+     "Most sales here are ready apartments: in the last three months about nine in ten were ready units. New launches such as Marina Shores by Emaar are the main off-plan option."
+    ],
+    [
+     "Does buying in Dubai Marina qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price in Dubai Marina over the last 12 months is about AED 2.03 million, so many one-bedroom and most larger apartments reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دبی مارینا",
+   "short": "دبی مارینا",
+   "title": "ملک در دبی مارینا: قیمت، بازده ۵٫۹٪ و اجاره",
+   "desc": "راهنمای ملک در دبی مارینا با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۵٫۹٪، اجاره از استودیو تا سه‌خوابه و پرفروش‌ترین پروژه‌ها مثل مارینا شورز و لیو واترساید.",
+   "h1": "خرید و اجاره در <em>دبی مارینا</em>",
+   "intro": "منطقه‌ای ساحلی از برج‌ها دور یک مارینای مصنوعی، کنار ساحل JBR، بلوواترز و پالم، با دسترسی به ترام و مترو. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "بیشتر آپارتمان است، از برج‌های قدیمی‌تر با قیمت ورود پایین‌تر تا برندد رزیدنس‌های جدید روی آب، با مارینا واک، ساحل و رستوران‌ها در فاصله‌ی پیاده. یکی از جاافتاده‌ترین بازارهای اجاره‌ی دبی است و هم برای اجاره‌ی بلندمدت و هم برای هالیدی‌هوم محبوب است.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در دبی مارینا ملک بخرند؟",
+     "بله. دبی مارینا منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره در دبی مارینا چقدر است؟",
+     "میانه‌ی قراردادهای جدید یک‌خوابه در نوامبر ۲۰۲۶ حدود ۸۲ هزار درهم در سال بوده؛ استودیو حدود ۶۲ هزار و دوخوابه حدود ۱۲۵ هزار درهم."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "بیشتر معاملات اینجا آپارتمان آماده است: در سه ماه اخیر حدود ۹ از هر ۱۰ معامله آماده بوده. لانچ‌های جدید مثل مارینا شورز امار گزینه‌ی اصلی آف‌پلن هستند."
+    ],
+    [
+     "با خرید در دبی مارینا ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات دبی مارینا در ۱۲ ماه اخیر حدود ۲٫۰۳ میلیون درهم است؛ بسیاری از یک‌خوابه‌ها و بیشتر واحدهای بزرگ‌تر به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "دبي مارينا",
+   "short": "دبي مارينا",
+   "title": "عقارات دبي مارينا: الأسعار وعائد 5.9% والإيجارات",
+   "desc": "دليل العقارات في دبي مارينا من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 5.9%، الإيجارات من الاستوديو حتى ثلاث غرف، وأكثر المشاريع مبيعاً مثل مارينا شورز وليف ووترسايد.",
+   "h1": "شراء وإيجار في <em>دبي مارينا</em>",
+   "intro": "منطقة أبراج على الواجهة المائية حول مرسى صناعي، بجوار شاطئ جي بي آر وبلوواترز والنخلة، مع الترام والمترو. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "شقق في الغالب، من أبراج أقدم بأسعار دخول أقل إلى مساكن جديدة ذات علامات تجارية على الماء، مع ممشى المارينا والشاطئ والمطاعم سيراً على الأقدام. وهي من أعرق أسواق الإيجار في دبي، ومطلوبة للإيجار الطويل وبيوت العطلات.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في دبي مارينا؟",
+     "نعم. دبي مارينا منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم الإيجار في دبي مارينا؟",
+     "بلغ وسيط عقود الإيجار الجديدة لغرفة واحدة في نوفمبر 2026 نحو 82,000 درهم سنوياً؛ والاستوديو نحو 62,000 وغرفتان نحو 125,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "معظم المبيعات هنا شقق جاهزة: نحو تسع من كل عشر صفقات في الأشهر الثلاثة الأخيرة. والإطلاقات الجديدة مثل مارينا شورز من إعمار هي الخيار الرئيسي على الخارطة."
+    ],
+    [
+     "هل يؤهل الشراء في دبي مارينا للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر البيع في دبي مارينا خلال 12 شهراً نحو 2.03 مليون درهم، لذا تبلغها كثير من شقق الغرفة الواحدة ومعظم الوحدات الأكبر."
+    ]
+   ]
+  }
+ }
+}

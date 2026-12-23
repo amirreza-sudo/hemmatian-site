@@ -1,0 +1,145 @@
+{
+ "slug": "yas-island",
+ "image": "/img/areas/yas-island-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "ext",
+ "kpi": {},
+ "kpiList": [
+  [
+   "AED 2,291",
+   {
+    "en": "Average apartment price per sq ft (Jan–Sep 2026)",
+    "fa": "میانگین قیمت هر فوت آپارتمان (ژانویه تا سپتامبر ۲۰۲۶)",
+    "ar": "متوسط سعر القدم للشقق (يناير–سبتمبر 2026)"
+   }
+  ],
+  [
+   "4,078",
+   {
+    "en": "Sales, Jan–Sep 2026",
+    "fa": "معاملات فروش، ژانویه تا سپتامبر ۲۰۲۶",
+    "ar": "صفقات البيع، يناير–سبتمبر 2026"
+   }
+  ],
+  [
+   "89.3%",
+   {
+    "en": "Off-plan share of sales, Jan–Sep 2026",
+    "fa": "سهم آف‌پلن از فروش، ژانویه تا سپتامبر ۲۰۲۶",
+    "ar": "حصة البيع على الخارطة، يناير–سبتمبر 2026"
+   }
+  ],
+  [
+   "5.94%",
+   {
+    "en": "Apartment rental yield, H1 2026",
+    "fa": "بازده اجاره‌ی آپارتمان، نیمه‌ی اول ۲۰۲۶",
+    "ar": "العائد الإيجاري للشقق، النصف الأول 2026"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "Sales, prices and off-plan share: Driven Properties, Yas Island market report January–September 2026. Yield: Bayut Abu Dhabi sales market report H1 2026 (luxury apartments).",
+  "fa": "معاملات، قیمت و سهم آف‌پلن: Driven Properties، گزارش بازار جزیره‌ی یاس ژانویه تا سپتامبر ۲۰۲۶. بازده: گزارش بازار فروش ابوظبی Bayut، نیمه‌ی اول ۲۰۲۶ (آپارتمان‌های لوکس).",
+  "ar": "المبيعات والأسعار وحصة البيع على الخارطة: Driven Properties، تقرير سوق جزيرة ياس يناير–سبتمبر 2026. العائد: تقرير Bayut لسوق البيع في أبوظبي، النصف الأول 2026 (الشقق الفاخرة)."
+ },
+ "priceBars": [],
+ "offplan": [],
+ "ready": [],
+ "topPeriod": {
+  "from": "2026-01-01",
+  "to": "2026-09-30"
+ },
+ "rents": [],
+ "rentMonth": "2026-09",
+ "facts": {
+  "districts": {
+   "en": "Yas Riva Residences, Yas Park Place, Gardenia Bay, The Canopies, Yas Living",
+   "fa": "یاس ریوا رزیدنسز، یاس پارک پلیس، گاردنیا بی، د کانوپیز، یاس لیوینگ",
+   "ar": "ياس ريفا ريزيدنسز، ياس بارك بليس، جاردينيا باي، ذا كانوبيز، ياس ليفينج"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Yas Island, Abu Dhabi",
+   "short": "Yas Island",
+   "title": "Yas Island Property: Prices, Yield & Sales 2026",
+   "desc": "Yas Island property guide: average apartment price per sq ft (AED 2,291), 4,078 sales and 89% off-plan in January–September 2026, 5.94% apartment yield, and the most active projects.",
+   "h1": "Buy & rent on <em>Yas Island</em>, Abu Dhabi",
+   "intro": "Abu Dhabi's leisure island, home to Ferrari World, Warner Bros. World, Yas Marina Circuit and the future Disneyland Abu Dhabi, about 25 minutes from central Abu Dhabi and an hour from Dubai. Figures on this page come from published 2026 market reports by Driven Properties and Bayut.",
+   "about": "Waterfront apartments, townhouses and villas, with most sales in new off-plan projects such as Yas Riva Residences, Yas Park Place and Gardenia Bay. Foreigners can buy freehold here, and the island suits investors who want Abu Dhabi exposure with tourism-driven rental demand.",
+   "faq": [
+    [
+     "Can foreigners buy property on Yas Island?",
+     "Yes. Yas Island is an investment zone where buyers of all nationalities can own property on a freehold basis, registered with Abu Dhabi's property authorities."
+    ],
+    [
+     "How much does property on Yas Island cost?",
+     "Driven Properties put the average apartment price at about AED 2,291 per square foot for January to September 2026, a period with 4,078 sales worth AED 9.88 billion."
+    ],
+    [
+     "What rental yield can I expect on Yas Island?",
+     "Bayut's H1 2026 report put the average gross yield for luxury apartments on Yas Island at 5.94%. Actual returns depend on the project, unit and service charges."
+    ],
+    [
+     "Off-plan or ready on Yas Island?",
+     "Off-plan dominates: 89.3% of home sales in January to September 2026 were off-plan, led by new launches. Ready homes suit buyers who want rental income straight away."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "جزیره‌ی یاس، ابوظبی",
+   "short": "جزیره‌ی یاس",
+   "title": "ملک در جزیره‌ی یاس: قیمت، بازده و فروش ۲۰۲۶",
+   "desc": "راهنمای ملک در جزیره‌ی یاس: میانگین قیمت هر فوت آپارتمان (۲٬۲۹۱ درهم)، ۴٬۰۷۸ معامله و ۸۹٪ آف‌پلن در ژانویه تا سپتامبر ۲۰۲۶، بازده ۵٫۹۴٪ و فعال‌ترین پروژه‌ها.",
+   "h1": "خرید و اجاره در <em>جزیره‌ی یاس</em>، ابوظبی",
+   "intro": "جزیره‌ی تفریحی ابوظبی، محل فراری ورلد، وارنر برادرز ورلد، پیست یاس مارینا و دیزنی‌لند آینده‌ی ابوظبی، حدود ۲۵ دقیقه تا مرکز ابوظبی و یک ساعت تا دبی. ارقام این صفحه از گزارش‌های منتشرشده‌ی بازار ۲۰۲۶ توسط Driven Properties و Bayut است.",
+   "about": "آپارتمان، تاون‌هاوس و ویلای کنار آب، که بیشتر فروشش در پروژه‌های جدید آف‌پلن مثل یاس ریوا رزیدنسز، یاس پارک پلیس و گاردنیا بی است. خارجی‌ها اینجا می‌توانند فری‌هولد بخرند؛ مناسب سرمایه‌گذارانی که می‌خواهند در ابوظبی سرمایه‌گذاری کنند و از تقاضای اجاره‌ی گردشگری بهره ببرند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در جزیره‌ی یاس ملک بخرند؟",
+     "بله. جزیره‌ی یاس منطقه‌ی سرمایه‌گذاری است و همه‌ی ملیت‌ها می‌توانند ملک را به‌صورت فری‌هولد بخرند و در نهادهای ملکی ابوظبی ثبت کنند."
+    ],
+    [
+     "ملک در جزیره‌ی یاس چقدر قیمت دارد؟",
+     "طبق Driven Properties، میانگین قیمت آپارتمان در ژانویه تا سپتامبر ۲۰۲۶ حدود ۲٬۲۹۱ درهم برای هر فوت بوده؛ در این دوره ۴٬۰۷۸ معامله به ارزش ۹٫۸۸ میلیارد درهم ثبت شده."
+    ],
+    [
+     "بازده اجاره در جزیره‌ی یاس چقدر است؟",
+     "گزارش نیمه‌ی اول ۲۰۲۶ Bayut میانگین بازده ناخالص آپارتمان‌های لوکس یاس را ۵٫۹۴٪ اعلام کرده. بازده واقعی به پروژه، واحد و شارژ ساختمان بستگی دارد."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "آف‌پلن غالب است: ۸۹٫۳٪ فروش‌ها در ژانویه تا سپتامبر ۲۰۲۶ آف‌پلن بوده، بیشتر در لانچ‌های جدید. واحد آماده برای کسانی مناسب است که درآمد اجاره را از همان اول می‌خواهند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "جزيرة ياس، أبوظبي",
+   "short": "جزيرة ياس",
+   "title": "عقارات جزيرة ياس: الأسعار والعائد والمبيعات 2026",
+   "desc": "دليل العقارات في جزيرة ياس: متوسط سعر القدم للشقق (2,291 درهماً)، 4,078 صفقة و89% على الخارطة في يناير–سبتمبر 2026، عائد 5.94% وأنشط المشاريع.",
+   "h1": "شراء وإيجار في <em>جزيرة ياس</em>، أبوظبي",
+   "intro": "جزيرة الترفيه في أبوظبي، موطن عالم فيراري وعالم وارنر براذرز وحلبة مرسى ياس وديزني لاند أبوظبي المرتقبة، على بعد نحو 25 دقيقة من وسط أبوظبي وساعة من دبي. الأرقام في هذه الصفحة من تقارير سوق 2026 المنشورة من Driven Properties وBayut.",
+   "about": "شقق وتاون هاوس وفلل على الواجهة المائية، ومعظم المبيعات في مشاريع جديدة على الخارطة مثل ياس ريفا ريزيدنسز وياس بارك بليس وجاردينيا باي. يمكن للأجانب التملك الحر هنا، وتناسب المستثمرين الراغبين في دخول سوق أبوظبي مع طلب إيجاري تدعمه السياحة.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في جزيرة ياس؟",
+     "نعم. جزيرة ياس منطقة استثمارية يمكن فيها لجميع الجنسيات التملك الحر، مع التسجيل لدى جهات العقار في أبوظبي."
+    ],
+    [
+     "كم أسعار العقارات في جزيرة ياس؟",
+     "قدّرت Driven Properties متوسط سعر الشقق بنحو 2,291 درهماً للقدم في يناير–سبتمبر 2026، وهي فترة شهدت 4,078 صفقة بقيمة 9.88 مليار درهم."
+    ],
+    [
+     "ما العائد الإيجاري المتوقع؟",
+     "قدّر تقرير Bayut للنصف الأول 2026 متوسط العائد الإجمالي للشقق الفاخرة في جزيرة ياس بنسبة 5.94%. يعتمد العائد الفعلي على المشروع والوحدة ورسوم الخدمات."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "البيع على الخارطة هو الغالب: 89.3% من مبيعات المنازل في يناير–سبتمبر 2026، بقيادة الإطلاقات الجديدة. الوحدات الجاهزة تناسب من يريد دخلاً إيجارياً فوراً."
+    ]
+   ]
+  }
+ }
+}

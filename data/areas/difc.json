@@ -1,0 +1,145 @@
+{
+ "slug": "difc",
+ "image": "/img/areas/difc-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "ext",
+ "kpi": {},
+ "kpiList": [
+  [
+   "AED 2,941",
+   {
+    "en": "Apartment price per sq ft (Jul 2026)",
+    "fa": "قیمت هر فوت آپارتمان (ژوئیه ۲۰۲۶)",
+    "ar": "سعر القدم للشقق (يوليو 2026)"
+   }
+  ],
+  [
+   "5.09%",
+   {
+    "en": "Apartment rental yield (Apr 2026)",
+    "fa": "بازده اجاره‌ی آپارتمان (آوریل ۲۰۲۶)",
+    "ar": "العائد الإيجاري للشقق (أبريل 2026)"
+   }
+  ],
+  [
+   "AED 152",
+   {
+    "en": "Apartment rent per sq ft a year (Apr 2026)",
+    "fa": "اجاره‌ی سالانه‌ی هر فوت آپارتمان (آوریل ۲۰۲۶)",
+    "ar": "الإيجار السنوي للقدم (أبريل 2026)"
+   }
+  ],
+  [
+   "+16.8%",
+   {
+    "en": "Apartment prices, 1 year to Apr 2026",
+    "fa": "قیمت آپارتمان، ۱ سال تا آوریل ۲۰۲۶",
+    "ar": "أسعار الشقق، سنة حتى أبريل 2026"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "REIDIN: DIFC Area Report (April 2026) and Dubai Residential Market Overview (July 2026). Property Finder's DLD transaction pages list no DIFC sales, so this page uses REIDIN's market figures.",
+  "fa": "REIDIN: گزارش منطقه‌ی DIFC (آوریل ۲۰۲۶) و گزارش بازار مسکونی دبی (ژوئیه ۲۰۲۶). صفحه‌های معاملات DLD در Property Finder برای DIFC معامله‌ای نشان نمی‌دهند، برای همین این صفحه از ارقام REIDIN استفاده می‌کند.",
+  "ar": "REIDIN: تقرير منطقة مركز دبي المالي العالمي (أبريل 2026) ونظرة عامة على السوق السكني في دبي (يوليو 2026). لا تُظهر صفحات معاملات دائرة الأراضي في Property Finder أي مبيعات في المركز، لذا تعتمد هذه الصفحة على أرقام REIDIN."
+ },
+ "priceBars": [],
+ "offplan": [],
+ "ready": [],
+ "topPeriod": {
+  "from": "2026-01-01",
+  "to": "2026-07-31"
+ },
+ "rents": [],
+ "rentMonth": "2026-04",
+ "facts": {
+  "districts": {
+   "en": "Index Tower, Burj Daman, Central Park Towers, Sky Gardens, Limestone House",
+   "fa": "ایندکس تاور، برج دامان، سنترال پارک تاورز، اسکای گاردنز، لایم‌استون هاوس",
+   "ar": "إندكس تاور، برج دامان، سنترال بارك تاورز، سكاي جاردنز، لايمستون هاوس"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "DIFC",
+   "short": "DIFC",
+   "title": "DIFC Apartments: Prices, Yield & Rents",
+   "desc": "DIFC property guide: apartment price per sq ft (AED 2,941 in July 2026), 5.09% rental yield, rent per sq ft and the best-known residential towers, from REIDIN market data.",
+   "h1": "Buy & rent in <em>DIFC</em>",
+   "intro": "Dubai International Financial Centre, the city's financial district on Sheikh Zayed Road between Downtown and Zabeel, with a small stock of premium apartments around offices, galleries and restaurants. Prices, rents and yields on this page come from REIDIN's DIFC market reports.",
+   "about": "A compact, high-end apartment market: REIDIN counted 2,868 completed homes and 1,081 under construction in April 2026, in towers such as Index Tower, Burj Daman and Central Park. Tenants are mostly finance and legal professionals working next door, which keeps demand steady; it suits buyers who want a prestige city-centre address.",
+   "faq": [
+    [
+     "Can foreigners buy property in DIFC?",
+     "Yes. Residential property in DIFC can be bought by all nationalities on a freehold basis, in your own name."
+    ],
+    [
+     "How much does an apartment in DIFC cost?",
+     "REIDIN put DIFC's apartment sales price at about AED 2,941 per square foot in July 2026, one of the highest in Dubai after Palm Jumeirah."
+    ],
+    [
+     "What rental yield can I expect in DIFC?",
+     "REIDIN recorded an apartment rental yield of 5.09% in April 2026, with rents of about AED 152 per square foot a year. Your net return will be lower after service charges, which are relatively high in DIFC towers."
+    ],
+    [
+     "Does buying in DIFC qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. At around AED 2,900 per square foot, most one-bedroom and larger apartments in DIFC reach that level; check the exact price of the unit."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "DIFC (مرکز مالی بین‌المللی دبی)",
+   "short": "DIFC",
+   "title": "آپارتمان در DIFC: قیمت، بازده و اجاره",
+   "desc": "راهنمای ملک در DIFC: قیمت هر فوت آپارتمان (۲٬۹۴۱ درهم در ژوئیه ۲۰۲۶)، بازده اجاره‌ی ۵٫۰۹٪، اجاره‌ی هر فوت و برج‌های مسکونی شناخته‌شده، بر اساس داده‌های REIDIN.",
+   "h1": "خرید و اجاره در <em>DIFC</em>",
+   "intro": "مرکز مالی بین‌المللی دبی، منطقه‌ی مالی شهر روی شیخ زاید رود بین داون‌تاون و زعبیل، با تعداد محدودی آپارتمان لوکس در کنار دفاتر، گالری‌ها و رستوران‌ها. قیمت، اجاره و بازده این صفحه از گزارش‌های بازار DIFC مؤسسه‌ی REIDIN است.",
+   "about": "بازار آپارتمانی کوچک و لوکس: REIDIN در آوریل ۲۰۲۶، ۲٬۸۶۸ واحد تکمیل‌شده و ۱٬۰۸۱ واحد در حال ساخت شمرده، در برج‌هایی مثل ایندکس تاور، برج دامان و سنترال پارک. مستأجرها بیشتر متخصصان مالی و حقوقی‌اند که همان‌جا کار می‌کنند و تقاضا ثابت می‌ماند؛ مناسب خریدارانی که یک آدرس معتبر در مرکز شهر می‌خواهند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در DIFC ملک بخرند؟",
+     "بله. ملک مسکونی در DIFC برای همه‌ی ملیت‌ها به‌صورت فری‌هولد و به نام خود شما قابل خرید است."
+    ],
+    [
+     "آپارتمان در DIFC چقدر قیمت دارد؟",
+     "طبق REIDIN، قیمت فروش آپارتمان در DIFC در ژوئیه ۲۰۲۶ حدود ۲٬۹۴۱ درهم برای هر فوت مربع بوده؛ بعد از پالم جمیرا یکی از بالاترین‌ها در دبی."
+    ],
+    [
+     "بازده اجاره در DIFC چقدر است؟",
+     "REIDIN بازده اجاره‌ی آپارتمان را در آوریل ۲۰۲۶، ۵٫۰۹٪ ثبت کرده، با اجاره‌ی حدود ۱۵۲ درهم برای هر فوت در سال. بازده خالص بعد از کسر شارژ ساختمان، که در برج‌های DIFC نسبتاً بالاست، کمتر می‌شود."
+    ],
+    [
+     "با خرید در DIFC ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. با قیمت حدود ۲٬۹۰۰ درهم برای هر فوت، بیشتر آپارتمان‌های یک‌خوابه و بزرگ‌تر DIFC به این حد می‌رسند؛ قیمت دقیق واحد را چک کنید."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "مركز دبي المالي العالمي",
+   "short": "المركز المالي",
+   "title": "شقق مركز دبي المالي العالمي: الأسعار والعائد",
+   "desc": "دليل العقارات في مركز دبي المالي العالمي: سعر القدم للشقق (2,941 درهماً في يوليو 2026)، عائد إيجاري 5.09%، الإيجار للقدم وأشهر الأبراج السكنية، من بيانات REIDIN.",
+   "h1": "شراء وإيجار في <em>مركز دبي المالي العالمي</em>",
+   "intro": "مركز دبي المالي العالمي، الحي المالي للمدينة على شارع الشيخ زايد بين داون تاون وزعبيل، مع عدد محدود من الشقق الفاخرة بين المكاتب والمعارض والمطاعم. الأسعار والإيجارات والعوائد في هذه الصفحة من تقارير REIDIN عن سوق المركز.",
+   "about": "سوق شقق صغير وراقٍ: أحصت REIDIN في أبريل 2026 نحو 2,868 وحدة مكتملة و1,081 قيد الإنشاء، في أبراج مثل إندكس تاور وبرج دامان وسنترال بارك. معظم المستأجرين من المتخصصين في المال والقانون العاملين بالجوار، ما يحافظ على ثبات الطلب؛ تناسب من يريد عنواناً مرموقاً في قلب المدينة.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في المركز المالي؟",
+     "نعم. يمكن لجميع الجنسيات شراء العقارات السكنية في المركز بنظام التملك الحر وباسمك."
+    ],
+    [
+     "كم سعر الشقة في المركز المالي؟",
+     "قدّرت REIDIN سعر بيع الشقق في المركز بنحو 2,941 درهماً للقدم المربع في يوليو 2026، وهو من الأعلى في دبي بعد نخلة جميرا."
+    ],
+    [
+     "ما العائد الإيجاري المتوقع؟",
+     "سجّلت REIDIN عائداً إيجارياً للشقق بنسبة 5.09% في أبريل 2026، مع إيجار نحو 152 درهماً للقدم سنوياً. يكون العائد الصافي أقل بعد رسوم الخدمات المرتفعة نسبياً في أبراج المركز."
+    ],
+    [
+     "هل يؤهل الشراء في المركز المالي للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. عند نحو 2,900 درهم للقدم تبلغها معظم شقق الغرفة الواحدة فما فوق؛ تحقق من السعر الدقيق للوحدة."
+    ]
+   ]
+  }
+ }
+}

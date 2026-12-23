@@ -1,0 +1,236 @@
+{
+ "slug": "business-bay",
+ "image": "/img/areas/business-bay-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "6.4%",
+  "psf": "AED 1,874",
+  "growth3y": "+17.9%",
+  "deals12m": "4,921"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   1590
+  ],
+  [
+   "2026-11",
+   1874
+  ]
+ ],
+ "offplan": [
+  {
+   "n": "Binghatti Aquarise",
+   "dev": "Binghatti Developers",
+   "c": 39,
+   "beds": [
+    0,
+    4
+   ],
+   "p": "1.19M – 5.01M",
+   "f": "2,405"
+  },
+  {
+   "n": "One By Binghatti",
+   "dev": "Binghatti Developers",
+   "c": 13,
+   "beds": [
+    0,
+    2
+   ],
+   "p": "1.20M – 4.87M",
+   "f": "2,260"
+  },
+  {
+   "n": "Bugatti Residences by Binghatti",
+   "dev": "Binghatti Developers",
+   "c": 12,
+   "beds": [
+    2,
+    3
+   ],
+   "p": "15.65M – 37.00M",
+   "f": "4,598"
+  },
+  {
+   "n": "Bayz 102 by Danube",
+   "dev": "Danube Properties",
+   "c": 12,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "2.46M – 4.00M",
+   "f": "3,213"
+  }
+ ],
+ "ready": [
+  {
+   "n": "The Edge",
+   "dev": "Select Group",
+   "c": 52,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.23M – 2.62M",
+   "f": "2,366"
+  },
+  {
+   "n": "Peninsula Four",
+   "dev": "Select Group",
+   "c": 44,
+   "beds": [
+    0,
+    4
+   ],
+   "p": "1.25M – 16.50M",
+   "f": "2,647"
+  },
+  {
+   "n": "Regalia by Deyaar",
+   "dev": "Deyaar Development",
+   "c": 25,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "0.83M – 3.00M",
+   "f": "1,853"
+  },
+  {
+   "n": "SOL Bay",
+   "dev": "Sol Properties",
+   "c": 16,
+   "beds": [
+    0,
+    1
+   ],
+   "p": "1.08M – 2.17M",
+   "f": "2,055"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-11-06",
+  "to": "2026-12-22"
+ },
+ "rents": [
+  [
+   "studio",
+   62216,
+   62087,
+   4806
+  ],
+  [
+   "1br",
+   85720,
+   83109,
+   8556
+  ],
+  [
+   "2br",
+   126870,
+   121883,
+   5170
+  ],
+  [
+   "3br",
+   183046,
+   164385,
+   1527
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 2.00M",
+  "districts": {
+   "en": "Peninsula, The Edge, Binghatti Aquarise",
+   "fa": "پنینسولا، د اج، بینگاتی آکواریز",
+   "ar": "بنينسولا، ذا إيدج، بن غاطي أكواريز"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Business Bay",
+   "short": "Business Bay",
+   "title": "Business Bay Property: Prices, 6.4% Yield & Rents",
+   "desc": "Business Bay property guide from DLD data: price per sq ft, 6.4% rental yield, rents from studios to three-bedrooms, and the best-selling projects such as Binghatti Aquarise and The Edge.",
+   "h1": "Buy & rent in <em>Business Bay</em>",
+   "intro": "Dubai's central business district along the Dubai Water Canal, next to Downtown and Sheikh Zayed Road, with towers for living, working and short stays. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Almost all apartments, from compact studios to canal-view penthouses and branded towers, with metro access and Downtown a short walk away. It is one of the city's most traded areas, so it suits investors who want liquidity and steady rental demand, as well as professionals who want to live close to work.",
+   "faq": [
+    [
+     "Can foreigners buy property in Business Bay?",
+     "Yes. Business Bay is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent in Business Bay?",
+     "New one-bedroom leases registered in November 2026 had a median of about AED 86,000 a year; studios about AED 62,000 and two-bedrooms about AED 127,000."
+    ],
+    [
+     "Off-plan or ready in Business Bay?",
+     "Both are active. Since early November most sales were ready apartments in towers such as The Edge and Peninsula Four, while off-plan buyers chose projects such as Binghatti Aquarise and Bayz 102, which spread payments until handover."
+    ],
+    [
+     "Does buying in Business Bay qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. The median sale price in Business Bay over the last 12 months is about AED 2.00 million, so many one-bedroom and most larger apartments reach it."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "بیزینس بی",
+   "short": "بیزینس بی",
+   "title": "ملک در بیزینس بی: قیمت، بازده ۶٫۴٪ و اجاره",
+   "desc": "راهنمای ملک در بیزینس بی با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۶٫۴٪، اجاره از استودیو تا سه‌خوابه و پرفروش‌ترین پروژه‌ها مثل بینگاتی آکواریز و د اج.",
+   "h1": "خرید و اجاره در <em>بیزینس بی</em>",
+   "intro": "مرکز تجاری دبی در امتداد کانال آبی دبی، کنار داون‌تاون و شیخ زاید رود، با برج‌هایی برای زندگی، کار و اقامت کوتاه. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "تقریباً همه آپارتمان است، از استودیوهای کوچک تا پنت‌هاوس‌های رو به کانال و برج‌های برند، با دسترسی به مترو و چند قدم تا داون‌تاون. یکی از پرمعامله‌ترین مناطق شهر است؛ برای سرمایه‌گذارانی که نقدشوندگی و تقاضای اجاره‌ی ثابت می‌خواهند و برای کسانی که می‌خواهند نزدیک محل کارشان زندگی کنند مناسب است.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در بیزینس بی ملک بخرند؟",
+     "بله. بیزینس بی منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره در بیزینس بی چقدر است؟",
+     "میانه‌ی قراردادهای جدید یک‌خوابه در نوامبر ۲۰۲۶ حدود ۸۶ هزار درهم در سال بوده؛ استودیو حدود ۶۲ هزار و دوخوابه حدود ۱۲۷ هزار درهم."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "هر دو فعال است. از اوایل نوامبر بیشتر معاملات آپارتمان آماده بوده، در برج‌هایی مثل د اج و پنینسولا فور؛ خریداران آف‌پلن پروژه‌هایی مثل بینگاتی آکواریز و بیز ۱۰۲ را انتخاب کرده‌اند که پرداخت را تا تحویل پخش می‌کنند."
+    ],
+    [
+     "با خرید در بیزینس بی ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. میانه‌ی قیمت معاملات بیزینس بی در ۱۲ ماه اخیر حدود ۲ میلیون درهم است؛ بسیاری از یک‌خوابه‌ها و بیشتر واحدهای بزرگ‌تر به این حد می‌رسند."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "الخليج التجاري",
+   "short": "الخليج التجاري",
+   "title": "عقارات الخليج التجاري: الأسعار وعائد 6.4% والإيجارات",
+   "desc": "دليل العقارات في الخليج التجاري من بيانات دائرة الأراضي: سعر القدم المربع، عائد إيجاري 6.4%، الإيجارات من الاستوديو حتى ثلاث غرف، وأكثر المشاريع مبيعاً مثل بن غاطي أكواريز وذا إيدج.",
+   "h1": "شراء وإيجار في <em>الخليج التجاري</em>",
+   "intro": "الحي التجاري المركزي في دبي على امتداد قناة دبي المائية، بجوار داون تاون وشارع الشيخ زايد، بأبراج للسكن والعمل والإقامات القصيرة. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "شقق في الغالب، من الاستوديوهات الصغيرة إلى البنتهاوس المطلة على القناة والأبراج ذات العلامات التجارية، مع مترو قريب وداون تاون على مسافة قصيرة سيراً. وهي من أكثر مناطق المدينة تداولاً، لذا تناسب المستثمرين الباحثين عن السيولة والطلب الإيجاري الثابت، والمهنيين الراغبين في السكن قرب العمل.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في الخليج التجاري؟",
+     "نعم. الخليج التجاري منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم الإيجار في الخليج التجاري؟",
+     "بلغ وسيط عقود الإيجار الجديدة لغرفة واحدة في نوفمبر 2026 نحو 86,000 درهم سنوياً؛ والاستوديو نحو 62,000 وغرفتان نحو 127,000 درهم."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "كلاهما نشط. منذ مطلع نوفمبر كانت معظم المبيعات شققاً جاهزة في أبراج مثل ذا إيدج وبنينسولا فور، بينما اختار مشترو العقارات على الخارطة مشاريع مثل بن غاطي أكواريز وبايز 102 التي توزّع الدفعات حتى التسليم."
+    ],
+    [
+     "هل يؤهل الشراء في الخليج التجاري للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر البيع في الخليج التجاري خلال 12 شهراً نحو 2.00 مليون درهم، لذا تبلغها كثير من شقق الغرفة الواحدة ومعظم الوحدات الأكبر."
+    ]
+   ]
+  }
+ }
+}

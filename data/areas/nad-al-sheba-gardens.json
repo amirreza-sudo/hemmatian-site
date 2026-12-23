@@ -1,0 +1,241 @@
+{
+ "slug": "nad-al-sheba-gardens",
+ "image": "/img/areas/nad-al-sheba-gardens-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "pf",
+ "kpi": {
+  "yield": "4.7%",
+  "psf": "AED 2,086",
+  "growth3y": "+4.1%",
+  "deals12m": "427"
+ },
+ "growthLabel": {
+  "en": "Price growth since early 2024",
+  "fa": "رشد قیمت از اوایل ۲۰۲۴",
+  "ar": "نمو الأسعار منذ مطلع 2024"
+ },
+ "priceHead": {
+  "en": "Prices are up 4.1% since early 2024",
+  "fa": "قیمت از اوایل ۲۰۲۴، ۴٫۱٪ بالا رفته",
+  "ar": "ارتفعت الأسعار 4.1% منذ مطلع 2024"
+ },
+ "priceBars": [
+  [
+   "2024-Q1",
+   2040
+  ],
+  [
+   "2025-Q1",
+   2194
+  ],
+  [
+   "2026-Q1",
+   2259
+  ],
+  [
+   "2026-Q3",
+   2123
+  ]
+ ],
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter:",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل:",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع:"
+ },
+ "offplan": [
+  {
+   "n": "Nad Al Sheba Gardens 11",
+   "dev": "Meraas",
+   "c": 211,
+   "beds": [
+    3,
+    5
+   ],
+   "p": "6.15M – 17.32M",
+   "f": "2,333"
+  },
+  {
+   "n": "Nad Al Sheba Gardens 9",
+   "dev": "Meraas",
+   "c": 27,
+   "beds": [
+    3,
+    6
+   ],
+   "p": "5.01M – 18.88M",
+   "f": "1,934"
+  },
+  {
+   "n": "Nad Al Sheba Gardens 4",
+   "dev": "Meraas",
+   "c": 27,
+   "beds": [
+    3,
+    6
+   ],
+   "p": "4.07M – 19.16M",
+   "f": "2,026"
+  },
+  {
+   "n": "Nad Al Sheba Gardens 3",
+   "dev": "Meraas",
+   "c": 20,
+   "beds": [
+    3,
+    5
+   ],
+   "p": "4.02M – 15.31M",
+   "f": "2,195"
+  }
+ ],
+ "ready": [
+  {
+   "n": "Nad Al Sheba Gardens 2",
+   "dev": "Meraas",
+   "c": 43,
+   "beds": [
+    3,
+    5
+   ],
+   "p": "4.75M – 15.13M",
+   "f": "2,296"
+  },
+  {
+   "n": "The Roof Residence",
+   "dev": "Sobha Realty",
+   "c": 8,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.35M – 2.40M",
+   "f": "1,633"
+  },
+  {
+   "n": "Celia Gardens",
+   "dev": "Abou Eid Real Estate Development",
+   "c": 3,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.68M – 5.00M",
+   "f": "2,089"
+  },
+  {
+   "n": "Nad Al Sheba Gardens 3",
+   "dev": "Meraas",
+   "c": 2,
+   "beds": [
+    3,
+    4
+   ],
+   "p": "5.92M – 10.65M",
+   "f": "2,491"
+  }
+ ],
+ "topPeriod": {
+  "from": "2025-12-23",
+  "to": "2026-12-22"
+ },
+ "rents": [
+  [
+   "villa",
+   315000,
+   0,
+   161
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 6.67M",
+  "districts": {
+   "en": "Nad Al Sheba Gardens 11, 2 and 4",
+   "fa": "ناد الشبا گاردنز ۱۱، ۲ و ۴",
+   "ar": "حدائق ند الشبا 11 و2 و4"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Nad Al Sheba Gardens",
+   "short": "Nad Al Sheba Gardens",
+   "title": "Nad Al Sheba Gardens Villas: Prices, Yield & Rents",
+   "desc": "Nad Al Sheba Gardens property guide from DLD data: villa price per sq ft, 4.7% rental yield, villa rents, and the best-selling Meraas phases from Nad Al Sheba Gardens 2 to 11.",
+   "h1": "Buy & rent in <em>Nad Al Sheba Gardens</em>",
+   "intro": "A gated villa and townhouse community by Meraas in Nad Al Sheba, about fifteen minutes from Downtown and close to Meydan, built in phases around parks and walking trails. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "Mostly three- to six-bedroom villas and townhouses, released phase by phase, with a few apartment buildings nearby. Sales are led by new phases bought off-plan, while the first completed phases are now being rented; it suits families who want a central villa address and long-term buyers.",
+   "faq": [
+    [
+     "Can foreigners buy property in Nad Al Sheba Gardens?",
+     "Yes. Nad Al Sheba Gardens is open to buyers of all nationalities on a freehold basis, and the villa is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is villa rent in Nad Al Sheba Gardens?",
+     "Few villas are let so far: new villa leases registered in November 2026 had a median of about AED 315,000 a year, with 161 villa leases registered over the last 12 months."
+    ],
+    [
+     "Off-plan or ready in Nad Al Sheba Gardens?",
+     "In the last 12 months more than eight in ten sales were off-plan, led by Nad Al Sheba Gardens 11. Ready villas trade mainly in the completed Nad Al Sheba Gardens 2."
+    ],
+    [
+     "Does buying in Nad Al Sheba Gardens qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. Villas here sell well above that: the median sale price over the last 12 months is about AED 6.67 million."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "ناد الشبا گاردنز",
+   "short": "ناد الشبا گاردنز",
+   "title": "ویلا در ناد الشبا گاردنز: قیمت، بازده و اجاره",
+   "desc": "راهنمای ملک در ناد الشبا گاردنز با داده‌های DLD: قیمت هر فوت ویلا، بازده اجاره‌ی ۴٫۷٪، اجاره‌ی ویلا و پرفروش‌ترین فازهای مراس از گاردنز ۲ تا ۱۱.",
+   "h1": "خرید و اجاره در <em>ناد الشبا گاردنز</em>",
+   "intro": "شهرک ویلایی و تاون‌هاوس دروازه‌دار مراس در ناد الشبا، حدود پانزده دقیقه تا داون‌تاون و نزدیک میدان، که فاز به فاز دور پارک‌ها و مسیرهای پیاده‌روی ساخته می‌شود. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "بیشتر ویلا و تاون‌هاوس سه تا شش‌خوابه است که فاز به فاز عرضه می‌شود، با چند ساختمان آپارتمانی در اطراف. فروش بیشتر در فازهای جدید آف‌پلن است و فازهای اول تحویل‌شده حالا اجاره می‌روند؛ مناسب خانواده‌هایی که ویلا در یک آدرس مرکزی می‌خواهند و خریداران بلندمدت.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در ناد الشبا گاردنز ملک بخرند؟",
+     "بله. ناد الشبا گاردنز برای همه‌ی ملیت‌ها به‌صورت فری‌هولد عرضه می‌شود و ویلا به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره‌ی ویلا در ناد الشبا گاردنز چقدر است؟",
+     "هنوز ویلاهای کمی اجاره رفته‌اند: میانه‌ی قراردادهای جدید ویلا در نوامبر ۲۰۲۶ حدود ۳۱۵ هزار درهم در سال بوده و در ۱۲ ماه اخیر ۱۶۱ قرارداد ویلا ثبت شده."
+    ],
+    [
+     "آف‌پلن بخرم یا آماده؟",
+     "در ۱۲ ماه اخیر بیش از ۸ از هر ۱۰ معامله آف‌پلن بوده، با ناد الشبا گاردنز ۱۱ در صدر. ویلای آماده بیشتر در فاز تحویل‌شده‌ی گاردنز ۲ معامله می‌شود."
+    ],
+    [
+     "با خرید در ناد الشبا گاردنز ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. ویلاهای اینجا خیلی بالاتر فروخته می‌شوند: میانه‌ی قیمت معاملات ۱۲ ماه اخیر حدود ۶٫۶۷ میلیون درهم است."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "حدائق ند الشبا",
+   "short": "حدائق ند الشبا",
+   "title": "فلل حدائق ند الشبا: الأسعار والعائد والإيجارات",
+   "desc": "دليل العقارات في حدائق ند الشبا من بيانات دائرة الأراضي: سعر القدم للفلل، عائد إيجاري 4.7%، إيجارات الفلل، وأكثر مراحل مراس مبيعاً من حدائق ند الشبا 2 إلى 11.",
+   "h1": "شراء وإيجار في <em>حدائق ند الشبا</em>",
+   "intro": "مجتمع مسوّر للفلل والتاون هاوس من مراس في ند الشبا، على بعد نحو خمس عشرة دقيقة من داون تاون وقريب من ميدان، يُبنى على مراحل حول الحدائق ومسارات المشي. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "فلل وتاون هاوس من ثلاث إلى ست غرف في الغالب، تُطرح مرحلة بعد أخرى، مع بعض المباني السكنية القريبة. تقود المبيعات المراحل الجديدة على الخارطة، بينما بدأت المراحل الأولى المكتملة تُؤجَّر؛ تناسب العائلات الباحثة عن فيلا في موقع مركزي والمشترين على المدى الطويل.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في حدائق ند الشبا؟",
+     "نعم. حدائق ند الشبا متاحة للمشترين من جميع الجنسيات بنظام التملك الحر، وتُسجَّل الفيلا باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم إيجار الفيلا في حدائق ند الشبا؟",
+     "عدد الفلل المؤجرة ما زال قليلاً: بلغ وسيط عقود إيجار الفلل الجديدة في نوفمبر 2026 نحو 315,000 درهم سنوياً، مع 161 عقد إيجار فلل خلال الأشهر الاثني عشر الأخيرة."
+    ],
+    [
+     "على الخارطة أم جاهز؟",
+     "في الأشهر الاثني عشر الأخيرة كانت أكثر من ثماني من كل عشر صفقات على الخارطة، في مقدمتها حدائق ند الشبا 11. أما الفلل الجاهزة فتُتداول أساساً في المرحلة المكتملة حدائق ند الشبا 2."
+    ],
+    [
+     "هل يؤهل الشراء في حدائق ند الشبا للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. تُباع الفلل هنا بأعلى من ذلك بكثير: وسيط سعر البيع خلال 12 شهراً نحو 6.67 مليون درهم."
+    ]
+   ]
+  }
+ }
+}

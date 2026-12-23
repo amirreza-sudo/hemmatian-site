@@ -203,13 +203,13 @@ function page(d, l) {
     `\n<link rel="alternate" hreflang="x-default" href="${SITE}/areas/${d.slug}/">`;
   const cmp = d.compare || {};
   const about = t.about.replace('{downtown}', cmp.downtown).replace('{hills}', cmp.hills);
-  const mx = Math.max(...d.priceBars.map(b => b[1]));
+  const mx = Math.max(1, ...d.priceBars.map(b => b[1]));
   const bars = d.priceBars.map(([m, v, ap]) => `<div class="bar"><span>${ym(m, l)}</span><i style="--p:${Math.round(v / mx * 100)}%"></i><b class="num">${ap ? '≈ ' : ''}AED ${fmt(v)}</b></div>`).join('');
   const card = (x, i, top, off) => `<article class="pc"><div class="h"><h3><bdi dir="ltr">${esc(x.n)}</bdi>${x.dev ? `<small><bdi dir="ltr">${esc(x.dev)}</bdi></small>` : ''}</h3><span class="rk">${i + 1}</span></div>
 <dl><dt>${u.deals}</dt><dd class="num">${x.c}</dd><dt>${u.types}</dt><dd>${u.beds(x.beds[0], x.beds[1])}</dd><dt>${u.range}</dt><dd class="num">AED ${x.p}</dd><dt>${u.medPsf}</dt><dd class="num">AED ${x.f}</dd>${off && x.h ? `<dt>${u.hand}</dt><dd>${ym(x.h, l)}</dd>` : ''}</dl>
 ${off && x.pp ? `<div class="pp">${u.pay}: ${esc(x.pp[l])}</div>` : ''}</article>`;
   const maxR = Math.max(...d.rents.map(r => r[1]));
-  const rentRows = d.rents.filter(r => r[1] > 0).map(r => `<tr><td data-l="${u.rCols[0]}">${u.rTypes[r[0]]}</td><td class="v" data-l="${u.rCols[1]}"><span class="num">AED ${fmt(r[1])}</span></td><td class="m" data-l="${u.rCols[2]}"><span class="num">AED ${fmt(r[2])}</span></td><td class="m" data-l="${u.rCols[3]}"><span class="num">≈ AED ${fmt(Math.round(r[1] / 12 / 100) * 100)}</span></td><td class="m" data-l="${u.rCols[4]}"><span class="num">${fmt(r[3])}</span></td></tr>`).join('');
+  const rentRows = d.rents.filter(r => r[1] > 0).map(r => `<tr><td data-l="${u.rCols[0]}">${u.rTypes[r[0]]}</td><td class="v" data-l="${u.rCols[1]}"><span class="num">AED ${fmt(r[1])}</span></td><td class="m" data-l="${u.rCols[2]}"><span class="num">${r[2] ? 'AED ' + fmt(r[2]) : '–'}</span></td><td class="m" data-l="${u.rCols[3]}"><span class="num">≈ AED ${fmt(Math.round(r[1] / 12 / 100) * 100)}</span></td><td class="m" data-l="${u.rCols[4]}"><span class="num">${fmt(r[3])}</span></td></tr>`).join('');
   const rent1 = d.rents.find(r => r[0] === '1br');
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -260,7 +260,7 @@ ${alt}
   <div class="src">${d.srcText ? d.srcText[l] : d.kpiSrc === 'pf' ? u.kSrcPF(ym(d.rentMonth, l)) : u.kSrc(ym(d.rentMonth, l))}</div>
 </div></header>
 
-<section id="top"><div class="w">
+${d.offplan.length ? `<section id="top"><div class="w">
   <span class="eb">${u.topEb(dmy(d.topPeriod.from, l), dmy(d.topPeriod.to, l))}</span>
   <h2>${u.topH(N)}</h2>
   <p class="lead">${u.topLead}</p>
@@ -268,7 +268,7 @@ ${alt}
   <div class="pj" id="p-off" role="tabpanel">${d.offplan.map((x, i) => card(x, i, d.offplan[0].c, true)).join('')}</div>
   ${d.ready.length ? `<div class="pj" id="p-rdy" role="tabpanel" hidden>${d.ready.map((x, i) => card(x, i, d.ready[0].c, false)).join('')}</div>` : ''}
   <p class="note">${u.topSrc}</p>
-</div></section>
+</div></section>` : ''}
 
 ${d.rents.length ? `<section id="rent"><div class="w">
   <span class="eb">${u.rentEb}</span>
@@ -279,19 +279,19 @@ ${d.rents.length ? `<section id="rent"><div class="w">
 </div></section>` : ''}
 
 <section><div class="w two">
-  <div>
+  ${d.priceBars.length ? `<div>
     <span class="eb">${d.kpiSrc === 'pf' ? u.priceEbPF : u.priceEb}</span>
     <h2>${d.priceHead ? d.priceHead[l] : u.priceH(d.kpi.growth3y.replace('+', ''))}</h2>
     <p class="lead">${d.priceLead ? d.priceLead[l] : u.priceLead}</p>
     <div class="bars">${bars}</div>
-  </div>
+  </div>` : ''}
   <div>
     <span class="eb">${u.aboutEb}</span>
     <h2>${u.aboutH}</h2>
     <p class="lead" style="margin-bottom:18px">${esc(about)}</p>
     <ul class="facts">
       <li><span>${u.fOwn}</span><b>${u.fOwnV}</b></li>
-      <li><span>${u.fMed}</span><b class="num">${d.facts.median}</b></li>
+      ${d.facts.median ? `<li><span>${u.fMed}</span><b class="num">${d.facts.median}</b></li>` : ''}
       <li><span>${u.fDist}</span><b>${esc(d.facts.districts[l])}</b></li>
       ${rent1 ? `<li><span>${u.fRent1}</span><b class="num">AED ${fmt(rent1[1])} ${u.perYr}</b></li>` : ''}
     </ul>
@@ -319,7 +319,7 @@ ${d.kpi && d.kpi.yield ? `<section><div class="w">
   <div><h2>${u.ctaH(N)}</h2><p>${u.ctaP}</p></div>
   <a class="btn b1" href="${WA}"><span class="num">WhatsApp +971 54 234 7774</span></a>
 </div></div></section>
-<footer><div class="w">${u.foot} · <a href="${PFX[l]}/">${u.agent}</a></div></footer>
+<footer><div class="w">${d.kpiSrc === 'ext' && d.srcText ? d.srcText[l] : u.foot} · <a href="${PFX[l]}/">${u.agent}</a></div></footer>
 <script>{const t=[...document.querySelectorAll('[role=tab]')];const p=b=>t.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on});t.forEach((b,i)=>{b.onclick=()=>p(b);b.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){const n=t[(i+1)%t.length];n.focus();p(n)}}})}</script>
 </body>
 </html>
@@ -371,7 +371,7 @@ for (const l of ['fa', 'ar']) {
         : `gross yield ${d.kpi.yield}; median price/sqft ${d.kpi.psf}; ${d.growthLabel ? d.growthLabel.en : 'price growth over 3 years'} ${d.kpi.growth3y}; sales in 12 months ${d.kpi.deals12m}`,
       medianSalePrice: d.facts.median,
       rentsAnnualAED: d.rents.length ? `median yearly rent of new leases in ${d.rentMonth}: ` + d.rents.filter(r => r[1] > 0).map(r => `${RN[r[0]]} ${r[1].toLocaleString('en-US')}`).join(', ') : 'no reliable rent data yet (few or no completed homes)',
-      topOffPlan: `(${d.topPeriod.from} to ${d.topPeriod.to}) ` + d.offplan.map(x => proj(x, true)).join(' | '),
+      topOffPlan: d.offplan.length ? `(${d.topPeriod.from} to ${d.topPeriod.to}) ` + d.offplan.map(x => proj(x, true)).join(' | ') : 'no DLD transaction data on this page',
       topReady: d.ready.length ? d.ready.map(x => proj(x, false)).join(' | ') : 'none yet'
     });
   }

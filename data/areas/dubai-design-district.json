@@ -1,0 +1,218 @@
+{
+ "slug": "dubai-design-district",
+ "image": "/img/areas/dubai-design-district-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "pf",
+ "kpi": {},
+ "kpiList": [
+  [
+   "AED 3,166",
+   {
+    "en": "Median price per sq ft (Nov 2026)",
+    "fa": "میانه‌ی قیمت هر فوت (نوامبر ۲۰۲۶)",
+    "ar": "وسيط سعر القدم (نوفمبر 2026)"
+   }
+  ],
+  [
+   "+11.2%",
+   {
+    "en": "Price growth since early 2024",
+    "fa": "رشد قیمت از اوایل ۲۰۲۴",
+    "ar": "نمو الأسعار منذ مطلع 2024"
+   }
+  ],
+  [
+   "564",
+   {
+    "en": "Sales in 12 months",
+    "fa": "معامله‌ی فروش در ۱۲ ماه",
+    "ar": "صفقات البيع خلال 12 شهراً"
+   }
+  ],
+  [
+   "AED 3.46M",
+   {
+    "en": "Median sale price, 12 months",
+    "fa": "میانه‌ی قیمت معاملات، ۱۲ ماه",
+    "ar": "وسيط سعر البيع، 12 شهراً"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "Property Finder (DLD transactions): price per sq ft November 2026, quarterly medians since Q1 2024, median price and sales count for the last 12 months",
+  "fa": "Property Finder (معاملات DLD): قیمت هر فوت نوامبر ۲۰۲۶، میانه‌های فصلی از فصل اول ۲۰۲۴، میانه‌ی قیمت و تعداد معاملات ۱۲ ماه اخیر",
+  "ar": "Property Finder (معاملات DLD): سعر القدم نوفمبر 2026، الوسيط الربعي منذ الربع الأول 2024، ووسيط السعر وعدد الصفقات لآخر 12 شهراً"
+ },
+ "priceHead": {
+  "en": "Prices are up 11.2% since early 2024",
+  "fa": "قیمت از اوایل ۲۰۲۴، ۱۱٫۲٪ بالا رفته",
+  "ar": "ارتفعت الأسعار 11.2% منذ مطلع 2024"
+ },
+ "priceBars": [
+  [
+   "2024-Q1",
+   2847
+  ],
+  [
+   "2025-Q1",
+   2653
+  ],
+  [
+   "2026-Q1",
+   3050
+  ],
+  [
+   "2026-Q3",
+   3167
+  ]
+ ],
+ "priceLead": {
+  "en": "Median price per square foot of registered sales, by quarter:",
+  "fa": "میانه‌ی قیمت هر فوت مربع در معاملات ثبت‌شده، به تفکیک فصل:",
+  "ar": "وسيط سعر القدم المربع في الصفقات المسجلة، حسب الربع:"
+ },
+ "offplan": [
+  {
+   "n": "Artistry One Residences",
+   "dev": "Select Group",
+   "c": 154,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "1.78M – 10.79M",
+   "f": "3,140"
+  },
+  {
+   "n": "The Edit at d3 Tower A",
+   "dev": "Meraas",
+   "c": 139,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "2.03M – 12.02M",
+   "f": "3,295"
+  },
+  {
+   "n": "The Edit at d3 Tower B",
+   "dev": "Meraas",
+   "c": 127,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "2.35M – 10.90M",
+   "f": "3,355"
+  },
+  {
+   "n": "Artistry Two Residences",
+   "dev": "Select Group",
+   "c": 64,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "1.78M – 10.85M",
+   "f": "3,181"
+  }
+ ],
+ "ready": [],
+ "topPeriod": {
+  "from": "2026-03-16",
+  "to": "2026-12-07"
+ },
+ "rents": [],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 3.46M",
+  "districts": {
+   "en": "Artistry Residences, The Edit at d3, Design Quarter",
+   "fa": "آرتیستری رزیدنسز، د ادیت ات دی‌تری، دیزاین کوارتر",
+   "ar": "أرتستري ريزيدنسز، ذا إيديت آت d3، ديزاين كوارتر"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Dubai Design District (d3)",
+   "short": "d3",
+   "title": "Dubai Design District (d3) Property: Prices & Projects",
+   "desc": "Dubai Design District (d3) property guide from DLD data: price per sq ft, prices up 11% since early 2024, and the best-selling off-plan towers such as Artistry Residences and The Edit at d3.",
+   "h1": "Buy in <em>Dubai Design District (d3)</em>",
+   "intro": "Dubai's creative and fashion district on the Dubai Water Canal, next to Business Bay and Downtown, now adding its first large residential towers. Prices and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
+   "about": "New canal-front towers by Meraas and Select Group, from one-bedroom apartments to large penthouses, around studios, galleries and offices. Almost all homes are still off-plan, so there is no rental track record yet; it suits buyers who want a central, design-led address at launch prices with payments spread until handover.",
+   "faq": [
+    [
+     "Can foreigners buy property in d3?",
+     "Yes. Dubai Design District is a freehold area for residential buyers of all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "What does it cost to buy in d3?",
+     "Over the last 12 months the median sale price was about AED 3.46 million, and in November 2026 the median price per square foot was about AED 3,166."
+    ],
+    [
+     "Can I rent out an apartment in d3 now?",
+     "Not yet in any number: the residential towers are still under construction, so there are almost no registered leases and no reliable rental yield yet. Rental income starts after handover."
+    ],
+    [
+     "Does buying in d3 qualify for a Golden Visa?",
+     "The property Golden Visa needs a value of at least AED 2 million. Most units sold here are above that, as the median sale price is about AED 3.46 million."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دبی دیزاین دیستریکت (d3)",
+   "short": "d3",
+   "title": "ملک در دبی دیزاین دیستریکت (d3): قیمت و پروژه‌ها",
+   "desc": "راهنمای ملک در دبی دیزاین دیستریکت (d3) با داده‌های DLD: قیمت هر فوت، رشد ۱۱٪ قیمت از اوایل ۲۰۲۴ و پرفروش‌ترین برج‌های آف‌پلن مثل آرتیستری رزیدنسز و د ادیت.",
+   "h1": "خرید در <em>دبی دیزاین دیستریکت (d3)</em>",
+   "intro": "منطقه‌ی خلاق و مد دبی کنار کانال آبی دبی، همسایه‌ی بیزینس بی و داون‌تاون، که حالا اولین برج‌های بزرگ مسکونی‌اش را می‌سازد. قیمت و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
+   "about": "برج‌های جدید کنار کانال از مراس و سلکت گروپ، از آپارتمان یک‌خوابه تا پنت‌هاوس‌های بزرگ، در کنار استودیوها، گالری‌ها و دفاتر. تقریباً همه‌ی واحدها هنوز آف‌پلن است و سابقه‌ی اجاره ندارد؛ مناسب کسانی که یک آدرس مرکزی و طراحی‌محور با قیمت لانچ و پرداخت تا تحویل می‌خواهند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در d3 ملک بخرند؟",
+     "بله. دبی دیزاین دیستریکت برای خرید مسکونی همه‌ی ملیت‌ها فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "خرید در d3 چقدر هزینه دارد؟",
+     "میانه‌ی قیمت معاملات در ۱۲ ماه اخیر حدود ۳٫۴۶ میلیون درهم و میانه‌ی قیمت هر فوت در نوامبر ۲۰۲۶ حدود ۳٬۱۶۶ درهم بوده."
+    ],
+    [
+     "الان می‌توانم آپارتمانم در d3 را اجاره بدهم؟",
+     "هنوز نه به‌صورت جدی: برج‌های مسکونی در حال ساخت‌اند، پس تقریباً قرارداد اجاره‌ی ثبت‌شده و بازده اجاره‌ی قابل اتکایی وجود ندارد. درآمد اجاره بعد از تحویل شروع می‌شود."
+    ],
+    [
+     "با خرید در d3 ویزای طلایی می‌گیرم؟",
+     "ویزای طلایی ملکی برای ارزش حداقل ۲ میلیون درهم است. بیشتر واحدهای فروخته‌شده اینجا بالاتر از این حدند، چون میانه‌ی قیمت معاملات حدود ۳٫۴۶ میلیون درهم است."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "حي دبي للتصميم (d3)",
+   "short": "d3",
+   "title": "عقارات حي دبي للتصميم (d3): الأسعار والمشاريع",
+   "desc": "دليل العقارات في حي دبي للتصميم (d3) من بيانات دائرة الأراضي: سعر القدم المربع، ارتفاع الأسعار 11% منذ مطلع 2024، وأكثر الأبراج على الخارطة مبيعاً مثل أرتستري ريزيدنسز وذا إيديت.",
+   "h1": "الشراء في <em>حي دبي للتصميم (d3)</em>",
+   "intro": "حي الإبداع والأزياء في دبي على قناة دبي المائية، بجوار الخليج التجاري وداون تاون، ويضيف الآن أول أبراجه السكنية الكبيرة. الأسعار وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
+   "about": "أبراج جديدة على القناة من مراس وسيلكت جروب، من شقق الغرفة الواحدة إلى البنتهاوس الكبيرة، بين الاستوديوهات والمعارض والمكاتب. تكاد كل الوحدات تكون على الخارطة بلا سجل إيجاري بعد؛ تناسب من يريد عنواناً مركزياً بطابع تصميمي بأسعار الإطلاق ودفعات حتى التسليم.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في d3؟",
+     "نعم. حي دبي للتصميم منطقة تملك حر للمشترين السكنيين من جميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم تكلفة الشراء في d3؟",
+     "بلغ وسيط سعر البيع خلال الأشهر الاثني عشر الأخيرة نحو 3.46 مليون درهم، ووسيط سعر القدم المربع في نوفمبر 2026 نحو 3,166 درهماً."
+    ],
+    [
+     "هل يمكنني تأجير شقتي في d3 الآن؟",
+     "ليس بعد بأعداد تُذكر: الأبراج السكنية قيد الإنشاء، لذا لا توجد تقريباً عقود إيجار مسجلة ولا عائد إيجاري موثوق بعد. يبدأ الدخل الإيجاري بعد التسليم."
+    ],
+    [
+     "هل يؤهل الشراء في d3 للإقامة الذهبية؟",
+     "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. معظم الوحدات المباعة هنا تتجاوزها، إذ يبلغ وسيط سعر البيع نحو 3.46 مليون درهم."
+    ]
+   ]
+  }
+ }
+}
