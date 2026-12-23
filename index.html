@@ -4085,6 +4085,8 @@ body.fa .sh2 em,body.ar .sh2 em{font-weight:300!important;color:inherit}
 #areas .as-stat:nth-child(2) .as-sv{font-family:Inter,sans-serif!important;font-weight:600!important}
 #areas .as-stat:nth-child(3) .as-sv{font-family:Inter,sans-serif!important;font-weight:600!important}
 #areas .as-sv.as-long{font-size:12px!important}
+#areas .as-stat:first-child .as-sv.as-range{font-size:15px!important;letter-spacing:-.2px!important}
+@media(max-width:600px){#areas .as-stat:first-child .as-sv.as-range{font-size:14px!important}}
 #areas .as-sv.as-up{color:#86efac!important}
 #areas .as-sv.as-down{color:#fca5a5!important}
 #areas .as-sv.as-up::before{content:"\25B2 ";font-size:.7em;vertical-align:1px}
@@ -4125,7 +4127,7 @@ body.fa h1,body.fa h2,body.fa h3,body.ar h1,body.ar h2,body.ar h3{line-height:1.
 </script>
 <script>
 /* Area cards: colour the growth figure by its sign (works on /, /fa/ and /ar/) */
-(function(){document.querySelectorAll('#areas .as-item').forEach(function(el){var s=el.querySelectorAll('.as-stat .as-sv');if(s.length<3)return;for(var j=0;j<3;j++){if((s[j].textContent||'').trim().length>12)s[j].classList.add('as-long');}var v=s[2];var t=(v.textContent||'').trim();
+(function(){document.querySelectorAll('#areas .as-item').forEach(function(el){var s=el.querySelectorAll('.as-stat .as-sv');if(s.length<3)return;for(var j=0;j<3;j++){if((s[j].textContent||'').trim().length>12)s[j].classList.add('as-long');}if(/[\u2013-]\d/.test((s[0].textContent||'').trim()))s[0].classList.add('as-range');var v=s[2];var t=(v.textContent||'').trim();
 if(/^[-\u2212]/.test(t)){v.classList.add('as-down');v.textContent=t.replace(/^-/,'\u2212');}else if(/^\+/.test(t)){v.classList.add('as-up');}});})();
 </script>
 <script>
