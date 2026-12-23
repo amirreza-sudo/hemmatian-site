@@ -59,24 +59,37 @@ exports.handler = async (event) => {
     return { statusCode: 200, headers: CORS, body: JSON.stringify({ ok: true, items: hit.items, cached: true }) };
   }
 
-  const url = 'https://www.propertyfinder.ae/b2c-location/api/v1/en/locations?locale=en&filters.name=' +
-    encodeURIComponent(q) + '&pagination.limit=25';
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 5000);
+  // (2026-12-23) If the full text finds nothing — e.g. "Orise by Beyond", where the
+  // developer's name is not part of the project name — retry with fewer words.
+  async function search(text) {
+    const url = 'https://www.propertyfinder.ae/b2c-location/api/v1/en/locations?locale=en&filters.name=' +
+      encodeURIComponent(text) + '&pagination.limit=25';
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 5000);
+    try {
+      const res = await fetch(url, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; DXBPropertyExpertBot/1.0; +https://dxbpropertyexpert.com)',
+          'Accept': 'application/json'
+        },
+        signal: ctrl.signal
+      });
+      clearTimeout(timer);
+      if (!res.ok) throw new Error('http ' + res.status);
+      const j = await res.json();
+      return ((j && j.data && j.data.attributes) || [])
+        .filter(a => a && a.name && a.url_city_slug_value && a.url_city_slug_value.en === 'dubai');
+    } finally { clearTimeout(timer); }
+  }
   try {
-    const res = await fetch(url, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (compatible; DXBPropertyExpertBot/1.0; +https://dxbpropertyexpert.com)',
-        'Accept': 'application/json'
-      },
-      signal: ctrl.signal
-    });
-    clearTimeout(timer);
-    if (!res.ok) throw new Error('http ' + res.status);
-    const j = await res.json();
-    const raw = (j && j.data && j.data.attributes) || [];
+    const words = q.split(/\s+/).filter(Boolean);
+    let raw = await search(q);
+    for (let n = words.length - 1; !raw.length && n >= 1; n--) {
+      const shorter = words.slice(0, n).join(' ');
+      if (shorter.length < 2) break;
+      raw = await search(shorter);
+    }
     let items = raw
-      .filter(a => a && a.name && a.url_city_slug_value && a.url_city_slug_value.en === 'dubai')
       .filter(a => String(a.location_type || '').toUpperCase() !== 'CITY')
       .map(mapItem)
       .filter(i => i.slug);
@@ -85,7 +98,6 @@ exports.handler = async (event) => {
     cache.set(key, { at: Date.now(), items });
     return { statusCode: 200, headers: CORS, body: JSON.stringify({ ok: true, items }) };
   } catch (e) {
-    clearTimeout(timer);
     return { statusCode: 200, headers: CORS, body: JSON.stringify({ ok: false, items: [], reason: String((e && e.message) || e) }) };
   }
 };

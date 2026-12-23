@@ -528,7 +528,9 @@
 "As per developer payment plan (buyer continues the instalments)": "طبق پلن پرداخت سازنده (خریدار ادامه اقساط را می‌دهد)",
 "Please enter how much (%) you have paid to the developer.": "لطفاً درصد مبلغی را که به سازنده پرداخت کرده‌اید وارد کنید.",
 "Please upload the Statement of Account (SOA) from the developer.": "لطفاً صورت‌حساب (SOA) سازنده را آپلود کنید.",
-"File too large — max 4MB.": "حجم فایل زیاد است — حداکثر ۴ مگابایت."
+"File too large — max 4MB.": "حجم فایل زیاد است — حداکثر ۴ مگابایت.",
+"Project / Building Name *": "نام پروژه / ساختمان *",
+"Please enter the project / building name.": "لطفاً نام پروژه / ساختمان را وارد کنید."
 },
 "attr": {
 "Your name": "نام شما",

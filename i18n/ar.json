@@ -528,7 +528,9 @@
 "As per developer payment plan (buyer continues the instalments)": "حسب خطة الدفع من المطوّر (يواصل المشتري سداد الأقساط)",
 "Please enter how much (%) you have paid to the developer.": "يرجى إدخال النسبة (%) التي دفعتها للمطوّر.",
 "Please upload the Statement of Account (SOA) from the developer.": "يرجى تحميل كشف الحساب (SOA) من المطوّر.",
-"File too large — max 4MB.": "الملف كبير جداً — الحد الأقصى 4 ميغابايت."
+"File too large — max 4MB.": "الملف كبير جداً — الحد الأقصى 4 ميغابايت.",
+"Project / Building Name *": "اسم المشروع / المبنى *",
+"Please enter the project / building name.": "يرجى إدخال اسم المشروع / المبنى."
 },
 "attr": {
 "Your name": "اسمك",
