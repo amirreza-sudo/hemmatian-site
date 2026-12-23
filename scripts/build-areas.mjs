@@ -29,7 +29,7 @@ const fmt = n => n.toLocaleString('en-US');
 const UI = {
   en: {
     brand: 'AmirReza Hemmatian', tag: 'Dubai Real Estate Expert · DXB Property Expert', cta: 'Free consultation',
-    home: 'Home', areas: 'Dubai areas', wa: 'Free consultation on WhatsApp', toRent: 'Rent table',
+    home: 'Home', areas: 'Areas', wa: 'Free consultation on WhatsApp', toRent: 'Rent table',
     kYield: 'Gross rental yield', kPsf: 'Median price per sq ft', kGrowth: 'Price growth over 3 years', kDeals: 'Sales in 12 months',
     kSrc: (m) => `Property Monitor (sales index and yield, ${m}) · Sales count: Property Finder, last 12 months (DLD data)`,
     kSrcPF: (m) => `Property Finder (DLD transactions): price per sq ft ${m}, yield and sales count for the last 12 months`, priceEbPF: 'Prices · DLD transactions',
@@ -55,7 +55,7 @@ const UI = {
   },
   fa: {
     brand: 'امیررضا همتیان', tag: 'کارشناس املاک دبی · DXB Property Expert', cta: 'مشاوره‌ی رایگان',
-    home: 'خانه', areas: 'مناطق دبی', wa: 'مشاوره‌ی رایگان در واتساپ', toRent: 'جدول اجاره‌ها',
+    home: 'خانه', areas: 'مناطق', wa: 'مشاوره‌ی رایگان در واتساپ', toRent: 'جدول اجاره‌ها',
     kYield: 'بازده ناخالص اجاره', kPsf: 'میانه‌ی قیمت هر فوت', kGrowth: 'رشد قیمت در ۳ سال', kDeals: 'معامله‌ی فروش در ۱۲ ماه',
     kSrc: (m) => `Property Monitor (شاخص فروش و بازده، ${m}) · تعداد معاملات: Property Finder، ۱۲ ماه اخیر (داده‌ی DLD)`,
     kSrcPF: (m) => `Property Finder (معاملات DLD): قیمت هر فوت ${m}، بازده و تعداد معاملات ۱۲ ماه اخیر`, priceEbPF: 'قیمت · معاملات DLD',
@@ -81,7 +81,7 @@ const UI = {
   },
   ar: {
     brand: 'أمير رضا همتيان', tag: 'خبير العقارات في دبي · DXB Property Expert', cta: 'استشارة مجانية',
-    home: 'الرئيسية', areas: 'مناطق دبي', wa: 'استشارة مجانية عبر واتساب', toRent: 'جدول الإيجارات',
+    home: 'الرئيسية', areas: 'المناطق', wa: 'استشارة مجانية عبر واتساب', toRent: 'جدول الإيجارات',
     kYield: 'العائد الإيجاري الإجمالي', kPsf: 'وسيط سعر القدم المربع', kGrowth: 'نمو الأسعار خلال 3 سنوات', kDeals: 'صفقات بيع خلال 12 شهراً',
     kSrc: (m) => `Property Monitor (مؤشر المبيعات والعائد، ${m}) · عدد الصفقات: Property Finder، آخر 12 شهراً (بيانات DLD)`,
     kSrcPF: (m) => `Property Finder (معاملات DLD): سعر القدم ${m}، والعائد وعدد الصفقات لآخر 12 شهراً`, priceEbPF: 'الأسعار · معاملات DLD',
@@ -290,7 +290,7 @@ ${d.rents.length ? `<section id="rent"><div class="w">
     <h2>${u.aboutH}</h2>
     <p class="lead" style="margin-bottom:18px">${esc(about)}</p>
     <ul class="facts">
-      <li><span>${u.fOwn}</span><b>${u.fOwnV}</b></li>
+      <li><span>${u.fOwn}</span><b>${d.facts.own ? d.facts.own[l] : u.fOwnV}</b></li>
       ${d.facts.median ? `<li><span>${u.fMed}</span><b class="num">${d.facts.median}</b></li>` : ''}
       <li><span>${u.fDist}</span><b>${esc(d.facts.districts[l])}</b></li>
       ${rent1 ? `<li><span>${u.fRent1}</span><b class="num">AED ${fmt(rent1[1])} ${u.perYr}</b></li>` : ''}

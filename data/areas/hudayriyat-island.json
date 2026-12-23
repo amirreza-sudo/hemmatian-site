@@ -1,0 +1,145 @@
+{
+ "slug": "hudayriyat-island",
+ "image": "/img/areas/hudayriyat-island-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "ext",
+ "kpi": {},
+ "kpiList": [
+  [
+   "AED 13bn+",
+   {
+    "en": "Hudayriyat Golf Estates sales within days of launch (Jul 2026)",
+    "fa": "فروش هودیریات گلف استیتس چند روز پس از لانچ (ژوئیه ۲۰۲۶)",
+    "ar": "مبيعات حدائق الحديريات للغولف خلال أيام من الإطلاق (يوليو 2026)"
+   }
+  ],
+  [
+   "1,700",
+   {
+    "en": "Golf Estates homes sold",
+    "fa": "واحدهای فروخته‌شده‌ی گلف استیتس",
+    "ar": "منازل مبيعة في حدائق الغولف"
+   }
+  ],
+  [
+   "AED 1.25bn",
+   {
+    "en": "Bashayer final phase, sold out in one day (Jul 2026)",
+    "fa": "فاز نهایی بشائر، فروش کامل در یک روز (ژوئیه ۲۰۲۶)",
+    "ar": "المرحلة الأخيرة من بشائر، بيعت في يوم واحد (يوليو 2026)"
+   }
+  ],
+  [
+   "AED 6M+",
+   {
+    "en": "Villa launch prices from",
+    "fa": "قیمت لانچ ویلا از",
+    "ar": "أسعار إطلاق الفلل تبدأ من"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "Modon announcements (Hudayriyat Golf Estates, July 2026; Bashayer final phase, 16 July 2026); villa launch prices as listed on Property Finder's new-projects pages (Nawayef East, Bashayer Villas).",
+  "fa": "اطلاعیه‌های Modon (هودیریات گلف استیتس، ژوئیه ۲۰۲۶؛ فاز نهایی بشائر، ۱۶ ژوئیه ۲۰۲۶)؛ قیمت لانچ ویلاها طبق صفحه‌های پروژه‌های جدید Property Finder (نوایف ایست، بشائر ویلاز).",
+  "ar": "إعلانات Modon (حدائق الحديريات للغولف، يوليو 2026؛ المرحلة الأخيرة من بشائر، 16 يوليو 2026)؛ أسعار إطلاق الفلل كما تظهر في صفحات المشاريع الجديدة في Property Finder (نوايف الشرقية، فلل بشائر)."
+ },
+ "priceBars": [],
+ "offplan": [],
+ "ready": [],
+ "topPeriod": {
+  "from": "2026-01-01",
+  "to": "2026-12-23"
+ },
+ "rents": [],
+ "rentMonth": "2026-09",
+ "facts": {
+  "districts": {
+   "en": "Hudayriyat Golf Estates, Bashayer, Nawayef, Al Naseem",
+   "fa": "هودیریات گلف استیتس، بشائر، نوایف، النسیم",
+   "ar": "حدائق الحديريات للغولف، بشائر، نوايف، النسيم"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Hudayriyat Island, Abu Dhabi",
+   "short": "Hudayriyat Island",
+   "title": "Hudayriyat Island Property: Launches & Prices 2026",
+   "desc": "Hudayriyat Island property guide: Modon's island communities, AED 13bn+ of Golf Estates sales in days, Bashayer sold out in one day, villa launch prices from about AED 6M, and freehold rules.",
+   "h1": "Buy on <em>Hudayriyat Island</em>, Abu Dhabi",
+   "intro": "A waterfront island by Modon, minutes from central Abu Dhabi by the Hudayriyat Bridge, built around beaches, parks, sports and golf. Figures on this page come from Modon's own announcements and current new-project listings.",
+   "about": "New villa, townhouse and apartment communities such as Hudayriyat Golf Estates, Bashayer, Nawayef and Al Naseem, released in phases that have sold out quickly. Most homes are off-plan, so there is little rental history yet; it suits buyers who want a central Abu Dhabi island home and are comfortable buying at launch.",
+   "faq": [
+    [
+     "Can foreigners buy property on Hudayriyat Island?",
+     "Yes. Hudayriyat Island has been designated an investment zone, so buyers of all nationalities can own property there on a freehold basis."
+    ],
+    [
+     "How much do homes on Hudayriyat Island cost?",
+     "Villa launch prices on current listings start from about AED 6 million, with larger mansions much higher. Prices depend on the community, size and release."
+    ],
+    [
+     "How fast do launches sell on Hudayriyat Island?",
+     "Very fast: Modon reported more than AED 13 billion of sales and 1,700 homes sold within days of launching Hudayriyat Golf Estates in July 2026, and the final phase of Bashayer sold out in one day."
+    ],
+    [
+     "Can I rent out a home on Hudayriyat Island now?",
+     "Most homes are still under construction, so there is little rental history and no reliable yield figure yet. Rental income starts after handover."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "جزیره‌ی هودیریات، ابوظبی",
+   "short": "جزیره‌ی هودیریات",
+   "title": "ملک در جزیره‌ی هودیریات: لانچ‌ها و قیمت ۲۰۲۶",
+   "desc": "راهنمای ملک در جزیره‌ی هودیریات: جوامع جزیره‌ای Modon، فروش بیش از ۱۳ میلیارد درهمی گلف استیتس در چند روز، فروش کامل بشائر در یک روز، قیمت لانچ ویلا از حدود ۶ میلیون درهم و قوانین فری‌هولد.",
+   "h1": "خرید در <em>جزیره‌ی هودیریات</em>، ابوظبی",
+   "intro": "جزیره‌ای ساحلی ساخت Modon، چند دقیقه تا مرکز ابوظبی از طریق پل هودیریات، ساخته‌شده دور ساحل، پارک، ورزش و گلف. ارقام این صفحه از اطلاعیه‌های خود Modon و آگهی‌های فعلی پروژه‌های جدید است.",
+   "about": "جوامع جدید ویلا، تاون‌هاوس و آپارتمان مثل هودیریات گلف استیتس، بشائر، نوایف و النسیم که فاز به فاز عرضه شده و سریع فروش رفته‌اند. بیشتر واحدها آف‌پلن است و هنوز سابقه‌ی اجاره‌ی زیادی ندارد؛ مناسب کسانی که خانه‌ای در جزیره‌ای مرکزی در ابوظبی می‌خواهند و با خرید در زمان لانچ راحت‌اند.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در جزیره‌ی هودیریات ملک بخرند؟",
+     "بله. جزیره‌ی هودیریات منطقه‌ی سرمایه‌گذاری اعلام شده و همه‌ی ملیت‌ها می‌توانند آنجا به‌صورت فری‌هولد ملک بخرند."
+    ],
+    [
+     "خانه در جزیره‌ی هودیریات چقدر قیمت دارد؟",
+     "قیمت لانچ ویلاها در آگهی‌های فعلی از حدود ۶ میلیون درهم شروع می‌شود و عمارت‌های بزرگ‌تر خیلی بالاترند. قیمت به جامعه، متراژ و عرضه بستگی دارد."
+    ],
+    [
+     "لانچ‌ها در هودیریات چقدر سریع فروش می‌روند؟",
+     "خیلی سریع: Modon اعلام کرد در ژوئیه‌ی ۲۰۲۶ چند روز پس از لانچ هودیریات گلف استیتس بیش از ۱۳ میلیارد درهم فروش و ۱٬۷۰۰ واحد فروخته‌شده داشته و فاز نهایی بشائر هم در یک روز تمام شد."
+    ],
+    [
+     "الان می‌توانم خانه‌ام در هودیریات را اجاره بدهم؟",
+     "بیشتر واحدها هنوز در حال ساخت‌اند، پس سابقه‌ی اجاره کم است و عدد بازده قابل اتکایی وجود ندارد. درآمد اجاره بعد از تحویل شروع می‌شود."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "جزيرة الحديريات، أبوظبي",
+   "short": "جزيرة الحديريات",
+   "title": "عقارات جزيرة الحديريات: الإطلاقات والأسعار 2026",
+   "desc": "دليل العقارات في جزيرة الحديريات: مجتمعات Modon على الجزيرة، مبيعات تتجاوز 13 مليار درهم لحدائق الغولف خلال أيام، بيع بشائر في يوم واحد، أسعار إطلاق الفلل من نحو 6 ملايين درهم، وقواعد التملك الحر.",
+   "h1": "الشراء في <em>جزيرة الحديريات</em>، أبوظبي",
+   "intro": "جزيرة على الواجهة المائية من تطوير Modon، على بعد دقائق من وسط أبوظبي عبر جسر الحديريات، مبنية حول الشواطئ والحدائق والرياضة والغولف. الأرقام في هذه الصفحة من إعلانات Modon نفسها وقوائم المشاريع الجديدة الحالية.",
+   "about": "مجتمعات جديدة للفلل والتاون هاوس والشقق مثل حدائق الحديريات للغولف وبشائر ونوايف والنسيم، تُطرح على مراحل نفدت بسرعة. معظم الوحدات على الخارطة، لذا فالسجل الإيجاري ما زال قليلاً؛ تناسب من يريد منزلاً على جزيرة مركزية في أبوظبي ولا يمانع الشراء عند الإطلاق.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في جزيرة الحديريات؟",
+     "نعم. صُنّفت جزيرة الحديريات منطقة استثمارية، لذا يمكن لجميع الجنسيات التملك الحر فيها."
+    ],
+    [
+     "كم أسعار المنازل في جزيرة الحديريات؟",
+     "تبدأ أسعار إطلاق الفلل في القوائم الحالية من نحو 6 ملايين درهم، والقصور الأكبر أعلى بكثير. يعتمد السعر على المجتمع والمساحة والمرحلة."
+    ],
+    [
+     "ما سرعة بيع الإطلاقات في الحديريات؟",
+     "سريعة جداً: أعلنت Modon مبيعات تتجاوز 13 مليار درهم و1,700 منزل مبيع خلال أيام من إطلاق حدائق الحديريات للغولف في يوليو 2026، كما نفدت المرحلة الأخيرة من بشائر في يوم واحد."
+    ],
+    [
+     "هل يمكنني تأجير منزلي في الحديريات الآن؟",
+     "معظم الوحدات قيد الإنشاء، لذا فالسجل الإيجاري قليل ولا يوجد رقم عائد موثوق بعد. يبدأ الدخل الإيجاري بعد التسليم."
+    ]
+   ]
+  }
+ }
+}

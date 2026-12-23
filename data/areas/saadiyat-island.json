@@ -1,0 +1,145 @@
+{
+ "slug": "saadiyat-island",
+ "image": "/img/areas/saadiyat-island-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "ext",
+ "kpi": {},
+ "kpiList": [
+  [
+   "AED 2,732",
+   {
+    "en": "Apartment asking price per sq ft (Q3 2026)",
+    "fa": "قیمت درخواستی هر فوت آپارتمان (فصل سوم ۲۰۲۶)",
+    "ar": "سعر القدم المطلوب للشقق (الربع الثالث 2026)"
+   }
+  ],
+  [
+   "4.6%",
+   {
+    "en": "Apartment rental yield (Q3 2026)",
+    "fa": "بازده اجاره‌ی آپارتمان (فصل سوم ۲۰۲۶)",
+    "ar": "العائد الإيجاري للشقق (الربع الثالث 2026)"
+   }
+  ],
+  [
+   "4.3%",
+   {
+    "en": "Villa rental yield (Q3 2026)",
+    "fa": "بازده اجاره‌ی ویلا (فصل سوم ۲۰۲۶)",
+    "ar": "العائد الإيجاري للفلل (الربع الثالث 2026)"
+   }
+  ],
+  [
+   "+8%",
+   {
+    "en": "Villa prices, 1 year to June 2026",
+    "fa": "قیمت ویلا، ۱ سال تا ژوئن ۲۰۲۶",
+    "ar": "أسعار الفلل، سنة حتى يونيو 2026"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "Prices and yields: Bayut Abu Dhabi sales market report Q3 2026 (ultra-luxury apartments and villas). Villa price growth: Savills Abu Dhabi residential report, first half of 2026 (average villa value about AED 26,500 per m²).",
+  "fa": "قیمت و بازده: گزارش بازار فروش ابوظبی Bayut، فصل سوم ۲۰۲۶ (آپارتمان و ویلای فوق‌لوکس). رشد قیمت ویلا: گزارش مسکونی ابوظبی Savills، نیمه‌ی اول ۲۰۲۶ (میانگین ارزش ویلا حدود ۲۶٬۵۰۰ درهم برای هر متر مربع).",
+  "ar": "الأسعار والعوائد: تقرير Bayut لسوق البيع في أبوظبي، الربع الثالث 2026 (الشقق والفلل فائقة الفخامة). نمو أسعار الفلل: تقرير Savills السكني لأبوظبي، النصف الأول 2026 (متوسط قيمة الفيلا نحو 26,500 درهم للمتر المربع)."
+ },
+ "priceBars": [],
+ "offplan": [],
+ "ready": [],
+ "topPeriod": {
+  "from": "2026-01-01",
+  "to": "2026-12-23"
+ },
+ "rents": [],
+ "rentMonth": "2026-09",
+ "facts": {
+  "districts": {
+   "en": "Saadiyat Beach, Mamsha Al Saadiyat, Saadiyat Cultural District",
+   "fa": "ساحل سعدیات، ممشا السعدیات، منطقه‌ی فرهنگی سعدیات",
+   "ar": "شاطئ السعديات، ممشى السعديات، المنطقة الثقافية في السعديات"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Saadiyat Island, Abu Dhabi",
+   "short": "Saadiyat Island",
+   "title": "Saadiyat Island Property: Prices & Yields 2026",
+   "desc": "Saadiyat Island property guide: apartment asking price per sq ft (AED 2,732, Q3 2026), 4.6% apartment and 4.3% villa yields, villa prices up 8% in a year, and the main beachfront communities.",
+   "h1": "Buy & rent on <em>Saadiyat Island</em>, Abu Dhabi",
+   "intro": "Abu Dhabi's cultural and beach island, home to the Louvre Abu Dhabi and the future Guggenheim, with natural beaches about ten minutes from the city centre. Figures on this page come from published 2026 market reports by Bayut and Savills.",
+   "about": "Abu Dhabi's most expensive address: large beachfront villas, branded residences and walkable apartment communities such as Mamsha Al Saadiyat, next to museums, golf and schools. Foreigners can buy freehold here; it suits buyers who want a prime home or a long-term store of value rather than the highest rental yield.",
+   "faq": [
+    [
+     "Can foreigners buy property on Saadiyat Island?",
+     "Yes. Saadiyat Island is an investment zone where buyers of all nationalities can own property on a freehold basis, registered with Abu Dhabi's property authorities."
+    ],
+    [
+     "How much does property on Saadiyat Island cost?",
+     "Bayut put the average asking price for ultra-luxury apartments at about AED 2,732 per square foot in Q3 2026. Savills put average villa values at about AED 26,500 per square metre in the first half of 2026, up 8% in a year."
+    ],
+    [
+     "What rental yield can I expect on Saadiyat Island?",
+     "Bayut's Q3 2026 report put average gross yields at about 4.6% for apartments and 4.3% for villas. Saadiyat is bought more for lifestyle and long-term value than for the highest yield."
+    ],
+    [
+     "Does buying on Saadiyat Island qualify for a Golden Visa?",
+     "Abu Dhabi grants the property Golden Visa for property worth at least AED 2 million. Most homes on Saadiyat are above that level; check the exact value of the unit."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "جزیره‌ی سعدیات، ابوظبی",
+   "short": "جزیره‌ی سعدیات",
+   "title": "ملک در جزیره‌ی سعدیات: قیمت و بازده ۲۰۲۶",
+   "desc": "راهنمای ملک در جزیره‌ی سعدیات: قیمت درخواستی هر فوت آپارتمان (۲٬۷۳۲ درهم، فصل سوم ۲۰۲۶)، بازده ۴٫۶٪ آپارتمان و ۴٫۳٪ ویلا، رشد ۸٪ قیمت ویلا در یک سال و جوامع اصلی ساحلی.",
+   "h1": "خرید و اجاره در <em>جزیره‌ی سعدیات</em>، ابوظبی",
+   "intro": "جزیره‌ی فرهنگی و ساحلی ابوظبی، محل موزه‌ی لوور ابوظبی و گوگنهایم آینده، با ساحل طبیعی و حدود ده دقیقه تا مرکز شهر. ارقام این صفحه از گزارش‌های منتشرشده‌ی بازار ۲۰۲۶ توسط Bayut و Savills است.",
+   "about": "گران‌ترین آدرس ابوظبی: ویلاهای بزرگ ساحلی، برندد رزیدنس‌ها و مجموعه‌های آپارتمانی پیاده‌محور مثل ممشا السعدیات، کنار موزه‌ها، زمین گلف و مدرسه‌ها. خارجی‌ها اینجا می‌توانند فری‌هولد بخرند؛ مناسب کسانی که خانه‌ای در بهترین موقعیت یا حفظ ارزش بلندمدت می‌خواهند، نه بالاترین بازده اجاره.",
+   "faq": [
+    [
+     "ایرانی‌ها و خارجی‌ها می‌توانند در جزیره‌ی سعدیات ملک بخرند؟",
+     "بله. جزیره‌ی سعدیات منطقه‌ی سرمایه‌گذاری است و همه‌ی ملیت‌ها می‌توانند ملک را به‌صورت فری‌هولد بخرند و در نهادهای ملکی ابوظبی ثبت کنند."
+    ],
+    [
+     "ملک در جزیره‌ی سعدیات چقدر قیمت دارد؟",
+     "طبق Bayut، میانگین قیمت درخواستی آپارتمان‌های فوق‌لوکس در فصل سوم ۲۰۲۶ حدود ۲٬۷۳۲ درهم برای هر فوت بوده. طبق Savills، میانگین ارزش ویلا در نیمه‌ی اول ۲۰۲۶ حدود ۲۶٬۵۰۰ درهم برای هر متر مربع بوده، با ۸٪ رشد در یک سال."
+    ],
+    [
+     "بازده اجاره در جزیره‌ی سعدیات چقدر است؟",
+     "گزارش فصل سوم ۲۰۲۶ Bayut میانگین بازده ناخالص را برای آپارتمان حدود ۴٫۶٪ و برای ویلا حدود ۴٫۳٪ اعلام کرده. سعدیات بیشتر برای سبک زندگی و ارزش بلندمدت خریده می‌شود تا بالاترین بازده."
+    ],
+    [
+     "با خرید در جزیره‌ی سعدیات ویزای طلایی می‌گیرم؟",
+     "ابوظبی ویزای طلایی ملکی را برای ملک با ارزش حداقل ۲ میلیون درهم می‌دهد. بیشتر واحدهای سعدیات بالاتر از این حدند؛ ارزش دقیق واحد را چک کنید."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "جزيرة السعديات، أبوظبي",
+   "short": "جزيرة السعديات",
+   "title": "عقارات جزيرة السعديات: الأسعار والعوائد 2026",
+   "desc": "دليل العقارات في جزيرة السعديات: سعر القدم المطلوب للشقق (2,732 درهماً، الربع الثالث 2026)، عائد 4.6% للشقق و4.3% للفلل، ارتفاع أسعار الفلل 8% خلال عام، وأهم المجتمعات الشاطئية.",
+   "h1": "شراء وإيجار في <em>جزيرة السعديات</em>، أبوظبي",
+   "intro": "جزيرة الثقافة والشواطئ في أبوظبي، موطن متحف اللوفر أبوظبي وغوغنهايم المرتقب، بشواطئ طبيعية على بعد نحو عشر دقائق من وسط المدينة. الأرقام في هذه الصفحة من تقارير سوق 2026 المنشورة من Bayut وSavills.",
+   "about": "أغلى عنوان في أبوظبي: فلل شاطئية كبيرة ومساكن ذات علامات تجارية ومجتمعات شقق ملائمة للمشي مثل ممشى السعديات، بجوار المتاحف والغولف والمدارس. يمكن للأجانب التملك الحر هنا؛ تناسب من يريد منزلاً في موقع مميز أو حفظ القيمة على المدى الطويل أكثر من أعلى عائد إيجاري.",
+   "faq": [
+    [
+     "هل يمكن للأجانب شراء عقار في جزيرة السعديات؟",
+     "نعم. جزيرة السعديات منطقة استثمارية يمكن فيها لجميع الجنسيات التملك الحر، مع التسجيل لدى جهات العقار في أبوظبي."
+    ],
+    [
+     "كم أسعار العقارات في جزيرة السعديات؟",
+     "قدّرت Bayut متوسط السعر المطلوب للشقق فائقة الفخامة بنحو 2,732 درهماً للقدم في الربع الثالث 2026. وقدّرت Savills متوسط قيمة الفلل بنحو 26,500 درهم للمتر المربع في النصف الأول 2026، بارتفاع 8% خلال عام."
+    ],
+    [
+     "ما العائد الإيجاري المتوقع؟",
+     "قدّر تقرير Bayut للربع الثالث 2026 متوسط العائد الإجمالي بنحو 4.6% للشقق و4.3% للفلل. تُشترى السعديات لنمط الحياة والقيمة طويلة الأمد أكثر من أعلى عائد."
+    ],
+    [
+     "هل يؤهل الشراء في جزيرة السعديات للإقامة الذهبية؟",
+     "تمنح أبوظبي الإقامة الذهبية العقارية لعقار لا تقل قيمته عن مليوني درهم. معظم المنازل في السعديات أعلى من ذلك؛ تحقق من القيمة الدقيقة للوحدة."
+    ]
+   ]
+  }
+ }
+}

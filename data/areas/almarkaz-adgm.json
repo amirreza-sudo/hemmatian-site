@@ -1,0 +1,150 @@
+{
+ "slug": "almarkaz-adgm",
+ "image": "/img/areas/almarkaz-adgm-hq.webp",
+ "asOf": "2026-12-23",
+ "kpiSrc": "ext",
+ "kpi": {},
+ "kpiList": [
+  [
+   "1.3M m²",
+   {
+    "en": "Masterplan area",
+    "fa": "مساحت طرح جامع",
+    "ar": "مساحة المخطط الرئيسي"
+   }
+  ],
+  [
+   "14,000+",
+   {
+    "en": "Homes planned",
+    "fa": "واحد مسکونی برنامه‌ریزی‌شده",
+    "ar": "منزل مخطط"
+   }
+  ],
+  [
+   "30 min",
+   {
+    "en": "Planned high-speed rail to DIFC",
+    "fa": "قطار سریع‌السیر برنامه‌ریزی‌شده تا DIFC",
+    "ar": "القطار السريع المخطط إلى DIFC"
+   }
+  ],
+  [
+   "AED 1bn",
+   {
+    "en": "Equinox Residences, sold out in hours (15 Dec 2026)",
+    "fa": "Equinox Residences، فروش کامل در چند ساعت (۱۵ دسامبر ۲۰۲۶)",
+    "ar": "Equinox Residences، بيعت خلال ساعات (15 ديسمبر 2026)"
+   }
+  ]
+ ],
+ "srcText": {
+  "en": "Modon: AlMarkaz ADGM masterplan announcement (7–8 December 2026) and Equinox Residences sell-out announcement (15 December 2026).",
+  "fa": "Modon: اعلام طرح جامع AlMarkaz ADGM (۷ و ۸ دسامبر ۲۰۲۶) و اعلام فروش کامل Equinox Residences (۱۵ دسامبر ۲۰۲۶).",
+  "ar": "Modon: إعلان المخطط الرئيسي للمركز ADGM (7–8 ديسمبر 2026) وإعلان نفاد Equinox Residences (15 ديسمبر 2026)."
+ },
+ "priceBars": [],
+ "offplan": [],
+ "ready": [],
+ "topPeriod": {
+  "from": "2026-01-01",
+  "to": "2026-12-23"
+ },
+ "rents": [],
+ "rentMonth": "2026-09",
+ "facts": {
+  "districts": {
+   "en": "Seed Residences, Equinox Residences, L’IMAD Towers",
+   "fa": "Seed Residences، Equinox Residences، برج‌های L’IMAD",
+   "ar": "Seed Residences، Equinox Residences، أبراج L’IMAD"
+  },
+  "own": {
+   "en": "As set out in each project's sale terms",
+   "fa": "طبق شرایط فروش هر پروژه",
+   "ar": "وفق شروط البيع لكل مشروع"
+  }
+ },
+ "text": {
+  "en": {
+   "name": "AlMarkaz ADGM, Abu Dhabi",
+   "short": "AlMarkaz ADGM",
+   "title": "AlMarkaz ADGM by Modon: Masterplan, Homes & Projects",
+   "desc": "AlMarkaz ADGM, Modon's 1.3 million m² district in central Abu Dhabi: 14,000+ homes, a planned 30-minute rail link to DIFC, Equinox Residences sold out, and Seed Residences.",
+   "h1": "Buy in <em>AlMarkaz ADGM</em>, Abu Dhabi",
+   "intro": "A new city-centre district by Modon in Abu Dhabi's financial heart, planned around L’IMAD Towers and a station on Etihad Rail's high-speed line to Dubai. Figures on this page come from Modon's announcements of December 2026.",
+   "about": "A 1.3 million m² masterplan across three districts, with more than 14,000 homes for over 50,000 residents, seven hotels and workplaces for more than 40,000 people. The first homes, Equinox Residences and Seed Residences, are at the very start of the project; it suits buyers who want to enter a new financial district at launch. Our project pages for Seed, Equinox and nearby Muheira are in the Abu Dhabi section.",
+   "faq": [
+    [
+     "What is AlMarkaz ADGM?",
+     "A 1.3 million square metre masterplan by Modon in central Abu Dhabi, announced in December 2026, combining offices, more than 14,000 homes, seven hotels and a station on Etihad Rail's planned high-speed line."
+    ],
+    [
+     "How fast is AlMarkaz ADGM from Dubai?",
+     "Modon says AlMarkaz Station on the planned high-speed line will connect the district to Dubai International Financial Centre in about 30 minutes."
+    ],
+    [
+     "Which homes have launched in AlMarkaz ADGM?",
+     "The first residential release, Equinox Residences (225 homes), sold out within hours with about AED 1 billion in sales on 15 December 2026. Seed Residences is the other early project."
+    ],
+    [
+     "Can I rent out a home in AlMarkaz ADGM now?",
+     "Not yet: the district is at the start of construction, so there is no rental history or yield figure. Rental income starts after handover."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "AlMarkaz ADGM، ابوظبی",
+   "short": "AlMarkaz ADGM",
+   "title": "AlMarkaz ADGM ساخت Modon: طرح جامع، واحدها و پروژه‌ها",
+   "desc": "AlMarkaz ADGM، منطقه‌ی ۱٫۳ میلیون متر مربعی Modon در مرکز ابوظبی: بیش از ۱۴ هزار واحد مسکونی، قطار ۳۰ دقیقه‌ای برنامه‌ریزی‌شده تا DIFC، فروش کامل Equinox Residences و Seed Residences.",
+   "h1": "خرید در <em>AlMarkaz ADGM</em>، ابوظبی",
+   "intro": "منطقه‌ای جدید در مرکز شهر ابوظبی ساخت Modon، در قلب مالی پایتخت، که دور برج‌های L’IMAD و ایستگاهی روی خط قطار سریع‌السیر اتحاد به دبی برنامه‌ریزی شده. ارقام این صفحه از اطلاعیه‌های دسامبر ۲۰۲۶ Modon است.",
+   "about": "طرح جامعی ۱٫۳ میلیون متر مربعی در سه منطقه، با بیش از ۱۴ هزار واحد مسکونی برای بیش از ۵۰ هزار ساکن، هفت هتل و فضای کار برای بیش از ۴۰ هزار نفر. اولین واحدها، Equinox Residences و Seed Residences، در شروع پروژه‌اند؛ مناسب کسانی که می‌خواهند در زمان لانچ وارد یک منطقه‌ی مالی جدید شوند. صفحه‌های پروژه‌ی Seed، Equinox و Muheira در بخش ابوظبی سایت هستند.",
+   "faq": [
+    [
+     "AlMarkaz ADGM چیست؟",
+     "طرح جامعی ۱٫۳ میلیون متر مربعی ساخت Modon در مرکز ابوظبی که در دسامبر ۲۰۲۶ اعلام شد و دفاتر، بیش از ۱۴ هزار واحد مسکونی، هفت هتل و ایستگاهی روی خط قطار سریع‌السیر برنامه‌ریزی‌شده‌ی اتحاد را کنار هم دارد."
+    ],
+    [
+     "AlMarkaz ADGM از دبی چقدر فاصله دارد؟",
+     "طبق Modon، ایستگاه AlMarkaz روی خط قطار سریع‌السیر برنامه‌ریزی‌شده این منطقه را در حدود ۳۰ دقیقه به مرکز مالی بین‌المللی دبی (DIFC) وصل می‌کند."
+    ],
+    [
+     "چه واحدهایی در AlMarkaz ADGM لانچ شده؟",
+     "اولین عرضه‌ی مسکونی، Equinox Residences با ۲۲۵ واحد، در ۱۵ دسامبر ۲۰۲۶ در چند ساعت با حدود یک میلیارد درهم فروش تمام شد. Seed Residences پروژه‌ی اولیه‌ی دیگر است."
+    ],
+    [
+     "الان می‌توانم واحدم در AlMarkaz ADGM را اجاره بدهم؟",
+     "هنوز نه: منطقه در شروع ساخت است و سابقه‌ی اجاره یا عدد بازده ندارد. درآمد اجاره بعد از تحویل شروع می‌شود."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "المركز ADGM، أبوظبي",
+   "short": "المركز ADGM",
+   "title": "المركز ADGM من Modon: المخطط والمنازل والمشاريع",
+   "desc": "المركز ADGM، منطقة Modon بمساحة 1.3 مليون م² في وسط أبوظبي: أكثر من 14,000 منزل، قطار مخطط إلى DIFC خلال 30 دقيقة، نفاد Equinox Residences، وSeed Residences.",
+   "h1": "الشراء في <em>المركز ADGM</em>، أبوظبي",
+   "intro": "منطقة جديدة في وسط مدينة أبوظبي من تطوير Modon في القلب المالي للعاصمة، مخططة حول أبراج L’IMAD ومحطة على خط قطار الاتحاد السريع إلى دبي. الأرقام في هذه الصفحة من إعلانات Modon في ديسمبر 2026.",
+   "about": "مخطط رئيسي بمساحة 1.3 مليون متر مربع عبر ثلاث مناطق، يضم أكثر من 14,000 منزل لأكثر من 50,000 ساكن وسبعة فنادق ومساحات عمل لأكثر من 40,000 شخص. أول المنازل، Equinox Residences وSeed Residences، في بداية المشروع؛ تناسب من يريد دخول منطقة مالية جديدة عند الإطلاق. صفحات مشاريع Seed وEquinox وMuheira القريبة في قسم أبوظبي من الموقع.",
+   "faq": [
+    [
+     "ما هو المركز ADGM؟",
+     "مخطط رئيسي بمساحة 1.3 مليون متر مربع من Modon في وسط أبوظبي، أُعلن في ديسمبر 2026، يجمع المكاتب وأكثر من 14,000 منزل وسبعة فنادق ومحطة على خط قطار الاتحاد السريع المخطط."
+    ],
+    [
+     "كم يبعد المركز ADGM عن دبي؟",
+     "بحسب Modon، ستربط محطة المركز على خط القطار السريع المخطط المنطقة بمركز دبي المالي العالمي في نحو 30 دقيقة."
+    ],
+    [
+     "ما المنازل التي أُطلقت في المركز ADGM؟",
+     "نفد أول إطلاق سكني، Equinox Residences (225 منزلاً)، خلال ساعات بمبيعات تقارب مليار درهم في 15 ديسمبر 2026. وSeed Residences هو المشروع المبكر الآخر."
+    ],
+    [
+     "هل يمكنني تأجير منزلي في المركز ADGM الآن؟",
+     "ليس بعد: المنطقة في بداية الإنشاء، فلا يوجد سجل إيجاري أو رقم عائد. يبدأ الدخل الإيجاري بعد التسليم."
+    ]
+   ]
+  }
+ }
+}
