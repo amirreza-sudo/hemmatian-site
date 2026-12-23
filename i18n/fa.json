@@ -531,7 +531,9 @@
 "File too large — max 4MB.": "حجم فایل زیاد است — حداکثر ۴ مگابایت.",
 "Project / Building Name *": "نام پروژه / ساختمان *",
 "Please enter the project / building name.": "لطفاً نام پروژه / ساختمان را وارد کنید.",
-"1-yr growth": "رشد ۱ ساله"
+"1-yr growth": "رشد ۱ ساله",
+"Office": "دفتر اداری",
+"Retail": "مغازه / تجاری"
 },
 "attr": {
 "Your name": "نام شما",

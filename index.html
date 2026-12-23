@@ -2706,15 +2706,15 @@ Analyse Price — 4-Source Check
 <div class="mkt-box" id="bs2" style="display:none">
 <div class="s-ind"><div class="s-dot on"></div><div class="s-dot on"></div><div class="s-dot"></div></div>
 <h3 class="mkt-h">Your Requirements</h3><p class="mkt-p">Only what matches — nothing extra.</p>
-<div class="xrow"><div><label class="xl">Bedrooms</label><select class="xi" id="bbeds"><option value="">Any</option><option>Studio</option><option>1BR</option><option>2BR</option><option>3BR</option><option>4BR</option><option>5BR+</option></select></div><div><label class="xl">Type</label><select class="xi" id="btype"><option value="">Any</option><option>Apartment</option><option>Villa</option><option>Townhouse</option></select></div></div>
-<div class="xrow"><div><label class="xl">Min (AED)</label><select class="xi" id="bmin"><option value="0">No min</option><option value="500000">500K</option><option value="1000000">1M</option><option value="1500000">1.5M</option><option value="2000000">2M</option><option value="3000000">3M</option></select></div><div><label class="xl">Max (AED)</label><select class="xi" id="bmax"><option value="999999999">No max</option><option value="1000000">1M</option><option value="1500000">1.5M</option><option value="2000000">2M</option><option value="3000000">3M</option><option value="5000000">5M</option><option value="10000000">10M</option></select></div></div>
+<div class="xrow"><div><label class="xl" id="bbeds-l">Bedrooms</label><select class="xi" id="bbeds"><option value="">Any</option><option>Studio</option><option>1BR</option><option>2BR</option><option>3BR</option><option>4BR</option><option>5BR+</option></select></div><div><label class="xl">Type</label><select class="xi" id="btype" onchange="buyTypeChange()"><option value="">Any</option><option>Apartment</option><option>Villa</option><option>Townhouse</option><option>Penthouse</option><option>Office</option><option>Retail</option></select></div></div>
+<div class="xrow"><div><label class="xl">Min (AED)</label><select class="xi" id="bmin"><option value="0">No min</option><option value="500000">500K</option><option value="1000000">1M</option><option value="1500000">1.5M</option><option value="2000000">2M</option><option value="3000000">3M</option><option value="4000000">4M</option><option value="5000000">5M</option><option value="7000000">7M</option><option value="10000000">10M</option><option value="15000000">15M</option><option value="20000000">20M</option></select></div><div><label class="xl">Max (AED)</label><select class="xi" id="bmax"><option value="999999999">No max</option><option value="1000000">1M</option><option value="1500000">1.5M</option><option value="2000000">2M</option><option value="3000000">3M</option><option value="4000000">4M</option><option value="5000000">5M</option><option value="7000000">7M</option><option value="10000000">10M</option><option value="15000000">15M</option><option value="20000000">20M</option><option value="30000000">30M</option><option value="50000000">50M</option></select></div></div>
 <label class="xl">Status</label><select class="xi" id="bstat"><option value="">Any</option><option value="Ready">Ready</option><option value="Off-Plan">Off-plan</option></select>
 <div class="xbr"><button class="xb sc" onclick="buyBack()">← Back</button><button class="xb pr" onclick="buySearch()">Show Matches</button></div>
 </div>
 <div id="bs3" style="display:none">
 <h3 style="font-size:18px;font-weight:700;color:#111;margin-bottom:6px" id="brt">Matching Properties</h3>
 <p style="font-size:12px;color:#888;margin-bottom:20px" id="brs">Based on your requirements</p>
-<div class="res-grid" id="bgrid"></div>
+<div id="bgrid"></div>
 <div style="text-align:center;margin-top:24px"><a id="bwa" href="https://wa.me/971542347774" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:#111;color:#fff;padding:12px 24px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif"><svg style="width:14px;height:14px;fill:currentColor;flex-shrink:0" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Discuss Options</a></div>
 </div>
 </div>
@@ -3633,9 +3633,72 @@ fetch('/.netlify/functions/submit-lead',{method:'POST',headers:{'Content-Type':'
 document.getElementById('bs2').style.display='none'; document.getElementById('bs3').style.display='block';
 const wa=encodeURIComponent('Hi AmirReza, I searched secondary market: '+(beds||'any')+' '+(type||'')+' AED '+minB.toLocaleString()+'-'+(maxB===999999999?'open':maxB.toLocaleString())+'. Name: '+name+'.');
 document.getElementById('bwa').href='https://wa.me/971542347774?text='+wa;
-document.getElementById('bgrid').innerHTML='<div style="grid-column:1/-1;text-align:center;padding:40px;color:#888">Searching...</div>';
-fetch(GAS+'?action=listings').then(r=>r.json()).then(d=>renderM(d.listings||[],{beds,type,minB,maxB,stat,pay,name})).catch(()=>renderM([],{beds,type,minB,maxB,stat,pay,name}));
+document.getElementById('bgrid').innerHTML='<div style="text-align:center;padding:40px;color:#888">'+BM_T('searching')+'</div>';
+buyMatch({beds:beds,type:type,minB:minB,maxB:maxB,stat:stat,name:name});
 }
+/* ── Buy matches (2026-12-23) ─────────────────────────────────────────
+   "Show matches" searches AmirReza's CRM — off-plan inventory, resale units and
+   launches (site Apps Script ?action=match, which returns only location, type,
+   bedrooms, size, price, status, handover and plan — never project, developer,
+   building, unit or owner) — plus the site's own open launches below, and shows
+   one table across all property types. Each row has a WhatsApp button that sends
+   AmirReza the visitor's interest with the reference code (OP-/RS-/LC-row in the
+   CRM, WEB- for site launches). */
+var SITE_MATCH=[
+{ref:'WEB-RBT',type:'Office',beds:'',size:1077,price:4310000,from:true,location:'Sheikh Zayed Road',status:'Off-Plan',handover:'Q2 2031',plan:'',until:'2027-01-25T23:59:59+04:00'},
+{ref:'WEB-AHS',type:'Office',beds:'',size:1195,price:4780000,from:true,location:'Sheikh Zayed Road',status:'Off-Plan',handover:'Jun 2028',plan:'',until:'2027-01-25T23:59:59+04:00'},
+{ref:'WEB-MUH2',type:'Apartment',beds:'2',size:0,price:2700000,from:true,location:'Reem Island, Abu Dhabi',status:'Off-Plan',handover:'',plan:'40/60',until:'2026-12-28T23:59:59+04:00'},
+{ref:'WEB-MUH3',type:'Apartment',beds:'3',size:0,price:4100000,from:true,location:'Reem Island, Abu Dhabi',status:'Off-Plan',handover:'',plan:'40/60',until:'2026-12-28T23:59:59+04:00'}
+];
+var BM_L={
+en:{searching:'Searching AmirReza\'s current listings...',found:'{n} options for your budget',none:'No exact match right now',noneP:'Your request is saved — AmirReza will personally source options and message you on WhatsApp.',lead:'With {b} you can choose from these options (project names are shared by AmirReza on WhatsApp):',prop:'Property',loc:'Location',st:'Status',pr:'Price (AED)',off:'Off-plan',ready:'Ready',from:'from',ho:'Handover',plan:'Plan',sqft:'sq ft',btn:'I\'m interested',studio:'Studio',bed:'{n}-bed',any:'any budget',
+ types:{Apartment:'Apartment',Villa:'Villa',Townhouse:'Townhouse',Penthouse:'Penthouse',Office:'Office',Retail:'Retail / shop'},
+ wa:'Hi AmirReza, I saw this option on your website and I\'m interested: {d} — {s}, {l}, AED {p} (ref {r}). My name: {n}.'},
+fa:{searching:'در حال جستجو در فایل‌های فعلی امیررضا...',found:'{n} گزینه برای بودجه‌ی شما',none:'فعلاً گزینه‌ی دقیقاً مطابق نیست',noneP:'درخواست شما ثبت شد — امیررضا شخصاً گزینه‌ها را پیدا می‌کند و در واتساپ برایتان می‌فرستد.',lead:'با بودجه‌ی {b} می‌توانید از این گزینه‌ها انتخاب کنید (نام پروژه را امیررضا در واتساپ می‌گوید):',prop:'ملک',loc:'لوکیشن',st:'وضعیت',pr:'قیمت (درهم)',off:'آف‌پلن',ready:'آماده',from:'از',ho:'تحویل',plan:'پلن',sqft:'فوت مربع',btn:'علاقه‌مندم',studio:'استودیو',bed:'{n} خوابه',any:'هر بودجه‌ای',
+ types:{Apartment:'آپارتمان',Villa:'ویلا',Townhouse:'تاون‌هاوس',Penthouse:'پنت‌هاوس',Office:'دفتر اداری',Retail:'مغازه / تجاری'},
+ wa:'سلام امیررضا، این گزینه را در سایت شما دیدم و علاقه‌مندم: {d} — {s}، {l}، {p} درهم (کد {r}). نام من: {n}.'},
+ar:{searching:'جارٍ البحث في عروض أمير رضا الحالية...',found:'{n} خيارات ضمن ميزانيتك',none:'لا يوجد تطابق تام حالياً',noneP:'تم حفظ طلبك — سيبحث أمير رضا شخصياً عن خيارات ويراسلك على واتساب.',lead:'بميزانية {b} يمكنك الاختيار من هذه الخيارات (يشارك أمير رضا اسم المشروع على واتساب):',prop:'العقار',loc:'الموقع',st:'الحالة',pr:'السعر (درهم)',off:'على الخارطة',ready:'جاهز',from:'من',ho:'التسليم',plan:'خطة الدفع',sqft:'قدم مربع',btn:'مهتم',studio:'استوديو',bed:'{n} غرف نوم',any:'أي ميزانية',
+ types:{Apartment:'شقة',Villa:'فيلا',Townhouse:'تاون هاوس',Penthouse:'بنتهاوس',Office:'مكتب',Retail:'محل تجاري'},
+ wa:'مرحباً أمير رضا، رأيت هذا الخيار على موقعك وأنا مهتم: {d} — {s}، {l}، {p} درهم (المرجع {r}). اسمي: {n}.'}};
+function BM_lang(){var l=(document.documentElement.lang||'en').slice(0,2);return BM_L[l]?l:'en';}
+function BM_T(k){return BM_L[BM_lang()][k];}
+function BM_fill(t,o){return String(t).replace(/\{(\w)\}/g,function(m,k){return o[k]!==undefined?o[k]:'';});}
+function BM_money(n){if(!n)return '';if(n>=1e6)return (Math.round(n/1e4)/100).toLocaleString('en-US')+'M';return Math.round(n).toLocaleString('en-US');}
+function buyTypeChange(){var t=(document.getElementById('btype')||{}).value,b=document.getElementById('bbeds');if(!b)return;var nb=(t==='Office'||t==='Retail');b.disabled=nb;if(nb)b.value='';b.style.opacity=nb?'.45':'';}
+function BM_desc(m){var L=BM_L[BM_lang()],t=L.types[m.type]||m.type;
+if(m.type==='Office'||m.type==='Retail')return t;
+if(m.beds==='Studio')return L.studio+(m.type&&m.type!=='Apartment'?' '+t:'');
+if(m.beds){var b=BM_fill(L.bed,{n:m.beds});return BM_lang()==='en'?b+' '+t:t+' '+b;}
+return t;}
+function BM_ok(m,q){var wb=String(q.beds||'').replace(/\s*BR\s*/i,'');
+if(m.price<q.minB||m.price>q.maxB)return false;
+if(q.type){if(q.type==='Apartment'){if(m.type!=='Apartment'&&m.type!=='Penthouse')return false;}else if(m.type!==q.type)return false;}
+if(q.stat&&m.status!==q.stat)return false;
+if(wb&&m.type!=='Office'&&m.type!=='Retail'&&m.beds){if(wb==='Studio'){if(m.beds!=='Studio')return false;}else if(/\+$/.test(wb)){if(!(parseFloat(m.beds)>=parseFloat(wb)))return false;}else if(parseFloat(m.beds)!==parseFloat(wb))return false;}
+return true;}
+function buyMatch(q){
+var now=Date.now();
+var site=SITE_MATCH.filter(function(m){return (!m.until||new Date(m.until).getTime()>now)&&BM_ok(m,q);});
+var url=GAS+'?action=match&min='+q.minB+'&max='+q.maxB+'&type='+encodeURIComponent(q.type||'')+'&beds='+encodeURIComponent(q.beds||'')+'&status='+encodeURIComponent(q.stat||'');
+fetch(url).then(function(r){return r.json();}).catch(function(){return {matches:[]};}).then(function(d){
+var list=((d&&d.matches)||[]).concat(site);
+var seen={};list=list.filter(function(m){var k=[m.status,m.type,m.beds,String(m.location).toLowerCase(),Math.round(m.price/1e4)].join('|');if(seen[k])return false;seen[k]=1;return true;});
+list.sort(function(a,b){return a.price-b.price;});
+renderBM(list.slice(0,40),q);});}
+function renderBM(list,q){
+var L=BM_L[BM_lang()],grid=document.getElementById('bgrid');
+var budget=(q.minB?'AED '+BM_money(q.minB):'')+(q.maxB&&q.maxB!==999999999?(q.minB?' – ':'≤ ')+'AED '+BM_money(q.maxB):(q.minB?'+':''))||L.any;
+document.getElementById('brt').textContent=list.length?BM_fill(L.found,{n:list.length}):L.none;
+document.getElementById('brs').textContent=list.length?BM_fill(L.lead,{b:budget}):L.noneP;
+if(!list.length){grid.innerHTML='';return;}
+function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+var rows=list.map(function(m){
+var d=BM_desc(m),st=m.status==='Ready'?L.ready:L.off,price=(m.from?L.from+' ':'')+Number(m.price).toLocaleString('en-US');
+var extra=[m.size?Number(m.size).toLocaleString('en-US')+' '+L.sqft:'',m.status!=='Ready'&&m.handover?L.ho+' '+m.handover:'',m.plan?L.plan+' '+m.plan:''].filter(Boolean).join(' · ');
+var msg=BM_fill(L.wa,{d:d,s:st,l:m.location,p:price,r:m.ref,n:q.name||''});
+return '<tr><td><div class="bm-d">'+esc(d)+'</div><div class="bm-x">'+esc(extra)+'</div></td><td>'+esc(m.location)+'</td><td><span class="bm-s'+(m.status==='Ready'?' r':'')+'">'+esc(st)+'</span></td><td class="bm-p">'+esc(price)+'</td>'
++'<td><a class="bm-wa" target="_blank" rel="noopener" href="https://wa.me/971542347774?text='+encodeURIComponent(msg)+'">'+esc(L.btn)+'</a></td></tr>';}).join('');
+grid.innerHTML='<div class="bm-wrap"><table class="bm-t"><thead><tr><th>'+esc(L.prop)+'</th><th>'+esc(L.loc)+'</th><th>'+esc(L.st)+'</th><th>'+esc(L.pr)+'</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div>';}
 function renderM(list,q){
 const fl=list.filter(l=>{const pr=parseInt(String(l.price||0).replace(/[^0-9]/g,''))||0;return(!q.beds||!l.beds||l.beds===q.beds)&&(!q.type||!l.type||l.type===q.type)&&(pr===0||pr>=q.minB)&&(pr===0||pr<=q.maxB)&&(!q.stat||!l.status||l.status===q.stat)&&(!q.pay||!l.payment||l.payment===q.pay);});
 const grid=document.getElementById('bgrid');
@@ -3808,7 +3871,17 @@ flex-shrink:0!important;
 .pc-reg-inp{width:100%;background:#f5f5f3;border:1px solid rgba(0,0,0,.1);color:#111;padding:12px 14px;font-size:13px;border-radius:3px;outline:none;margin-bottom:10px;transition:border-color .2s;font-family:Inter,sans-serif}
 .pc-reg-inp:focus{border-color:#111}
 .pc-ta{position:relative}
-.xi-ta{position:relative;margin-bottom:12px}.xi-ta .xi{margin-bottom:0}
+.xi-ta{position:relative;margin-bottom:12px}
+.bm-wrap{border:1px solid rgba(0,0,0,.09);border-radius:4px;background:#fff;overflow:hidden}
+.bm-t{width:100%;border-collapse:collapse;font-size:13px;color:#111}
+.bm-t th{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#888;font-weight:600;text-align:start;padding:10px 12px;border-bottom:1px solid rgba(0,0,0,.08);background:#fafaf8}
+.bm-t td{padding:12px;border-bottom:1px solid rgba(0,0,0,.06);vertical-align:middle;text-align:start}
+.bm-t tr:last-child td{border-bottom:none}
+.bm-d{font-weight:600}.bm-x{font-size:11px;color:#888;margin-top:3px}
+.bm-p{white-space:nowrap;font-weight:600}
+.bm-s{font-size:10px;font-weight:700;letter-spacing:.5px;padding:3px 8px;border-radius:10px;background:#f2f2ef;color:#555;white-space:nowrap}.bm-s.r{background:#eef5ef;color:#2c6b3a}
+.bm-wa{display:inline-block;background:#1f9d55;color:#fff;text-decoration:none;font-size:11px;font-weight:700;padding:8px 12px;border-radius:3px;white-space:nowrap}
+@media(max-width:640px){.bm-t thead{display:none}.bm-t,.bm-t tbody,.bm-t tr,.bm-t td{display:block;width:100%}.bm-t tr{padding:12px;border-bottom:1px solid rgba(0,0,0,.08)}.bm-t td{border:none;padding:2px 0}.bm-t td:last-child{margin-top:8px}}.xi-ta .xi{margin-bottom:0}
 .pc-ta-list{position:absolute;left:0;right:0;top:100%;z-index:60;background:#fff;border:1px solid rgba(0,0,0,.12);border-top:none;box-shadow:0 10px 24px rgba(0,0,0,.08);max-height:290px;overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
 .pc-ta-item{padding:10px 14px;cursor:pointer;border-bottom:1px solid rgba(0,0,0,.05)}
 .pc-ta-item:last-child{border-bottom:none}
