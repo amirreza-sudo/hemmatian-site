@@ -3740,8 +3740,14 @@ var list=((d&&d.matches)||[]).concat(site);
 var seen={};list=list.filter(function(m){var k=[m.status,m.type,m.beds,String(m.location).toLowerCase(),Math.round(m.price/1e4)].join('|');if(seen[k])return false;seen[k]=1;return true;});
 list.sort(function(a,b){return a.price-b.price;});
 renderBM(list.slice(0,40),q);});}
+var BM_LAST=[];
+// "I'm interested" also tells the site's Apps Script which option it was (only the
+// reference code); the script looks the unit up in the CRM and sends AmirReza the
+// full project / developer / unit details privately (Telegram). (2026-12-23)
+function bmInterest(a){try{var x=BM_LAST[+a.getAttribute('data-i')];if(!x)return;var g=function(id){return ((document.getElementById(id)||{}).value||'').trim();};
+fetch(GAS,{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({action:'interest',ref:x.m.ref,price:x.m.price,from:!!x.m.from,clicked:x.clicked,name:g('bn'),email:g('be'),phone:dxbIntlPhone(g('bcc'),g('bp')),lang:BM_lang()})}).catch(function(){});}catch(e){}}
 function renderBM(list,q){
-var L=BM_L[BM_lang()],grid=document.getElementById('bgrid');
+var L=BM_L[BM_lang()],grid=document.getElementById('bgrid');BM_LAST=[];
 var budget=(q.minB?'AED '+BM_money(q.minB):'')+(q.maxB&&q.maxB!==999999999?(q.minB?' – ':'≤ ')+'AED '+BM_money(q.maxB):(q.minB?'+':''))||L.any;
 document.getElementById('brt').textContent=list.length?BM_fill(L.found,{n:list.length}):L.none;
 document.getElementById('brs').textContent=list.length?BM_fill(L.lead,{b:budget}):L.noneP;
@@ -3752,7 +3758,7 @@ var d=BM_desc(m),st=m.status==='Ready'?L.ready:L.off,price=(m.from?L.from+' ':''
 var extra=[m.size?Number(m.size).toLocaleString('en-US')+' '+L.sqft:'',m.status!=='Ready'&&m.handover?L.ho+' '+m.handover:'',m.plan?L.plan+' '+m.plan:''].filter(Boolean).join(' · ');
 var msg=BM_fill(L.wa,{d:d,s:st,l:m.location,p:price,r:m.ref,n:q.name||''});
 return '<tr><td><div class="bm-d">'+esc(d)+'</div><div class="bm-x">'+esc(extra)+'</div></td><td>'+esc(m.location)+'</td><td><span class="bm-s'+(m.status==='Ready'?' r':'')+'">'+esc(st)+'</span></td><td class="bm-p">'+esc(price)+'</td>'
-+'<td><a class="bm-wa" target="_blank" rel="noopener" href="https://wa.me/971542347774?text='+encodeURIComponent(msg)+'">'+esc(L.btn)+'</a></td></tr>';}).join('');
++'<td><a class="bm-wa" target="_blank" rel="noopener" data-i="'+BM_LAST.length+'" onclick="bmInterest(this)" href="https://wa.me/971542347774?text='+encodeURIComponent(msg)+'">'+esc(L.btn)+'</a></td></tr>'+(BM_LAST.push({m:m,clicked:d+' — '+st+', '+m.location+', AED '+price+' ('+m.ref+')'}),'');}).join('');
 grid.innerHTML='<div class="bm-wrap"><table class="bm-t"><thead><tr><th>'+esc(L.prop)+'</th><th>'+esc(L.loc)+'</th><th>'+esc(L.st)+'</th><th>'+esc(L.pr)+'</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div>';}
 function renderM(list,q){
 const fl=list.filter(l=>{const pr=parseInt(String(l.price||0).replace(/[^0-9]/g,''))||0;return(!q.beds||!l.beds||l.beds===q.beds)&&(!q.type||!l.type||l.type===q.type)&&(pr===0||pr>=q.minB)&&(pr===0||pr<=q.maxB)&&(!q.stat||!l.status||l.status===q.stat)&&(!q.pay||!l.payment||l.payment===q.pay);});
