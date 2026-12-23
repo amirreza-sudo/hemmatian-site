@@ -513,7 +513,22 @@
 "Modon · Final release · Reem Island, next to AlMarkaz ADGM": "Modon · عرضه‌ی نهایی · جزیره‌ی الریم، کنار AlMarkaz ADGM",
 "2-bed from AED 2.7M · 3-bed from AED 4.1M · 40/60 plan, 5% down payment (Modon, 20 Dec 2026).": "دوخوابه از ۲٫۷ میلیون درهم · سه‌خوابه از ۴٫۱ میلیون درهم · طرح ۴۰/۶۰، پیش‌پرداخت ۵٪ (Modon، ۲۰ دسامبر ۲۰۲۶).",
 "Prices, payment plan and request →": "قیمت، برنامه‌ی پرداخت و درخواست ←",
-"Modon projects with dated developer sources. Prices and availability are confirmed by Modon at booking.": "پروژه‌های Modon با منابع تاریخ‌دار سازنده. قیمت و موجودی هنگام رزرو توسط Modon تأیید می‌شود."
+"Modon projects with dated developer sources. Prices and availability are confirmed by Modon at booking.": "پروژه‌های Modon با منابع تاریخ‌دار سازنده. قیمت و موجودی هنگام رزرو توسط Modon تأیید می‌شود.",
+"Off-plan resale details": "جزئیات فروش ملک آف‌پلن",
+"Developers usually allow a resale once 30–40% of the price is paid (the exact rule is in your SPA). The buyer takes over the remaining instalments.": "معمولاً سازنده وقتی اجازه فروش می‌دهد که ۳۰ تا ۴۰ درصد قیمت پرداخت شده باشد (شرط دقیق در قرارداد SPA شماست). خریدار ادامه اقساط را پرداخت می‌کند.",
+"Paid to developer so far (%) *": "مبلغ پرداخت‌شده به سازنده تا الان (٪) *",
+"Remaining balance (AED)": "مانده اقساط (درهم)",
+"Statement of Account (SOA) from the developer *": "صورت‌حساب (SOA) از سازنده *",
+"(shows paid and remaining instalments)": "(اقساط پرداخت‌شده و باقی‌مانده را نشان می‌دهد)",
+"Developer NOC for resale": "NOC سازنده برای فروش",
+"Not yet — I'll request it when a buyer is found": "هنوز نه — وقتی خریدار پیدا شد درخواست می‌دهم",
+"Requested from the developer": "از سازنده درخواست داده‌ام",
+"Yes — I have it": "بله — دارم",
+"Upload NOC": "آپلود NOC",
+"As per developer payment plan (buyer continues the instalments)": "طبق پلن پرداخت سازنده (خریدار ادامه اقساط را می‌دهد)",
+"Please enter how much (%) you have paid to the developer.": "لطفاً درصد مبلغی را که به سازنده پرداخت کرده‌اید وارد کنید.",
+"Please upload the Statement of Account (SOA) from the developer.": "لطفاً صورت‌حساب (SOA) سازنده را آپلود کنید.",
+"File too large — max 4MB.": "حجم فایل زیاد است — حداکثر ۴ مگابایت."
 },
 "attr": {
 "Your name": "نام شما",

@@ -513,7 +513,22 @@
 "Modon · Final release · Reem Island, next to AlMarkaz ADGM": "مدن · الإصدار الأخير · جزيرة الريم، بجوار المركز ADGM",
 "2-bed from AED 2.7M · 3-bed from AED 4.1M · 40/60 plan, 5% down payment (Modon, 20 Dec 2026).": "غرفتان من 2.7 مليون درهم · ثلاث غرف من 4.1 مليون درهم · خطة 40/60، دفعة أولى 5% (مدن، 20 ديسمبر 2026).",
 "Prices, payment plan and request →": "الأسعار وخطة السداد والطلب ←",
-"Modon projects with dated developer sources. Prices and availability are confirmed by Modon at booking.": "مشاريع مدن بمصادر مؤرخة من المطوّر. تؤكد مدن الأسعار والتوفر عند الحجز."
+"Modon projects with dated developer sources. Prices and availability are confirmed by Modon at booking.": "مشاريع مدن بمصادر مؤرخة من المطوّر. تؤكد مدن الأسعار والتوفر عند الحجز.",
+"Off-plan resale details": "تفاصيل إعادة بيع العقار على الخارطة",
+"Developers usually allow a resale once 30–40% of the price is paid (the exact rule is in your SPA). The buyer takes over the remaining instalments.": "عادةً يسمح المطوّر بإعادة البيع بعد سداد 30–40% من السعر (الشرط الدقيق في عقد SPA الخاص بك). ويتولى المشتري سداد الأقساط المتبقية.",
+"Paid to developer so far (%) *": "المبلغ المدفوع للمطوّر حتى الآن (%) *",
+"Remaining balance (AED)": "الرصيد المتبقي (درهم)",
+"Statement of Account (SOA) from the developer *": "كشف الحساب (SOA) من المطوّر *",
+"(shows paid and remaining instalments)": "(يوضح الأقساط المدفوعة والمتبقية)",
+"Developer NOC for resale": "شهادة عدم ممانعة (NOC) من المطوّر لإعادة البيع",
+"Not yet — I'll request it when a buyer is found": "ليس بعد — سأطلبها عند إيجاد مشترٍ",
+"Requested from the developer": "طلبتها من المطوّر",
+"Yes — I have it": "نعم — لديّ",
+"Upload NOC": "تحميل NOC",
+"As per developer payment plan (buyer continues the instalments)": "حسب خطة الدفع من المطوّر (يواصل المشتري سداد الأقساط)",
+"Please enter how much (%) you have paid to the developer.": "يرجى إدخال النسبة (%) التي دفعتها للمطوّر.",
+"Please upload the Statement of Account (SOA) from the developer.": "يرجى تحميل كشف الحساب (SOA) من المطوّر.",
+"File too large — max 4MB.": "الملف كبير جداً — الحد الأقصى 4 ميغابايت."
 },
 "attr": {
 "Your name": "اسمك",
