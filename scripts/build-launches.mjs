@@ -191,6 +191,7 @@ ${alt}
 <link rel="preload" as="image" href="${d.image}">
 <style>${CSS}${EXTRA}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
+<script src="/js/verify-email.js" defer></script>
 </head>
 <body>
 <nav class="nav"><div class="w">
@@ -312,6 +313,8 @@ ${bench}
       if (err) err.textContent = m; el.setAttribute('aria-invalid', m ? 'true' : 'false'); if (m && !first) first = el;
     });
     if (first) { first.focus(); return; }
+    // (2026-12-23) one-time 6-digit email verification on this device (js/verify-email.js)
+    if (window.dxbVerifyEmail && !(await window.dxbVerifyEmail(document.getElementById('email').value.trim()))) return;
     const $ = id => document.getElementById(id), consent = $('consent').checked;
     const goal = [PROJECT, 'Use: ' + lab($('use')), 'Size: ' + lab($('size')), 'Timing: ' + lab($('timing')),
       'Language: ' + (lab($('lang')) || '—'), 'Page: ' + LANG.toUpperCase(), 'Marketing emails: ' + (consent ? 'yes' : 'no')].join(' · ');

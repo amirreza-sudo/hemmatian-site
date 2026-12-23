@@ -1343,6 +1343,7 @@ body.fa .n-sub,body.ar .n-sub{left:auto;right:0}
 @media print{body.pcx-printing>*:not(#calc){display:none!important}body.pcx-printing #calc{background:#fff!important}body.pcx-printing #calc *{color:#000!important;background:transparent!important;border-color:#ccc!important}body.pcx-printing #pcx-form,body.pcx-printing .pcx-how,body.pcx-printing #mob-tabs{display:none!important}body.pcx-printing details{display:block}body.pcx-printing .pcx-det>*{display:block}}
 </style>
 <script src="/js/paycalc.js" defer></script>
+<script src="/js/verify-email.js" defer></script>
 <style>
 .gx-w{max-width:1100px;margin:0 auto}
 .gx-tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:0 0 6px;opacity:.7}
@@ -1475,6 +1476,8 @@ if(!v){document.getElementById(id).style.borderColor='rgba(255,80,80,.5)';ok=fal
 else{document.getElementById(id).style.borderColor='';}
 });
 if(!ok)return;
+// (2026-12-23) one-time email verification on this device
+if(window.dxbVerifyEmail&&!dxbIsVerified(e)){dxbVerifyEmail(e).then(function(ok){if(ok)submitLead();});return;}
 const btn=document.getElementById('lf-btn');
 btn.disabled=true;btn.textContent='Sending...';
 // Legacy Google Sheet CRM + email
@@ -3608,6 +3611,7 @@ const n=document.getElementById('w-name').value.trim();
 const e=document.getElementById('w-email').value.trim();
 const p=document.getElementById('w-phone').value.trim();
 if(!n||!e||!p){ alert('Please fill in all required fields.'); return; }
+if(window.dxbVerifyEmail&&!dxbIsVerified(e)){dxbVerifyEmail(e).then(function(ok){if(ok)wizStep3Next();});return;}
 wizStep(4);
 }
 function wizStep5Next(){
@@ -3673,6 +3677,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 function buyN1(){
 const n=document.getElementById('bn').value.trim(),e=document.getElementById('be').value.trim(),p=document.getElementById('bp').value.trim();
 if(!n||!e||!p){ alert('Please fill in name, email and WhatsApp.'); return; }
+if(window.dxbVerifyEmail&&!dxbIsVerified(e)){dxbVerifyEmail(e).then(function(ok){if(ok)buyN1();});return;}
 dxbSaveContact(n,e,document.getElementById('bcc').value,p);
 document.getElementById('bs1').style.display='none'; document.getElementById('bs2').style.display='block';
 }
@@ -3773,6 +3778,7 @@ function sellN1(){
 const n=document.getElementById('sn').value.trim(),e=document.getElementById('se').value.trim(),p=document.getElementById('sp').value.trim();
 if(!n||!e||!p){ alert('Fill in name, email and WhatsApp.'); return; }
 if(!_F.sid){ alert('Please upload your passport or Emirates ID.'); return; }
+if(window.dxbVerifyEmail&&!dxbIsVerified(e)){dxbVerifyEmail(e).then(function(ok){if(ok)sellN1();});return;}
 dxbSaveContact(n,e,document.getElementById('scc').value,p);
 document.getElementById('ss1').style.display='none'; document.getElementById('ss2').style.display='block';
 }
@@ -4002,6 +4008,7 @@ const p=document.getElementById('pc-reg-phone').value.trim();
 const cc=document.getElementById('pc-reg-cc').value;
 const role=document.getElementById('pc-reg-role').value||'buyer';
 if(!n||!e||!p){alert('Please fill in Name, Email and WhatsApp to register.');return;}
+if(window.dxbVerifyEmail&&!dxbIsVerified(e)){dxbVerifyEmail(e).then(function(ok){if(ok)pcRegister();});return;}
 const btn=document.querySelector('#pc-register-tab .pc-reg-btn');
 if(btn){btn.disabled=true;btn.textContent='Registering...';}
 fetch(window.GAS,{method:'POST',mode:'no-cors',
@@ -4019,6 +4026,7 @@ const e=(el?el.value:'').trim();
 const msg=document.getElementById('pc-login-msg');
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){if(el)el.style.borderColor='rgba(255,80,80,.5)';return;}
 if(el)el.style.borderColor='';
+if(window.dxbVerifyEmail&&!dxbIsVerified(e)){dxbVerifyEmail(e).then(function(ok){if(ok)pcLogin();});return;}
 const btn=document.querySelector('#pc-login-tab .pc-reg-btn');
 const label=btn?btn.textContent:'';
 if(btn){btn.disabled=true;btn.textContent='Checking...';}

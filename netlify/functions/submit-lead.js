@@ -4,6 +4,9 @@
 //   source:'price-checker-signup' → role:'agent'  → emailSequence:'agent-welcome-only' → Brevo list 6
 //                                 → role:'buyer'|'owner' → emailSequence:'full-5-sequence'  → Brevo list 3
 
+let _proofFor = null;
+try { _proofFor = require('./email-verify.js').proofFor; } catch (e) {}
+
 exports.handler = async (event) => {
   // Handle preflight CORS
   if (event.httpMethod === 'OPTIONS') {
@@ -34,6 +37,7 @@ exports.handler = async (event) => {
     reservation   = null,   // launch reservation details (Palm Central Frond D, 2026-11-24)
     idFile        = null,   // legacy single document { name, type, data(base64) }
     idFiles       = null,   // [{ label, name, type, data(base64) }] — passport and/or ID card (launch form requires at least one)
+    emailProof    = '',     // (2026-12-23) from js/verify-email.js: proof the email was confirmed with a 6-digit code
     marketingConsent = null // launch interest forms (Dec 2026): false = visitor did not tick the email-marketing box → not added to Brevo lists
   } = data;
 
@@ -57,7 +61,7 @@ exports.handler = async (event) => {
       : addToBrevo({ firstName, email, phone, budget, goal, role, source, listId: brevoListId }),
     reservation
       ? sendReservationTelegram({ name, email, phone, reservation, idFiles: Array.isArray(idFiles) ? idFiles : (idFile ? [Object.assign({ label: 'ID copy' }, idFile)] : []) })
-      : sendTelegram({ name, email, phone, budget, goal, role, source }),
+      : sendTelegram({ name, email, phone, budget, goal, role, source, emailVerified: !!(_proofFor && emailProof && emailProof === _proofFor(email)) }),
     sendFormspree({ name, email, phone, budget, goal, role, source, reservation })
   ]);
 
@@ -161,7 +165,7 @@ async function addToBrevo({ firstName, email, phone, budget, goal, role, source,
 }
 
 // ── Telegram notification ─────────────────────────────────────
-async function sendTelegram({ name, email, phone, budget, goal, role, source }) {
+async function sendTelegram({ name, email, phone, budget, goal, role, source, emailVerified }) {
   const token  = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
   if (!token || !chatId) {
@@ -189,7 +193,7 @@ async function sendTelegram({ name, email, phone, budget, goal, role, source }) 
     `${roleEmoji} <b>Role:</b> ${(role || 'buyer').toUpperCase()}\n` +
     `📍 <b>Source:</b> ${sourceLabel}\n\n` +
     `👤 <b>Name:</b> ${name}\n` +
-    `📧 <b>Email:</b> ${email}\n` +
+    `📧 <b>Email:</b> ${email} ${emailVerified ? '✅ verified' : '⚠️ not verified'}\n` +
     `📱 <b>WhatsApp:</b> ${phone}\n` +
     `💰 <b>Budget:</b> ${budget || '—'}\n` +
     `🎯 <b>Goal:</b> ${goal || '—'}\n\n` +
