@@ -3742,9 +3742,10 @@ var site=SITE_MATCH.filter(function(m){return (!m.until||new Date(m.until).getTi
 var url=GAS+'?action=match&min='+q.minB+'&max='+q.maxB+'&type='+encodeURIComponent(q.type||'')+'&beds='+encodeURIComponent(q.beds||'')+'&status='+encodeURIComponent(q.stat||'');
 fetch(url).then(function(r){return r.json();}).catch(function(){return {matches:[]};}).then(function(d){
 var list=((d&&d.matches)||[]).concat(site);
-var seen={};list=list.filter(function(m){var k=[m.status,m.type,m.beds,String(m.location).toLowerCase(),Math.round(m.price/1e4)].join('|');if(seen[k])return false;seen[k]=1;return true;});
+// (24 Dec 2026) every CRM row is shown; only a site launch (WEB-*) that repeats a CRM line is dropped
+var bk=function(m){return [m.status,m.type,m.beds,String(m.location).toLowerCase(),Math.round(m.price/1e4)].join('|');},seen={};list.forEach(function(m){if(!/^WEB-/.test(m.ref||''))seen[bk(m)]=1;});list=list.filter(function(m){return !/^WEB-/.test(m.ref||'')||!seen[bk(m)];});
 list.sort(function(a,b){return a.price-b.price;});
-renderBM(list.slice(0,40),q);});}
+renderBM(list,q);});}
 var BM_LAST=[];
 // "I'm interested" also tells the site's Apps Script which option it was (only the
 // reference code); the script looks the unit up in the CRM and sends AmirReza the
