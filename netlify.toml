@@ -16,3 +16,10 @@
   from = "/img/palm-jebel-ali-frond-j/"
   to = "/#launches"
   status = 301
+
+# NFC business card: the contact file opens "Add to contacts" on phones.
+[[headers]]
+  for = "/card/*.vcf"
+  [headers.values]
+    Content-Type = "text/vcard; charset=utf-8"
+    Content-Disposition = "attachment; filename=\"AmirReza-Hemmatian.vcf\""
