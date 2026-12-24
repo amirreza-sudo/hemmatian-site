@@ -2766,13 +2766,22 @@ Analyse Price — 4-Source Check
 <h3 class="mkt-h">Your Requirements</h3><p class="mkt-p">Only what matches — nothing extra.</p>
 <div class="xrow"><div><label class="xl" id="bbeds-l">Bedrooms</label><select class="xi" id="bbeds"><option value="">Any</option><option>Studio</option><option>1BR</option><option>2BR</option><option>3BR</option><option>4BR</option><option>5BR+</option></select></div><div><label class="xl">Type</label><select class="xi" id="btype" onchange="buyTypeChange()"><option value="">Any</option><option>Apartment</option><option>Villa</option><option>Townhouse</option><option>Penthouse</option><option>Office</option><option>Retail</option></select></div></div>
 <div class="xrow"><div><label class="xl">Min (AED)</label><select class="xi" id="bmin"><option value="0">No min</option><option value="500000">500K</option><option value="1000000">1M</option><option value="1500000">1.5M</option><option value="2000000">2M</option><option value="3000000">3M</option><option value="4000000">4M</option><option value="5000000">5M</option><option value="7000000">7M</option><option value="10000000">10M</option><option value="15000000">15M</option><option value="20000000">20M</option></select></div><div><label class="xl">Max (AED)</label><select class="xi" id="bmax"><option value="999999999">No max</option><option value="1000000">1M</option><option value="1500000">1.5M</option><option value="2000000">2M</option><option value="3000000">3M</option><option value="4000000">4M</option><option value="5000000">5M</option><option value="7000000">7M</option><option value="10000000">10M</option><option value="15000000">15M</option><option value="20000000">20M</option><option value="30000000">30M</option><option value="50000000">50M</option></select></div></div>
-<label class="xl">Status</label><select class="xi" id="bstat"><option value="">Any</option><option value="Ready">Ready</option><option value="Off-Plan">Off-plan</option></select>
-<div class="xbr"><button class="xb sc" onclick="buyBack()">← Back</button><button class="xb pr" onclick="buySearch()">Show Matches</button></div>
+<input type="hidden" id="bstat" value="">
+<div class="xbr"><button class="xb sc" onclick="buyBack()">← Back</button><button class="xb pr" onclick="buyChoose()">Show Matches</button></div>
+</div>
+<div class="mkt-box" id="bs2b" style="display:none">
+<h3 class="mkt-h">What kind of property do you want?</h3><p class="mkt-p">Choose one — we'll show only those options.</p>
+<div class="bch-row">
+<button type="button" class="bch" onclick="buyPick('Off-Plan')"><span class="bch-t">Off-plan — buy direct from the developer</span><span class="bch-p">Brand-new property, pay in instalments, handover in about 1–2 years.</span></button>
+<button type="button" class="bch" onclick="buyPick('Ready')"><span class="bch-t">Ready — buy from the owner</span><span class="bch-p">Pay in cash, buy from the current owner and use the property from day one.</span></button>
+</div>
+<div class="xbr"><button class="xb sc" onclick="buyChooseBack()">← Back</button></div>
 </div>
 <div id="bs3" style="display:none">
 <h3 style="font-size:18px;font-weight:700;color:#111;margin-bottom:6px" id="brt">Matching Properties</h3>
 <p style="font-size:12px;color:#888;margin-bottom:20px" id="brs">Based on your requirements</p>
 <div id="bgrid"></div>
+<p style="text-align:center;margin-top:16px"><a href="#" id="bsw" onclick="buySwitch();return false" style="font-size:12px;color:#111;text-decoration:underline"></a></p>
 <div style="text-align:center;margin-top:24px"><a id="bwa" href="https://wa.me/971542347774" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:#111;color:#fff;padding:12px 24px;border-radius:3px;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-family:Inter,sans-serif"><svg style="width:14px;height:14px;fill:currentColor;flex-shrink:0" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Discuss Options</a></div>
 </div>
 </div>
@@ -3681,6 +3690,12 @@ if(window.dxbVerifyEmail&&!dxbIsVerified(e)){dxbVerifyEmail(e).then(function(ok)
 dxbSaveContact(n,e,document.getElementById('bcc').value,p);
 document.getElementById('bs1').style.display='none'; document.getElementById('bs2').style.display='block';
 }
+function buyChoose(){document.getElementById('bs2').style.display='none';document.getElementById('bs2b').style.display='block';}
+function buyChooseBack(){document.getElementById('bs2b').style.display='none';document.getElementById('bs2').style.display='block';}
+function buyPick(st){document.getElementById('bstat').value=st;document.getElementById('bs2b').style.display='none';buySearch();}
+// Results show one kind at a time; this link re-runs the same search for the other kind (no new lead is sent)
+var BM_Q=null;
+function buySwitch(){if(!BM_Q)return;BM_Q.stat=BM_Q.stat==='Ready'?'Off-Plan':'Ready';document.getElementById('bstat').value=BM_Q.stat;document.getElementById('bgrid').innerHTML='<div style="text-align:center;padding:40px;color:#888">'+BM_T('searching')+'</div>';buyMatch(BM_Q);}
 function buyBack(){ document.getElementById('bs2').style.display='none'; document.getElementById('bs1').style.display='block'; }
 function buySearch(){
 const name=document.getElementById('bn').value.trim(),beds=document.getElementById('bbeds').value,type=document.getElementById('btype').value,minB=parseInt(document.getElementById('bmin').value)||0,maxB=parseInt(document.getElementById('bmax').value)||999999999,stat=document.getElementById('bstat').value,pay=(document.getElementById('bpay')||{value:''}).value,cc=document.getElementById('bcc').value,ph=document.getElementById('bp').value.trim();
@@ -3694,7 +3709,7 @@ document.getElementById('bs2').style.display='none'; document.getElementById('bs
 const wa=encodeURIComponent('Hi AmirReza, I searched secondary market: '+(beds||'any')+' '+(type||'')+' AED '+minB.toLocaleString()+'-'+(maxB===999999999?'open':maxB.toLocaleString())+'. Name: '+name+'.');
 document.getElementById('bwa').href='https://wa.me/971542347774?text='+wa;
 document.getElementById('bgrid').innerHTML='<div style="text-align:center;padding:40px;color:#888">'+BM_T('searching')+'</div>';
-buyMatch({beds:beds,type:type,minB:minB,maxB:maxB,stat:stat,name:name});
+BM_Q={beds:beds,type:type,minB:minB,maxB:maxB,stat:stat,name:name};buyMatch(BM_Q);
 }
 /* ── Buy matches (2026-12-23) ─────────────────────────────────────────
    "Show matches" searches AmirReza's CRM — off-plan inventory, resale units and
@@ -3711,13 +3726,13 @@ var SITE_MATCH=[
 {ref:'WEB-MUH3',type:'Apartment',beds:'3',size:0,price:4100000,from:true,location:'Reem Island, Abu Dhabi',status:'Off-Plan',handover:'',plan:'40/60',until:'2026-12-28T23:59:59+04:00'}
 ];
 var BM_L={
-en:{searching:'Searching AmirReza\'s current listings...',found:'{n} options for your budget',none:'No exact match right now',noneP:'Your request is saved — AmirReza will personally source options and message you on WhatsApp.',lead:'With {b} you can choose from these options (project names are shared by AmirReza on WhatsApp):',prop:'Property',loc:'Location',st:'Status',pr:'Price (AED)',off:'Off-plan',ready:'Ready',from:'from',ho:'Handover',plan:'Plan',sqft:'sq ft',btn:'I\'m interested',studio:'Studio',bed:'{n}-bed',any:'any budget',
+en:{swR:'Show ready properties instead →',swO:'Show off-plan properties instead →',searching:'Searching AmirReza\'s current listings...',found:'{n} options for your budget',none:'No exact match right now',noneP:'Your request is saved — AmirReza will personally source options and message you on WhatsApp.',lead:'With {b} you can choose from these options (project names are shared by AmirReza on WhatsApp):',prop:'Property',loc:'Location',st:'Status',pr:'Price (AED)',off:'Off-plan',ready:'Ready',from:'from',ho:'Handover',plan:'Plan',sqft:'sq ft',btn:'I\'m interested',studio:'Studio',bed:'{n}-bed',any:'any budget',
  types:{Apartment:'Apartment',Villa:'Villa',Townhouse:'Townhouse',Penthouse:'Penthouse',Office:'Office',Retail:'Retail / shop'},
  wa:'Hi AmirReza, I saw this option on your website and I\'m interested: {d} — {s}, {l}, AED {p} (ref {r}). My name: {n}.'},
-fa:{searching:'در حال جستجو در فایل‌های فعلی امیررضا...',found:'{n} گزینه برای بودجه‌ی شما',none:'فعلاً گزینه‌ی دقیقاً مطابق نیست',noneP:'درخواست شما ثبت شد — امیررضا شخصاً گزینه‌ها را پیدا می‌کند و در واتساپ برایتان می‌فرستد.',lead:'با بودجه‌ی {b} می‌توانید از این گزینه‌ها انتخاب کنید (نام پروژه را امیررضا در واتساپ می‌گوید):',prop:'ملک',loc:'لوکیشن',st:'وضعیت',pr:'قیمت (درهم)',off:'آف‌پلن',ready:'آماده',from:'از',ho:'تحویل',plan:'پلن',sqft:'فوت مربع',btn:'علاقه‌مندم',studio:'استودیو',bed:'{n} خوابه',any:'هر بودجه‌ای',
+fa:{swR:'نمایش ملک‌های آماده ←',swO:'نمایش ملک‌های پیش‌فروش ←',searching:'در حال جستجو در فایل‌های فعلی امیررضا...',found:'{n} گزینه برای بودجه‌ی شما',none:'فعلاً گزینه‌ی دقیقاً مطابق نیست',noneP:'درخواست شما ثبت شد — امیررضا شخصاً گزینه‌ها را پیدا می‌کند و در واتساپ برایتان می‌فرستد.',lead:'با بودجه‌ی {b} می‌توانید از این گزینه‌ها انتخاب کنید (نام پروژه را امیررضا در واتساپ می‌گوید):',prop:'ملک',loc:'لوکیشن',st:'وضعیت',pr:'قیمت (درهم)',off:'آف‌پلن',ready:'آماده',from:'از',ho:'تحویل',plan:'پلن',sqft:'فوت مربع',btn:'علاقه‌مندم',studio:'استودیو',bed:'{n} خوابه',any:'هر بودجه‌ای',
  types:{Apartment:'آپارتمان',Villa:'ویلا',Townhouse:'تاون‌هاوس',Penthouse:'پنت‌هاوس',Office:'دفتر اداری',Retail:'مغازه / تجاری'},
  wa:'سلام امیررضا، این گزینه را در سایت شما دیدم و علاقه‌مندم: {d} — {s}، {l}، {p} درهم (کد {r}). نام من: {n}.'},
-ar:{searching:'جارٍ البحث في عروض أمير رضا الحالية...',found:'{n} خيارات ضمن ميزانيتك',none:'لا يوجد تطابق تام حالياً',noneP:'تم حفظ طلبك — سيبحث أمير رضا شخصياً عن خيارات ويراسلك على واتساب.',lead:'بميزانية {b} يمكنك الاختيار من هذه الخيارات (يشارك أمير رضا اسم المشروع على واتساب):',prop:'العقار',loc:'الموقع',st:'الحالة',pr:'السعر (درهم)',off:'على الخارطة',ready:'جاهز',from:'من',ho:'التسليم',plan:'خطة الدفع',sqft:'قدم مربع',btn:'مهتم',studio:'استوديو',bed:'{n} غرف نوم',any:'أي ميزانية',
+ar:{swR:'عرض العقارات الجاهزة ←',swO:'عرض العقارات على الخارطة ←',searching:'جارٍ البحث في عروض أمير رضا الحالية...',found:'{n} خيارات ضمن ميزانيتك',none:'لا يوجد تطابق تام حالياً',noneP:'تم حفظ طلبك — سيبحث أمير رضا شخصياً عن خيارات ويراسلك على واتساب.',lead:'بميزانية {b} يمكنك الاختيار من هذه الخيارات (يشارك أمير رضا اسم المشروع على واتساب):',prop:'العقار',loc:'الموقع',st:'الحالة',pr:'السعر (درهم)',off:'على الخارطة',ready:'جاهز',from:'من',ho:'التسليم',plan:'خطة الدفع',sqft:'قدم مربع',btn:'مهتم',studio:'استوديو',bed:'{n} غرف نوم',any:'أي ميزانية',
  types:{Apartment:'شقة',Villa:'فيلا',Townhouse:'تاون هاوس',Penthouse:'بنتهاوس',Office:'مكتب',Retail:'محل تجاري'},
  wa:'مرحباً أمير رضا، رأيت هذا الخيار على موقعك وأنا مهتم: {d} — {s}، {l}، {p} درهم (المرجع {r}). اسمي: {n}.'}};
 function BM_lang(){var l=(document.documentElement.lang||'en').slice(0,2);return BM_L[l]?l:'en';}
@@ -3753,7 +3768,7 @@ var BM_LAST=[];
 function bmInterest(a){try{var x=BM_LAST[+a.getAttribute('data-i')];if(!x)return;var g=function(id){return ((document.getElementById(id)||{}).value||'').trim();};
 fetch(GAS,{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({action:'interest',ref:x.m.ref,price:x.m.price,from:!!x.m.from,clicked:x.clicked,name:g('bn'),email:g('be'),phone:dxbIntlPhone(g('bcc'),g('bp')),lang:BM_lang()})}).catch(function(){});}catch(e){}}
 function renderBM(list,q){
-var L=BM_L[BM_lang()],grid=document.getElementById('bgrid');BM_LAST=[];
+var L=BM_L[BM_lang()],grid=document.getElementById('bgrid');BM_LAST=[];var sw=document.getElementById('bsw');if(sw)sw.textContent=q.stat==='Ready'?L.swO:(q.stat==='Off-Plan'?L.swR:'');
 var budget=(q.minB?'AED '+BM_money(q.minB):'')+(q.maxB&&q.maxB!==999999999?(q.minB?' – ':'≤ ')+'AED '+BM_money(q.maxB):(q.minB?'+':''))||L.any;
 document.getElementById('brt').textContent=list.length?BM_fill(L.found,{n:list.length}):L.none;
 document.getElementById('brs').textContent=list.length?BM_fill(L.lead,{b:budget}):L.noneP;
@@ -3940,6 +3955,7 @@ flex-shrink:0!important;
 .pc-reg-inp:focus{border-color:#111}
 .pc-ta{position:relative}
 .xi-ta{position:relative;margin-bottom:12px}
+.bch-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 16px}.bch{display:flex;flex-direction:column;gap:8px;text-align:start;background:#fff;border:1px solid rgba(0,0,0,.14);border-radius:4px;padding:18px 16px;cursor:pointer;font-family:inherit;transition:border-color .15s,box-shadow .15s}.bch:hover,.bch:focus{border-color:#111;box-shadow:0 4px 14px rgba(0,0,0,.08);outline:none}.bch-t{font-size:14px;font-weight:700;color:#111;line-height:1.4}.bch-p{font-size:12px;color:#666;line-height:1.6}@media(max-width:640px){.bch-row{grid-template-columns:1fr}}
 .bm-wrap{border:1px solid rgba(0,0,0,.09);border-radius:4px;background:#fff;overflow:hidden}
 .bm-t{width:100%;border-collapse:collapse;font-size:13px;color:#111}
 .bm-t th{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#888;font-weight:600;text-align:start;padding:10px 12px;border-bottom:1px solid rgba(0,0,0,.08);background:#fafaf8}
