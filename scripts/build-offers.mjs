@@ -2,7 +2,7 @@
 // Runs LAST in the Netlify build. Also adds the sitemap entries and the links from the home page (Launches, Calculator) and the Meydan guide.
 //
 // PUBLICATION GATE: on the production site nothing at all is written until every "gate" field in the JSON is filled in
-// (advertising permit number, its QR image, the developer's written offer terms, date the prices/stock were checked, owner approval).
+// (advertising permit number, its QR image, source of the offer terms and of the price guide, owner approval).
 // Deploy previews always build it, with a "Preview" bar, noindex and a form that sends nothing.
 //
 // After offerEnd (Dubai time) the dated banner and offer wording disappear by themselves in the browser, and the page stays as an evergreen page with its form.
@@ -17,7 +17,7 @@ const LANGS = ['en', 'fa'];
 const PFX = { en: '', fa: '/fa' };
 const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'offers', 'sobha-dubai.json'), 'utf8'));
 const g = d.gate;
-const missing = ['permitNumber', 'permitQr', 'offerTermsRef', 'pricesCheckedOn', 'approvedForPublication'].filter(k => !g[k]);
+const missing = ['permitNumber', 'permitQr', 'offerTermsRef', 'priceGuideFrom', 'approvedForPublication'].filter(k => !g[k]);
 if (g.permitQr && !fs.existsSync(path.join(ROOT, g.permitQr))) missing.push('permitQr file');
 const PREVIEW = ['deploy-preview', 'branch-deploy'].includes(process.env.CONTEXT) || process.env.OFFERS_PREVIEW === '1';
 if (!PREVIEW && missing.length) {
@@ -42,12 +42,12 @@ const T = {
     inon: 'Selected available Sobha apartments and villas in Dubai. Pay 20% before handover and 80% when your home is handed over, with the 4% DLD fee covered on eligible units.',
     inoff: 'Apartments in Sobha Hartland, Meydan and villas in Sobha Sanctuary. Tell AmirReza what you need and he will send you the units, prices and payment plans the developer offers today.',
     until: 'Until', day: '29 DEC', wd: 'Tuesday · 2026', c1: 'before handover', c2: 'on handover', c3: 'DLD fee covered', c3b: 'on eligible units',
-    cta: 'View offer & register interest', ctaOff: 'Register interest', wa: 'Ask on WhatsApp', fine: 'Selected available units only. Eligibility, instalment dates and the DLD cover are confirmed in the developer’s written offer for your unit.',
+    cta: 'View offer & register interest', ctaOff: 'Register interest', wa: 'Ask on WhatsApp', fine: 'Offered through AmirReza Hemmatian’s office, for selected available units. Eligibility, instalment dates and the DLD cover are confirmed in the developer’s written offer for your unit.',
     payH: 'How the 20/80 plan works', steps: [
       ['20%', 'Before handover', 'You can ask for two to three months to complete this part. AmirReza puts the request to the developer. The dates that count are those in your contract.'],
       ['0%', 'Between the two', 'On a 20/80 unit, no further share of the price falls due between the first 20% and handover.'],
       ['80%', 'On handover', 'Due when the home is handed over. Plan early how you will fund it, in cash or with a mortgage. Mortgage approval is up to the bank.']],
-    prH: 'Price guide', prL: 'Starting figures in AED. The price, the phase and whether a unit qualifies are confirmed for each unit before you book.',
+    prH: 'Price guide', prL: 'Figures from AmirReza’s office, 25 December 2026, in AED. The price, the phase and whether a unit qualifies are confirmed for each unit before you book.',
     cols: ['Home', 'Price guide', '20% before handover', '80% on handover'], prN: '20% and 80% are calculated from the price guide and rounded to the nearest dirham. Any other charges are listed in the developer’s offer.',
     calc: 'Plan your own payments in the calculator', mey: 'Meydan area guide: prices and rents',
     fitH: 'Who it suits', yes: ['It may suit you if', ['You want to pay less while the home is being built', 'You have a clear plan for the 80% at handover', 'You are buying to live in, or to hold after handover']], no: ['Think twice if', ['You are counting on a mortgage you have not checked', 'You need to resell before handover', 'You need a home to move into now']],
@@ -64,7 +64,7 @@ const T = {
     send: 'Send my request', sending: 'Sending…', req: 'Please fill in this field.', badP: 'Start with + and your country code, for example +971 50 000 0000.', badE: 'Please check this email address.', reqC: 'Please tick this box so AmirReza can reply.',
     okH: 'Thank you. Your request is with AmirReza.', okP: 'He will contact you on WhatsApp shortly.', noH: 'The form could not be sent', noP: 'Please message AmirReza on WhatsApp: ', dry: 'Preview only: the form works, and nothing was sent.',
     permit: 'Advertising permit', permitNo: 'Not issued yet', src: 'Sources', srcT: 'Golden Visa and registration: Dubai Land Department, dubailand.gov.ae. Independent broker page by DXB Property Expert; this is not the developer’s website.',
-    prev: 'PREVIEW · not published · figures and offer terms await written confirmation', foot: '© 2026 AmirReza Hemmatian · DXB Property Expert',
+    prev: 'PREVIEW · not published yet · waiting for the advertising permit', foot: '© 2026 AmirReza Hemmatian · DXB Property Expert',
     homeEv: 'Sobha homes in Dubai: prices and payment plans', calcL: 'Looking at a 20/80 plan? See the Sobha price guide →', meyL: 'Sobha apartments in Hartland, Meydan', meyP: 'Price guide, payment plan and registration rules.', meyB: 'See the Sobha page',
   },
   fa: {
@@ -75,12 +75,12 @@ const T = {
     inon: 'واحدهای منتخب و موجود Sobha در دبی. ۲۰٪ را پیش از تحویل و ۸۰٪ را هنگام تحویل خانه می‌پردازید و در واحدهای مشمول، هزینه‌ی ۴٪ DLD پوشش داده می‌شود.',
     inoff: 'آپارتمان در Sobha Hartland میدان و ویلا در Sobha Sanctuary. به امیررضا بگویید دنبال چه هستید تا واحدها، قیمت‌ها و شرایط پرداخت امروز سازنده را برایتان بفرستد.',
     until: 'تا', day: '۲۹ دسامبر', wd: 'سه‌شنبه · ۲۰۲۶', c1: 'پیش از تحویل', c2: 'هنگام تحویل', c3: 'پوشش هزینه‌ی DLD', c3b: 'در واحدهای مشمول',
-    cta: 'مشاهده شرایط و ثبت درخواست', ctaOff: 'ثبت درخواست', wa: 'سؤال در واتساپ', fine: 'فقط برای واحدهای منتخب و موجود. مشمول بودن واحد، تاریخ قسط‌ها و پوشش هزینه‌ی DLD در پیشنهاد کتبی سازنده برای همان واحد تأیید می‌شود.',
+    cta: 'مشاهده شرایط و ثبت درخواست', ctaOff: 'ثبت درخواست', wa: 'سؤال در واتساپ', fine: 'این پیشنهاد از طریق دفتر امیررضا همتیان و برای واحدهای منتخب و موجود ارائه می‌شود. مشمول بودن واحد، تاریخ قسط‌ها و پوشش هزینه‌ی DLD در پیشنهاد کتبی سازنده برای همان واحد تأیید می‌شود.',
     payH: 'طرح ۲۰/۸۰ چطور کار می‌کند', steps: [
       ['۲۰٪', 'پیش از تحویل', 'می‌توانید برای پرداخت این بخش دو تا سه ماه فرصت بخواهید. امیررضا درخواست شما را به سازنده می‌دهد. تاریخ‌های معتبر همان‌هایی است که در قرارداد شما نوشته می‌شود.'],
       ['۰٪', 'بین این دو', 'در واحدهای ۲۰/۸۰، بین ۲۰٪ اول و زمان تحویل بخش دیگری از قیمت سررسید نمی‌شود.'],
       ['۸۰٪', 'هنگام تحویل', 'هنگام تحویل خانه پرداخت می‌شود. از حالا مشخص کنید آن را نقدی می‌پردازید یا با وام. تأیید وام با بانک است.']],
-    prH: 'راهنمای قیمت', prL: 'ارقام شروع به درهم. قیمت، فاز و مشمول بودن هر واحد پیش از رزرو برای همان واحد تأیید می‌شود.',
+    prH: 'راهنمای قیمت', prL: 'ارقام اعلام‌شده‌ی دفتر امیررضا، ۲۵ دسامبر ۲۰۲۶، به درهم. قیمت، فاز و مشمول بودن هر واحد پیش از رزرو برای همان واحد تأیید می‌شود.',
     cols: ['واحد', 'راهنمای قیمت', '۲۰٪ پیش از تحویل', '۸۰٪ هنگام تحویل'], prN: 'مبالغ ۲۰٪ و ۸۰٪ از روی راهنمای قیمت حساب و به نزدیک‌ترین درهم گرد شده‌اند. هزینه‌های دیگر، اگر باشد، در پیشنهاد سازنده نوشته می‌شود.',
     calc: 'پرداخت‌هایتان را در ماشین‌حساب برنامه‌ریزی کنید', mey: 'راهنمای منطقه‌ی میدان: قیمت و اجاره',
     fitH: 'برای چه کسی مناسب است', yes: ['احتمالاً مناسب شماست اگر', ['می‌خواهید در دوران ساخت پول کمتری بپردازید', 'برای ۸۰٪ زمان تحویل برنامه‌ی روشنی دارید', 'برای سکونت یا نگه‌داشتن ملک پس از تحویل می‌خرید']], no: ['بیشتر فکر کنید اگر', ['روی وامی حساب کرده‌اید که هنوز شرایطش را نپرسیده‌اید', 'باید پیش از تحویل بفروشید', 'همین حالا خانه‌ی آماده لازم دارید']],
@@ -97,7 +97,7 @@ const T = {
     send: 'ارسال درخواست', sending: 'در حال ارسال…', req: 'لطفاً این قسمت را پر کنید.', badP: 'شماره را با + و کد کشور بنویسید؛ مثلاً ‎+98 912 000 0000', badE: 'لطفاً ایمیل را بررسی کنید.', reqC: 'برای اینکه امیررضا بتواند پاسخ دهد، این گزینه را تیک بزنید.',
     okH: 'ممنون. درخواست شما به امیررضا رسید.', okP: 'به‌زودی در واتساپ با شما تماس می‌گیرد.', noH: 'فرم ارسال نشد', noP: 'لطفاً در واتساپ به امیررضا پیام دهید: ', dry: 'فقط پیش‌نمایش: فرم درست کار می‌کند و چیزی ارسال نشد.',
     permit: 'مجوز تبلیغ', permitNo: 'هنوز صادر نشده', src: 'منابع', srcT: 'گلدن ویزا و ثبت: اداره‌ی زمین دبی، dubailand.gov.ae. این صفحه متعلق به مشاور مستقل DXB Property Expert است و سایت سازنده نیست.',
-    prev: 'پیش‌نمایش · منتشر نشده · ارقام و شرایط در انتظار تأیید کتبی', foot: '© ۲۰۲۶ امیررضا همتیان · DXB Property Expert',
+    prev: 'پیش‌نمایش · هنوز منتشر نشده · در انتظار مجوز تبلیغ', foot: '© ۲۰۲۶ امیررضا همتیان · DXB Property Expert',
     homeEv: 'خانه‌های Sobha در دبی: قیمت و شرایط پرداخت', calcL: 'طرح ۲۰/۸۰ را بررسی می‌کنید؟ راهنمای قیمت Sobha را ببینید ←', meyL: 'آپارتمان‌های Sobha در هارتلند میدان', meyP: 'راهنمای قیمت، طرح پرداخت و قوانین ثبت.', meyB: 'صفحه‌ی Sobha',
   },
 };
@@ -138,7 +138,7 @@ const EXTRA = `${BCSS}
 function page(l) {
   const t = T[l], url = `${SITE}${PFX[l]}/launches/${d.slug}/`, cur = l === 'fa' ? 'درهم' : 'AED';
   const m = n => l === 'fa' ? `${money(n, l)} ${cur}` : `${cur} ${money(n, l)}`;
-  const showPrices = PREVIEW || g.pricesCheckedOn;
+  const showPrices = PREVIEW || g.priceGuideFrom;
   const opts = a => a.map((o, i) => `<option value="${i}">${esc(o)}</option>`).join('');
   const field = (id, lab, inner, o) => `<div><label for="${id}">${lab}${o ? ` <i>${t.opt}</i>` : ''}</label>${inner}<div class="err" id="${id}-e"></div></div>`;
   const select = (id, a) => `<select id="${id}" required aria-describedby="${id}-e"><option value="" disabled selected>${t.choose}</option>${opts(a)}</select>`;

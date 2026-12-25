@@ -5,9 +5,9 @@
  "gate": {
   "permitNumber": null,
   "permitQr": null,
-  "offerTermsRef": null,
-  "pricesCheckedOn": null,
-  "approvedForPublication": false
+  "offerTermsRef": "Offer terms and date given by AmirReza Hemmatian (contracted brokerage), 25 Dec 2026",
+  "priceGuideFrom": "AmirReza Hemmatian, 25 Dec 2026",
+  "approvedForPublication": true
  },
  "groups": [
   { "name": { "en": "Sobha Hartland · Meydan", "fa": "Sobha Hartland · میدان" }, "rows": [
