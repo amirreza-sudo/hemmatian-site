@@ -35,7 +35,7 @@ const ENDED = Date.now() > Date.parse(d.offerEnd);
 
 const T = {
   en: {
-    title: 'Sobha Dubai: Prices and Payment Plans in Hartland & Sanctuary',
+    title: 'Sobha Dubai Prices & Payment Plans: Hartland, Sanctuary',
     desc: 'Sobha apartments in Hartland, Meydan and villas in Sobha Sanctuary: price guide, how a 20/80 payment plan works, registration and Golden Visa rules.',
     brand: 'AmirReza Hemmatian', tag: 'Dubai Real Estate Expert · DXB Property Expert', consult: 'Free consultation', home: 'Home', launches: 'Launches',
     h1on: 'Sobha year-end offer', h1off: 'Sobha homes in Dubai',
