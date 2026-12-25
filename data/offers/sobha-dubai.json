@@ -1,0 +1,21 @@
+{
+ "slug": "sobha-dubai",
+ "leadSource": "launch-sobha-dubai",
+ "offerEnd": "2026-12-29T23:59:59+04:00",
+ "gate": {
+  "permitNumber": null,
+  "permitQr": null,
+  "offerTermsRef": null,
+  "pricesCheckedOn": null,
+  "approvedForPublication": false
+ },
+ "groups": [
+  { "name": { "en": "Sobha Hartland · Meydan", "fa": "Sobha Hartland · میدان" }, "rows": [
+    { "id": "h1", "type": { "en": "1-bedroom apartment", "fa": "آپارتمان یک‌خوابه" }, "price": 1834987 },
+    { "id": "h2", "type": { "en": "2-bedroom apartment", "fa": "آپارتمان دوخوابه" }, "price": 2990000 } ] },
+  { "name": { "en": "Sobha Sanctuary · villas", "fa": "Sobha Sanctuary · ویلا" }, "rows": [
+    { "id": "w4", "type": { "en": "4-bedroom villa · The Willows", "fa": "ویلای چهارخوابه · The Willows" }, "price": 4057383 },
+    { "id": "b4", "type": { "en": "4-bedroom villa · The Brooks", "fa": "ویلای چهارخوابه · The Brooks" }, "price": 5774006 },
+    { "id": "g5", "type": { "en": "5-bedroom villa · The Greens", "fa": "ویلای پنج‌خوابه · The Greens" }, "price": 7350435 } ] }
+ ]
+}
