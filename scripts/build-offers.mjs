@@ -30,7 +30,7 @@ const T = {
     inon: 'Pay 20% now. Pay nothing more until your home is ready, about three to four years depending on the home. Pay the other 80% on handover. On selected homes, the 4% DLD registration fee is covered for you.',
     inoff: 'Pay 20% at the start and 80% when your home is handed over. Tell AmirReza what you are looking for and he will send you the homes and terms available today.',
     until: 'Until', day: '29 DEC', wd: 'Tuesday · 2026', c1: 'now', c0: 'until handover', c0b: 'about 3–4 years', c2: 'on handover', c3: 'DLD fee covered', c3b: 'on selected homes',
-    cta: 'See the terms & register', ctaOff: 'Register your request', wa: 'Ask on WhatsApp', fine: 'For selected homes, while available. AmirReza sends you the project, the unit price, the handover date and the written terms before you pay anything.',
+    cta: 'See the terms & register', wa: 'Ask on WhatsApp', fine: 'For selected homes, while available. AmirReza sends you the project, the unit price, the handover date and the written terms before you pay anything.',
     payH: 'How you pay', steps: [
       ['20%', 'Now', 'This is your first payment, made with your sale contract. Need two or three months to complete it? Ask, and AmirReza will request it for you.'],
       ['0%', 'Until handover', 'No instalments while your home is being built. That is about three to four years, depending on the home.'],
@@ -46,9 +46,10 @@ const T = {
       ['Can I sell before handover?', 'It depends on the developer’s rules and your contract. AmirReza sends you the resale clause before you sign.'],
       ['Will I get a Golden Visa?', 'Property worth AED 2 million or more can make you eligible to apply. The authorities decide on each application, which includes a medical test and being inside the UAE. Buying does not guarantee a visa.'],
       ['Does this form reserve a home?', 'No. It sends your request to AmirReza. No payment is taken on this site.']],
-    fH: 'Get the current 20/80 options', fL: 'Leave your details and AmirReza will call you within the next day or two. He will tell you about the best townhouses, villas and apartments on this plan before they sell out.',
+    fH: 'Get the current 20/80 options', fL: 'Why leave your details? So AmirReza can call you within the next day or two, before these homes sell out. He will give you the terms for 1, 2 and 3-bedroom apartments and for 4 and 5-bedroom townhouses and villas.',
+    why1: 'Leave your details and AmirReza will call you with the apartments, townhouses and villas available now, before they sell out.', get: 'Get the current options',
     name: 'Full name', phone: 'WhatsApp number with country code', email: 'Email', opt: '(optional)', prop: 'Type of home', budget: 'Budget', goal: 'Goal', choose: 'Choose…',
-    props: ['1-bedroom apartment', '2-bedroom apartment', 'Townhouse', '4-bedroom villa', '5-bedroom villa', 'Not sure yet'],
+    props: ['1-bedroom apartment', '2-bedroom apartment', '3-bedroom apartment', '4-bedroom townhouse or villa', '5-bedroom townhouse or villa', 'Not sure yet'],
     budgets: ['Up to AED 2M', 'AED 2M – 3M', 'AED 3M – 5M', 'AED 5M – 8M', 'Above AED 8M'], goals: ['To live in', 'Rental income', 'Long-term investment', 'Residency (Golden Visa)'],
     cons: 'I agree that AmirReza may contact me on WhatsApp, by phone or by email about this request.', mkt: 'Also send me occasional news about Dubai property.',
     send: 'Send my request', sending: 'Sending…', req: 'Please fill in this field.', badP: 'Start with + and your country code, for example +971 50 000 0000.', badE: 'Please check this email address.', reqC: 'Please tick this box so AmirReza can reply.',
@@ -65,7 +66,7 @@ const T = {
     inon: '۲۰٪ را الان بدهید. تا آماده شدن خانه، حدود سه تا چهار سال بسته به واحد، هیچ قسطی نپردازید. ۸۰٪ را هنگام تحویل بدهید. در واحدهای منتخب، ۴٪ هزینه‌ی ثبت سند در DLD هم برایتان پوشش داده می‌شود.',
     inoff: '۲۰٪ را در شروع و ۸۰٪ را هنگام تحویل خانه می‌پردازید. به امیررضا بگویید دنبال چه هستید تا واحدها و شرایط امروز را برایتان بفرستد.',
     until: 'تا', day: '۲۹ دسامبر', wd: 'سه‌شنبه · ۲۰۲۶', c1: 'الان', c0: 'تا زمان تحویل', c0b: 'حدود ۳ تا ۴ سال', c2: 'هنگام تحویل', c3: 'تخفیف هزینه‌ی سند', c3b: 'در واحدهای منتخب',
-    cta: 'مشاهده شرایط و ثبت درخواست', ctaOff: 'ثبت درخواست', wa: 'سؤال در واتساپ', fine: 'برای واحدهای منتخب و تا وقتی موجود باشند. پیش از هر پرداختی، امیررضا نام پروژه، قیمت واحد، تاریخ تحویل و شرایط کتبی را برایتان می‌فرستد.',
+    cta: 'مشاهده شرایط و ثبت درخواست', wa: 'سؤال در واتساپ', fine: 'برای واحدهای منتخب و تا وقتی موجود باشند. پیش از هر پرداختی، امیررضا نام پروژه، قیمت واحد، تاریخ تحویل و شرایط کتبی را برایتان می‌فرستد.',
     payH: 'چطور پرداخت می‌کنید', steps: [
       ['۲۰٪', 'الان', 'این پرداخت اول شماست و همراه قرارداد خرید انجام می‌شود. دو یا سه ماه فرصت لازم دارید؟ بگویید تا امیررضا برایتان درخواست بدهد.'],
       ['۰٪', 'تا زمان تحویل', 'در دوران ساخت هیچ قسطی ندارید. این دوره بسته به واحد حدود سه تا چهار سال است.'],
@@ -81,9 +82,10 @@ const T = {
       ['می‌توانم پیش از تحویل بفروشم؟', 'بستگی به قوانین سازنده و قرارداد شما دارد. امیررضا بند فروش مجدد را پیش از امضا برایتان می‌فرستد.'],
       ['گلدن ویزا می‌گیرم؟', 'ملک ۲ میلیون درهمی یا بیشتر می‌تواند شما را واجد شرایط درخواست کند. تصمیم با مراجع رسمی است و آزمایش پزشکی و حضور در امارات لازم است. خرید ملک ویزا را تضمین نمی‌کند.'],
       ['با این فرم خانه رزرو می‌شود؟', 'نه. این فرم درخواست شما را به امیررضا می‌رساند. در این سایت پولی دریافت نمی‌شود.']],
-    fH: 'دریافت گزینه‌های امروز ۲۰/۸۰', fL: 'مشخصاتتان را بنویسید تا امیررضا در یکی دو روز آینده با شما تماس بگیرد. او بهترین تاون‌هاوس‌ها، ویلاها و آپارتمان‌های این طرح را پیش از تمام شدن معرفی می‌کند.',
+    fH: 'دریافت گزینه‌های امروز ۲۰/۸۰', fL: 'چرا مشخصاتتان را بنویسید؟ تا امیررضا در یکی دو روز آینده، پیش از تمام شدن این واحدها، با شما تماس بگیرد. او شرایط آپارتمان‌های یک، دو و سه‌خوابه و تاون‌هاوس‌ها و ویلاهای چهار و پنج‌خوابه را برایتان توضیح می‌دهد.',
+    why1: 'مشخصاتتان را بنویسید تا امیررضا پیش از تمام شدن واحدها تماس بگیرد و آپارتمان‌ها، تاون‌هاوس‌ها و ویلاهای موجود را معرفی کند.', get: 'دریافت گزینه‌های امروز',
     name: 'نام و نام خانوادگی', phone: 'شماره‌ی واتساپ با کد کشور', email: 'ایمیل', opt: '(اختیاری)', prop: 'نوع خانه', budget: 'بودجه', goal: 'هدف', choose: 'انتخاب کنید…',
-    props: ['آپارتمان یک‌خوابه', 'آپارتمان دوخوابه', 'تاون‌هاوس', 'ویلای چهارخوابه', 'ویلای پنج‌خوابه', 'هنوز مطمئن نیستم'],
+    props: ['آپارتمان یک‌خوابه', 'آپارتمان دوخوابه', 'آپارتمان سه‌خوابه', 'تاون‌هاوس یا ویلای چهارخوابه', 'تاون‌هاوس یا ویلای پنج‌خوابه', 'هنوز مطمئن نیستم'],
     budgets: ['تا ۲ میلیون درهم', '۲ تا ۳ میلیون درهم', '۳ تا ۵ میلیون درهم', '۵ تا ۸ میلیون درهم', 'بیش از ۸ میلیون درهم'], goals: ['سکونت', 'درآمد اجاره', 'سرمایه‌گذاری بلندمدت', 'اقامت (گلدن ویزا)'],
     cons: 'موافقم امیررضا درباره‌ی همین درخواست در واتساپ، تلفنی یا با ایمیل با من تماس بگیرد.', mkt: 'گاهی اخبار املاک دبی را هم برایم بفرستید.',
     send: 'ارسال درخواست', sending: 'در حال ارسال…', req: 'لطفاً این قسمت را پر کنید.', badP: 'شماره را با + و کد کشور بنویسید؛ مثلاً ‎+98 912 000 0000', badE: 'لطفاً ایمیل را بررسی کنید.', reqC: 'برای اینکه امیررضا بتواند پاسخ دهد، این گزینه را تیک بزنید.',
@@ -162,7 +164,8 @@ ${PREVIEW ? `<div class="pv">${t.prev}</div>` : ''}
   <div class="on">${banner(l, '#interest', 'h1').replace('class="sb-k"', 'class="sb-k" style="font-size:clamp(18px,2.2vw,24px);margin:0 0 14px;line-height:1.4"')}</div>
   <h1 class="off">${t.h1off}</h1>
   <p class="in on" style="margin-top:24px">${t.inon}</p><p class="in off">${t.inoff}</p>
-  <div class="btns"><a class="btn b1 w1 off" href="#interest">${t.ctaOff}</a><a class="btn b2" href="${WA}">${t.wa}</a></div>
+  <p class="in"><b style="font-weight:500;color:var(--ink)">${t.why1}</b></p>
+  <div class="btns"><a class="btn b1 w1" href="#interest">${t.get}</a><a class="btn b2" href="${WA}">${t.wa}</a></div>
   <p class="note on">${t.fine}</p>
 </div></header>
 <section><div class="w"><h2>${t.payH}</h2><div class="stp">${t.steps.map(([p, h, x]) => `<div><b>${p}</b><h3>${h}</h3><p>${x}</p></div>`).join('')}</div></div></section>
