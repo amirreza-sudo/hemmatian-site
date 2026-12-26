@@ -109,7 +109,7 @@ ${loc(s.html)}
 <section id="next"><div class="w art">
   <h2>${esc(t.ctaH)}</h2>
   <p>${loc(t.ctaP)}</p>
-  <div class="cta2"><a class="p" href="${PFX[l]}/#contact">${esc(t.ctaBtn)}</a><a class="s" href="${WA}?text=${encodeURIComponent(t.waText)}">WhatsApp</a></div>
+  <div class="cta2"><a class="p" href="${PFX[l]}${d.ctaHref || '/#contact'}">${esc(t.ctaBtn)}</a><a class="s" href="${WA}?text=${encodeURIComponent(t.waText)}">WhatsApp</a></div>
   ${t.related?.length ? `<h3 style="margin-top:34px">${u.rel}</h3><div class="rel">${t.related.map(([h, s, href]) => `<a href="${loc(`href="${href}"`).slice(6, -1)}">${esc(h)}<span>${esc(s)}</span></a>`).join('')}</div>` : ''}
 </div></section>
 <section id="sources"><div class="w art">

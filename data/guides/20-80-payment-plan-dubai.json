@@ -1,6 +1,7 @@
 {
  "slug": "20-80-payment-plan-dubai",
  "crumb": "#guide",
+ "ctaHref": "/launches/20-80-offer/#interest",
  "published": "2026-12-25",
  "reviewed": "2026-12-25",
  "image": "/dubai-islands.jpg",
@@ -86,7 +87,7 @@
     }
    ],
    "ctaH": "Which homes offer a 20/80 plan now?",
-   "ctaP": "Plans change often and apply to selected homes. Send AmirReza your budget and whether you are buying to live in or invest. He replies personally with the options available to you. No payment is taken on this site.",
+   "ctaP": "Plans change often and apply to selected homes. Fill in the short form with your budget and the type of home you want. AmirReza calls you with the townhouses, villas and apartments available now. No payment is taken on this site.",
    "ctaBtn": "Ask for current options",
    "waText": "Hello AmirReza, I would like to know which homes offer a 20/80 payment plan now.",
    "related": [
@@ -146,7 +147,7 @@
     }
    ],
    "ctaH": "الان کدام خانه‌ها طرح ۲۰/۸۰ دارند؟",
-   "ctaP": "این طرح‌ها زود عوض می‌شوند و فقط برای واحدهای منتخب هستند. بودجه‌تان را بفرستید و بگویید برای سکونت می‌خواهید یا سرمایه‌گذاری. امیررضا شخصاً گزینه‌های موجود را برایتان می‌فرستد. در این سایت پولی دریافت نمی‌شود.",
+   "ctaP": "این طرح‌ها زود عوض می‌شوند و فقط برای واحدهای منتخب هستند. فرم کوتاه را با بودجه و نوع خانه پر کنید. امیررضا با شما تماس می‌گیرد و تاون‌هاوس‌ها، ویلاها و آپارتمان‌های موجود را معرفی می‌کند. در این سایت پولی دریافت نمی‌شود.",
    "ctaBtn": "دریافت گزینه‌های امروز",
    "waText": "سلام امیررضا، می‌خواهم بدانم الان کدام خانه‌ها طرح پرداخت ۲۰/۸۰ دارند.",
    "related": [
