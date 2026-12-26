@@ -41,7 +41,9 @@ exports.handler = async (event) => {
     marketingConsent = null // launch interest forms (Dec 2026): false = visitor did not tick the email-marketing box → not added to Brevo lists
   } = data;
 
-  if (!name || !email || !phone) {
+  // The 20/80 offer page has an optional email field; every other form still requires one.
+  const emailOptional = source === 'launch-20-80-offer';
+  if (!name || !phone || (!email && !emailOptional)) {
     return { statusCode: 400, body: 'Missing required fields' };
   }
 
@@ -55,13 +57,15 @@ exports.handler = async (event) => {
   const brevoListId = (emailSequence === 'agent-welcome-only') ? 6 : 3;
 
   await Promise.allSettled([
-    addToHubSpot({ firstName, lastName, email, phone, budget, goal, role, source }),
-    marketingConsent === false
+    email
+      ? addToHubSpot({ firstName, lastName, email, phone, budget, goal, role, source })
+      : Promise.resolve(console.log('HubSpot: skipped (no email given)')),
+    (marketingConsent === false || !email)
       ? Promise.resolve(console.log('Brevo: skipped (no email-marketing consent)'))
       : addToBrevo({ firstName, email, phone, budget, goal, role, source, listId: brevoListId }),
     reservation
       ? sendReservationTelegram({ name, email, phone, reservation, idFiles: Array.isArray(idFiles) ? idFiles : (idFile ? [Object.assign({ label: 'ID copy' }, idFile)] : []) })
-      : sendTelegram({ name, email, phone, budget, goal, role, source, emailVerified: !!(_proofFor && emailProof && emailProof === _proofFor(email)) }),
+      : sendTelegram({ name, email, phone, budget, goal, role, source, emailVerified: !!(email && _proofFor && emailProof && emailProof === _proofFor(email)) }),
     sendFormspree({ name, email, phone, budget, goal, role, source, reservation })
   ]);
 
@@ -184,6 +188,7 @@ async function sendTelegram({ name, email, phone, budget, goal, role, source, em
     : source === 'website-buy-search' ? 'Buy — Secondary Market Search'
     : source === 'website-sell-listing' ? 'Sell — Property Listing'
     : source === 'launch-rockefeller-business-tower' ? 'Launch interest — Rockefeller Business Tower'
+    : source === 'launch-20-80-offer' ? '20/80 offer — request'
     : source === 'launch-ahs-twin-towers' ? 'Launch interest — AHS Twin Towers'
     : source.startsWith('launch-') ? 'Launch EOI — ' + source.replace('launch-','').replace(/-/g,' ')
     : source;
@@ -193,7 +198,7 @@ async function sendTelegram({ name, email, phone, budget, goal, role, source, em
     `${roleEmoji} <b>Role:</b> ${(role || 'buyer').toUpperCase()}\n` +
     `📍 <b>Source:</b> ${sourceLabel}\n\n` +
     `👤 <b>Name:</b> ${name}\n` +
-    `📧 <b>Email:</b> ${email} ${emailVerified ? '✅ verified' : '⚠️ not verified'}\n` +
+    `📧 <b>Email:</b> ${email ? `${email} ${emailVerified ? '✅ verified' : '⚠️ not verified'}` : 'not given'}\n` +
     `📱 <b>WhatsApp:</b> ${phone}\n` +
     `💰 <b>Budget:</b> ${budget || '—'}\n` +
     `🎯 <b>Goal:</b> ${goal || '—'}\n\n` +
@@ -228,7 +233,7 @@ async function sendFormspree({ name, email, phone, budget, goal, role, source, r
       'Accept': 'application/json'
     },
     body: JSON.stringify({
-      name, email, phone, budget, goal, role, source,
+      name, ...(email ? { email } : {}), phone, budget, goal, role, source,
       ...(reservation ? flattenReservation(reservation) : {}),
       _subject: reservation
         ? `🏝️ RESERVATION ${reservation.ref || ''}: ${name} — ${reservation.unit || ''} (${reservation.project || 'launch'})`
