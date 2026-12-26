@@ -246,4 +246,25 @@ for (const l of LANGS) {
     `<style>${BCSS}</style><div class="lc-wrap" style="margin-bottom:48px"><div id="offer2080-on"${ENDED ? ' hidden' : ''}>${banner(l, href, 'h3')}</div><p id="offer2080-off" class="lc-sub" style="margin:0"${ENDED ? '' : ' hidden'}><a class="lc-go" href="${href}">${t.homeEv}</a></p></div><script>if(Date.now()>Date.parse(${end})){document.getElementById('offer2080-on').remove();document.getElementById('offer2080-off').hidden=false}</script>`);
   inject(`${dir}index.html`, 'calc', h => after(h, '<div id="paycalc"></div>'), `<p class="pcx-lead" style="margin-top:18px"><a href="${href}" style="color:#fff">${t.calcL}</a></p>`);
 }
+// Small 20/80 box on the most visited guide and area pages (EN + FA only: the offer page has no Arabic version).
+// Before offerEnd it shows the dated offer; after it, a plain link to the same page (switched in the browser too).
+const BOX = {
+  en: { kOn: '20/80 offer · until 29 Dec', kOff: '20/80 payment plan', t: 'Pay 20% now, nothing until handover, 80% on handover.', aOn: 'See the offer →', aOff: 'See homes with a 20/80 plan →' },
+  fa: { kOn: 'آفر ۲۰/۸۰ · تا ۲۹ دسامبر', kOff: 'طرح پرداخت ۲۰/۸۰', t: '۲۰٪ الان، تا تحویل هیچ قسطی نیست، ۸۰٪ هنگام تحویل.', aOn: 'دیدن آفر ←', aOff: 'دیدن خانه‌های با طرح ۲۰/۸۰ ←' },
+};
+const BOXCSS = '.ob{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;border:1px solid rgba(255,255,255,.28);background:#000;color:#fff;text-decoration:none;padding:14px 18px;margin:18px 0 22px;max-width:680px}.ob:hover{border-color:#fff}.ob,.ob .t,.ob .a{color:#fff!important;text-decoration:none!important}.ob .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)!important;flex-basis:100%}html[lang=fa] .ob .k{letter-spacing:0;font-size:12.5px}.ob .t{flex:1;min-width:220px;font-size:15px;line-height:1.6}.ob .a{font-weight:600;white-space:nowrap;border-bottom:1px solid #fff}';
+const BOX_PAGES = [
+  ['guides/property-investor-residence', 'toc'], ['guides/buying-off-plan-dubai', 'toc'], ['guides/dubai-property-purchase-costs', 'toc'],
+  ['areas/jvc', 'btns'], ['areas/dubai-south', 'btns'], ['areas/dubai-hills-estate', 'btns'],
+];
+for (const l of LANGS) {
+  const b = BOX[l], href = `${PFX[l]}/launches/${d.slug}/`, dir = l === 'en' ? '' : `${l}/`, end = JSON.stringify(d.offerEnd);
+  const html = `<style>${BOXCSS}</style><a class="ob" href="${href}" data-offer-box><span class="k">${ENDED ? b.kOff : b.kOn}</span><span class="t">${b.t}</span><span class="a">${ENDED ? b.aOff : b.aOn}</span></a>`
+    + (ENDED ? '' : `<script>if(Date.now()>Date.parse(${end})){var o=document.querySelector('[data-offer-box]');o.querySelector('.k').textContent=${JSON.stringify(b.kOff)};o.querySelector('.a').textContent=${JSON.stringify(b.aOff)}}</script>`);
+  for (const [pg, cls] of BOX_PAGES) {
+    const f = `${dir}${pg}/index.html`;
+    if (!fs.existsSync(path.join(ROOT, f))) { console.warn(`[offers] box skipped, missing ${f}`); continue; }
+    inject(f, 'box', h => { const i = h.indexOf(`<div class="${cls}">`); return i; }, html);
+  }
+}
 console.log(`[offers] ${d.slug}: en, fa ${PREVIEW ? '(PREVIEW, noindex, form sends nothing)' : 'published'}${ENDED ? ', offer ended' : ''}`);
