@@ -2,7 +2,7 @@
  "slug": "gross-vs-net-rental-yield",
  "image": "/business-bay.jpg",
  "published": "2026-12-20",
- "reviewed": "2026-12-21",
+ "reviewed": "2026-12-29",
  "sources": [
   {
    "name": {
@@ -31,6 +31,34 @@
     "ar": "تسجيل عقد بيع عقار: 4% من قيمة العقد، تُقسم مناصفة بين البائع والمشتري ما لم يُتفق على غير ذلك"
    },
    "checked": "2026-12-20"
+  },
+  {
+   "name": {
+    "en": "Service charges in Dubai, 2026 (DLD Service Charge Index figures, as reported)",
+    "fa": "شارژ ساختمان در دبی ۲۰۲۶ (ارقام شاخص شارژ DLD طبق گزارش)",
+    "ar": "رسوم الخدمات في دبي 2026 (أرقام مؤشر الدائرة كما نُشرت)"
+   },
+   "url": "https://uae-offplan.com/blog/real-estate/dubai-service-charges-2027",
+   "note": {
+    "en": "Citywide residential median AED 15.52 per sq ft; JVC apartments AED 16.49 (secondary source; check the building in DLD’s index)",
+    "fa": "میانه‌ی شهر ۱۵٫۵۲ درهم برای هر فوت؛ آپارتمان‌های جی‌وی‌سی ۱۶٫۴۹ (منبع ثانویه؛ ساختمان را در شاخص DLD چک کنید)",
+    "ar": "الوسيط على مستوى المدينة 15.52 درهماً للقدم؛ شقق القرية 16.49 (مصدر ثانوي؛ تحقق من المبنى في مؤشر الدائرة)"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Area data used in the example",
+    "fa": "داده‌ی منطقه در این مثال",
+    "ar": "بيانات المنطقة في المثال"
+   },
+   "url": "https://dxbpropertyexpert.com/areas/jvc/",
+   "note": {
+    "en": "JVC price per sq ft (Property Monitor, Nov 2026) and median one-bedroom rent (DLD contracts via Property Finder, Nov 2026)",
+    "fa": "قیمت هر فوت جی‌وی‌سی (Property Monitor، نوامبر ۲۰۲۶) و میانه‌ی اجاره‌ی یک‌خوابه (قراردادهای DLD از طریق Property Finder، نوامبر ۲۰۲۶)",
+    "ar": "سعر القدم في القرية (Property Monitor، نوفمبر 2026) ووسيط إيجار غرفة النوم (عقود الدائرة عبر Property Finder، نوفمبر 2026)"
+   },
+   "checked": "2026-12-29"
   }
  ],
  "text": {
@@ -55,6 +83,16 @@
      "id": "example",
      "h": "Worked example (illustrative)",
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">Amount</th></tr></thead><tbody><tr><td>Purchase price</td><td class=\"num\">AED 1,000,000</td></tr><tr><td>DLD registration, buyer’s 2% share</td><td class=\"num\">AED 20,000</td></tr><tr><td>Total invested</td><td class=\"num\">AED 1,020,000</td></tr><tr><td>Annual rent</td><td class=\"num\">AED 80,000</td></tr><tr><td>Gross yield = 80,000 ÷ 1,000,000</td><td class=\"num\">8.0%</td></tr><tr><td>Service charge (800 sq ft × AED 15)</td><td class=\"num\">− AED 12,000</td></tr><tr><td>Maintenance and insurance</td><td class=\"num\">− AED 3,000</td></tr><tr><td>Management (5% of rent)</td><td class=\"num\">− AED 4,000</td></tr><tr><td>One empty month</td><td class=\"num\">− AED 6,667</td></tr><tr><td>Net income</td><td class=\"num\">AED 54,333</td></tr><tr><td>Net yield = 54,333 ÷ 1,020,000</td><td class=\"num\">5.3%</td></tr></tbody></table></div><p class=\"note\">All figures are invented for illustration. Use the real rent, service charge and costs of the unit you are looking at. The area pages show dated rents and gross yields from transaction data.</p>"
+    },
+    {
+     "id": "real",
+     "h": "A real-data example: a one-bedroom in JVC",
+     "html": "<p>The same method with market figures: rent and price per square foot are real Dubai data; the unit size and some costs are assumptions, marked as such.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">Amount</th><th scope=\"col\">Basis</th></tr></thead><tbody><tr><td>Unit size</td><td>750 sq ft</td><td>Assumption, a typical one-bedroom</td></tr><tr><td>Price (750 × AED 1,233)</td><td>AED 924,750</td><td>JVC median price per sq ft, Property Monitor, November 2026</td></tr><tr><td>Annual rent</td><td>AED 67,099</td><td>Median new one-bedroom rent in JVC, DLD contracts via Property Finder, November 2026</td></tr><tr><td><b>Gross yield</b></td><td><b>7.3%</b></td><td>67,099 ÷ 924,750</td></tr><tr><td>Service charge (750 × AED 16.49)</td><td>− AED 12,368</td><td>JVC apartment median in DLD’s Service Charge Index 2026, as reported</td></tr><tr><td>Maintenance and insurance</td><td>− AED 3,000</td><td>Assumption</td></tr><tr><td>Management (5% of rent)</td><td>− AED 3,355</td><td>Assumption</td></tr><tr><td>One empty month</td><td>− AED 5,592</td><td>Assumption</td></tr><tr><td>Net income</td><td>AED 42,785</td><td></td></tr><tr><td>DLD fee, buyer’s 2%</td><td>AED 18,495</td><td>DLD</td></tr><tr><td>Broker 2% + 5% VAT</td><td>AED 19,420</td><td>Typical resale agreement; yours may differ</td></tr><tr><td>Total invested</td><td>AED 962,665</td><td></td></tr><tr><td><b>Net yield</b></td><td><b>4.4%</b></td><td>42,785 ÷ 962,665</td></tr></tbody></table></div><p class=\"note\">Real buildings vary: JVC prices per square foot and service charges differ widely from tower to tower. Use the actual rent, service charge and size of the unit you are considering. Not a forecast.</p>"
+    },
+    {
+     "id": "service",
+     "h": "Service charges: the biggest cost",
+     "html": "<p>Service charges pay for the shared parts of a building or community: security, cleaning, lifts, pools, cooling plant and the reserve fund. They are charged per square foot of your unit each year, from a budget approved by the Real Estate Regulatory Agency (RERA), and published in DLD’s Service Charge Index.</p><ul><li>As reported from the 2026 index, the citywide median for residential buildings was about AED 15.5 per sq ft a year, and JVC apartments about AED 16.5.</li><li>Prime towers and buildings with many facilities usually charge more; villas usually charge less per square foot.</li><li>District cooling capacity charges and master-community fees can come on top in some areas.</li></ul><p>Before you buy, ask for the building’s current approved rate and the last service charge invoice.</p>"
     },
     {
      "id": "use",
@@ -82,7 +120,8 @@
      "Booking, SPA, Oqood and handover",
      "/guides/buying-off-plan-dubai/"
     ]
-   ]
+   ],
+   "answer": "Gross yield is the annual rent divided by the price. Net yield is what is left after service charge, maintenance, management and empty months, divided by the price plus purchase costs. In our JVC example below, a gross yield of about 7.3% becomes a net yield of about 4.4%."
   },
   "fa": {
    "title": "بازده ناخالص و خالص اجاره در دبی، با مثال عددی",
@@ -105,6 +144,16 @@
      "id": "example",
      "h": "مثال عددی (نمونه)",
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">مورد</th><th scope=\"col\">مبلغ</th></tr></thead><tbody><tr><td>قیمت خرید</td><td class=\"num\">AED 1,000,000</td></tr><tr><td>ثبت DLD، سهم ۲٪ خریدار</td><td class=\"num\">AED 20,000</td></tr><tr><td>کل سرمایه</td><td class=\"num\">AED 1,020,000</td></tr><tr><td>اجاره‌ی سالانه</td><td class=\"num\">AED 80,000</td></tr><tr><td>بازده ناخالص = ۸۰٬۰۰۰ ÷ ۱٬۰۰۰٬۰۰۰</td><td class=\"num\">8.0%</td></tr><tr><td>شارژ ساختمان (۸۰۰ فوت × ۱۵ درهم)</td><td class=\"num\">− AED 12,000</td></tr><tr><td>نگهداری و بیمه</td><td class=\"num\">− AED 3,000</td></tr><tr><td>مدیریت (۵٪ اجاره)</td><td class=\"num\">− AED 4,000</td></tr><tr><td>یک ماه خالی</td><td class=\"num\">− AED 6,667</td></tr><tr><td>درآمد خالص</td><td class=\"num\">AED 54,333</td></tr><tr><td>بازده خالص = ۵۴٬۳۳۳ ÷ ۱٬۰۲۰٬۰۰۰</td><td class=\"num\">5.3%</td></tr></tbody></table></div><p class=\"note\">همه‌ی عددها ساختگی و برای توضیح‌اند. اجاره، شارژ و هزینه‌های واقعی واحد مورد نظرتان را استفاده کنید. صفحه‌های مناطق، اجاره و بازده ناخالص تاریخ‌دار از داده‌ی معاملات را نشان می‌دهند.</p>"
+    },
+    {
+     "id": "real",
+     "h": "مثال با داده‌ی واقعی: یک‌خوابه در جی‌وی‌سی",
+     "html": "<p>همان روش با ارقام بازار: اجاره و قیمت هر فوت مربع داده‌ی واقعی دبی‌اند؛ متراژ واحد و بعضی هزینه‌ها فرض‌اند و مشخص شده‌اند.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">مورد</th><th scope=\"col\">مبلغ</th><th scope=\"col\">مبنا</th></tr></thead><tbody><tr><td>متراژ واحد</td><td>۷۵۰ فوت مربع</td><td>فرض، یک‌خوابه‌ی معمول</td></tr><tr><td>قیمت (۷۵۰ × ۱٬۲۳۳ درهم)</td><td>۹۲۴٬۷۵۰ درهم</td><td>میانه‌ی قیمت هر فوت جی‌وی‌سی، Property Monitor، نوامبر ۲۰۲۶</td></tr><tr><td>اجاره‌ی سالانه</td><td>۶۷٬۰۹۹ درهم</td><td>میانه‌ی اجاره‌ی جدید یک‌خوابه در جی‌وی‌سی، قراردادهای DLD از طریق Property Finder، نوامبر ۲۰۲۶</td></tr><tr><td><b>بازده ناخالص</b></td><td><b>۷٫۳٪</b></td><td>۶۷٬۰۹۹ ÷ ۹۲۴٬۷۵۰</td></tr><tr><td>شارژ ساختمان (۷۵۰ × ۱۶٫۴۹ درهم)</td><td>− ۱۲٬۳۶۸ درهم</td><td>میانه‌ی آپارتمان‌های جی‌وی‌سی در شاخص شارژ ساختمان DLD ۲۰۲۶، طبق گزارش منتشرشده</td></tr><tr><td>تعمیرات و بیمه</td><td>− ۳٬۰۰۰ درهم</td><td>فرض</td></tr><tr><td>مدیریت (۵٪ اجاره)</td><td>− ۳٬۳۵۵ درهم</td><td>فرض</td></tr><tr><td>یک ماه خالی</td><td>− ۵٬۵۹۲ درهم</td><td>فرض</td></tr><tr><td>درآمد خالص</td><td>۴۲٬۷۸۵ درهم</td><td></td></tr><tr><td>هزینه‌ی DLD، سهم ۲٪ خریدار</td><td>۱۸٬۴۹۵ درهم</td><td>DLD</td></tr><tr><td>کمیسیون ۲٪ + ۵٪ مالیات بر ارزش افزوده</td><td>۱۹٬۴۲۰ درهم</td><td>قرارداد معمول فروش مجدد؛ مال شما ممکن است فرق کند</td></tr><tr><td>کل سرمایه</td><td>۹۶۲٬۶۶۵ درهم</td><td></td></tr><tr><td><b>بازده خالص</b></td><td><b>۴٫۴٪</b></td><td>۴۲٬۷۸۵ ÷ ۹۶۲٬۶۶۵</td></tr></tbody></table></div><p class=\"note\">ساختمان‌های واقعی فرق دارند: قیمت هر فوت و شارژ ساختمان در جی‌وی‌سی از برجی به برج دیگر خیلی متفاوت است. اجاره، شارژ و متراژ واقعی همان واحدی را که می‌خواهید بخرید به کار ببرید. این پیش‌بینی نیست.</p>"
+    },
+    {
+     "id": "service",
+     "h": "شارژ ساختمان: بزرگ‌ترین هزینه",
+     "html": "<p>شارژ ساختمان هزینه‌ی بخش‌های مشترک ساختمان یا مجموعه است: نگهبانی، نظافت، آسانسور، استخر، سیستم سرمایش و صندوق ذخیره. سالانه برای هر فوت مربع واحد شما گرفته می‌شود، از بودجه‌ای که سازمان تنظیم مقررات املاک (RERA) تأیید کرده، و در شاخص شارژ ساختمان DLD منتشر می‌شود.</p><ul><li>طبق گزارش‌های منتشرشده از شاخص ۲۰۲۶، میانه‌ی کل شهر برای ساختمان‌های مسکونی حدود ۱۵٫۵ درهم برای هر فوت در سال و برای آپارتمان‌های جی‌وی‌سی حدود ۱۶٫۵ درهم بود.</li><li>برج‌های لوکس و ساختمان‌های پرامکانات معمولاً بیشتر می‌گیرند؛ ویلاها معمولاً برای هر فوت کمتر.</li><li>در بعضی مناطق، هزینه‌ی ظرفیت سرمایش مرکزی و شارژ مجموعه‌ی اصلی هم اضافه می‌شود.</li></ul><p>پیش از خرید، نرخ مصوب فعلی ساختمان و آخرین صورت‌حساب شارژ را بخواهید.</p>"
     },
     {
      "id": "use",
@@ -132,7 +181,8 @@
      "رزرو، SPA، اوقود و تحویل",
      "/guides/buying-off-plan-dubai/"
     ]
-   ]
+   ],
+   "answer": "بازده ناخالص یعنی اجاره‌ی سالانه تقسیم بر قیمت. بازده خالص یعنی آنچه بعد از شارژ ساختمان، تعمیرات، مدیریت و ماه‌های خالی می‌ماند، تقسیم بر قیمت به‌اضافه‌ی هزینه‌های خرید. در مثال جی‌وی‌سی پایین، بازده ناخالص حدود ۷٫۳٪ به بازده خالص حدود ۴٫۴٪ می‌رسد."
   },
   "ar": {
    "title": "العائد الإيجاري الإجمالي والصافي في دبي، مع مثال محسوب",
@@ -155,6 +205,16 @@
      "id": "example",
      "h": "مثال محسوب (توضيحي)",
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">البند</th><th scope=\"col\">المبلغ</th></tr></thead><tbody><tr><td>سعر الشراء</td><td class=\"num\">AED 1,000,000</td></tr><tr><td>تسجيل الدائرة، حصة المشتري 2%</td><td class=\"num\">AED 20,000</td></tr><tr><td>إجمالي الاستثمار</td><td class=\"num\">AED 1,020,000</td></tr><tr><td>الإيجار السنوي</td><td class=\"num\">AED 80,000</td></tr><tr><td>العائد الإجمالي = 80,000 ÷ 1,000,000</td><td class=\"num\">8.0%</td></tr><tr><td>رسوم الخدمات (800 قدم × 15 درهماً)</td><td class=\"num\">− AED 12,000</td></tr><tr><td>الصيانة والتأمين</td><td class=\"num\">− AED 3,000</td></tr><tr><td>الإدارة (5% من الإيجار)</td><td class=\"num\">− AED 4,000</td></tr><tr><td>شهر شغور واحد</td><td class=\"num\">− AED 6,667</td></tr><tr><td>صافي الدخل</td><td class=\"num\">AED 54,333</td></tr><tr><td>العائد الصافي = 54,333 ÷ 1,020,000</td><td class=\"num\">5.3%</td></tr></tbody></table></div><p class=\"note\">كل الأرقام مختلقة للتوضيح. استخدم الإيجار ورسوم الخدمات والتكاليف الفعلية للوحدة التي تدرسها. تعرض صفحات المناطق إيجارات وعوائد إجمالية مؤرخة من بيانات الصفقات.</p>"
+    },
+    {
+     "id": "real",
+     "h": "مثال ببيانات حقيقية: شقة غرفة نوم في قرية جميرا الدائرية",
+     "html": "<p>الطريقة نفسها بأرقام السوق: الإيجار وسعر القدم المربعة بيانات حقيقية من دبي؛ مساحة الوحدة وبعض التكاليف افتراضات موضحة.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">البند</th><th scope=\"col\">المبلغ</th><th scope=\"col\">الأساس</th></tr></thead><tbody><tr><td>مساحة الوحدة</td><td>750 قدماً مربعة</td><td>افتراض، شقة غرفة نوم نموذجية</td></tr><tr><td>السعر (750 × 1,233 درهماً)</td><td>924,750 درهماً</td><td>وسيط سعر القدم في قرية جميرا الدائرية، Property Monitor، نوفمبر 2026</td></tr><tr><td>الإيجار السنوي</td><td>67,099 درهماً</td><td>وسيط الإيجار الجديد لغرفة نوم في القرية، عقود الدائرة عبر Property Finder، نوفمبر 2026</td></tr><tr><td><b>العائد الإجمالي</b></td><td><b>7.3%</b></td><td>67,099 ÷ 924,750</td></tr><tr><td>رسوم الخدمات (750 × 16.49 درهماً)</td><td>− 12,368 درهماً</td><td>وسيط الشقق في القرية بمؤشر رسوم الخدمات لدى الدائرة 2026، وفق ما نُشر</td></tr><tr><td>الصيانة والتأمين</td><td>− 3,000 درهم</td><td>افتراض</td></tr><tr><td>الإدارة (5% من الإيجار)</td><td>− 3,355 درهماً</td><td>افتراض</td></tr><tr><td>شهر شاغر واحد</td><td>− 5,592 درهماً</td><td>افتراض</td></tr><tr><td>صافي الدخل</td><td>42,785 درهماً</td><td></td></tr><tr><td>رسوم الدائرة، حصة المشتري 2%</td><td>18,495 درهماً</td><td>الدائرة</td></tr><tr><td>عمولة الوسيط 2% + 5% ضريبة القيمة المضافة</td><td>19,420 درهماً</td><td>اتفاق إعادة بيع معتاد؛ قد يختلف اتفاقك</td></tr><tr><td>إجمالي الاستثمار</td><td>962,665 درهماً</td><td></td></tr><tr><td><b>العائد الصافي</b></td><td><b>4.4%</b></td><td>42,785 ÷ 962,665</td></tr></tbody></table></div><p class=\"note\">المباني الفعلية تختلف: أسعار القدم ورسوم الخدمات في القرية تتفاوت كثيراً بين برج وآخر. استخدم الإيجار ورسوم الخدمات والمساحة الفعلية للوحدة التي تدرسها. ليس توقعاً.</p>"
+    },
+    {
+     "id": "service",
+     "h": "رسوم الخدمات: أكبر تكلفة",
+     "html": "<p>تغطي رسوم الخدمات الأجزاء المشتركة في المبنى أو المجمع: الأمن والنظافة والمصاعد والمسابح ومحطة التبريد والصندوق الاحتياطي. تُحتسب سنوياً لكل قدم مربعة من وحدتك وفق ميزانية تعتمدها مؤسسة التنظيم العقاري (ريرا)، وتُنشر في مؤشر رسوم الخدمات لدى الدائرة.</p><ul><li>وفق ما نُشر من مؤشر 2026، كان الوسيط على مستوى المدينة للمباني السكنية نحو 15.5 درهماً للقدم سنوياً، ولشقق قرية جميرا الدائرية نحو 16.5 درهماً.</li><li>الأبراج الفاخرة والمباني كثيرة المرافق تتقاضى عادة أكثر؛ والفلل عادة أقل للقدم.</li><li>قد تُضاف في بعض المناطق رسوم سعة التبريد المركزي ورسوم المجمع الرئيسي.</li></ul><p>قبل الشراء، اطلب السعر المعتمد الحالي للمبنى وآخر فاتورة رسوم خدمات.</p>"
     },
     {
      "id": "use",
@@ -182,7 +242,8 @@
      "الحجز واتفاقية البيع وأوقود والتسليم",
      "/guides/buying-off-plan-dubai/"
     ]
-   ]
+   ],
+   "answer": "العائد الإجمالي هو الإيجار السنوي مقسوماً على السعر. أما العائد الصافي فهو ما يتبقى بعد رسوم الخدمات والصيانة والإدارة والأشهر الشاغرة، مقسوماً على السعر مضافاً إليه تكاليف الشراء. في مثال قرية جميرا الدائرية أدناه يصبح عائد إجمالي يقارب 7.3% عائداً صافياً يقارب 4.4%."
   }
  },
  "crumb": "#guide"

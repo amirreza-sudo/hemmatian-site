@@ -1,0 +1,363 @@
+{
+ "slug": "dubai-property-investment-guide",
+ "image": "/img/areas/downtown-dubai-hq.webp",
+ "published": "2026-12-29",
+ "reviewed": "2026-12-29",
+ "sources": [
+  {
+   "name": {
+    "en": "Dubai Land Department — Annual Data Review 2025",
+    "fa": "اداره‌ی اراضی دبی — گزارش سالانه‌ی داده‌ها ۲۰۲۵",
+    "ar": "دائرة الأراضي والأملاك — المراجعة السنوية للبيانات 2025"
+   },
+   "url": "https://dubailand.gov.ae/en/open-data/research/dubai-real-estate-market-annual-data-review-2025",
+   "note": {
+    "en": "270,328 transactions worth AED 917bn in 2025, up 20%",
+    "fa": "۲۷۰٬۳۲۸ معامله به ارزش ۹۱۷ میلیارد درهم در ۲۰۲۵، ۲۰٪ رشد",
+    "ar": "270,328 تصرفاً بقيمة 917 مليار درهم في 2025، بنمو 20%"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Emirates 24|7 — DLD data, January–October 2026",
+    "fa": "Emirates 24|7 — داده‌های DLD، ژانویه تا اکتبر ۲۰۲۶",
+    "ar": "الإمارات 24|7 — بيانات الدائرة، يناير–أكتوبر 2026"
+   },
+   "url": "https://www.emirates247.com/business/dubai-real-estate-reaches-dh625-billion-in-10-months-181866-transactions-and-dh412-billion-in-sales/7301",
+   "note": {
+    "en": "181,866 transactions worth AED 624.8bn",
+    "fa": "۱۸۱٬۸۶۶ معامله به ارزش ۶۲۴٫۸ میلیارد درهم",
+    "ar": "181,866 تصرفاً بقيمة 624.8 مليار درهم"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Emirates 24|7 — DLD data, first half of 2026",
+    "fa": "Emirates 24|7 — داده‌های DLD، نیمه‌ی اول ۲۰۲۶",
+    "ar": "الإمارات 24|7 — بيانات الدائرة، النصف الأول 2026"
+   },
+   "url": "https://www.emirates247.com/business/dubai-property-transactions-reach-aed4199-billion-in-first-half-of-2026/3800",
+   "note": {
+    "en": "Ready sales AED 146.69bn (27,160); off-plan AED 139.75bn (58,840)",
+    "fa": "فروش آماده ۱۴۶٫۶۹ میلیارد (۲۷٬۱۶۰)؛ پیش‌فروش ۱۳۹٫۷۵ میلیارد (۵۸٬۸۴۰)",
+    "ar": "مبيعات الجاهز 146.69 مليار (27,160)؛ الخارطة 139.75 مليار (58,840)"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Gulf News — Dubai population November 2026",
+    "fa": "Gulf News — جمعیت دبی نوامبر ۲۰۲۶",
+    "ar": "جلف نيوز — سكان دبي نوفمبر 2026"
+   },
+   "url": "https://gulfnews.com/uae/dubai-population-nears-485-million-after-adding-nearly-267000-residents-in-2026-1.500767766",
+   "note": {
+    "en": "4,847,096 at the end of November 2026, up from 4,580,300 at the end of 2025 (Dubai Data and Statistics Establishment); +332,100 in 2025",
+    "fa": "۴٬۸۴۷٬۰۹۶ نفر در پایان نوامبر ۲۰۲۶، از ۴٬۵۸۰٬۳۰۰ در پایان ۲۰۲۵؛ ۳۳۲٬۱۰۰ نفر افزایش در ۲۰۲۵",
+    "ar": "4,847,096 نسمة نهاية نوفمبر 2026 مقابل 4,580,300 نهاية 2025؛ زيادة 332,100 في 2025"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Khaleej Times — Cushman & Wakefield Core H1 2026",
+    "fa": "خلیج تایمز — گزارش Cushman & Wakefield Core نیمه‌ی اول ۲۰۲۶",
+    "ar": "خليج تايمز — تقرير Cushman & Wakefield Core للنصف الأول 2026"
+   },
+   "url": "https://www.khaleejtimes.com/business/dubai-set-for-highest-annual-home-deliveries-since-2008-as-new-launches-slow",
+   "note": {
+    "en": "About 55,600 handovers expected in 2026; 60,000+ in 2027",
+    "fa": "حدود ۵۵٬۶۰۰ تحویل در ۲۰۲۶؛ بیش از ۶۰ هزار در ۲۰۲۷",
+    "ar": "نحو 55,600 تسليم متوقع في 2026؛ أكثر من 60 ألفاً في 2027"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Zawya — developer schedules for 2027–2028",
+    "fa": "Zawya — برنامه‌ی سازنده‌ها برای ۲۰۲۷ و ۲۰۲۸",
+    "ar": "زاوية — جداول المطورين 2027–2028"
+   },
+   "url": "https://www.zawya.com/en/projects/real-estate/dubai-to-stay-leading-global-property-investment-hub-in-2027-3085688",
+   "note": {
+    "en": "121,724 units scheduled for 2027; 457,203 of 546,399 under construction less than 60% built",
+    "fa": "۱۲۱٬۷۲۴ واحد برای ۲۰۲۷؛ ۴۵۷٬۲۰۳ از ۵۴۶٬۳۹۹ واحد در حال ساخت زیر ۶۰٪",
+    "ar": "121,724 وحدة لعام 2027؛ 457,203 من 546,399 قيد الإنشاء بأقل من 60%"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Emirates 24|7 — ValuStrat housing stock",
+    "fa": "Emirates 24|7 — موجودی مسکن ValuStrat",
+    "ar": "الإمارات 24|7 — المخزون السكني ValuStrat"
+   },
+   "url": "https://www.emirates247.com/business/dubai-residential-stock-nears-one-million-homes-as-real-estate-market-enters-new-growth-phase/4743",
+   "note": {
+    "en": "About 977,000 homes in mid-2026",
+    "fa": "حدود ۹۷۷ هزار واحد در میانه‌ی ۲۰۲۶",
+    "ar": "نحو 977 ألف وحدة منتصف 2026"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "The National — population during the 2026 regional conflict",
+    "fa": "The National — جمعیت در زمان درگیری منطقه‌ای ۲۰۲۶",
+    "ar": "ذا ناشيونال — السكان خلال النزاع الإقليمي 2026"
+   },
+   "url": "https://thenationalnews.com/news/2026/08/04/dubai-population-rebounds-after-dropping-by-61000-at-height-of-iran-war",
+   "note": {
+    "en": "Population fell by about 61,000 at the height of the conflict, then rebounded",
+    "fa": "جمعیت در اوج درگیری حدود ۶۱ هزار نفر کم شد و بعد برگشت",
+    "ar": "انخفض السكان نحو 61 ألفاً في ذروة النزاع ثم تعافوا"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Cushman & Wakefield Core — H1 2026 Dubai market update",
+    "fa": "Cushman & Wakefield Core — گزارش میانه‌ی ۲۰۲۶ دبی",
+    "ar": "Cushman & Wakefield Core — تحديث سوق دبي للنصف الأول 2026"
+   },
+   "url": "https://www.cushwake.ae/en/news/dubai-property-market-enters-more-balanced-phase-as-buyers-and-tenants-gain-ground",
+   "note": {
+    "en": "Residential prices fell 4% and rents 6% quarter on quarter in Q2 2026",
+    "fa": "قیمت مسکونی ۴٪ و اجاره ۶٪ در فصل دوم ۲۰۲۶ نسبت به فصل قبل کم شد",
+    "ar": "تراجعت الأسعار السكنية 4% والإيجارات 6% على أساس ربعي في الربع الثاني 2026"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Khaleej Times — homes under construction by district",
+    "fa": "خلیج تایمز — واحدهای در حال ساخت به تفکیک منطقه",
+    "ar": "خليج تايمز — الوحدات قيد الإنشاء حسب المنطقة"
+   },
+   "url": "https://www.khaleejtimes.com/business/property/will-dubai-housing-market-see-an-oversupply-in-2026",
+   "note": {
+    "en": "Nearly 45% of under-construction stock is in JVC/JVT, Dubai South, MBR City, Business Bay and Dubailand Residence Complex",
+    "fa": "حدود ۴۵٪ واحدهای در حال ساخت در جی‌وی‌سی/جی‌وی‌تی، دبی ساوث، شهر محمد بن راشد، بیزینس بی و دبی‌لند رزیدنس کامپلکس است",
+    "ar": "نحو 45% من الوحدات قيد الإنشاء في القرية والمثلث ودبي الجنوب ومدينة محمد بن راشد والخليج التجاري ومجمع دبي لاند السكني"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "UAE Government portal — Taxation",
+    "fa": "پورتال دولت امارات — مالیات",
+    "ar": "البوابة الرسمية لحكومة الإمارات — الضرائب"
+   },
+   "url": "https://u.ae/information-and-services/finance-and-investment/taxation",
+   "note": {
+    "en": "No personal income tax in the UAE",
+    "fa": "امارات مالیات بر درآمد شخصی ندارد",
+    "ar": "لا ضريبة دخل شخصية في الإمارات"
+   },
+   "checked": "2026-12-29"
+  }
+ ],
+ "text": {
+  "en": {
+   "title": "Dubai Property Investment Guide 2027: Areas, Yields & Risks",
+   "desc": "Is buying property in Dubai a good investment? 2027 guide with DLD data, real deals, the best areas by yield, future supply and the main risks.",
+   "h1": "Is buying property in Dubai a good investment? A 2027 guide",
+   "short": "Dubai property investment guide",
+   "intro": "This guide brings together official market data, recent registered sales and the figures from our area pages, so you can judge Dubai as an investment on numbers rather than promises.",
+   "answer": "For many foreign buyers it can be: freehold ownership is open to all nationalities, the UAE has no personal income tax, and established areas show gross rental yields of about 5–7.5%. The trade-offs are high purchase costs, a record supply pipeline in 2026–2027 and big differences between areas and projects.",
+   "sections": [
+    {
+     "id": "market",
+     "h": "The market in numbers",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Indicator</th><th scope=\"col\">Figure</th></tr></thead><tbody><tr><td>Real estate transactions, 2025</td><td>270,328, worth AED 917 billion (+20% on 2024) <small>DLD Annual Data Review 2025</small></td></tr><tr><td>Transactions, January–October 2026</td><td>181,866, worth about AED 625 billion <small>DLD data</small></td></tr><tr><td>Sales, first half of 2026</td><td>Ready homes AED 146.7bn (27,160 deals); off-plan AED 139.8bn (58,840 deals) <small>DLD data</small></td></tr><tr><td>Population</td><td>4.58 million at the end of 2025; 4.85 million at the end of November 2026 <small>Dubai Data and Statistics Establishment</small></td></tr></tbody></table></div><p>Demand has two engines: a population adding roughly 270,000–330,000 people a year, and steady buying of new projects: in the first half of 2026, off-plan deals outnumbered ready ones by more than two to one.</p>"
+    },
+    {
+     "id": "areas",
+     "h": "Where to invest: the main areas compared",
+     "html": "<p>Higher yields are in mid-market apartment areas; prime areas yield less but have often grown faster in value. Each name opens the full area guide.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">Area</th><th scope=\"col\">Gross yield</th><th scope=\"col\">AED / sq ft</th><th scope=\"col\">3-year growth</th><th scope=\"col\">Median sale price</th></tr></thead><tbody><tr><td><a href=\"/areas/jvc/\">JVC</a></td><td>7.5%</td><td>1,233</td><td>+31.4%</td><td>AED 1.03M</td></tr><tr><td><a href=\"/areas/jumeirah-lake-towers/\">JLT</a></td><td>7.0%</td><td>1,396</td><td>+25.1%</td><td>AED 1.50M</td></tr><tr><td><a href=\"/areas/meydan/\">Meydan</a></td><td>7.0%</td><td>1,914</td><td>+20.0%</td><td>AED 1.19M</td></tr><tr><td><a href=\"/areas/damac-hills/\">DAMAC Hills</a></td><td>6.9%</td><td>1,363</td><td>+10.6%</td><td>AED 1.27M</td></tr><tr><td><a href=\"/areas/business-bay/\">Business Bay</a></td><td>6.4%</td><td>1,874</td><td>+17.9%</td><td>AED 2.00M</td></tr><tr><td><a href=\"/areas/dubai-south/\">Dubai South</a></td><td>6.2%</td><td>1,097</td><td>+30.8%</td><td>AED 857K</td></tr><tr><td><a href=\"/areas/dubai-marina/\">Dubai Marina</a></td><td>5.9%</td><td>1,759</td><td>+23.3%</td><td>AED 2.03M</td></tr><tr><td><a href=\"/areas/dubai-hills-estate/\">Dubai Hills Estate</a></td><td>5.9%</td><td>2,212</td><td>+11.2%</td><td>AED 2.48M</td></tr><tr><td><a href=\"/areas/dubai-creek-harbour/\">Dubai Creek Harbour</a></td><td>5.5%</td><td>2,387</td><td>+12.4%</td><td>AED 2.71M</td></tr><tr><td><a href=\"/areas/downtown-dubai/\">Downtown Dubai</a></td><td>5.4%</td><td>2,419</td><td>+15.5%</td><td>AED 3.12M</td></tr><tr><td><a href=\"/areas/palm-jumeirah/\">Palm Jumeirah</a></td><td>5.0%</td><td>2,847</td><td>+29.0%</td><td>AED 5.85M</td></tr></tbody></table></div><p class=\"note\">Figures from each area page: Property Monitor (November 2026) or DLD transactions via Property Finder, last 12 months to December 2026.</p>"
+    },
+    {
+     "id": "deals",
+     "h": "Real deals: what different budgets bought",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Budget</th><th scope=\"col\">Registered sales, mid to late 2026</th></tr></thead><tbody><tr><td>Under AED 1M</td><td>Studios and one-bedrooms in DAMAC Hills (Carson, Golf Vita) from about AED 0.45M; off-plan studios in Damac District from about AED 0.70M</td></tr><tr><td>AED 1–2M</td><td>One- and two-bedrooms in JLT (New Dubai Gate 1, Lakeside Residence) from about AED 0.60M; ready units on Palm Jumeirah (Seven Palm) from about AED 1.1M</td></tr><tr><td>AED 2–3M</td><td>Dubai Hills apartments: Golf Residences averaged about AED 2.39M with a gross yield near 7.0%; Park Heights about AED 2.94M at 6.2%</td></tr><tr><td>AED 5M and above</td><td>Villas in Dubai Hills (Maple averaged about AED 5.3M); off-plan units in Palm Beach Towers 2 on Palm Jumeirah from about AED 3.0M</td></tr></tbody></table></div><p>Prices are ranges or averages of sales registered with the Dubai Land Department (via Property Finder; Dubai Hills figures cover 12 months); see each area page for the period; the exact unit, floor and view change the price. A budget of AED 2M or more can also make you eligible to apply for the Golden Visa (see the <a href=\"/guides/property-investor-residence/\">residency guide</a>).</p>"
+    },
+    {
+     "id": "supply",
+     "h": "Future supply",
+     "html": "<p>About 55,600 homes were expected to be handed over in 2026, the most since 2008, and about 60,000 are scheduled for 2027 (Cushman &amp; Wakefield Core). Developer schedules list far more, 121,724 units for 2027, but most projects under construction are less than 60% built, so actual deliveries usually arrive later and more gradually. Dubai’s housing stock was about 977,000 units in mid-2026 (ValuStrat).</p><p>New supply is concentrated: JVC/JVT, Dubai South, MBR City, Business Bay and Dubailand Residence Complex hold nearly half of the homes under construction, so rents there are more exposed to new competition.</p>"
+    },
+    {
+     "id": "risks",
+     "h": "The risks to weigh",
+     "html": "<ul><li><b>Supply in some areas:</b> where many towers hand over at once, rents and resale prices can soften; after strong gains, prices and rents eased in parts of the market in mid-2026.</li><li><b>Off-plan delivery:</b> handover dates can slip; check the escrow account and construction progress (see the <a href=\"/guides/buying-off-plan-dubai/\">off-plan guide</a>).</li><li><b>Costs:</b> the 4% DLD fee, agency fees and service charges reduce your real return (see <a href=\"/guides/dubai-property-purchase-costs/\">purchase costs</a> and <a href=\"/guides/gross-vs-net-rental-yield/\">net yield</a>).</li><li><b>Liquidity:</b> selling takes time and costs money, so plan to hold for several years.</li><li><b>Regional events:</b> Dubai’s population fell by about 61,000 at the height of the 2026 regional conflict and then recovered.</li><li><b>Your home country:</b> rental income and gains may be taxed where you live.</li></ul>"
+    },
+    {
+     "id": "foreigners",
+     "h": "Buying as a foreigner",
+     "html": "<ol><li>Choose a freehold area: all the areas above are open to every nationality.</li><li>Decide ready or off-plan: ready earns rent from day one; off-plan spreads payments (see the <a href=\"/guides/buying-ready-property-dubai/\">ready</a> and <a href=\"/guides/buying-off-plan-dubai/\">off-plan</a> guides).</li><li>Budget for costs on top of the price, then check the yield after costs.</li><li>Register the purchase with the Dubai Land Department: a title deed for ready property, Oqood for off-plan.</li></ol>"
+    },
+    {
+     "id": "faq",
+     "h": "Common questions",
+     "html": "<h3>Is buying property in Dubai a good investment?</h3><p>It can be, if the area and project fit your goal: mid-market apartments for rental income, prime areas for long-term value. Compare the yield after costs and the supply coming to that area.</p><h3>What is the best area to invest in Dubai?</h3><p>For rental yield, JVC, JLT and Meydan were around 7–7.5% gross; for value growth, Palm Jumeirah, JVC and Dubai South rose about 29–31% in three years. There is no single best area: it depends on budget and goal.</p><h3>Can foreigners buy property in Dubai?</h3><p>Yes, in designated freehold areas, in their own name, registered with the Dubai Land Department.</p><h3>Will Dubai property prices fall in 2027?</h3><p>Nobody can promise either way. Supply is rising, which can slow prices in areas with many handovers, while population growth continues. We show the data and the risks; we do not forecast prices.</p>"
+    }
+   ],
+   "ctaH": "Get a plan for your budget",
+   "ctaP": "Send your budget and goal; AmirReza replies personally with the areas and projects that fit.",
+   "ctaBtn": "Free consultation",
+   "waText": "Hello AmirReza, I read your Dubai investment guide and would like advice for my budget.",
+   "related": [
+    [
+     "Residency through property",
+     "Golden Visa and Taskeen",
+     "/guides/property-investor-residence/"
+    ],
+    [
+     "Buying off-plan",
+     "Escrow, Oqood, instalments",
+     "/guides/buying-off-plan-dubai/"
+    ],
+    [
+     "Gross vs net rental yield",
+     "What you really earn",
+     "/guides/gross-vs-net-rental-yield/"
+    ]
+   ]
+  },
+  "fa": {
+   "title": "راهنمای سرمایه‌گذاری در املاک دبی ۲۰۲۷: مناطق، بازده و ریسک‌ها",
+   "desc": "آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟ راهنمای ۲۰۲۷ با داده‌های DLD، معاملات واقعی، بهترین مناطق از نظر بازده، عرضه‌ی آینده و ریسک‌ها.",
+   "h1": "آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟ راهنمای ۲۰۲۷",
+   "short": "راهنمای سرمایه‌گذاری در املاک دبی",
+   "intro": "این راهنما داده‌های رسمی بازار، معاملات ثبت‌شده‌ی اخیر و ارقام صفحه‌های مناطق ما را کنار هم می‌گذارد تا دبی را با عدد بسنجید، نه با وعده.",
+   "answer": "برای خیلی از خریداران خارجی می‌تواند باشد: مالکیت آزاد (فری‌هولد) برای همه‌ی ملیت‌ها باز است، امارات مالیات بر درآمد شخصی ندارد و مناطق جاافتاده بازده ناخالص اجاره‌ی حدود ۵ تا ۷٫۵٪ دارند. در مقابل، هزینه‌های خرید بالاست، عرضه در ۲۰۲۶ و ۲۰۲۷ رکورد می‌زند و تفاوت مناطق و پروژه‌ها زیاد است.",
+   "sections": [
+    {
+     "id": "market",
+     "h": "بازار به زبان عدد",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">شاخص</th><th scope=\"col\">رقم</th></tr></thead><tbody><tr><td>معاملات املاک، ۲۰۲۵</td><td>۲۷۰٬۳۲۸ معامله به ارزش ۹۱۷ میلیارد درهم (۲۰٪ بیشتر از ۲۰۲۴) <small>گزارش سالانه‌ی اداره‌ی اراضی دبی ۲۰۲۵</small></td></tr><tr><td>معاملات، ژانویه تا اکتبر ۲۰۲۶</td><td>۱۸۱٬۸۶۶ معامله به ارزش حدود ۶۲۵ میلیارد درهم <small>داده‌های اداره‌ی اراضی دبی</small></td></tr><tr><td>فروش، نیمه‌ی اول ۲۰۲۶</td><td>ملک آماده ۱۴۶٫۷ میلیارد درهم (۲۷٬۱۶۰ معامله)؛ پیش‌فروش ۱۳۹٫۸ میلیارد درهم (۵۸٬۸۴۰ معامله) <small>داده‌های اداره‌ی اراضی دبی</small></td></tr><tr><td>جمعیت</td><td>۴٫۵۸ میلیون در پایان ۲۰۲۵؛ ۴٫۸۵ میلیون در پایان نوامبر ۲۰۲۶ <small>مؤسسه‌ی داده و آمار دبی</small></td></tr></tbody></table></div><p>تقاضا دو موتور دارد: جمعیتی که سالانه حدود ۲۷۰ تا ۳۳۰ هزار نفر بزرگ‌تر می‌شود، و خرید مداوم پروژه‌های جدید: در نیمه‌ی اول ۲۰۲۶ تعداد معاملات پیش‌فروش بیش از دو برابر معاملات آماده بود.</p>"
+    },
+    {
+     "id": "areas",
+     "h": "کجا سرمایه‌گذاری کنیم: مقایسه‌ی مناطق اصلی",
+     "html": "<p>بازده بالاتر در مناطق آپارتمانی متوسط است؛ مناطق لوکس بازده کمتری دارند ولی اغلب ارزششان سریع‌تر رشد کرده. روی اسم هر منطقه بزنید تا راهنمای کاملش باز شود.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">منطقه</th><th scope=\"col\">بازده ناخالص</th><th scope=\"col\">درهم / فوت</th><th scope=\"col\">رشد ۳ ساله</th><th scope=\"col\">میانه‌ی قیمت فروش</th></tr></thead><tbody><tr><td><a href=\"/areas/jvc/\">جی‌وی‌سی</a></td><td>7.5%</td><td>1,233</td><td>+31.4%</td><td>AED 1.03M</td></tr><tr><td><a href=\"/areas/jumeirah-lake-towers/\">JLT</a></td><td>7.0%</td><td>1,396</td><td>+25.1%</td><td>AED 1.50M</td></tr><tr><td><a href=\"/areas/meydan/\">میدان</a></td><td>7.0%</td><td>1,914</td><td>+20.0%</td><td>AED 1.19M</td></tr><tr><td><a href=\"/areas/damac-hills/\">دامک هیلز</a></td><td>6.9%</td><td>1,363</td><td>+10.6%</td><td>AED 1.27M</td></tr><tr><td><a href=\"/areas/business-bay/\">بیزینس بی</a></td><td>6.4%</td><td>1,874</td><td>+17.9%</td><td>AED 2.00M</td></tr><tr><td><a href=\"/areas/dubai-south/\">دبی ساوث</a></td><td>6.2%</td><td>1,097</td><td>+30.8%</td><td>AED 857K</td></tr><tr><td><a href=\"/areas/dubai-marina/\">دبی مارینا</a></td><td>5.9%</td><td>1,759</td><td>+23.3%</td><td>AED 2.03M</td></tr><tr><td><a href=\"/areas/dubai-hills-estate/\">دبی هیلز</a></td><td>5.9%</td><td>2,212</td><td>+11.2%</td><td>AED 2.48M</td></tr><tr><td><a href=\"/areas/dubai-creek-harbour/\">دبی کریک هاربر</a></td><td>5.5%</td><td>2,387</td><td>+12.4%</td><td>AED 2.71M</td></tr><tr><td><a href=\"/areas/downtown-dubai/\">داون‌تاون دبی</a></td><td>5.4%</td><td>2,419</td><td>+15.5%</td><td>AED 3.12M</td></tr><tr><td><a href=\"/areas/palm-jumeirah/\">پالم جمیرا</a></td><td>5.0%</td><td>2,847</td><td>+29.0%</td><td>AED 5.85M</td></tr></tbody></table></div><p class=\"note\">ارقام از صفحه‌ی هر منطقه: Property Monitor (نوامبر ۲۰۲۶) یا معاملات DLD از طریق Property Finder، ۱۲ ماه تا دسامبر ۲۰۲۶.</p>"
+    },
+    {
+     "id": "deals",
+     "h": "معاملات واقعی: هر بودجه چه خریده",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">بودجه</th><th scope=\"col\">معاملات ثبت‌شده، میانه تا اواخر ۲۰۲۶</th></tr></thead><tbody><tr><td>زیر ۱ میلیون درهم</td><td>استودیو و یک‌خوابه در دامک هیلز (کارسون، گلف ویتا) از حدود ۰٫۴۵ میلیون درهم؛ استودیوی پیش‌فروش در دامک دیستریکت از حدود ۰٫۷۰ میلیون</td></tr><tr><td>۱ تا ۲ میلیون درهم</td><td>یک‌خوابه و دوخوابه در JLT (نیو دبی گیت ۱، لیک‌ساید رزیدنس) از حدود ۰٫۶۰ میلیون؛ واحد آماده در پالم جمیرا (سون پالم) از حدود ۱٫۱ میلیون</td></tr><tr><td>۲ تا ۳ میلیون درهم</td><td>آپارتمان در دبی هیلز: گلف رزیدنسز با میانگین حدود ۲٫۳۹ میلیون و بازده نزدیک ۷٫۰٪؛ پارک هایتس حدود ۲٫۹۴ میلیون با ۶٫۲٪</td></tr><tr><td>۵ میلیون درهم و بیشتر</td><td>ویلا در دبی هیلز (میپل با میانگین حدود ۵٫۳ میلیون)؛ واحدهای پیش‌فروش پالم بیچ تاورز ۲ در پالم جمیرا از حدود ۳٫۰ میلیون</td></tr></tbody></table></div><p>قیمت‌ها بازه یا میانگین معاملات ثبت‌شده در اداره‌ی اراضی دبی‌اند (از طریق Property Finder؛ ارقام دبی هیلز ۱۲ ماهه است)؛ دوره‌ی هر رقم در صفحه‌ی منطقه آمده؛ واحد، طبقه و ویو قیمت را تغییر می‌دهد. بودجه‌ی ۲ میلیون درهم یا بیشتر می‌تواند شما را برای درخواست گلدن ویزا هم واجد شرایط کند (<a href=\"/guides/property-investor-residence/\">راهنمای اقامت</a>).</p>"
+    },
+    {
+     "id": "supply",
+     "h": "عرضه‌ی آینده",
+     "html": "<p>پیش‌بینی می‌شد در ۲۰۲۶ حدود ۵۵٬۶۰۰ واحد تحویل شود، بیشترین از ۲۰۰۸، و حدود ۶۰ هزار واحد برای ۲۰۲۷ برنامه‌ریزی شده (Cushman &amp; Wakefield Core). برنامه‌ی سازنده‌ها خیلی بیشتر است، ۱۲۱٬۷۲۴ واحد برای ۲۰۲۷، ولی بیشتر پروژه‌های در حال ساخت زیر ۶۰٪ پیشرفت دارند، پس تحویل واقعی معمولاً دیرتر و تدریجی‌تر است. موجودی مسکن دبی در میانه‌ی ۲۰۲۶ حدود ۹۷۷ هزار واحد بود (ValuStrat).</p><p>عرضه‌ی جدید متمرکز است: جی‌وی‌سی/جی‌وی‌تی، دبی ساوث، شهر محمد بن راشد، بیزینس بی و دبی‌لند رزیدنس کامپلکس تقریباً نیمی از واحدهای در حال ساخت را دارند، پس اجاره در آن‌ها بیشتر در معرض رقابت جدید است.</p>"
+    },
+    {
+     "id": "risks",
+     "h": "ریسک‌هایی که باید بسنجید",
+     "html": "<ul><li><b>عرضه در بعضی مناطق:</b> جایی که برج‌های زیادی هم‌زمان تحویل می‌شوند، اجاره و قیمت فروش مجدد ممکن است نرم شود؛ بعد از رشد قوی، در میانه‌ی ۲۰۲۶ قیمت و اجاره در بخش‌هایی از بازار کمی پایین آمد.</li><li><b>تحویل پیش‌فروش:</b> تاریخ تحویل ممکن است عقب بیفتد؛ حساب امانی و پیشرفت ساخت را چک کنید (<a href=\"/guides/buying-off-plan-dubai/\">راهنمای پیش‌فروش</a>).</li><li><b>هزینه‌ها:</b> هزینه‌ی ۴٪ DLD، کمیسیون و شارژ ساختمان بازده واقعی را کم می‌کنند (<a href=\"/guides/dubai-property-purchase-costs/\">هزینه‌های خرید</a> و <a href=\"/guides/gross-vs-net-rental-yield/\">بازده خالص</a>).</li><li><b>نقدشوندگی:</b> فروش زمان و هزینه دارد، پس برای نگه‌داشتن چندساله برنامه بریزید.</li><li><b>رویدادهای منطقه:</b> جمعیت دبی در اوج درگیری منطقه‌ای ۲۰۲۶ حدود ۶۱ هزار نفر کم شد و بعد دوباره بالا رفت.</li><li><b>کشور محل اقامت شما:</b> درآمد اجاره و سود ممکن است در کشوری که در آن زندگی می‌کنید مالیات داشته باشد.</li></ul>"
+    },
+    {
+     "id": "foreigners",
+     "h": "خرید به‌عنوان خارجی",
+     "html": "<ol><li>یک منطقه‌ی فری‌هولد انتخاب کنید: همه‌ی مناطق بالا برای همه‌ی ملیت‌ها باز است.</li><li>آماده یا پیش‌فروش را انتخاب کنید: ملک آماده از روز اول اجاره می‌دهد؛ پیش‌فروش پرداخت را تقسیم می‌کند (راهنماهای <a href=\"/guides/buying-ready-property-dubai/\">آماده</a> و <a href=\"/guides/buying-off-plan-dubai/\">پیش‌فروش</a>).</li><li>هزینه‌های جدا از قیمت را در بودجه بیاورید و بازده را بعد از هزینه‌ها حساب کنید.</li><li>خرید را در اداره‌ی اراضی دبی ثبت کنید: سند مالکیت برای ملک آماده، اوقود برای پیش‌فروش.</li></ol>"
+    },
+    {
+     "id": "faq",
+     "h": "سؤال‌های رایج",
+     "html": "<h3>آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟</h3><p>می‌تواند باشد، اگر منطقه و پروژه با هدفتان جور باشد: آپارتمان متوسط برای درآمد اجاره، مناطق لوکس برای ارزش بلندمدت. بازده بعد از هزینه‌ها و عرضه‌ای که به آن منطقه می‌آید را مقایسه کنید.</p><h3>بهترین منطقه برای سرمایه‌گذاری در دبی کجاست؟</h3><p>از نظر بازده اجاره، جی‌وی‌سی، JLT و میدان حدود ۷ تا ۷٫۵٪ ناخالص بوده‌اند؛ از نظر رشد ارزش، پالم جمیرا، جی‌وی‌سی و دبی ساوث در سه سال حدود ۲۹ تا ۳۱٪ رشد کرده‌اند. یک «بهترین منطقه» وجود ندارد: به بودجه و هدف شما بستگی دارد.</p><h3>خارجی‌ها می‌توانند در دبی ملک بخرند؟</h3><p>بله، در مناطق فری‌هولد تعیین‌شده، به نام خودشان و با ثبت در اداره‌ی اراضی دبی.</p><h3>آیا قیمت ملک در دبی در ۲۰۲۷ پایین می‌آید؟</h3><p>هیچ‌کس نمی‌تواند در این باره قول بدهد. عرضه در حال افزایش است که می‌تواند قیمت را در مناطق پرتحویل کند کند، در حالی که رشد جمعیت ادامه دارد. ما داده و ریسک‌ها را نشان می‌دهیم؛ پیش‌بینی قیمت نمی‌کنیم.</p>"
+    }
+   ],
+   "ctaH": "برای بودجه‌تان برنامه بگیرید",
+   "ctaP": "بودجه و هدفتان را بفرستید؛ امیررضا خودش با مناطق و پروژه‌های مناسب جواب می‌دهد.",
+   "ctaBtn": "مشاوره‌ی رایگان",
+   "waText": "سلام امیررضا، راهنمای سرمایه‌گذاری دبی را خواندم و برای بودجه‌ام مشاوره می‌خواهم.",
+   "related": [
+    [
+     "اقامت از طریق ملک",
+     "گلدن ویزا و تسکین",
+     "/guides/property-investor-residence/"
+    ],
+    [
+     "خرید پیش‌فروش",
+     "حساب امانی، اوقود، اقساط",
+     "/guides/buying-off-plan-dubai/"
+    ],
+    [
+     "بازده ناخالص و خالص",
+     "درآمد واقعی شما",
+     "/guides/gross-vs-net-rental-yield/"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "دليل الاستثمار العقاري في دبي 2027: المناطق والعوائد والمخاطر",
+   "desc": "هل شراء عقار في دبي استثمار جيد؟ دليل 2027 ببيانات دائرة الأراضي وصفقات حقيقية وأفضل المناطق عائداً والمعروض القادم وأهم المخاطر.",
+   "h1": "هل شراء عقار في دبي استثمار جيد؟ دليل 2027",
+   "short": "دليل الاستثمار العقاري في دبي",
+   "intro": "يجمع هذا الدليل بيانات السوق الرسمية والصفقات المسجلة حديثاً وأرقام صفحات المناطق لدينا، لتقيّم دبي كاستثمار بالأرقام لا بالوعود.",
+   "answer": "لكثير من المشترين الأجانب قد يكون كذلك: التملك الحر متاح لجميع الجنسيات، ولا ضريبة دخل شخصية في الإمارات، وتسجل المناطق الراسخة عوائد إيجارية إجمالية بين 5 و7.5% تقريباً. في المقابل، تكاليف الشراء مرتفعة، والمعروض قياسي في 2026–2027، والفروق كبيرة بين المناطق والمشاريع.",
+   "sections": [
+    {
+     "id": "market",
+     "h": "السوق بالأرقام",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">المؤشر</th><th scope=\"col\">الرقم</th></tr></thead><tbody><tr><td>التصرفات العقارية، 2025</td><td>270,328 بقيمة 917 مليار درهم (+20% عن 2024) <small>المراجعة السنوية لدائرة الأراضي 2025</small></td></tr><tr><td>التصرفات، يناير–أكتوبر 2026</td><td>181,866 بقيمة تقارب 625 مليار درهم <small>بيانات دائرة الأراضي</small></td></tr><tr><td>المبيعات، النصف الأول 2026</td><td>الجاهز 146.7 مليار درهم (27,160 صفقة)؛ على الخارطة 139.8 مليار درهم (58,840 صفقة) <small>بيانات دائرة الأراضي</small></td></tr><tr><td>السكان</td><td>4.58 مليون نهاية 2025؛ 4.85 مليون نهاية نوفمبر 2026 <small>مؤسسة دبي للبيانات والإحصاء</small></td></tr></tbody></table></div><p>للطلب محركان: سكان يزيدون نحو 270 إلى 330 ألف نسمة سنوياً، وشراء مستمر للمشاريع الجديدة: في النصف الأول من 2026 فاق عدد صفقات الخارطة صفقات الجاهز بأكثر من الضعف.</p>"
+    },
+    {
+     "id": "areas",
+     "h": "أين تستثمر: مقارنة المناطق الرئيسية",
+     "html": "<p>العوائد الأعلى في مناطق الشقق المتوسطة؛ والمناطق الفاخرة عائدها أقل لكن قيمتها نمت غالباً أسرع. اضغط اسم أي منطقة لفتح دليلها الكامل.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">المنطقة</th><th scope=\"col\">العائد الإجمالي</th><th scope=\"col\">درهم / قدم</th><th scope=\"col\">النمو خلال 3 سنوات</th><th scope=\"col\">وسيط سعر البيع</th></tr></thead><tbody><tr><td><a href=\"/areas/jvc/\">قرية جميرا الدائرية</a></td><td>7.5%</td><td>1,233</td><td>+31.4%</td><td>AED 1.03M</td></tr><tr><td><a href=\"/areas/jumeirah-lake-towers/\">أبراج بحيرات جميرا</a></td><td>7.0%</td><td>1,396</td><td>+25.1%</td><td>AED 1.50M</td></tr><tr><td><a href=\"/areas/meydan/\">ميدان</a></td><td>7.0%</td><td>1,914</td><td>+20.0%</td><td>AED 1.19M</td></tr><tr><td><a href=\"/areas/damac-hills/\">داماك هيلز</a></td><td>6.9%</td><td>1,363</td><td>+10.6%</td><td>AED 1.27M</td></tr><tr><td><a href=\"/areas/business-bay/\">الخليج التجاري</a></td><td>6.4%</td><td>1,874</td><td>+17.9%</td><td>AED 2.00M</td></tr><tr><td><a href=\"/areas/dubai-south/\">دبي الجنوب</a></td><td>6.2%</td><td>1,097</td><td>+30.8%</td><td>AED 857K</td></tr><tr><td><a href=\"/areas/dubai-marina/\">دبي مارينا</a></td><td>5.9%</td><td>1,759</td><td>+23.3%</td><td>AED 2.03M</td></tr><tr><td><a href=\"/areas/dubai-hills-estate/\">دبي هيلز استيت</a></td><td>5.9%</td><td>2,212</td><td>+11.2%</td><td>AED 2.48M</td></tr><tr><td><a href=\"/areas/dubai-creek-harbour/\">دبي كريك هاربر</a></td><td>5.5%</td><td>2,387</td><td>+12.4%</td><td>AED 2.71M</td></tr><tr><td><a href=\"/areas/downtown-dubai/\">داون تاون دبي</a></td><td>5.4%</td><td>2,419</td><td>+15.5%</td><td>AED 3.12M</td></tr><tr><td><a href=\"/areas/palm-jumeirah/\">نخلة جميرا</a></td><td>5.0%</td><td>2,847</td><td>+29.0%</td><td>AED 5.85M</td></tr></tbody></table></div><p class=\"note\">الأرقام من صفحة كل منطقة: Property Monitor (نوفمبر 2026) أو صفقات الدائرة عبر Property Finder، 12 شهراً حتى ديسمبر 2026.</p>"
+    },
+    {
+     "id": "deals",
+     "h": "صفقات حقيقية: ماذا اشترت كل ميزانية",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">الميزانية</th><th scope=\"col\">صفقات مسجلة، منتصف إلى أواخر 2026</th></tr></thead><tbody><tr><td>أقل من مليون درهم</td><td>استوديوهات وشقق غرفة واحدة في داماك هيلز (كارسون، جولف فيتا) من نحو 0.45 مليون درهم؛ استوديوهات على الخارطة في داماك ديستريكت من نحو 0.70 مليون</td></tr><tr><td>1–2 مليون درهم</td><td>شقق غرفة وغرفتين في أبراج بحيرات جميرا (نيو دبي جيت 1، ليكسايد ريزيدنس) من نحو 0.60 مليون؛ وحدات جاهزة في نخلة جميرا (سفن بالم) من نحو 1.1 مليون</td></tr><tr><td>2–3 ملايين درهم</td><td>شقق دبي هيلز: جولف ريزيدنسز بمتوسط نحو 2.39 مليون وعائد قرب 7.0%؛ بارك هايتس نحو 2.94 مليون بعائد 6.2%</td></tr><tr><td>5 ملايين درهم فأكثر</td><td>فلل دبي هيلز (مابل بمتوسط نحو 5.3 مليون)؛ وحدات على الخارطة في بالم بيتش تاورز 2 بنخلة جميرا من نحو 3.0 ملايين</td></tr></tbody></table></div><p>الأسعار نطاقات أو متوسطات لصفقات مسجلة لدى دائرة الأراضي والأملاك (عبر Property Finder؛ أرقام دبي هيلز تغطي 12 شهراً)؛ الفترة مذكورة في صفحة كل منطقة؛ الوحدة والطابق والإطلالة تغير السعر. ميزانية مليوني درهم فأكثر قد تؤهلك أيضاً لطلب الإقامة الذهبية (انظر <a href=\"/guides/property-investor-residence/\">دليل الإقامة</a>).</p>"
+    },
+    {
+     "id": "supply",
+     "h": "المعروض القادم",
+     "html": "<p>كان متوقعاً تسليم نحو 55,600 وحدة في 2026، الأعلى منذ 2008، ونحو 60 ألف وحدة مجدولة لعام 2027 (Cushman &amp; Wakefield Core). جداول المطورين أعلى بكثير، 121,724 وحدة لعام 2027، لكن معظم المشاريع قيد الإنشاء منجزة بأقل من 60%، فيأتي التسليم الفعلي عادة لاحقاً وبشكل تدريجي. بلغ المخزون السكني في دبي نحو 977 ألف وحدة منتصف 2026 (ValuStrat).</p><p>المعروض الجديد متركز: قرية جميرا الدائرية والمثلث، ودبي الجنوب، ومدينة محمد بن راشد، والخليج التجاري، ومجمع دبي لاند السكني تضم نحو نصف الوحدات قيد الإنشاء، لذا الإيجارات فيها أكثر عرضة للمنافسة الجديدة.</p>"
+    },
+    {
+     "id": "risks",
+     "h": "المخاطر التي يجب وزنها",
+     "html": "<ul><li><b>المعروض في بعض المناطق:</b> حيث تُسلم أبراج كثيرة معاً قد تلين الإيجارات وأسعار إعادة البيع؛ وبعد مكاسب قوية تراجعت الأسعار والإيجارات قليلاً في أجزاء من السوق منتصف 2026.</li><li><b>تسليم الخارطة:</b> قد تتأخر مواعيد التسليم؛ تحقق من حساب الضمان وتقدم البناء (انظر <a href=\"/guides/buying-off-plan-dubai/\">دليل الشراء على الخارطة</a>).</li><li><b>التكاليف:</b> رسوم الدائرة 4% وعمولة الوسيط ورسوم الخدمات تقلل العائد الفعلي (انظر <a href=\"/guides/dubai-property-purchase-costs/\">تكاليف الشراء</a> و<a href=\"/guides/gross-vs-net-rental-yield/\">العائد الصافي</a>).</li><li><b>السيولة:</b> البيع يستغرق وقتاً وتكلفة، فخطط للاحتفاظ عدة سنوات.</li><li><b>الأحداث الإقليمية:</b> انخفض عدد سكان دبي بنحو 61 ألفاً في ذروة النزاع الإقليمي عام 2026 ثم تعافى.</li><li><b>بلد إقامتك:</b> قد يخضع الدخل الإيجاري والأرباح للضريبة حيث تقيم.</li></ul>"
+    },
+    {
+     "id": "foreigners",
+     "h": "الشراء كأجنبي",
+     "html": "<ol><li>اختر منطقة تملك حر: جميع المناطق أعلاه متاحة لكل الجنسيات.</li><li>قرر جاهز أم على الخارطة: الجاهز يدر إيجاراً من اليوم الأول؛ الخارطة توزع الدفعات (انظر دليلي <a href=\"/guides/buying-ready-property-dubai/\">الجاهز</a> و<a href=\"/guides/buying-off-plan-dubai/\">الخارطة</a>).</li><li>احسب التكاليف فوق السعر، ثم العائد بعد التكاليف.</li><li>سجّل الشراء لدى دائرة الأراضي والأملاك: سند ملكية للجاهز، وأوقود للخارطة.</li></ol>"
+    },
+    {
+     "id": "faq",
+     "h": "أسئلة شائعة",
+     "html": "<h3>هل شراء عقار في دبي استثمار جيد؟</h3><p>قد يكون، إذا ناسبت المنطقة والمشروع هدفك: شقق متوسطة للدخل الإيجاري، ومناطق فاخرة للقيمة طويلة الأمد. قارن العائد بعد التكاليف والمعروض القادم إلى المنطقة.</p><h3>ما أفضل منطقة للاستثمار في دبي؟</h3><p>للعائد الإيجاري، سجلت قرية جميرا الدائرية وأبراج بحيرات جميرا وميدان نحو 7–7.5% إجمالياً؛ ولنمو القيمة، ارتفعت نخلة جميرا وقرية جميرا الدائرية ودبي الجنوب نحو 29–31% خلال ثلاث سنوات. لا توجد منطقة واحدة هي الأفضل: يعتمد ذلك على الميزانية والهدف.</p><h3>هل يمكن للأجانب شراء عقار في دبي؟</h3><p>نعم، في مناطق التملك الحر المحددة، بأسمائهم، مع التسجيل لدى دائرة الأراضي والأملاك.</p><h3>هل ستنخفض أسعار العقارات في دبي عام 2027؟</h3><p>لا يمكن لأحد أن يعد بذلك أو بعكسه. المعروض يرتفع، ما قد يبطئ الأسعار في المناطق كثيرة التسليمات، بينما يستمر نمو السكان. نعرض البيانات والمخاطر؛ ولا نتوقع الأسعار.</p>"
+    }
+   ],
+   "ctaH": "احصل على خطة لميزانيتك",
+   "ctaP": "أرسل ميزانيتك وهدفك؛ يرد أمير رضا شخصياً بالمناطق والمشاريع المناسبة.",
+   "ctaBtn": "استشارة مجانية",
+   "waText": "مرحباً أمير رضا، قرأت دليل الاستثمار في دبي وأريد استشارة لميزانيتي.",
+   "related": [
+    [
+     "الإقامة عبر العقار",
+     "الإقامة الذهبية وتسكين",
+     "/guides/property-investor-residence/"
+    ],
+    [
+     "الشراء على الخارطة",
+     "حساب الضمان، أوقود، الأقساط",
+     "/guides/buying-off-plan-dubai/"
+    ],
+    [
+     "العائد الإجمالي والصافي",
+     "ما تكسبه فعلاً",
+     "/guides/gross-vs-net-rental-yield/"
+    ]
+   ]
+  }
+ },
+ "crumb": "#guide"
+}

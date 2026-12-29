@@ -2,8 +2,22 @@
  "slug": "property-investor-residence",
  "image": "/img/site/visa-1.jpg",
  "published": "2026-12-20",
- "reviewed": "2026-12-21",
+ "reviewed": "2026-12-29",
  "sources": [
+  {
+   "name": {
+    "en": "GDRFA Dubai — Golden residence permit (investors)",
+    "fa": "اداره‌ی اقامت و امور خارجیان دبی — اقامت طلایی سرمایه‌گذاران",
+    "ar": "الإدارة العامة للإقامة وشؤون الأجانب دبي — الإقامة الذهبية للمستثمرين"
+   },
+   "url": "https://gdrfad.gov.ae/en/node/13914",
+   "note": {
+    "en": "Total value at least AED 2,000,000; a share in a joint property must itself be at least AED 2,000,000; mortgaged property accepted; lien on the property; no disposal during the 10 years",
+    "fa": "ارزش کل حداقل ۲٬۰۰۰٬۰۰۰ درهم؛ سهم در ملک مشترک خودش باید حداقل ۲٬۰۰۰٬۰۰۰ درهم باشد؛ ملک رهنی قبول است؛ ثبت حق رهن روی ملک؛ عدم فروش در ۱۰ سال",
+    "ar": "قيمة إجمالية لا تقل عن 2,000,000 درهم؛ الحصة في عقار مشترك يجب ألا تقل عن 2,000,000 درهم؛ يُقبل العقار المرهون؛ رهن على العقار؛ عدم التصرف خلال 10 سنوات"
+   },
+   "checked": "2026-12-29"
+  },
   {
    "name": {
     "en": "ICP — UAE Golden Residency",
@@ -94,9 +108,24 @@
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Golden Visa (10 years)</th><th scope=\"col\">Investor residence — Taskeen (2 years)</th></tr></thead><tbody><tr><td>Property value</td><td>AED 2 million or more at purchase, in one or more properties</td><td>Sole owner: no minimum value listed. Joint owners: each share worth at least AED 400,000</td></tr><tr><td>Ownership</td><td>Wholly owned by the applicant</td><td>Sole or joint ownership as above</td></tr><tr><td>Mortgaged property</td><td>Bank no-objection letter showing the amount paid and the balance</td><td>Not stated on the service page — ask DLD</td></tr><tr><td>Ownership document</td><td>e-Certificate of title or title deed</td><td>Electronic copy of the title deed</td></tr><tr><td>Other documents</td><td>Passport, photo, Emirates ID and current residence permit if any</td><td>Passport, photo, Emirates ID and current visa if any, Dubai good-conduct certificate addressed to DLD</td></tr><tr><td>DLD-listed fees</td><td>AED 9,884.75 in total for the investor</td><td>AED 10,212.50 for the investor’s 2-year permit</td></tr><tr><td>Processing time stated</td><td>7–10 working days</td><td>7–10 working days</td></tr><tr><td>How to apply</td><td>The applicant attends; representatives are not accepted</td><td>The applicant attends in person, without companions or representatives</td></tr></tbody></table></div><p class=\"note\">Source: DLD service pages, both updated 17 December 2026, checked 20 December 2026.</p>"
     },
     {
+     "id": "joint",
+     "h": "Buying with a spouse or partner",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Route</th><th scope=\"col\">Rule for joint owners</th></tr></thead><tbody><tr><td>Golden Visa, 10 years (Dubai)</td><td>Your own share must be worth at least AED 2 million <small>GDRFA Dubai, golden residence for investors</small></td></tr><tr><td>Taskeen, 2 years (Dubai)</td><td>Each owner’s share must be worth at least AED 400,000 <small>DLD investor residence service</small></td></tr></tbody></table></div><p><b>Example:</b> a couple buys a AED 3 million apartment 50/50. Each share is AED 1.5 million: enough for two Taskeen permits, but not for a Golden Visa in either name. Registering the property in one name, or buying shares of AED 2 million or more each, keeps the Golden Visa route open; the Golden Visa holder can then sponsor the spouse as family.</p>"
+    },
+    {
+     "id": "mortgage",
+     "h": "Buying with a mortgage",
+     "html": "<p>Dubai accepts mortgaged property for the Golden Visa. DLD asks for a no-objection letter from the bank showing the amount paid and the balance, and its page also mentions a bank letter confirming AED 2 million paid. In Abu Dhabi, with a national-bank mortgage, your own capital in the property must be at least AED 2 million (see the Abu Dhabi section below).</p>"
+    },
+    {
      "id": "family",
      "h": "Family members",
      "html": "<p>Both routes let you sponsor family members for separate fees listed by DLD. On the Golden Visa page, children over 18 must be unmarried and health insurance is required for family and parent permits. On the Taskeen page, the permit for a son over 18 and for parents is issued for one year. Check the current list of documents for each family member before you apply.</p>"
+    },
+    {
+     "id": "documents",
+     "h": "Documents checklist",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Who</th><th scope=\"col\">Documents listed by DLD</th></tr></thead><tbody><tr><td>Investor (Golden Visa)</td><td>Passport, title deed or e-Certificate of Title, personal photo, Emirates ID and current residence permit if you have them</td></tr><tr><td>Investor (Taskeen)</td><td>Passport, photo, electronic copy of the title deed, Emirates ID and current visa if any, Dubai good-conduct certificate addressed to DLD</td></tr><tr><td>Spouse and children</td><td>Certified marriage contract, certified birth certificates, health insurance, photo, passport and ID, undertaking that children over 18 are unmarried, notarised father’s NOC if the mother sponsors, IBAN</td></tr><tr><td>Parents</td><td>Dependency certificate certified by the consulate, certified birth certificate, health insurance, photo, passport and ID, IBAN</td></tr></tbody></table></div><p class=\"note\">DLD lists AED 5,774.50 for each 10-year family permit plus AED 318.75 to open the family file; parents AED 5,774.50.</p>"
     },
     {
      "id": "off-plan",
@@ -109,6 +138,11 @@
      "html": "<p>Abu Dhabi’s Residents Office (ADRO) lists the real estate route separately. The property must have been bought for at least AED 2 million in total outside any mortgage; with a national-bank mortgage, the investor’s own capital in the property must still be at least AED 2 million. Documents include a registered purchase agreement or a Real Estate Unit Value Certificate. For off-plan property, ADRO asks for a purchase agreement with an approved developer and evidence that at least AED 2 million has already been paid to the developer. The visa is for 10 years and covers spouse and children. UAE residents apply for nomination through TAMM.</p><p class=\"note\">Dubai’s 2-year Taskeen permit above is a Dubai Land Department service for Dubai property only. We make no statement about whether any specific project, or a commercial office, qualifies; that is decided by the authorities case by case.</p>"
     },
     {
+     "id": "keep",
+     "h": "Keeping the Golden Visa",
+     "html": "<p>GDRFA Dubai says a lien is placed on the property for the life of the Golden Visa, and the property may not be sold during the 10 years. The permit can be renewed while the same conditions are met, and the holder must be able to support the family. A valuation certificate from an office licensed by DLD may be accepted to prove the value.</p>"
+    },
+    {
      "id": "steps",
      "h": "How an application usually goes",
      "html": "<ol><li>Make sure the title deed is in your name (or your share meets the joint-owner rule).</li><li>Collect the documents listed for your route, including the good-conduct certificate for Taskeen.</li><li>Apply through DLD and attend in person.</li><li>Complete the medical test and Emirates ID steps that follow.</li></ol><p>Timelines depend on the authorities and on your documents; the 7–10 working days above is DLD’s stated processing time, not a guarantee.</p>"
@@ -116,7 +150,7 @@
     {
      "id": "faq",
      "h": "Common questions",
-     "html": "<h3>Can I combine two properties for the Golden Visa?</h3><p>DLD’s page says the AED 2 million can be in one or more properties, wholly owned by the applicant.</p><h3>Is there a minimum value for the 2-year Taskeen permit?</h3><p>For a sole owner, DLD’s service page says the owner may apply regardless of the property value. For joint ownership, each applicant’s share must be worth at least AED 400,000.</p><h3>Can someone apply for me?</h3><p>Both service pages say the applicant attends; representatives are not accepted.</p>"
+     "html": "<h3>Does buying property in Dubai give me residency?</h3><p>It can. AED 2 million or more can make you eligible for the 10-year Golden Visa; a completed property of any value owned on your own can make you eligible for the 2-year Taskeen permit. Each application is decided by the authorities.</p><h3>Can my spouse and I buy together and both get a Golden Visa?</h3><p>Only if each of your shares is worth at least AED 2 million. Otherwise one of you holds the Golden Visa and sponsors the other as family.</p><h3>Can I combine two properties for the Golden Visa?</h3><p>DLD’s page says the AED 2 million can be in one or more properties, wholly owned by the applicant.</p><h3>Is there a minimum value for the 2-year Taskeen permit?</h3><p>For a sole owner, DLD’s service page says the owner may apply regardless of the property value. For joint ownership, each applicant’s share must be worth at least AED 400,000.</p><h3>Can someone apply for me?</h3><p>Both service pages say the applicant attends; representatives are not accepted.</p>"
     }
    ],
    "ctaH": "Talk it through with AmirReza",
@@ -139,7 +173,8 @@
      "DLD fee, VAT and running costs",
      "/guides/dubai-property-purchase-costs/"
     ]
-   ]
+   ],
+   "answer": "Yes. In Dubai, property worth at least AED 2 million can make you eligible for the 10-year Golden Visa, and a completed property of any value owned on your own (or a share worth at least AED 400,000) can make you eligible for the 2-year investor residence, Taskeen. The authorities decide each application."
   },
   "fa": {
    "title": "اقامت امارات از طریق ملک: گلدن ویزای دبی، تسکین و ابوظبی",
@@ -159,9 +194,24 @@
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">گلدن ویزا (۱۰ ساله)</th><th scope=\"col\">اقامت سرمایه‌گذار — تسکین (۲ ساله)</th></tr></thead><tbody><tr><td>ارزش ملک</td><td>۲ میلیون درهم یا بیشتر هنگام خرید، در یک یا چند ملک</td><td>مالک انفرادی: حداقل ارزشی ذکر نشده. مالکیت مشترک: سهم هر نفر حداقل ۴۰۰٬۰۰۰ درهم</td></tr><tr><td>مالکیت</td><td>تماماً به نام متقاضی</td><td>انفرادی یا مشترک طبق بالا</td></tr><tr><td>ملک رهنی</td><td>نامه‌ی عدم مانع بانک با مبلغ پرداخت‌شده و مانده</td><td>در صفحه‌ی خدمت ذکر نشده؛ از DLD بپرسید</td></tr><tr><td>سند مالکیت</td><td>گواهی الکترونیکی مالکیت یا سند</td><td>نسخه‌ی الکترونیکی سند</td></tr><tr><td>سایر مدارک</td><td>گذرنامه، عکس، کارت شناسایی امارات و اقامت فعلی اگر دارید</td><td>گذرنامه، عکس، کارت شناسایی امارات و ویزای فعلی اگر دارید، گواهی عدم سوءپیشینه‌ی دبی خطاب به DLD</td></tr><tr><td>هزینه‌های اعلام‌شده‌ی DLD</td><td>جمعاً ۹٬۸۸۴٫۷۵ درهم برای سرمایه‌گذار</td><td>۱۰٬۲۱۲٫۵۰ درهم برای اقامت ۲ ساله‌ی سرمایه‌گذار</td></tr><tr><td>زمان رسیدگی اعلام‌شده</td><td>۷ تا ۱۰ روز کاری</td><td>۷ تا ۱۰ روز کاری</td></tr><tr><td>نحوه‌ی درخواست</td><td>حضور خود متقاضی؛ نماینده پذیرفته نمی‌شود</td><td>حضور شخص متقاضی، بدون همراه یا نماینده</td></tr></tbody></table></div><p class=\"note\">منبع: صفحه‌های خدمات DLD، هر دو به‌روزرسانی‌شده در ۱۷ دسامبر ۲۰۲۶ و بررسی‌شده در ۲۰ دسامبر ۲۰۲۶.</p>"
     },
     {
+     "id": "joint",
+     "h": "خرید مشترک با همسر یا شریک",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">مسیر</th><th scope=\"col\">قانون مالکیت مشترک</th></tr></thead><tbody><tr><td>گلدن ویزا، ۱۰ ساله (دبی)</td><td>سهم خود شما باید حداقل ۲ میلیون درهم ارزش داشته باشد <small>اداره‌ی اقامت و امور خارجیان دبی (GDRFA)، اقامت طلایی سرمایه‌گذاران</small></td></tr><tr><td>تسکین، ۲ ساله (دبی)</td><td>سهم هر مالک باید حداقل ۴۰۰ هزار درهم ارزش داشته باشد <small>خدمت اقامت سرمایه‌گذار اداره‌ی اراضی دبی</small></td></tr></tbody></table></div><p><b>مثال:</b> زوجی یک آپارتمان ۳ میلیون درهمی را ۵۰/۵۰ می‌خرند. سهم هر کدام ۱٫۵ میلیون درهم است: برای دو اقامت تسکین کافی است، ولی برای گلدن ویزا به نام هیچ‌کدام نه. ثبت ملک به نام یک نفر، یا خرید سهم ۲ میلیون درهم یا بیشتر برای هر نفر، مسیر گلدن ویزا را باز نگه می‌دارد؛ دارنده‌ی گلدن ویزا بعد می‌تواند همسرش را به‌عنوان خانواده اسپانسر کند.</p>"
+    },
+    {
+     "id": "mortgage",
+     "h": "خرید با وام بانکی",
+     "html": "<p>دبی ملک رهنی را برای گلدن ویزا قبول می‌کند. اداره‌ی اراضی دبی نامه‌ی عدم مخالفت بانک را می‌خواهد که مبلغ پرداخت‌شده و باقی‌مانده را نشان دهد، و صفحه‌اش به نامه‌ی بانکی که پرداخت ۲ میلیون درهم را تأیید کند هم اشاره دارد. در ابوظبی، با وام بانک داخلی، سرمایه‌ی خود شما در ملک باید حداقل ۲ میلیون درهم باشد (بخش ابوظبی در پایین).</p>"
+    },
+    {
      "id": "family",
      "h": "اعضای خانواده",
      "html": "<p>در هر دو مسیر می‌توانید اعضای خانواده را با هزینه‌های جداگانه‌ای که DLD اعلام کرده اسپانسر کنید. در صفحه‌ی گلدن ویزا، فرزندان بالای ۱۸ سال باید مجرد باشند و برای خانواده و والدین بیمه‌ی درمانی لازم است. در صفحه‌ی تسکین، اقامت پسر بالای ۱۸ سال و والدین یک ساله صادر می‌شود. پیش از درخواست، فهرست فعلی مدارک هر عضو را بررسی کنید.</p>"
+    },
+    {
+     "id": "documents",
+     "h": "فهرست مدارک",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">چه کسی</th><th scope=\"col\">مدارکی که اداره‌ی اراضی دبی اعلام کرده</th></tr></thead><tbody><tr><td>سرمایه‌گذار (گلدن ویزا)</td><td>پاسپورت، سند مالکیت یا گواهی الکترونیکی مالکیت، عکس، کارت شناسایی امارات و اقامت فعلی در صورت وجود</td></tr><tr><td>سرمایه‌گذار (تسکین)</td><td>پاسپورت، عکس، نسخه‌ی الکترونیکی سند، کارت شناسایی امارات و ویزای فعلی در صورت وجود، گواهی عدم سوءپیشینه‌ی پلیس دبی خطاب به اداره‌ی اراضی</td></tr><tr><td>همسر و فرزندان</td><td>عقدنامه‌ی تأییدشده، شناسنامه‌های تأییدشده، بیمه‌ی درمانی، عکس، پاسپورت و کارت شناسایی، تعهد مجرد بودن فرزندان بالای ۱۸ سال، رضایت‌نامه‌ی محضری پدر اگر مادر اسپانسر است، شماره‌ی IBAN</td></tr><tr><td>والدین</td><td>گواهی تکفل تأییدشده توسط کنسولگری، شناسنامه‌ی تأییدشده، بیمه‌ی درمانی، عکس، پاسپورت و کارت شناسایی، شماره‌ی IBAN</td></tr></tbody></table></div><p class=\"note\">اداره‌ی اراضی دبی برای هر اقامت ۱۰ ساله‌ی خانواده ۵٬۷۷۴٫۵۰ درهم و برای باز کردن پرونده‌ی خانواده ۳۱۸٫۷۵ درهم اعلام کرده؛ والدین ۵٬۷۷۴٫۵۰ درهم.</p>"
     },
     {
      "id": "off-plan",
@@ -174,6 +224,11 @@
      "html": "<p>دفتر اقامت ابوظبی (ADRO) مسیر ملکی را جداگانه شرح داده است. ملک باید جمعاً حداقل ۲ میلیون درهم و بدون احتساب وام خریداری شده باشد؛ با وام بانک ملی هم سرمایه‌ی خود سرمایه‌گذار در ملک باید حداقل ۲ میلیون درهم باشد. مدارک شامل قرارداد خرید ثبت‌شده یا گواهی ارزش واحد ملکی است. برای پیش‌فروش، ADRO قرارداد خرید با سازنده‌ی تأییدشده و مدرک پرداخت دست‌کم ۲ میلیون درهم به سازنده را می‌خواهد. ویزا ۱۰ ساله است و همسر و فرزندان را هم شامل می‌شود. ساکنان امارات درخواست معرفی را از طریق TAMM ثبت می‌کنند.</p><p class=\"note\">اقامت ۲ ساله‌ی تسکین که بالاتر آمد، خدمت اداره‌ی اراضی دبی و فقط برای ملک در دبی است. درباره‌ی اینکه یک پروژه‌ی مشخص یا یک دفتر تجاری واجد شرایط است یا نه هیچ نظری نمی‌دهیم؛ این را مراجع رسمی در هر مورد تعیین می‌کنند.</p>"
     },
     {
+     "id": "keep",
+     "h": "حفظ گلدن ویزا",
+     "html": "<p>طبق اداره‌ی اقامت و امور خارجیان دبی، در تمام مدت گلدن ویزا روی ملک حق رهن ثبت می‌شود و ملک در این ۱۰ سال قابل فروش نیست. تا وقتی شرایط برقرار باشد، اقامت تمدیدپذیر است و دارنده باید بتواند هزینه‌ی خانواده‌اش را تأمین کند. گواهی ارزیابی از دفاتر دارای مجوز اداره‌ی اراضی هم ممکن است برای اثبات ارزش قبول شود.</p>"
+    },
+    {
      "id": "steps",
      "h": "روند معمول درخواست",
      "html": "<ol><li>مطمئن شوید سند به نام شماست (یا سهم شما با قاعده‌ی مالکیت مشترک جور است).</li><li>مدارک مسیر خود را جمع کنید، از جمله گواهی عدم سوءپیشینه برای تسکین.</li><li>از طریق DLD درخواست بدهید و حضوری مراجعه کنید.</li><li>مراحل بعدی آزمایش پزشکی و کارت شناسایی امارات را انجام دهید.</li></ol><p>زمان به مراجع رسمی و مدارک شما بستگی دارد؛ ۷ تا ۱۰ روز کاری بالا زمان اعلام‌شده‌ی DLD است، نه تضمین.</p>"
@@ -181,7 +236,7 @@
     {
      "id": "faq",
      "h": "پرسش‌های رایج",
-     "html": "<h3>آیا می‌توانم دو ملک را برای گلدن ویزا جمع کنم؟</h3><p>صفحه‌ی DLD می‌گوید ۲ میلیون درهم می‌تواند در یک یا چند ملک باشد، به شرط مالکیت کامل متقاضی.</p><h3>اقامت ۲ ساله‌ی تسکین حداقل ارزش دارد؟</h3><p>برای مالک انفرادی، صفحه‌ی خدمت DLD می‌گوید بدون توجه به ارزش ملک می‌تواند درخواست بدهد. در مالکیت مشترک، سهم هر متقاضی باید حداقل ۴۰۰٬۰۰۰ درهم باشد.</p><h3>کسی می‌تواند به جای من درخواست بدهد؟</h3><p>هر دو صفحه می‌گویند خود متقاضی باید حاضر شود و نماینده پذیرفته نمی‌شود.</p>"
+     "html": "<h3>آیا خرید ملک در دبی اقامت می‌دهد؟</h3><p>می‌تواند. ۲ میلیون درهم یا بیشتر می‌تواند شما را واجد شرایط گلدن ویزای ۱۰ ساله کند؛ یک ملک تکمیل‌شده با هر ارزشی که به‌تنهایی مالکش باشید می‌تواند شما را واجد شرایط اقامت ۲ ساله‌ی تسکین کند. تصمیم هر درخواست با مراجع رسمی است.</p><h3>من و همسرم می‌توانیم مشترک بخریم و هر دو گلدن ویزا بگیریم؟</h3><p>فقط اگر سهم هر کدام حداقل ۲ میلیون درهم باشد. در غیر این صورت یکی گلدن ویزا می‌گیرد و دیگری را به‌عنوان خانواده اسپانسر می‌کند.</p><h3>آیا می‌توانم دو ملک را برای گلدن ویزا جمع کنم؟</h3><p>صفحه‌ی DLD می‌گوید ۲ میلیون درهم می‌تواند در یک یا چند ملک باشد، به شرط مالکیت کامل متقاضی.</p><h3>اقامت ۲ ساله‌ی تسکین حداقل ارزش دارد؟</h3><p>برای مالک انفرادی، صفحه‌ی خدمت DLD می‌گوید بدون توجه به ارزش ملک می‌تواند درخواست بدهد. در مالکیت مشترک، سهم هر متقاضی باید حداقل ۴۰۰٬۰۰۰ درهم باشد.</p><h3>کسی می‌تواند به جای من درخواست بدهد؟</h3><p>هر دو صفحه می‌گویند خود متقاضی باید حاضر شود و نماینده پذیرفته نمی‌شود.</p>"
     }
    ],
    "ctaH": "با امیررضا صحبت کنید",
@@ -204,7 +259,8 @@
      "هزینه‌ی DLD، مالیات و هزینه‌های جاری",
      "/guides/dubai-property-purchase-costs/"
     ]
-   ]
+   ],
+   "answer": "بله. در دبی، ملکی به ارزش حداقل ۲ میلیون درهم می‌تواند شما را واجد شرایط گلدن ویزای ۱۰ ساله کند، و یک ملک تکمیل‌شده با هر ارزشی که به‌تنهایی مالکش باشید (یا سهمی حداقل ۴۰۰ هزار درهمی) می‌تواند شما را واجد شرایط اقامت ۲ ساله‌ی سرمایه‌گذار، تسکین، کند. تصمیم نهایی هر درخواست با مراجع رسمی است."
   },
   "ar": {
    "title": "الإقامة عبر العقار: الإقامة الذهبية في دبي وتسكين وأبوظبي",
@@ -224,9 +280,24 @@
      "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">الإقامة الذهبية (10 سنوات)</th><th scope=\"col\">إقامة المستثمر — تسكين (سنتان)</th></tr></thead><tbody><tr><td>قيمة العقار</td><td>2 مليون درهم أو أكثر عند الشراء، في عقار أو أكثر</td><td>المالك المنفرد: لا حد أدنى مذكور. الملكية المشتركة: حصة كل مالك 400,000 درهم على الأقل</td></tr><tr><td>الملكية</td><td>مملوك بالكامل للمتقدم</td><td>منفردة أو مشتركة كما سبق</td></tr><tr><td>العقار المرهون</td><td>خطاب عدم ممانعة من البنك يبيّن المدفوع والمتبقي</td><td>غير مذكور في صفحة الخدمة — اسأل الدائرة</td></tr><tr><td>مستند الملكية</td><td>شهادة ملكية إلكترونية أو سند ملكية</td><td>نسخة إلكترونية من سند الملكية</td></tr><tr><td>مستندات أخرى</td><td>جواز السفر وصورة والهوية والإقامة الحالية إن وجدت</td><td>جواز السفر وصورة والهوية والتأشيرة الحالية إن وجدت، وشهادة حسن سيرة من دبي موجهة إلى الدائرة</td></tr><tr><td>رسوم الدائرة المعلنة</td><td>9,884.75 درهم إجمالاً للمستثمر</td><td>10,212.50 درهم لتصريح المستثمر لسنتين</td></tr><tr><td>مدة المعالجة المذكورة</td><td>7–10 أيام عمل</td><td>7–10 أيام عمل</td></tr><tr><td>طريقة التقديم</td><td>يحضر المتقدم؛ لا يُقبل ممثلون</td><td>يحضر المتقدم شخصياً دون مرافقين أو ممثلين</td></tr></tbody></table></div><p class=\"note\">المصدر: صفحات خدمات الدائرة، محدثة في 17 ديسمبر 2026 وروجعت في 20 ديسمبر 2026.</p>"
     },
     {
+     "id": "joint",
+     "h": "الشراء المشترك مع الزوج أو الشريك",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">المسار</th><th scope=\"col\">قاعدة الملكية المشتركة</th></tr></thead><tbody><tr><td>الإقامة الذهبية، 10 سنوات (دبي)</td><td>يجب ألا تقل قيمة حصتك عن مليوني درهم <small>الإدارة العامة للإقامة وشؤون الأجانب في دبي، الإقامة الذهبية للمستثمرين</small></td></tr><tr><td>تسكين، سنتان (دبي)</td><td>يجب ألا تقل قيمة حصة كل مالك عن 400 ألف درهم <small>خدمة إقامة المستثمر في دائرة الأراضي والأملاك</small></td></tr></tbody></table></div><p><b>مثال:</b> زوجان يشتريان شقة بثلاثة ملايين درهم مناصفة. حصة كل منهما 1.5 مليون درهم: تكفي لتصريحي تسكين، لكن لا تكفي للإقامة الذهبية باسم أي منهما. تسجيل العقار باسم واحد، أو شراء حصص بمليوني درهم أو أكثر لكل منهما، يبقي مسار الإقامة الذهبية مفتوحاً؛ ويمكن لحامل الإقامة الذهبية كفالة زوجه كفرد من الأسرة.</p>"
+    },
+    {
+     "id": "mortgage",
+     "h": "الشراء بتمويل عقاري",
+     "html": "<p>تقبل دبي العقار المرهون للإقامة الذهبية. تطلب دائرة الأراضي والأملاك خطاب عدم ممانعة من البنك يوضح المبلغ المدفوع والمتبقي، وتذكر صفحتها أيضاً خطاباً بنكياً يؤكد سداد مليوني درهم. وفي أبوظبي، مع تمويل من بنك وطني، يجب ألا يقل رأس مالك الخاص في العقار عن مليوني درهم (انظر قسم أبوظبي أدناه).</p>"
+    },
+    {
      "id": "family",
      "h": "أفراد الأسرة",
      "html": "<p>يسمح المساران بكفالة أفراد الأسرة برسوم منفصلة تعلنها الدائرة. في صفحة الإقامة الذهبية يشترط أن يكون الأبناء فوق 18 سنة غير متزوجين، والتأمين الصحي مطلوب للأسرة والوالدين. وفي صفحة تسكين يصدر تصريح الابن فوق 18 سنة والوالدين لسنة واحدة. راجع قائمة المستندات الحالية لكل فرد قبل التقديم.</p>"
+    },
+    {
+     "id": "documents",
+     "h": "قائمة المستندات",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">من</th><th scope=\"col\">المستندات التي تذكرها دائرة الأراضي</th></tr></thead><tbody><tr><td>المستثمر (الإقامة الذهبية)</td><td>جواز السفر، سند الملكية أو شهادة الملكية الإلكترونية، صورة شخصية، الهوية الإماراتية والإقامة الحالية إن وجدت</td></tr><tr><td>المستثمر (تسكين)</td><td>جواز السفر، صورة، نسخة إلكترونية من سند الملكية، الهوية الإماراتية والتأشيرة الحالية إن وجدت، شهادة حسن سيرة وسلوك من شرطة دبي موجهة إلى الدائرة</td></tr><tr><td>الزوج والأبناء</td><td>عقد زواج مصدق، شهادات ميلاد مصدقة، تأمين صحي، صورة، جواز السفر والهوية، تعهد بأن الأبناء فوق 18 سنة غير متزوجين، عدم ممانعة موثقة من الأب إذا كانت الأم هي الكفيلة، رقم الآيبان</td></tr><tr><td>الوالدان</td><td>شهادة إعالة مصدقة من القنصلية، شهادة ميلاد مصدقة، تأمين صحي، صورة، جواز السفر والهوية، رقم الآيبان</td></tr></tbody></table></div><p class=\"note\">تذكر دائرة الأراضي 5,774.50 درهماً لكل إقامة أسرية لمدة 10 سنوات و318.75 درهماً لفتح ملف الأسرة؛ والوالدان 5,774.50 درهماً.</p>"
     },
     {
      "id": "off-plan",
@@ -239,6 +310,11 @@
      "html": "<p>يعرض مكتب أبوظبي للإقامة مسار العقار بشكل منفصل: يجب أن يكون العقار قد اشتُري بقيمة إجمالية لا تقل عن 2 مليون درهم خارج أي رهن؛ ومع رهن من بنك وطني يجب ألا يقل رأس مال المستثمر نفسه في العقار عن 2 مليون درهم. تشمل المستندات اتفاقية شراء مسجلة أو شهادة قيمة الوحدة العقارية. وللعقار على المخطط يطلب المكتب اتفاقية شراء مع مطوّر معتمد وإثبات دفع 2 مليون درهم على الأقل للمطوّر. مدة الإقامة 10 سنوات وتشمل الزوج والأبناء. ويتقدم المقيمون في الدولة بطلب الترشيح عبر منصة تم.</p><p class=\"note\">تصريح تسكين لسنتين المذكور أعلاه خدمة من دائرة الأراضي والأملاك في دبي ولعقارات دبي فقط. لا نقول شيئاً عن أهلية أي مشروع محدد أو مكتب تجاري؛ فذلك تقرره الجهات المختصة في كل حالة.</p>"
     },
     {
+     "id": "keep",
+     "h": "الحفاظ على الإقامة الذهبية",
+     "html": "<p>تقول الإدارة العامة للإقامة وشؤون الأجانب في دبي إنه يُوضع رهن على العقار طوال مدة الإقامة الذهبية، ولا يجوز بيعه خلال السنوات العشر. تُجدد الإقامة ما دامت الشروط قائمة، ويجب أن يكون حاملها قادراً على إعالة أسرته. وقد تُقبل شهادة تقييم من مكتب مرخص من الدائرة لإثبات القيمة.</p>"
+    },
+    {
      "id": "steps",
      "h": "كيف يسير الطلب عادة",
      "html": "<ol><li>تأكد أن سند الملكية باسمك (أو أن حصتك تستوفي شرط الملكية المشتركة).</li><li>اجمع مستندات مسارك، ومنها شهادة حسن السيرة لتسكين.</li><li>قدّم عبر الدائرة واحضر شخصياً.</li><li>أكمل الفحص الطبي وخطوات الهوية الإماراتية بعد ذلك.</li></ol><p>تعتمد المدة على الجهات المختصة وعلى مستنداتك؛ مدة 7–10 أيام عمل هي ما تذكره الدائرة وليست ضماناً.</p>"
@@ -246,7 +322,7 @@
     {
      "id": "faq",
      "h": "أسئلة شائعة",
-     "html": "<h3>هل يمكن جمع عقارين للإقامة الذهبية؟</h3><p>تقول صفحة الدائرة إن مبلغ 2 مليون درهم يمكن أن يكون في عقار أو أكثر مملوك بالكامل للمتقدم.</p><h3>هل لتصريح تسكين لسنتين حد أدنى للقيمة؟</h3><p>للمالك المنفرد تقول صفحة الخدمة إنه يمكنه التقديم بغض النظر عن قيمة العقار. وفي الملكية المشتركة يجب ألا تقل حصة كل متقدم عن 400,000 درهم.</p><h3>هل يمكن لشخص آخر التقديم عني؟</h3><p>تقول الصفحتان إن المتقدم يحضر بنفسه ولا يُقبل ممثلون.</p>"
+     "html": "<h3>هل يمنح شراء عقار في دبي الإقامة؟</h3><p>قد يمنحها. مليونا درهم أو أكثر قد تؤهلك للإقامة الذهبية لمدة 10 سنوات؛ وعقار مكتمل بأي قيمة تملكه وحدك قد يؤهلك لتصريح تسكين لمدة سنتين. تبت الجهات الرسمية في كل طلب.</p><h3>هل يمكنني الشراء مع زوجي والحصول كلانا على الإقامة الذهبية؟</h3><p>فقط إذا كانت قيمة حصة كل منكما مليوني درهم على الأقل. وإلا يحمل أحدكما الإقامة الذهبية ويكفل الآخر كفرد من الأسرة.</p><h3>هل يمكن جمع عقارين للإقامة الذهبية؟</h3><p>تقول صفحة الدائرة إن مبلغ 2 مليون درهم يمكن أن يكون في عقار أو أكثر مملوك بالكامل للمتقدم.</p><h3>هل لتصريح تسكين لسنتين حد أدنى للقيمة؟</h3><p>للمالك المنفرد تقول صفحة الخدمة إنه يمكنه التقديم بغض النظر عن قيمة العقار. وفي الملكية المشتركة يجب ألا تقل حصة كل متقدم عن 400,000 درهم.</p><h3>هل يمكن لشخص آخر التقديم عني؟</h3><p>تقول الصفحتان إن المتقدم يحضر بنفسه ولا يُقبل ممثلون.</p>"
     }
    ],
    "ctaH": "ناقش خطتك مع أمير رضا",
@@ -269,7 +345,8 @@
      "رسوم الدائرة والضريبة والتكاليف الجارية",
      "/guides/dubai-property-purchase-costs/"
     ]
-   ]
+   ],
+   "answer": "نعم. في دبي، قد يؤهلك عقار بقيمة مليوني درهم على الأقل للإقامة الذهبية لمدة 10 سنوات، وقد يؤهلك عقار مكتمل بأي قيمة تملكه وحدك (أو حصة لا تقل عن 400 ألف درهم) لإقامة المستثمر لمدة سنتين، تسكين. تبت الجهات الرسمية في كل طلب."
   }
  },
  "crumb": "#guide"

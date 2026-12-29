@@ -2,7 +2,7 @@
  "slug": "buying-off-plan-dubai",
  "image": "/dubai-islands.jpg",
  "published": "2026-12-20",
- "reviewed": "2026-12-21",
+ "reviewed": "2026-12-29",
  "sources": [
   {
    "name": {
@@ -59,6 +59,20 @@
     "ar": "البائع 2% والمشتري 2% من قيمة البيع؛ يسجلها المطوّر عبر أوقود (تحديث 17 ديسمبر 2026)"
    },
    "checked": "2026-12-21"
+  },
+  {
+   "name": {
+    "en": "Dubai Law No. 8 of 2007 — Escrow accounts for real estate development",
+    "fa": "قانون شماره‌ی ۸ سال ۲۰۰۷ دبی — حساب‌های امانی توسعه‌ی املاک",
+    "ar": "قانون دبي رقم 8 لسنة 2007 — حسابات الضمان للتطوير العقاري"
+   },
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html",
+   "note": {
+    "en": "Off-plan buyers’ payments are deposited in the project’s escrow account with an approved escrow agent",
+    "fa": "پرداخت خریداران پیش‌فروش در حساب امانی پروژه نزد امین مورد تأیید واریز می‌شود",
+    "ar": "تودع دفعات مشتري الوحدات على الخارطة في حساب ضمان المشروع لدى أمين معتمد"
+   },
+   "checked": "2026-12-29"
   }
  ],
  "text": {
@@ -73,6 +87,26 @@
      "id": "steps",
      "h": "The steps",
      "html": "<ol><li><b>Choose the project and check it.</b> Ask for the official price list, the payment plan and the project’s DLD registration. Buyers’ payments must go into the project’s escrow account, and DLD lets you follow construction progress through its project status service.</li><li><b>Booking.</b> You pay the booking amount set in the developer’s plan to hold the unit. Ask what happens to it if the sale agreement is not signed.</li><li><b>Sale and purchase agreement (SPA) and the DLD registration fee.</b> You sign the developer’s SPA. DLD’s initial-sale registration lists 2% of the sale value for the purchaser and 2% for the seller; the SPA or the developer’s plan says what you pay, and some developers ask the buyer for the full 4%. DLD has told developers to register the sale within 60 days after the buyer pays this fee.</li><li><b>Oqood registration.</b> The sale is registered in Oqood, DLD’s off-plan register; DLD lists the initial registration at AED 540 per unit. Keep the Oqood certificate: it proves your purchase is registered. A transaction that is not registered is not valid.</li><li><b>Instalments.</b> Pay according to the plan. Some instalments follow dates, others construction progress; DLD says you can ask for written confirmation of the completion stage before you pay.</li><li><b>Selling before handover.</b> Possible only with a No Objection Certificate from the developer, usually after a set share of the price is paid.</li><li><b>Handover.</b> You pay the handover amount, inspect the unit (snagging), receive the keys, and the title deed is issued. Service charges start.</li></ol>"
+    },
+    {
+     "id": "example",
+     "h": "How the payments add up: an example",
+     "html": "<p>A made-up example, not a price or plan for any project: a home of AED 1,500,000 on a 60/40 plan.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">When</th><th scope=\"col\">Share</th><th scope=\"col\">Amount</th></tr></thead><tbody><tr><td>Booking</td><td>10%</td><td>AED 150,000</td></tr><tr><td>DLD registration fee (if the buyer pays all 4%)</td><td>4%</td><td>AED 60,000</td></tr><tr><td>Oqood registration (DLD fee per unit)</td><td>—</td><td>AED 540</td></tr><tr><td>Instalments during construction</td><td>50%</td><td>AED 750,000</td></tr><tr><td>On handover</td><td>40%</td><td>AED 600,000</td></tr></tbody></table></div><p>So about AED 960,000 is paid before handover and AED 600,000 at handover, before broker, mortgage or furnishing costs. Put your own price and plan into the <a href=\"/#calc\">payment calculator</a> to see each year.</p>"
+    },
+    {
+     "id": "escrow",
+     "h": "Escrow: where your money goes",
+     "html": "<p>Under Dubai Law No. 8 of 2007, a developer selling off-plan must deposit buyers’ payments in an escrow account opened for that project with an approved escrow agent (a bank). The money is released for the project’s construction, and if a project is cancelled, the law sets out how buyers are refunded.</p><ul><li>Pay only into the project’s escrow account named in your SPA, never a personal or unrelated account.</li><li>Check that the project is registered with DLD and follow its progress through DLD’s project status service.</li><li>Instalments linked to construction stages: you can ask for written confirmation of the stage before you pay.</li></ul>"
+    },
+    {
+     "id": "resale",
+     "h": "Selling before handover",
+     "html": "<p>You can usually sell (assign) an off-plan unit before handover if the developer agrees and your contract allows it.</p><ol><li><b>Minimum paid:</b> many developers allow resale only after a set share of the price is paid; the share is in your SPA or the developer’s policy.</li><li><b>Developer NOC:</b> the developer issues a No Objection Certificate, usually for a fee it sets, and confirms you have no unpaid instalments.</li><li><b>New registration:</b> the sale is registered with DLD in the new buyer’s name, and the DLD registration fee is charged again on the resale. Agree in writing who pays it.</li><li><b>The rest of the plan:</b> the new buyer takes over the remaining instalments and the handover payment.</li></ol><p class=\"note\">Do not plan on selling before handover unless the contract, the developer’s rules and the market all allow it.</p>"
+    },
+    {
+     "id": "compare",
+     "h": "Off-plan or ready?",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Off-plan</th><th scope=\"col\">Ready</th></tr></thead><tbody><tr><td>Payment</td><td>In stages under the developer’s plan</td><td>Full price at transfer (cash or mortgage)</td></tr><tr><td>Rent</td><td>None until handover</td><td>From the first tenancy</td></tr><tr><td>Registration</td><td>Oqood, then title deed after handover</td><td>Title deed at transfer</td></tr><tr><td>Main risk</td><td>Delays and the market at handover</td><td>Paying too much for the unit</td></tr><tr><td>You can see the unit</td><td>No: plans, renders, show units</td><td>Yes</td></tr><tr><td>Residency</td><td>DLD’s pages ask for a title deed or e-title certificate</td><td>Title deed accepted</td></tr></tbody></table></div><p>See also <a href=\"/guides/buying-ready-property-dubai/\">buying a ready property</a>.</p>"
     },
     {
      "id": "residency",
@@ -105,7 +139,8 @@
      "Golden Visa and Taskeen compared",
      "/guides/property-investor-residence/"
     ]
-   ]
+   ],
+   "answer": "You buy from the developer before completion, pay a booking amount and then instalments under the developer’s plan, and register the sale in Oqood, the Dubai Land Department’s off-plan register. Your payments go into the project’s escrow account, and the title deed is issued after handover."
   },
   "fa": {
    "title": "خرید ملک پیش‌فروش در دبی: رزرو، SPA، اوقود و تحویل",
@@ -118,6 +153,26 @@
      "id": "steps",
      "h": "قدم‌ها",
      "html": "<ol><li><b>انتخاب و بررسی پروژه.</b> لیست قیمت رسمی، طرح پرداخت و ثبت پروژه در DLD را بخواهید. پرداخت‌های خریداران باید به حساب امانی (اسکرو) پروژه برود و DLD امکان پیگیری پیشرفت ساخت را از سرویس وضعیت پروژه می‌دهد.</li><li><b>رزرو.</b> مبلغ رزروی را که در طرح سازنده آمده پرداخت می‌کنید تا واحد نگه داشته شود. بپرسید اگر قرارداد امضا نشود این مبلغ چه می‌شود.</li><li><b>قرارداد خرید (SPA) و هزینه‌ی ثبت DLD.</b> قرارداد سازنده را امضا می‌کنید. در ثبت فروش اولیه، DLD ۲٪ ارزش معامله را برای خریدار و ۲٪ را برای فروشنده اعلام کرده است؛ قرارداد یا طرح پرداخت سازنده مشخص می‌کند شما چقدر می‌پردازید و بعضی سازنده‌ها کل ۴٪ را از خریدار می‌خواهند. DLD از سازنده‌ها خواسته فروش را ظرف ۶۰ روز پس از پرداخت این هزینه توسط خریدار ثبت کنند.</li><li><b>ثبت اوقود.</b> فروش در اوقود، سامانه‌ی ثبت پیش‌فروش DLD، ثبت می‌شود؛ DLD ثبت اولیه را ۵۴۰ درهم برای هر واحد اعلام کرده است. گواهی اوقود را نگه دارید: ثابت می‌کند خرید شما ثبت شده. معامله‌ی ثبت‌نشده معتبر نیست.</li><li><b>اقساط.</b> طبق طرح پرداخت کنید. بعضی اقساط به تاریخ وابسته‌اند و بعضی به پیشرفت ساخت؛ به گفته‌ی DLD می‌توانید پیش از پرداخت، تأیید کتبی مرحله‌ی ساخت را بخواهید.</li><li><b>فروش پیش از تحویل.</b> فقط با نامه‌ی عدم مانع (NOC) سازنده ممکن است، معمولاً بعد از پرداخت درصد مشخصی از قیمت.</li><li><b>تحویل.</b> مبلغ تحویل را می‌پردازید، واحد را از نظر نقص بررسی می‌کنید، کلید را می‌گیرید و سند صادر می‌شود. شارژ ساختمان شروع می‌شود.</li></ol>"
+    },
+    {
+     "id": "example",
+     "h": "جمع پرداخت‌ها: یک مثال",
+     "html": "<p>مثال فرضی است، نه قیمت یا طرح پرداخت هیچ پروژه‌ای: ملکی ۱٬۵۰۰٬۰۰۰ درهمی با طرح ۶۰/۴۰.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">زمان</th><th scope=\"col\">سهم</th><th scope=\"col\">مبلغ</th></tr></thead><tbody><tr><td>رزرو</td><td>۱۰٪</td><td>۱۵۰٬۰۰۰ درهم</td></tr><tr><td>هزینه‌ی ثبت DLD (اگر خریدار کل ۴٪ را بدهد)</td><td>۴٪</td><td>۶۰٬۰۰۰ درهم</td></tr><tr><td>ثبت اوقود (هزینه‌ی DLD برای هر واحد)</td><td>—</td><td>۵۴۰ درهم</td></tr><tr><td>اقساط دوران ساخت</td><td>۵۰٪</td><td>۷۵۰٬۰۰۰ درهم</td></tr><tr><td>هنگام تحویل</td><td>۴۰٪</td><td>۶۰۰٬۰۰۰ درهم</td></tr></tbody></table></div><p>یعنی حدود ۹۶۰ هزار درهم پیش از تحویل و ۶۰۰ هزار درهم هنگام تحویل پرداخت می‌شود، بدون کمیسیون، هزینه‌ی وام یا مبلمان. قیمت و طرح خودتان را در <a href=\"/#calc\">ماشین‌حساب پرداخت</a> وارد کنید تا سال‌به‌سال ببینید.</p>"
+    },
+    {
+     "id": "escrow",
+     "h": "حساب امانی: پول شما کجا می‌رود",
+     "html": "<p>طبق قانون شماره‌ی ۸ سال ۲۰۰۷ دبی، سازنده‌ای که پیش‌فروش می‌کند باید پرداخت‌های خریداران را به حساب امانی (اسکرو) که برای همان پروژه نزد یک امین مورد تأیید (بانک) باز شده واریز کند. این پول برای ساخت همان پروژه آزاد می‌شود و اگر پروژه لغو شود، قانون نحوه‌ی بازپرداخت به خریداران را تعیین کرده است.</p><ul><li>فقط به حساب امانی پروژه که در قرارداد (SPA) آمده پول بریزید، نه حساب شخصی یا نامرتبط.</li><li>ثبت پروژه در DLD را چک کنید و پیشرفتش را از سرویس وضعیت پروژه‌ی DLD دنبال کنید.</li><li>برای اقساطی که به مرحله‌ی ساخت وابسته‌اند، می‌توانید پیش از پرداخت تأیید کتبی مرحله را بخواهید.</li></ul>"
+    },
+    {
+     "id": "resale",
+     "h": "فروش پیش از تحویل",
+     "html": "<p>معمولاً اگر سازنده موافقت کند و قراردادتان اجازه بدهد، می‌توانید واحد پیش‌فروش را پیش از تحویل بفروشید (واگذار کنید).</p><ol><li><b>حداقل پرداخت:</b> خیلی از سازنده‌ها فقط بعد از پرداخت درصد مشخصی از قیمت اجازه‌ی فروش می‌دهند؛ این درصد در قرارداد یا سیاست سازنده آمده است.</li><li><b>NOC سازنده:</b> سازنده گواهی عدم ممانعت صادر می‌کند، معمولاً با هزینه‌ای که خودش تعیین می‌کند، و تأیید می‌کند قسط عقب‌افتاده ندارید.</li><li><b>ثبت جدید:</b> معامله به نام خریدار جدید در DLD ثبت می‌شود و هزینه‌ی ثبت DLD دوباره روی قیمت فروش مجدد گرفته می‌شود. کتبی توافق کنید چه کسی می‌پردازد.</li><li><b>باقی طرح پرداخت:</b> خریدار جدید اقساط باقی‌مانده و پرداخت تحویل را به عهده می‌گیرد.</li></ol><p class=\"note\">روی فروش پیش از تحویل حساب نکنید، مگر اینکه قرارداد، قوانین سازنده و بازار همه اجازه بدهند.</p>"
+    },
+    {
+     "id": "compare",
+     "h": "پیش‌فروش یا آماده؟",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">پیش‌فروش</th><th scope=\"col\">آماده</th></tr></thead><tbody><tr><td>پرداخت</td><td>مرحله‌ای طبق طرح سازنده</td><td>کل قیمت هنگام انتقال (نقد یا وام)</td></tr><tr><td>اجاره</td><td>تا تحویل ندارد</td><td>از اولین قرارداد اجاره</td></tr><tr><td>ثبت</td><td>اوقود، بعد سند مالکیت پس از تحویل</td><td>سند مالکیت هنگام انتقال</td></tr><tr><td>ریسک اصلی</td><td>تأخیر و وضعیت بازار هنگام تحویل</td><td>گران خریدن واحد</td></tr><tr><td>دیدن واحد</td><td>نه: نقشه، رندر، واحد نمونه</td><td>بله</td></tr><tr><td>اقامت</td><td>صفحه‌های DLD سند یا گواهی الکترونیک مالکیت می‌خواهند</td><td>سند مالکیت پذیرفته می‌شود</td></tr></tbody></table></div><p>همچنین ببینید: <a href=\"/guides/buying-ready-property-dubai/\">خرید ملک آماده</a>.</p>"
     },
     {
      "id": "residency",
@@ -150,7 +205,8 @@
      "گلدن ویزا و تسکین",
      "/guides/property-investor-residence/"
     ]
-   ]
+   ],
+   "answer": "از سازنده و پیش از پایان ساخت می‌خرید، مبلغ رزرو و بعد اقساط را طبق طرح پرداخت سازنده می‌دهید و معامله را در «اوقود»، دفتر ثبت پیش‌فروش اداره‌ی اراضی دبی، ثبت می‌کنید. پرداخت‌های شما به حساب امانی پروژه می‌رود و سند مالکیت بعد از تحویل صادر می‌شود."
   },
   "ar": {
    "title": "شراء عقار على المخطط في دبي: الحجز واتفاقية البيع وأوقود والتسليم",
@@ -163,6 +219,26 @@
      "id": "steps",
      "h": "الخطوات",
      "html": "<ol><li><b>اختر المشروع وتحقق منه.</b> اطلب قائمة الأسعار الرسمية وخطة السداد وتسجيل المشروع لدى الدائرة. يجب أن تذهب دفعات المشترين إلى حساب ضمان المشروع، وتتيح الدائرة متابعة تقدم البناء عبر خدمة حالة المشروع.</li><li><b>الحجز.</b> تدفع مبلغ الحجز المحدد في خطة المطوّر لتثبيت الوحدة. اسأل ماذا يحدث له إن لم تُوقّع الاتفاقية.</li><li><b>اتفاقية البيع والشراء ورسوم تسجيل الدائرة.</b> توقّع اتفاقية المطوّر. تذكر خدمة تسجيل البيع الأولي لدى الدائرة 2% من قيمة البيع على المشتري و2% على البائع؛ وتحدد الاتفاقية أو خطة المطوّر ما تدفعه، وبعض المطورين يطلب من المشتري كامل الـ4%. وقد طلبت الدائرة من المطورين تسجيل البيع خلال 60 يوماً بعد أن يدفع المشتري هذه الرسوم.</li><li><b>تسجيل أوقود.</b> يُسجَّل البيع في أوقود، سجل الدائرة للبيع على المخطط؛ وتذكر الدائرة أن التسجيل المبدئي 540 درهماً للوحدة. احتفظ بشهادة أوقود فهي تثبت تسجيل شرائك. التصرف غير المسجل غير صحيح.</li><li><b>الأقساط.</b> ادفع وفق الخطة. بعض الأقساط مرتبطة بتواريخ وبعضها بالإنجاز؛ وتقول الدائرة إنه يمكنك طلب تأكيد مكتوب لمرحلة الإنجاز قبل الدفع.</li><li><b>البيع قبل التسليم.</b> ممكن فقط بشهادة عدم ممانعة من المطوّر، عادة بعد دفع نسبة محددة من السعر.</li><li><b>التسليم.</b> تدفع دفعة التسليم، وتفحص الوحدة من العيوب، وتستلم المفاتيح، ويصدر سند الملكية. وتبدأ رسوم الخدمات.</li></ol>"
+    },
+    {
+     "id": "example",
+     "h": "كيف تتجمع الدفعات: مثال",
+     "html": "<p>مثال افتراضي، وليس سعراً أو خطة لأي مشروع: منزل بقيمة 1,500,000 درهم بخطة 60/40.</p><div class=\"cmp\"><table><thead><tr><th scope=\"col\">متى</th><th scope=\"col\">النسبة</th><th scope=\"col\">المبلغ</th></tr></thead><tbody><tr><td>الحجز</td><td>10%</td><td>150,000 درهم</td></tr><tr><td>رسوم تسجيل الدائرة (إذا دفع المشتري 4% كاملة)</td><td>4%</td><td>60,000 درهم</td></tr><tr><td>تسجيل أوقود (رسم الدائرة للوحدة)</td><td>—</td><td>540 درهماً</td></tr><tr><td>أقساط خلال البناء</td><td>50%</td><td>750,000 درهم</td></tr><tr><td>عند التسليم</td><td>40%</td><td>600,000 درهم</td></tr></tbody></table></div><p>أي نحو 960 ألف درهم قبل التسليم و600 ألف عند التسليم، دون عمولة الوسيط أو تكاليف التمويل أو الأثاث. أدخل سعرك وخطتك في <a href=\"/#calc\">حاسبة الدفعات</a> لترى كل سنة.</p>"
+    },
+    {
+     "id": "escrow",
+     "h": "حساب الضمان: أين تذهب أموالك",
+     "html": "<p>بموجب قانون دبي رقم 8 لسنة 2007، يجب على المطور الذي يبيع على الخارطة إيداع دفعات المشترين في حساب ضمان مفتوح لذلك المشروع لدى أمين حساب معتمد (بنك). تُصرف الأموال لبناء المشروع، وإذا أُلغي المشروع يحدد القانون كيفية رد المبالغ للمشترين.</p><ul><li>ادفع فقط إلى حساب ضمان المشروع المذكور في عقد البيع، لا إلى حساب شخصي أو غير مرتبط.</li><li>تحقق من تسجيل المشروع لدى الدائرة وتابع تقدمه عبر خدمة حالة المشروع.</li><li>للأقساط المرتبطة بمراحل البناء، يمكنك طلب تأكيد مكتوب للمرحلة قبل الدفع.</li></ul>"
+    },
+    {
+     "id": "resale",
+     "h": "البيع قبل التسليم",
+     "html": "<p>يمكنك عادة بيع (التنازل عن) وحدة على الخارطة قبل التسليم إذا وافق المطور وسمح عقدك بذلك.</p><ol><li><b>الحد الأدنى المدفوع:</b> كثير من المطورين يسمحون بإعادة البيع فقط بعد دفع نسبة محددة من السعر؛ النسبة في عقدك أو سياسة المطور.</li><li><b>شهادة عدم ممانعة من المطور:</b> يصدرها المطور عادة برسم يحدده، ويؤكد عدم وجود أقساط متأخرة.</li><li><b>تسجيل جديد:</b> يُسجل البيع لدى الدائرة باسم المشتري الجديد، وتُحتسب رسوم تسجيل الدائرة مجدداً على سعر إعادة البيع. اتفقا كتابياً على من يدفعها.</li><li><b>بقية الخطة:</b> يتولى المشتري الجديد الأقساط المتبقية ودفعة التسليم.</li></ol><p class=\"note\">لا تعتمد على البيع قبل التسليم ما لم يسمح به العقد وقواعد المطور والسوق معاً.</p>"
+    },
+    {
+     "id": "compare",
+     "h": "على الخارطة أم جاهز؟",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">على الخارطة</th><th scope=\"col\">جاهز</th></tr></thead><tbody><tr><td>الدفع</td><td>على مراحل وفق خطة المطور</td><td>السعر كاملاً عند النقل (نقداً أو بتمويل)</td></tr><tr><td>الإيجار</td><td>لا شيء حتى التسليم</td><td>من أول عقد إيجار</td></tr><tr><td>التسجيل</td><td>أوقود، ثم سند الملكية بعد التسليم</td><td>سند الملكية عند النقل</td></tr><tr><td>الخطر الرئيسي</td><td>التأخير ووضع السوق عند التسليم</td><td>دفع سعر مرتفع للوحدة</td></tr><tr><td>رؤية الوحدة</td><td>لا: مخططات وتصاميم ووحدات نموذجية</td><td>نعم</td></tr><tr><td>الإقامة</td><td>صفحات الدائرة تطلب سند ملكية أو شهادة ملكية إلكترونية</td><td>سند الملكية مقبول</td></tr></tbody></table></div><p>انظر أيضاً <a href=\"/guides/buying-ready-property-dubai/\">شراء عقار جاهز</a>.</p>"
     },
     {
      "id": "residency",
@@ -195,7 +271,8 @@
      "الإقامة الذهبية وتسكين",
      "/guides/property-investor-residence/"
     ]
-   ]
+   ],
+   "answer": "تشتري من المطور قبل الإنجاز، وتدفع مبلغ الحجز ثم الأقساط وفق خطة المطور، وتسجل البيع في «أوقود»، سجل البيع على الخارطة لدى دائرة الأراضي والأملاك في دبي. تذهب دفعاتك إلى حساب ضمان المشروع، ويصدر سند الملكية بعد التسليم."
   }
  },
  "crumb": "#guide"

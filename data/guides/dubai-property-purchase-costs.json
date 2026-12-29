@@ -2,7 +2,7 @@
  "slug": "dubai-property-purchase-costs",
  "image": "/downtown.jpg",
  "published": "2026-12-20",
- "reviewed": "2026-12-21",
+ "reviewed": "2026-12-29",
  "sources": [
   {
    "name": {
@@ -101,6 +101,34 @@
     "ar": "داري 2% على السعر أو التقييم (الأعلى)، 1% على كل طرف افتراضياً؛ يحدد المطوّر الدافع في البيع على المخطط؛ انتقل سجل الريم إلى سوق أبوظبي العالمي (AccessRP) في 1 يناير 2025"
    },
    "checked": "2026-12-21"
+  },
+  {
+   "name": {
+    "en": "UAE Government portal — Taxation",
+    "fa": "پورتال دولت امارات — مالیات",
+    "ar": "البوابة الرسمية لحكومة الإمارات — الضرائب"
+   },
+   "url": "https://u.ae/information-and-services/finance-and-investment/taxation",
+   "note": {
+    "en": "No personal income tax; corporate tax 9% on taxable income above AED 375,000",
+    "fa": "مالیات بر درآمد شخصی ندارد؛ مالیات شرکت ۹٪ بالای ۳۷۵٬۰۰۰ درهم",
+    "ar": "لا ضريبة دخل شخصية؛ ضريبة الشركات 9% فوق 375,000 درهم"
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Ministry of Finance — Cabinet Decision No. 49 of 2023",
+    "fa": "وزارت دارایی — مصوبه‌ی هیئت وزیران شماره‌ی ۴۹ سال ۲۰۲۳",
+    "ar": "وزارة المالية — قرار مجلس الوزراء رقم 49 لسنة 2023"
+   },
+   "url": "https://mof.gov.ae/wp-content/uploads/2023/05/Cabinet-Decision-No.-49-of-2023.pdf",
+   "note": {
+    "en": "Real estate investment income of individuals, not conducted through or requiring a licence, is not business income for corporate tax",
+    "fa": "درآمد سرمایه‌گذاری ملکی افراد که از طریق مجوز نیست و به مجوز نیاز ندارد، درآمد تجاری برای مالیات شرکت نیست",
+    "ar": "دخل الاستثمار العقاري للأفراد غير الممارس عبر ترخيص أو المتطلب له ليس دخلاً تجارياً لضريبة الشركات"
+   },
+   "checked": "2026-12-29"
   }
  ],
  "text": {
@@ -120,6 +148,11 @@
      "id": "vat",
      "h": "VAT: commercial versus residential",
      "html": "<p>The Federal Tax Authority says sales and leases of commercial property are taxed at the standard 5% rate. Residential property is generally exempt, and the first supply of a residential property within three years of its completion is zero-rated. In practice, buying a new home from a developer does not add VAT to your price, while buying an office or shop does. Whether a business can recover VAT it pays depends on its own VAT registration; ask a tax adviser.</p>"
+    },
+    {
+     "id": "tax",
+     "h": "Taxes: what applies and what does not",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Tax or fee</th><th scope=\"col\">Individual owner</th><th scope=\"col\">Company owner</th></tr></thead><tbody><tr><td>Personal income tax</td><td>None in the UAE</td><td>Not applicable</td></tr><tr><td>DLD registration fee</td><td>4% of the value in total on purchase (a registration fee, not an income tax)</td><td>Same</td></tr><tr><td>UAE corporate tax on rent and gains</td><td>Not taxed when the property is held as a personal investment, not through or requiring a licence (Cabinet Decision No. 49 of 2023)</td><td>Generally within corporate tax: 9% on taxable income above AED 375,000, with exceptions</td></tr><tr><td>VAT</td><td>Residential: generally exempt; commercial: 5%</td><td>Same; recovery depends on the company’s VAT registration</td></tr><tr><td>Your home country</td><td colspan=\"2\">May tax rental income or gains from Dubai property; rules and tax treaties differ by country</td></tr></tbody></table></div><p>Holding property through a company or running property as a licensed business changes the tax position. Take advice from a tax adviser in the UAE and in the country where you are tax resident before you buy.</p>"
     },
     {
      "id": "abu-dhabi",
@@ -162,7 +195,8 @@
      "Booking, SPA, Oqood and handover",
      "/guides/buying-off-plan-dubai/"
     ]
-   ]
+   ],
+   "answer": "On top of the price, budget for the Dubai Land Department registration fee (4% in total, normally 2% buyer and 2% seller unless agreed otherwise), Trustee and title deed fees, the broker fee and any mortgage costs. The UAE has no personal income tax, so an individual’s rental income is not taxed in the UAE, but your home country may tax it."
   },
   "fa": {
    "title": "هزینه‌های خرید و مالکیت ملک در دبی: DLD، مالیات و کارمزد",
@@ -180,6 +214,11 @@
      "id": "vat",
      "h": "مالیات بر ارزش افزوده: تجاری در برابر مسکونی",
      "html": "<p>سازمان مالیات فدرال می‌گوید فروش و اجاره‌ی ملک تجاری مشمول نرخ استاندارد ۵٪ است. ملک مسکونی معمولاً معاف است و نخستین عرضه‌ی ملک مسکونی تا سه سال پس از تکمیل، نرخ صفر دارد. در عمل، خرید خانه‌ی نوساز از سازنده مالیات به قیمت اضافه نمی‌کند، ولی خرید دفتر یا مغازه اضافه می‌کند. اینکه یک شرکت بتواند مالیات پرداختی را پس بگیرد به ثبت مالیاتی خودش بستگی دارد؛ از مشاور مالیاتی بپرسید.</p>"
+    },
+    {
+     "id": "tax",
+     "h": "مالیات: چه چیزی هست و چه چیزی نیست",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">مالیات یا هزینه</th><th scope=\"col\">مالک شخصی</th><th scope=\"col\">مالک شرکتی</th></tr></thead><tbody><tr><td>مالیات بر درآمد شخصی</td><td>در امارات وجود ندارد</td><td>شامل نمی‌شود</td></tr><tr><td>هزینه‌ی ثبت DLD</td><td>در مجموع ۴٪ ارزش هنگام خرید (هزینه‌ی ثبت است، نه مالیات بر درآمد)</td><td>همان</td></tr><tr><td>مالیات شرکت امارات بر اجاره و سود</td><td>وقتی ملک سرمایه‌گذاری شخصی است و از طریق مجوز تجاری نیست و به مجوز نیاز ندارد، مالیات ندارد (مصوبه‌ی هیئت وزیران شماره‌ی ۴۹ سال ۲۰۲۳)</td><td>معمولاً مشمول مالیات شرکت: ۹٪ روی درآمد مشمول بالای ۳۷۵٬۰۰۰ درهم، با استثناها</td></tr><tr><td>مالیات بر ارزش افزوده</td><td>مسکونی: معمولاً معاف؛ تجاری: ۵٪</td><td>همان؛ استرداد آن به ثبت مالیاتی شرکت بستگی دارد</td></tr><tr><td>کشور محل اقامت شما</td><td colspan=\"2\">ممکن است از درآمد اجاره یا سود ملک دبی مالیات بگیرد؛ قوانین و معاهده‌های مالیاتی هر کشور فرق دارد</td></tr></tbody></table></div><p>نگه‌داشتن ملک از طریق شرکت یا اداره‌ی املاک به‌عنوان کسب‌وکار دارای مجوز، وضعیت مالیاتی را تغییر می‌دهد. پیش از خرید با مشاور مالیاتی در امارات و در کشوری که مقیم مالیاتی آن هستید مشورت کنید.</p>"
     },
     {
      "id": "abu-dhabi",
@@ -222,7 +261,8 @@
      "رزرو، SPA، اوقود و تحویل",
      "/guides/buying-off-plan-dubai/"
     ]
-   ]
+   ],
+   "answer": "جدا از قیمت، هزینه‌ی ثبت اداره‌ی اراضی دبی (در مجموع ۴٪، معمولاً ۲٪ خریدار و ۲٪ فروشنده مگر توافق دیگری شود)، هزینه‌ی دفتر امین و سند، کمیسیون و هزینه‌های وام را در نظر بگیرید. امارات مالیات بر درآمد شخصی ندارد، پس درآمد اجاره‌ی یک فرد در امارات مالیات ندارد، ولی کشور محل اقامت شما ممکن است از آن مالیات بگیرد."
   },
   "ar": {
    "title": "تكاليف شراء العقار وتملكه في دبي: رسوم الدائرة والضريبة والرسوم",
@@ -240,6 +280,11 @@
      "id": "vat",
      "h": "الضريبة: التجاري مقابل السكني",
      "html": "<p>تقول الهيئة الاتحادية للضرائب إن بيع وتأجير العقار التجاري يخضعان للنسبة القياسية 5%. والعقار السكني معفى عموماً، والتوريد الأول لعقار سكني خلال ثلاث سنوات من إنجازه بنسبة صفر. عملياً، شراء منزل جديد من مطوّر لا يضيف ضريبة على السعر، بينما شراء مكتب أو محل يضيفها. واسترداد الشركة للضريبة المدفوعة يعتمد على تسجيلها الضريبي؛ استشر مستشاراً ضريبياً.</p>"
+    },
+    {
+     "id": "tax",
+     "h": "الضرائب: ما ينطبق وما لا ينطبق",
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">الضريبة أو الرسم</th><th scope=\"col\">مالك فرد</th><th scope=\"col\">مالك شركة</th></tr></thead><tbody><tr><td>ضريبة الدخل الشخصي</td><td>لا توجد في الإمارات</td><td>لا تنطبق</td></tr><tr><td>رسوم تسجيل الدائرة</td><td>4% من القيمة إجمالاً عند الشراء (رسم تسجيل وليس ضريبة دخل)</td><td>نفسها</td></tr><tr><td>ضريبة الشركات على الإيجار والأرباح</td><td>لا تُفرض عندما يكون العقار استثماراً شخصياً لا يُمارس عبر ترخيص ولا يتطلبه (قرار مجلس الوزراء رقم 49 لسنة 2023)</td><td>تخضع عادة لضريبة الشركات: 9% على الدخل الخاضع فوق 375,000 درهم، مع استثناءات</td></tr><tr><td>ضريبة القيمة المضافة</td><td>السكني: معفى عادة؛ التجاري: 5%</td><td>نفسها؛ الاسترداد يعتمد على تسجيل الشركة الضريبي</td></tr><tr><td>بلد إقامتك</td><td colspan=\"2\">قد يفرض ضريبة على دخل الإيجار أو أرباح عقار دبي؛ القواعد والاتفاقيات الضريبية تختلف من بلد لآخر</td></tr></tbody></table></div><p>تملّك العقار عبر شركة أو إدارته كنشاط مرخص يغير الوضع الضريبي. استشر مستشاراً ضريبياً في الإمارات وفي البلد الذي تقيم فيه ضريبياً قبل الشراء.</p>"
     },
     {
      "id": "abu-dhabi",
@@ -282,7 +327,8 @@
      "الحجز واتفاقية البيع وأوقود والتسليم",
      "/guides/buying-off-plan-dubai/"
     ]
-   ]
+   ],
+   "answer": "فوق السعر، احسب رسوم تسجيل دائرة الأراضي والأملاك (4% إجمالاً، عادة 2% على المشتري و2% على البائع ما لم يُتفق على غير ذلك)، ورسوم الأمين وسند الملكية، وعمولة الوسيط وتكاليف التمويل. لا توجد ضريبة دخل شخصية في الإمارات، فلا يُفرض على دخل الإيجار للفرد ضريبة في الإمارات، لكن بلد إقامتك قد يفرضها."
   }
  },
  "crumb": "#guide"

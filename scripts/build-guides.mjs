@@ -49,11 +49,11 @@ const EXTRA = `
 
 const UI = {
   en: { brand: 'AmirReza Hemmatian', tag: 'Dubai Real Estate Expert · DXB Property Expert', cta: 'Free consultation', home: 'Home', guides: 'Guides',
-    toc: 'On this page', upd: 'Last reviewed', src: 'Sources', rel: 'Related', foot: 'Information only, not legal, tax or financial advice. Check current rules with the authority before you act.', agent: 'AmirReza Hemmatian — Dubai real estate' },
+    toc: 'On this page', by: 'By', ans: 'Short answer:', upd: 'Last reviewed', src: 'Sources', rel: 'Related', foot: 'Information only, not legal, tax or financial advice. Check current rules with the authority before you act.', agent: 'AmirReza Hemmatian — Dubai real estate' },
   fa: { brand: 'امیررضا همتیان', tag: 'کارشناس املاک دبی · DXB Property Expert', cta: 'مشاوره‌ی رایگان', home: 'خانه', guides: 'راهنماها',
-    toc: 'در این صفحه', upd: 'آخرین بازبینی', src: 'منابع', rel: 'مطالب مرتبط', foot: 'این صفحه فقط اطلاع‌رسانی است و مشاوره‌ی حقوقی، مالیاتی یا مالی نیست. پیش از هر تصمیم، قوانین روز را از مرجع رسمی بپرسید.', agent: 'امیررضا همتیان — املاک دبی' },
+    toc: 'در این صفحه', by: 'نویسنده:', ans: 'پاسخ کوتاه:', upd: 'آخرین بازبینی', src: 'منابع', rel: 'مطالب مرتبط', foot: 'این صفحه فقط اطلاع‌رسانی است و مشاوره‌ی حقوقی، مالیاتی یا مالی نیست. پیش از هر تصمیم، قوانین روز را از مرجع رسمی بپرسید.', agent: 'امیررضا همتیان — املاک دبی' },
   ar: { brand: 'أمير رضا همتيان', tag: 'خبير عقارات دبي · DXB Property Expert', cta: 'استشارة مجانية', home: 'الرئيسية', guides: 'الأدلة',
-    toc: 'في هذه الصفحة', upd: 'آخر مراجعة', src: 'المصادر', rel: 'ذو صلة', foot: 'للمعلومات فقط وليست استشارة قانونية أو ضريبية أو مالية.', agent: 'أمير رضا همتيان — عقارات دبي' },
+    toc: 'في هذه الصفحة', by: 'بقلم', ans: 'الإجابة المختصرة:', upd: 'آخر مراجعة', src: 'المصادر', rel: 'ذو صلة', foot: 'للمعلومات فقط وليست استشارة قانونية أو ضريبية أو مالية.', agent: 'أمير رضا همتيان — عقارات دبي' },
 };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fmtDate = (iso, l) => new Date(iso + 'T12:00:00Z').toLocaleDateString({ en: 'en-GB', fa: 'fa-IR', ar: 'ar-AE' }[l], { day: 'numeric', month: 'long', year: 'numeric', ...(l === 'fa' ? { calendar: 'gregory' } : {}) });
@@ -98,8 +98,9 @@ ${alt}
 <header class="hero"><div class="w art">
   <nav class="crumb" aria-label="Breadcrumb"><a href="${PFX[l]}/">${u.home}</a> › <a href="${PFX[l]}/${d.crumb || '#office-guides'}">${u.guides}</a> › ${esc(t.short)}</nav>
   <h1>${esc(t.h1)}</h1>
-  <p class="meta">${u.upd}: <time datetime="${d.reviewed}">${fmtDate(d.reviewed, l)}</time></p>
+  <p class="meta">${u.by} <a href="${PFX[l]}/" style="color:inherit">${u.brand}</a> · ${u.upd}: <time datetime="${d.reviewed}">${fmtDate(d.reviewed, l)}</time></p>
   <p>${loc(t.intro)}</p>
+  ${t.answer ? `<div class="box"><b>${u.ans}</b> ${loc(t.answer)}</div>` : ''}
   <div class="toc"><b>${u.toc}</b><ol>${secs.map(s => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join('')}</ol></div>
 </div></header>
 <main>
