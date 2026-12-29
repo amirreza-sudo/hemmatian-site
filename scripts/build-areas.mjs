@@ -176,6 +176,7 @@ html[dir=rtl] .kpi b{direction:ltr;text-align:right}
 .bar i::after{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:var(--p);background:rgba(255,255,255,.7);border-radius:6px}
 .bar b{font:400 15px Inter,sans-serif;white-space:nowrap;text-align:end}
 .bar span{color:var(--ink2);font-size:13.5px}
+.gp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px 28px;margin:26px 0 34px}.gp h3{font-size:16px;font-weight:500;margin:0 0 6px;color:var(--ink)}.gp p{color:var(--ink2);font-size:15px;line-height:1.75;margin:0}
 .facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .facts li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 .facts span{color:var(--ink3)}
@@ -259,6 +260,15 @@ ${alt}
   </div>
   <div class="src">${d.srcText ? d.srcText[l] : d.kpiSrc === 'pf' ? u.kSrcPF(ym(d.rentMonth, l)) : u.kSrc(ym(d.rentMonth, l))}</div>
 </div></header>
+
+${d.guide ? `<section id="guide"><div class="w">
+  <span class="eb">${d.guide.eb[l]}</span>
+  <h2>${d.guide.h[l]}</h2>
+  <p class="lead">${esc(d.guide.lead[l])}</p>
+  ${d.guide.points ? `<div class="gp">${d.guide.points[l].map(([h, p]) => `<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div>` : ''}
+  ${d.guide.rows ? `${d.guide.th ? `<h3 style="font-size:18px;font-weight:500;margin:0 0 12px">${d.guide.th[l]}</h3>` : ''}<div class="tb"><table class="rt"><thead><tr>${d.guide.cols[l].map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${d.guide.rows.map(r => `<tr>${r.map((c, i) => `<td data-l="${d.guide.cols[l][i]}"><span${i ? ' class="num"' : ''}>${typeof c === 'object' ? c[l] : esc(c)}</span></td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+  ${d.guide.note ? `<p class="note">${d.guide.note[l]}</p>` : ''}
+</div></section>` : ''}
 
 ${d.offplan.length ? `<section id="top"><div class="w">
   <span class="eb">${u.topEb(dmy(d.topPeriod.from, l), dmy(d.topPeriod.to, l))}</span>

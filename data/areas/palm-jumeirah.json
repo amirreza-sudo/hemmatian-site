@@ -1,0 +1,314 @@
+{
+ "slug": "palm-jumeirah",
+ "image": "/img/areas/palm-jumeirah-hq.webp",
+ "asOf": "2026-12-29",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "5.0%",
+  "psf": "AED 2,847",
+  "growth3y": "+29.0%",
+  "deals12m": "1,018"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   2207
+  ],
+  [
+   "2026-11",
+   2847
+  ]
+ ],
+ "offplan": [
+  {
+   "n": "Bella",
+   "dev": "Beyond",
+   "c": 35,
+   "beds": [
+    2,
+    6
+   ],
+   "p": "6.12M – 90.0M",
+   "f": "5,432"
+  },
+  {
+   "n": "Palm Beach Towers 2",
+   "dev": "Nakheel",
+   "c": 12,
+   "beds": [
+    1,
+    4
+   ],
+   "p": "3.01M – 14.9M",
+   "f": "3,287"
+  },
+  {
+   "n": "Avita",
+   "dev": "Beyond",
+   "c": 11,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "4.06M – 16.9M",
+   "f": "5,815"
+  },
+  {
+   "n": "Palm Beach Towers 3",
+   "dev": "Nakheel",
+   "c": 9,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "3.64M – 11.2M",
+   "f": "3,560"
+  }
+ ],
+ "ready": [
+  {
+   "n": "Seven Palm",
+   "dev": "Seven Tides",
+   "c": 24,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "1.10M – 2.90M",
+   "f": "3,452"
+  },
+  {
+   "n": "Serenia Living Tower 1",
+   "dev": "Palma Development",
+   "c": 23,
+   "beds": [
+    2,
+    2
+   ],
+   "p": "6.80M – 11.0M",
+   "f": "4,587"
+  },
+  {
+   "n": "The Palm Tower",
+   "dev": "Nakheel",
+   "c": 14,
+   "beds": [
+    0,
+    1
+   ],
+   "p": "1.95M – 7.45M",
+   "f": "4,029"
+  },
+  {
+   "n": "Fairmont Palm Residence South",
+   "c": 14,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "2.26M – 6.50M",
+   "f": "1,993"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-06-02",
+  "to": "2026-12-28"
+ },
+ "rents": [
+  [
+   "studio",
+   90000,
+   77500,
+   265
+  ],
+  [
+   "1br",
+   139997,
+   146245,
+   1159
+  ],
+  [
+   "2br",
+   197730,
+   191241,
+   1843
+  ],
+  [
+   "3br",
+   280000,
+   264000,
+   846
+  ],
+  [
+   "villa",
+   1500000,
+   1000000,
+   363
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 5.85M",
+  "districts": {
+   "en": "The Crescent, Shoreline Apartments, Serenia Living, Palm Beach Towers",
+   "fa": "د کرسنت، شورلاین، سرنیا لیوینگ، پالم بیچ تاورز",
+   "ar": "الهلال، شورلاين، سيرينيا ليفينج، بالم بيتش تاورز"
+  }
+ },
+ "guide": {
+  "eb": {
+   "en": "Investment guide · DLD data to Dec 2026",
+   "fa": "راهنمای سرمایه‌گذاری · داده‌های DLD تا دسامبر ۲۰۲۶",
+   "ar": "دليل الاستثمار · بيانات الدائرة حتى ديسمبر 2026"
+  },
+  "h": {
+   "en": "Is Palm Jumeirah a good investment?",
+   "fa": "آیا پالم جمیرا برای سرمایه‌گذاری مناسب است؟",
+   "ar": "هل نخلة جميرا استثمار جيد؟"
+  },
+  "lead": {
+   "en": "Palm Jumeirah is Dubai's best-known prime address: 1,018 homes were sold in the last 12 months at a median of about AED 5.85M, and prices per sq ft are up about 29% in three years.",
+   "fa": "پالم جمیرا شناخته‌شده‌ترین آدرس لوکس دبی است: در ۱۲ ماه گذشته ۱٬۰۱۸ واحد با میانه‌ی حدود ۵٫۸۵ میلیون درهم فروخته شده و قیمت هر فوت در سه سال حدود ۲۹٪ بالا رفته.",
+   "ar": "نخلة جميرا أشهر عنوان فاخر في دبي: بيع 1,018 منزلاً خلال الأشهر الـ12 الماضية بوسيط يقارب 5.85 مليون درهم، وارتفع سعر القدم نحو 29% خلال ثلاث سنوات."
+  },
+  "points": {
+   "en": [
+    [
+     "Value growth first",
+     "The gross rental yield is about 5.0%, lower than mid-market areas, but values have grown faster than most of Dubai."
+    ],
+    [
+     "Branded off-plan",
+     "New launches such as Bella and Avita by Beyond and Nakheel's Palm Beach Towers lead off-plan sales, at AED 3,300–5,800 per sq ft."
+    ],
+    [
+     "Rents",
+     "New two-bedroom leases had a median of about AED 198,000 a year in November 2026; villas about AED 1.5M."
+    ],
+    [
+     "Golden Visa",
+     "With a median sale price near AED 5.85M, most homes on the Palm pass the AED 2M property Golden Visa threshold."
+    ]
+   ],
+   "fa": [
+    [
+     "اول رشد ارزش",
+     "بازده ناخالص اجاره حدود ۵٫۰٪ است، کمتر از مناطق متوسط، ولی ارزش ملک سریع‌تر از بیشتر نقاط دبی رشد کرده."
+    ],
+    [
+     "پیش‌فروش برند",
+     "لانچ‌های جدید مثل بلا و آویتا از Beyond و پالم بیچ تاورز نخیل پیشتاز پیش‌فروش‌اند، با ۳٬۳۰۰ تا ۵٬۸۰۰ درهم برای هر فوت."
+    ],
+    [
+     "اجاره",
+     "میانه‌ی قراردادهای جدید دوخوابه در نوامبر ۲۰۲۶ حدود ۱۹۸ هزار درهم در سال بوده؛ ویلا حدود ۱٫۵ میلیون درهم."
+    ],
+    [
+     "گلدن ویزا",
+     "با میانه‌ی قیمت نزدیک ۵٫۸۵ میلیون درهم، بیشتر واحدهای پالم از حد ۲ میلیون درهمی گلدن ویزای ملکی بالاترند."
+    ]
+   ],
+   "ar": [
+    [
+     "نمو القيمة أولاً",
+     "العائد الإيجاري الإجمالي نحو 5.0%، أقل من المناطق المتوسطة، لكن القيم نمت أسرع من معظم دبي."
+    ],
+    [
+     "مشاريع على الخارطة بعلامات تجارية",
+     "تتصدر الإطلاقات الجديدة مثل بيلا وأفيتا من Beyond وبالم بيتش تاورز من نخيل مبيعات الخارطة، بين 3,300 و5,800 درهم للقدم."
+    ],
+    [
+     "الإيجارات",
+     "بلغ وسيط عقود الغرفتين الجديدة نحو 198 ألف درهم سنوياً في نوفمبر 2026؛ والفلل نحو 1.5 مليون درهم."
+    ],
+    [
+     "الإقامة الذهبية",
+     "مع وسيط سعر يقارب 5.85 مليون درهم، تتجاوز معظم منازل النخلة حد المليوني درهم للإقامة الذهبية العقارية."
+    ]
+   ]
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Palm Jumeirah",
+   "short": "Palm Jumeirah",
+   "title": "Palm Jumeirah Property: Prices, Yield & Rents",
+   "desc": "Palm Jumeirah property guide from DLD data: price per sq ft, rental yield, rents from studios to villas and the best-selling off-plan and ready projects.",
+   "h1": "Invest, buy & rent on <em>Palm Jumeirah</em>",
+   "intro": "Nakheel's palm-shaped island off Jumeirah, with beachfront apartments on the trunk, villas on the fronds and resorts on the crescent, linked to Sheikh Zayed Road and Dubai Marina. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD).",
+   "about": "Apartments on the trunk and crescent (Shoreline, Serenia, The Palm Tower), private-beach villas on the fronds, and new branded towers such as Bella, Avita and Palm Beach Towers. It suits buyers who want a prime address and long-term value, holiday-home investors and families who want a beach on the doorstep.",
+   "faq": [
+    [
+     "Can foreigners buy property on Palm Jumeirah?",
+     "Yes. Palm Jumeirah is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent on Palm Jumeirah?",
+     "New leases registered in November 2026 had a median of about AED 140,000 a year for a one-bedroom, AED 198,000 for a two-bedroom, AED 280,000 for a three-bedroom and AED 1.5M for a villa."
+    ],
+    [
+     "Is Palm Jumeirah a good investment?",
+     "For long-term value, yes: prices per sq ft are up about 29% in three years. The gross rental yield is about 5.0%, so it suits buyers who put value growth ahead of rental income."
+    ],
+    [
+     "How much does an apartment on the Palm cost?",
+     "The median sale price in the last 12 months was about AED 5.85M; ready studios and one-bedrooms in towers such as Seven Palm sold from about AED 1.1M."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "پالم جمیرا",
+   "short": "پالم جمیرا",
+   "title": "ملک در پالم جمیرا: قیمت، بازده و اجاره",
+   "desc": "راهنمای ملک در پالم جمیرا با داده‌های DLD: قیمت هر فوت، بازده اجاره، اجاره از استودیو تا ویلا و پرفروش‌ترین پروژه‌های پیش‌فروش و آماده.",
+   "h1": "سرمایه‌گذاری، خرید و اجاره در <em>پالم جمیرا</em>",
+   "intro": "جزیره‌ی نخلی‌شکل نخیل روبه‌روی جمیرا، با آپارتمان‌های ساحلی روی تنه، ویلا روی شاخه‌ها و هتل‌ها روی هلال، متصل به شیخ زاید رود و دبی مارینا. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است.",
+   "about": "آپارتمان روی تنه و هلال (شورلاین، سرنیا، پالم تاور)، ویلاهای ساحل خصوصی روی شاخه‌ها و برج‌های برند جدید مثل بلا، آویتا و پالم بیچ تاورز. مناسب خریدارانی که یک آدرس لوکس و ارزش بلندمدت می‌خواهند، سرمایه‌گذاران اجاره‌ی کوتاه‌مدت و خانواده‌هایی که ساحل را جلوی در می‌خواهند.",
+   "faq": [
+    [
+     "خارجی‌ها می‌توانند در پالم جمیرا ملک بخرند؟",
+     "بله. پالم جمیرا منطقه‌ی فری‌هولد برای همه‌ی ملیت‌هاست و ملک به نام خودتان در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره در پالم جمیرا چقدر است؟",
+     "میانه‌ی قراردادهای جدید ثبت‌شده در نوامبر ۲۰۲۶: یک‌خوابه حدود ۱۴۰ هزار، دوخوابه ۱۹۸ هزار، سه‌خوابه ۲۸۰ هزار و ویلا ۱٫۵ میلیون درهم در سال."
+    ],
+    [
+     "پالم جمیرا برای سرمایه‌گذاری مناسب است؟",
+     "برای ارزش بلندمدت بله: قیمت هر فوت در سه سال حدود ۲۹٪ بالا رفته. بازده ناخالص اجاره حدود ۵٫۰٪ است، پس مناسب کسی است که رشد ارزش را به درآمد اجاره ترجیح می‌دهد."
+    ],
+    [
+     "آپارتمان در پالم چقدر قیمت دارد؟",
+     "میانه‌ی قیمت فروش در ۱۲ ماه گذشته حدود ۵٫۸۵ میلیون درهم بوده؛ استودیو و یک‌خوابه‌ی آماده در برج‌هایی مثل سون پالم از حدود ۱٫۱ میلیون درهم فروخته شده."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "نخلة جميرا",
+   "short": "نخلة جميرا",
+   "title": "عقارات نخلة جميرا: الأسعار والعائد والإيجارات",
+   "desc": "دليل العقارات في نخلة جميرا من بيانات دائرة الأراضي: سعر القدم، العائد الإيجاري، الإيجارات من الاستوديو إلى الفيلا وأكثر المشاريع مبيعاً.",
+   "h1": "الاستثمار والشراء والإيجار في <em>نخلة جميرا</em>",
+   "intro": "جزيرة نخيل على شكل نخلة قبالة جميرا، بشقق شاطئية على الجذع وفلل على السعف ومنتجعات على الهلال، متصلة بشارع الشيخ زايد ودبي مارينا. الأسعار والإيجارات وأكثر المشاريع مبيعاً في هذه الصفحة من الصفقات المسجلة لدى دائرة الأراضي والأملاك في دبي.",
+   "about": "شقق على الجذع والهلال (شورلاين وسيرينيا وذا بالم تاور)، وفلل بشواطئ خاصة على السعف، وأبراج جديدة بعلامات تجارية مثل بيلا وأفيتا وبالم بيتش تاورز. يناسب من يريد عنواناً فاخراً وقيمة طويلة الأمد، ومستثمري بيوت العطلات، والعائلات التي تريد الشاطئ عند الباب.",
+   "faq": [
+    [
+     "هل يمكن للأجانب الشراء في نخلة جميرا؟",
+     "نعم. نخلة جميرا منطقة تملك حر لجميع الجنسيات، ويُسجل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم الإيجار في نخلة جميرا؟",
+     "بلغ وسيط العقود الجديدة المسجلة في نوفمبر 2026 نحو 140 ألف درهم سنوياً لغرفة نوم، و198 ألفاً لغرفتين، و280 ألفاً لثلاث غرف، و1.5 مليون للفيلا."
+    ],
+    [
+     "هل نخلة جميرا استثمار جيد؟",
+     "للقيمة طويلة الأمد نعم: ارتفع سعر القدم نحو 29% خلال ثلاث سنوات. العائد الإيجاري الإجمالي نحو 5.0%، فهي تناسب من يقدّم نمو القيمة على الدخل الإيجاري."
+    ],
+    [
+     "كم سعر الشقة في النخلة؟",
+     "بلغ وسيط سعر البيع خلال الأشهر الـ12 الماضية نحو 5.85 مليون درهم؛ وبيعت استوديوهات وشقق غرفة واحدة جاهزة في أبراج مثل سفن بالم من نحو 1.1 مليون درهم."
+    ]
+   ]
+  }
+ }
+}

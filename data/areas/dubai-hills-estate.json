@@ -180,12 +180,20 @@
   "en": {
    "name": "Dubai Hills Estate",
    "short": "Dubai Hills",
-   "title": "Dubai Hills Estate Property: Prices, 5.9% Yield & Rents",
-   "desc": "Dubai Hills Estate property guide from DLD data: price per sq ft, rental yield, rents from studios to villas and the best-selling projects.",
-   "h1": "Buy & rent in <em>Dubai Hills Estate</em>",
+   "title": "Dubai Hills Investment Guide: Prices, 5.9% Yield & Rents",
+   "desc": "Dubai Hills Estate investment guide from DLD data: price per sq ft, rental yield by project, rents from studios to villas and the best-selling towers.",
+   "h1": "Invest, buy & rent in <em>Dubai Hills Estate</em>",
    "intro": "A green, family community by Emaar around an 18-hole golf course and Dubai Hills Park, between Downtown and Dubai Marina. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD) and are refreshed regularly.",
    "about": "Apartments around Dubai Hills Mall and the central park, plus villas and townhouses in gated clusters such as Maple, Sidra and Golf Place. It suits families who want space, schools and Dubai Hills Mall on the doorstep, and investors looking for long-term demand in a prime Emaar address.",
    "faq": [
+    [
+     "Is Dubai Hills Estate a good investment?",
+     "For rental income, apartments are the stronger choice: about 6.2% gross yield on an average price of AED 2.53M in the last 12 months. For long-term value, villas lead, with prices per sq ft up about 5.5% in a year. Choosing the right project matters more than the community name."
+    ],
+    [
+     "Which part of Dubai Hills has the highest rental yield?",
+     "Among the most traded projects in the last 12 months, Golf Residences by Fortimo (about 7.0%), Ellington House (6.4%), Elvira and Park Heights (about 6.2%) had the highest gross yields. Villa clusters such as Maple and Sidra were nearer 4.4–5%."
+    ],
     [
      "Can foreigners buy property in Dubai Hills Estate?",
      "Yes. Dubai Hills Estate is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
@@ -207,12 +215,20 @@
   "fa": {
    "name": "دبی هیلز استیت",
    "short": "دبی هیلز",
-   "title": "ملک در دبی هیلز استیت: قیمت، بازده ۵٫۹٪ و اجاره",
-   "desc": "راهنمای ملک در دبی هیلز استیت با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی ۵٫۹٪، میانگین اجاره از استودیو تا ویلا و پرفروش‌ترین پروژه‌های آف‌پلن و آماده.",
-   "h1": "خرید و اجاره در <em>دبی هیلز استیت</em>",
+   "title": "راهنمای سرمایه‌گذاری در دبی هیلز: قیمت، بازده ۵٫۹٪ و اجاره",
+   "desc": "راهنمای سرمایه‌گذاری در دبی هیلز با داده‌های DLD: قیمت هر فوت، بازده اجاره‌ی هر پروژه، اجاره از استودیو تا ویلا و پرفروش‌ترین برج‌ها.",
+   "h1": "سرمایه‌گذاری، خرید و اجاره در <em>دبی هیلز</em>",
    "intro": "شهرکی سرسبز و خانوادگی از اعمار، دور یک زمین گلف ۱۸ حفره‌ای و پارک دبی هیلز، بین داون‌تاون و دبی مارینا. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است و مرتب به‌روز می‌شود.",
    "about": "آپارتمان‌ها اطراف دبی هیلز مال و پارک مرکزی، و ویلا و تاون‌هاوس در مجموعه‌های دروازه‌دار مثل میپل، سدرا و گلف پلیس. مناسب خانواده‌هایی که فضا، مدرسه و دبی هیلز مال را کنار خود می‌خواهند، و سرمایه‌گذارانی که دنبال تقاضای پایدار در یک آدرس معتبر اعمار هستند.",
    "faq": [
+    [
+     "آیا دبی هیلز برای سرمایه‌گذاری مناسب است؟",
+     "برای درآمد اجاره، آپارتمان انتخاب قوی‌تری است: در ۱۲ ماه گذشته بازده ناخالص حدود ۶٫۲٪ با میانگین قیمت ۲٫۵۳ میلیون درهم. برای ارزش بلندمدت، ویلاها جلوترند و قیمت هر فوتشان در یک سال حدود ۵٫۵٪ بالا رفته. انتخاب پروژه‌ی درست از اسم منطقه مهم‌تر است."
+    ],
+    [
+     "کدام بخش دبی هیلز بیشترین بازده اجاره را دارد؟",
+     "بین پرمعامله‌ترین پروژه‌های ۱۲ ماه گذشته، گلف رزیدنسز فورتیمو (حدود ۷٫۰٪)، الینگتون هاوس (۶٫۴٪)، الویرا و پارک هایتس (حدود ۶٫۲٪) بیشترین بازده ناخالص را داشته‌اند. ویلاهای میپل و سدرا حدود ۴٫۴ تا ۵٪ بوده‌اند."
+    ],
     [
      "ایرانی‌ها و خارجی‌ها می‌توانند در دبی هیلز ملک بخرند؟",
      "بله. دبی هیلز استیت منطقه‌ی فری‌هولد است و ملک به نام خود شما در اداره‌ی اراضی دبی ثبت می‌شود."
@@ -234,12 +250,20 @@
   "ar": {
    "name": "دبي هيلز استيت",
    "short": "دبي هيلز",
-   "title": "عقارات دبي هيلز استيت: الأسعار وعائد 5.9% والإيجارات",
-   "desc": "دليل العقارات في دبي هيلز استيت من بيانات دائرة الأراضي: سعر القدم، العائد الإيجاري، الإيجارات من الاستوديو إلى الفيلا وأكثر المشاريع مبيعاً.",
-   "h1": "شراء وإيجار في <em>دبي هيلز استيت</em>",
+   "title": "دليل الاستثمار في دبي هيلز: الأسعار والعائد 5.9% والإيجارات",
+   "desc": "دليل الاستثمار في دبي هيلز استيت من بيانات دائرة الأراضي: سعر القدم، العائد الإيجاري لكل مشروع، الإيجارات من الاستوديو إلى الفيلا والأكثر مبيعاً.",
+   "h1": "الاستثمار والشراء والإيجار في <em>دبي هيلز استيت</em>",
    "intro": "مجتمع عائلي أخضر من إعمار حول ملعب غولف من 18 حفرة وحديقة دبي هيلز، بين داون تاون ودبي مارينا. الأسعار والإيجارات وأفضل المشاريع في هذه الصفحة من المعاملات المسجلة لدى دائرة الأراضي والأملاك في دبي، وتُحدَّث باستمرار.",
    "about": "شقق حول دبي هيلز مول والحديقة المركزية، وفلل وتاون هاوس في مجمعات مسوّرة مثل ميبل وسدرة وغولف بليس. تناسب العائلات التي تريد المساحة والمدارس ودبي هيلز مول بالقرب منها، والمستثمرين الباحثين عن طلب مستمر في عنوان مميز من إعمار.",
    "faq": [
+    [
+     "هل دبي هيلز استيت استثمار جيد؟",
+     "للدخل الإيجاري، الشقق هي الخيار الأقوى: عائد إجمالي يقارب 6.2% بمتوسط سعر 2.53 مليون درهم خلال الأشهر الـ12 الماضية. وللقيمة طويلة الأمد تتقدم الفلل، إذ ارتفع سعر القدم نحو 5.5% خلال عام. اختيار المشروع المناسب أهم من اسم المنطقة."
+    ],
+    [
+     "أي جزء من دبي هيلز يحقق أعلى عائد إيجاري؟",
+     "بين أكثر المشاريع تداولاً خلال الأشهر الـ12 الماضية، حققت جولف ريزيدنسز من فورتيمو (نحو 7.0%) وإلينغتون هاوس (6.4%) وإلفيرا وبارك هايتس (نحو 6.2%) أعلى العوائد الإجمالية، بينما كانت مجمعات الفلل مثل مابل وسدرة بين 4.4 و5%."
+    ],
     [
      "هل يمكن للأجانب شراء عقار في دبي هيلز استيت؟",
      "نعم. دبي هيلز استيت منطقة تملك حر لجميع الجنسيات، ويُسجَّل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
@@ -257,6 +281,210 @@
      "تتطلب الإقامة الذهبية العقارية قيمة لا تقل عن مليوني درهم. وسيط سعر الصفقات في دبي هيلز نحو 2.48 مليون درهم، لذا تبلغها كثير من شقق الغرفتين وجميع الفلل."
     ]
    ]
+  }
+ },
+ "guide": {
+  "eb": {
+   "en": "Investment guide · 12 months to Dec 2026",
+   "fa": "راهنمای سرمایه‌گذاری · ۱۲ ماه تا دسامبر ۲۰۲۶",
+   "ar": "دليل الاستثمار · 12 شهراً حتى ديسمبر 2026"
+  },
+  "h": {
+   "en": "Is Dubai Hills Estate a good investment?",
+   "fa": "آیا دبی هیلز برای سرمایه‌گذاری مناسب است؟",
+   "ar": "هل دبي هيلز استيت استثمار جيد؟"
+  },
+  "lead": {
+   "en": "About 2,190 homes were sold in Dubai Hills Estate in the last 12 months, most of them apartments. Apartments bring the rental yield, villas the long-term value, and the yield changes a lot from one project to the next.",
+   "fa": "در ۱۲ ماه گذشته حدود ۲٬۱۹۰ واحد در دبی هیلز فروخته شده که بیشترش آپارتمان بوده. آپارتمان‌ها بازده اجاره می‌آورند، ویلاها ارزش بلندمدت، و بازده از یک پروژه تا پروژه‌ی دیگر خیلی فرق می‌کند.",
+   "ar": "بيع نحو 2,190 وحدة في دبي هيلز استيت خلال الأشهر الـ12 الماضية، معظمها شقق. الشقق تحقق العائد الإيجاري، والفلل القيمة طويلة الأمد، ويتفاوت العائد كثيراً من مشروع لآخر."
+  },
+  "points": {
+   "en": [
+    [
+     "Apartments for rental income",
+     "About 1,880 apartment sales at an average of AED 2.53M, with a gross rental yield of about 6.2%."
+    ],
+    [
+     "Villas for long-term value",
+     "About 290 villa sales at an average of AED 14.7M. Villa prices per sq ft rose about 5.5% in a year, while apartment prices stayed level."
+    ],
+    [
+     "Golden Visa",
+     "With apartments averaging about AED 2.5M, many two-bedroom units and all villas pass the AED 2M property Golden Visa threshold."
+    ],
+    [
+     "Off-plan or ready",
+     "The most traded projects are Emaar's newer towers, bought on payment plans. Ready towers such as Park Heights and Golf Residences can be rented from day one."
+    ]
+   ],
+   "fa": [
+    [
+     "آپارتمان برای درآمد اجاره",
+     "حدود ۱٬۸۸۰ معامله‌ی آپارتمان با میانگین ۲٫۵۳ میلیون درهم و بازده ناخالص اجاره‌ی حدود ۶٫۲٪."
+    ],
+    [
+     "ویلا برای ارزش بلندمدت",
+     "حدود ۲۹۰ معامله‌ی ویلا با میانگین ۱۴٫۷ میلیون درهم. قیمت هر فوت ویلا در یک سال حدود ۵٫۵٪ بالا رفته و قیمت آپارتمان ثابت مانده."
+    ],
+    [
+     "گلدن ویزا",
+     "با میانگین حدود ۲٫۵ میلیون درهم برای آپارتمان، خیلی از دوخوابه‌ها و همه‌ی ویلاها از حد ۲ میلیون درهمی گلدن ویزای ملکی بالاترند."
+    ],
+    [
+     "پیش‌فروش یا آماده",
+     "پرمعامله‌ترین پروژه‌ها برج‌های جدید اعمار هستند که با طرح پرداخت خریده می‌شوند. برج‌های آماده مثل پارک هایتس و گلف رزیدنسز از روز اول اجاره می‌روند."
+    ]
+   ],
+   "ar": [
+    [
+     "الشقق للدخل الإيجاري",
+     "نحو 1,880 صفقة شقق بمتوسط 2.53 مليون درهم وعائد إيجاري إجمالي يقارب 6.2%."
+    ],
+    [
+     "الفلل للقيمة طويلة الأمد",
+     "نحو 290 صفقة فلل بمتوسط 14.7 مليون درهم. ارتفع سعر القدم للفلل نحو 5.5% خلال عام، بينما بقيت أسعار الشقق مستقرة."
+    ],
+    [
+     "الإقامة الذهبية",
+     "مع متوسط نحو 2.5 مليون درهم للشقق، تتجاوز شقق كثيرة بغرفتين وجميع الفلل حد المليوني درهم للإقامة الذهبية العقارية."
+    ],
+    [
+     "على الخارطة أم جاهز",
+     "أكثر المشاريع تداولاً هي أبراج إعمار الأحدث المشتراة بخطط دفع. أما الأبراج الجاهزة مثل بارك هايتس وجولف ريزيدنسز فتؤجر من اليوم الأول."
+    ]
+   ]
+  },
+  "th": {
+   "en": "Where to buy in Dubai Hills: the most traded projects",
+   "fa": "کجای دبی هیلز بخریم: پرمعامله‌ترین پروژه‌ها",
+   "ar": "أين تشتري في دبي هيلز: المشاريع الأكثر تداولاً"
+  },
+  "cols": {
+   "en": [
+    "Project",
+    "Sales (12 months)",
+    "Average price",
+    "AED / sq ft",
+    "Gross yield"
+   ],
+   "fa": [
+    "پروژه",
+    "معامله (۱۲ ماه)",
+    "میانگین قیمت",
+    "درهم / فوت",
+    "بازده ناخالص"
+   ],
+   "ar": [
+    "المشروع",
+    "الصفقات (12 شهراً)",
+    "متوسط السعر",
+    "درهم / قدم",
+    "العائد الإجمالي"
+   ]
+  },
+  "rows": [
+   [
+    "Palace Residences Hillside",
+    210,
+    "AED 2.76M",
+    "2,559",
+    {
+     "en": "Off-plan",
+     "fa": "پیش‌فروش",
+     "ar": "على الخارطة"
+    }
+   ],
+   [
+    "Greencrest",
+    156,
+    "AED 2.66M",
+    "2,265",
+    {
+     "en": "Off-plan",
+     "fa": "پیش‌فروش",
+     "ar": "على الخارطة"
+    }
+   ],
+   [
+    "Park Heights",
+    141,
+    "AED 2.94M",
+    "2,168",
+    "6.2%"
+   ],
+   [
+    "Maple (villas)",
+    100,
+    "AED 5.32M",
+    "2,038",
+    "5.0%"
+   ],
+   [
+    "Ellington House",
+    87,
+    "AED 3.20M",
+    "2,671",
+    "6.4%"
+   ],
+   [
+    "Elvira",
+    84,
+    "AED 2.71M",
+    "2,411",
+    "6.2%"
+   ],
+   [
+    "Sidra Villas",
+    73,
+    "AED 10.45M",
+    "2,012",
+    "4.4%"
+   ],
+   [
+    "Vida Residences Hillside",
+    72,
+    "AED 2.83M",
+    "2,498",
+    {
+     "en": "Off-plan",
+     "fa": "پیش‌فروش",
+     "ar": "على الخارطة"
+    }
+   ],
+   [
+    "Hills Park",
+    60,
+    "AED 1.83M",
+    "2,221",
+    "5.4%"
+   ],
+   [
+    "Golf Residences by Fortimo",
+    56,
+    "AED 2.39M",
+    "2,022",
+    "7.0%"
+   ],
+   [
+    "Golf Grand",
+    55,
+    "AED 2.30M",
+    "2,208",
+    "5.9%"
+   ],
+   [
+    "Park Horizon",
+    55,
+    "AED 2.33M",
+    "2,463",
+    "5.7%"
+   ]
+  ],
+  "note": {
+   "en": "Source: Property Finder, sale transactions registered with the Dubai Land Department, 12 months to 29 December 2026. Gross yield = yearly rent ÷ price.",
+   "fa": "منبع: Property Finder، معاملات فروش ثبت‌شده در اداره‌ی اراضی دبی، ۱۲ ماه تا ۲۹ دسامبر ۲۰۲۶. بازده ناخالص = اجاره‌ی سالانه ÷ قیمت.",
+   "ar": "المصدر: Property Finder، صفقات البيع المسجلة لدى دائرة الأراضي والأملاك في دبي، 12 شهراً حتى 29 ديسمبر 2026. العائد الإجمالي = الإيجار السنوي ÷ السعر."
   }
  }
 }

@@ -1,0 +1,315 @@
+{
+ "slug": "damac-hills",
+ "image": "/img/areas/damac-hills-hq.webp",
+ "asOf": "2026-12-29",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "6.9%",
+  "psf": "AED 1,363",
+  "growth3y": "+10.6%",
+  "deals12m": "1,494"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   1232
+  ],
+  [
+   "2026-11",
+   1363
+  ]
+ ],
+ "offplan": [
+  {
+   "n": "Damac District Tower B",
+   "dev": "Damac Properties",
+   "c": 189,
+   "beds": [
+    0,
+    1
+   ],
+   "p": "0.70M – 1.59M",
+   "f": "1,793"
+  },
+  {
+   "n": "Damac District Tower A",
+   "dev": "Damac Properties",
+   "c": 35,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.15M – 2.24M",
+   "f": "1,649"
+  },
+  {
+   "n": "Golf Gate 2",
+   "dev": "Damac Properties",
+   "c": 18,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "0.82M – 2.03M",
+   "f": "1,550"
+  },
+  {
+   "n": "Golf Greens 2 Tower B",
+   "dev": "Damac Properties",
+   "c": 12,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "1.04M – 2.94M",
+   "f": "1,676"
+  }
+ ],
+ "ready": [
+  {
+   "n": "Carson C",
+   "dev": "Damac Properties",
+   "c": 18,
+   "beds": [
+    0,
+    2
+   ],
+   "p": "0.45M – 1.45M",
+   "f": "1,252"
+  },
+  {
+   "n": "Trump Estates (villas)",
+   "dev": "Damac Properties",
+   "c": 14,
+   "beds": [
+    3,
+    7
+   ],
+   "p": "2.95M – 20.0M",
+   "f": "1,570"
+  },
+  {
+   "n": "Carson A",
+   "dev": "Damac Properties",
+   "c": 14,
+   "beds": [
+    0,
+    1
+   ],
+   "p": "0.50M – 0.99M",
+   "f": "1,295"
+  },
+  {
+   "n": "Golf Vita A",
+   "dev": "Damac Properties",
+   "c": 12,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "0.51M – 0.91M",
+   "f": "1,456"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-08-25",
+  "to": "2026-12-28"
+ },
+ "rents": [
+  [
+   "studio",
+   41099,
+   44331,
+   1531
+  ],
+  [
+   "1br",
+   67444,
+   70000,
+   1371
+  ],
+  [
+   "2br",
+   118000,
+   118000,
+   333
+  ],
+  [
+   "3br",
+   152500,
+   196000,
+   80
+  ],
+  [
+   "villa",
+   209489,
+   207492,
+   1267
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 1.27M",
+  "districts": {
+   "en": "Damac District, Carson, Golf Greens, Golf Town",
+   "fa": "دامک دیستریکت، کارسون، گلف گرینز، گلف تاون",
+   "ar": "داماك ديستريكت، كارسون، جولف جرينز، جولف تاون"
+  }
+ },
+ "guide": {
+  "eb": {
+   "en": "Investment guide · DLD data to Dec 2026",
+   "fa": "راهنمای سرمایه‌گذاری · داده‌های DLD تا دسامبر ۲۰۲۶",
+   "ar": "دليل الاستثمار · بيانات الدائرة حتى ديسمبر 2026"
+  },
+  "h": {
+   "en": "Is DAMAC Hills a good investment?",
+   "fa": "آیا دامک هیلز برای سرمایه‌گذاری مناسب است؟",
+   "ar": "هل داماك هيلز استثمار جيد؟"
+  },
+  "lead": {
+   "en": "DAMAC Hills combines a golf community with some of Dubai's lowest entry prices for a master-planned address: 1,494 homes were sold in the last 12 months at a median of about AED 1.27M.",
+   "fa": "دامک هیلز یک جامعه‌ی گلف را با یکی از پایین‌ترین قیمت‌های ورود در دبی کنار هم دارد: در ۱۲ ماه گذشته ۱٬۴۹۴ واحد با میانه‌ی حدود ۱٫۲۷ میلیون درهم فروخته شده.",
+   "ar": "يجمع داماك هيلز بين مجتمع غولف وبعض أدنى أسعار الدخول في دبي لعنوان مخطط: بيع 1,494 منزلاً خلال الأشهر الـ12 الماضية بوسيط يقارب 1.27 مليون درهم."
+  },
+  "points": {
+   "en": [
+    [
+     "Apartments for yield",
+     "Most sales are apartments. Off-plan towers in Damac District start at about AED 0.7M, and the area's gross rental yield is about 6.9%."
+    ],
+    [
+     "Villas by the golf course",
+     "Villa clusters such as Trump Estates sold from about AED 2.95M; new villa leases had a median of about AED 209,000 a year in November 2026."
+    ],
+    [
+     "Golden Visa",
+     "Most apartments here are below the AED 2M property Golden Visa threshold; villas and larger units reach it."
+    ],
+    [
+     "Off-plan or ready",
+     "More than half of the latest 500 sales were off-plan, mostly the Damac District towers. Ready towers such as Carson can be rented from day one."
+    ]
+   ],
+   "fa": [
+    [
+     "آپارتمان برای بازده",
+     "بیشتر معاملات آپارتمان است. برج‌های پیش‌فروش دامک دیستریکت از حدود ۰٫۷ میلیون درهم شروع می‌شوند و بازده ناخالص اجاره‌ی منطقه حدود ۶٫۹٪ است."
+    ],
+    [
+     "ویلا کنار زمین گلف",
+     "ویلاهایی مثل ترامپ استیتس از حدود ۲٫۹۵ میلیون درهم فروخته شده‌اند؛ میانه‌ی قراردادهای جدید اجاره‌ی ویلا در نوامبر ۲۰۲۶ حدود ۲۰۹ هزار درهم در سال بوده."
+    ],
+    [
+     "گلدن ویزا",
+     "بیشتر آپارتمان‌ها زیر حد ۲ میلیون درهمی گلدن ویزای ملکی‌اند؛ ویلاها و واحدهای بزرگ‌تر به این حد می‌رسند."
+    ],
+    [
+     "پیش‌فروش یا آماده",
+     "بیش از نیمی از ۵۰۰ معامله‌ی اخیر پیش‌فروش بوده، بیشتر برج‌های دامک دیستریکت. برج‌های آماده مثل کارسون از روز اول اجاره می‌روند."
+    ]
+   ],
+   "ar": [
+    [
+     "الشقق للعائد",
+     "معظم الصفقات شقق. تبدأ أبراج داماك ديستريكت على الخارطة من نحو 0.7 مليون درهم، والعائد الإيجاري الإجمالي في المنطقة نحو 6.9%."
+    ],
+    [
+     "فلل بجوار ملعب الغولف",
+     "بيعت فلل مثل ترامب استيتس من نحو 2.95 مليون درهم؛ وبلغ وسيط عقود إيجار الفلل الجديدة نحو 209 آلاف درهم سنوياً في نوفمبر 2026."
+    ],
+    [
+     "الإقامة الذهبية",
+     "معظم الشقق هنا دون حد المليوني درهم للإقامة الذهبية العقارية؛ الفلل والوحدات الأكبر تبلغه."
+    ],
+    [
+     "على الخارطة أم جاهز",
+     "أكثر من نصف آخر 500 صفقة كانت على الخارطة، معظمها في أبراج داماك ديستريكت. الأبراج الجاهزة مثل كارسون تؤجر من اليوم الأول."
+    ]
+   ]
+  }
+ },
+ "text": {
+  "en": {
+   "name": "DAMAC Hills",
+   "short": "DAMAC Hills",
+   "title": "DAMAC Hills Property: Prices, 6.9% Yield & Rents",
+   "desc": "DAMAC Hills property guide from DLD data: price per sq ft, rental yield, rents from studios to villas and the best-selling off-plan and ready projects.",
+   "h1": "Invest, buy & rent in <em>DAMAC Hills</em>",
+   "intro": "A gated golf community by Damac Properties around the Trump International Golf Club, off Al Qudra Road and Sheikh Mohammed Bin Zayed Road. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD).",
+   "about": "Apartments in Carson, Golf Greens and the new Damac District towers, plus villas and townhouses around the golf course and parks. It suits families who want space at a lower price than Dubai Hills, and investors looking for rental yield with a small budget.",
+   "faq": [
+    [
+     "Can foreigners buy property in DAMAC Hills?",
+     "Yes. DAMAC Hills is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent in DAMAC Hills?",
+     "New leases registered in November 2026 had a median of about AED 41,000 a year for a studio, AED 67,000 for a one-bedroom, AED 118,000 for a two-bedroom and AED 209,000 for a villa."
+    ],
+    [
+     "Is DAMAC Hills a good investment?",
+     "For rental income it is one of the stronger golf communities: a gross yield of about 6.9% with a median sale price of about AED 1.27M. Prices per sq ft are up about 10.6% in three years, slower than central areas."
+    ],
+    [
+     "DAMAC Hills or Dubai Hills?",
+     "Dubai Hills is more central and about 60% more expensive per sq ft; DAMAC Hills gives a lower entry price and a higher rental yield, with a longer drive to Downtown."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "دامک هیلز",
+   "short": "دامک هیلز",
+   "title": "ملک در دامک هیلز: قیمت، بازده ۶٫۹٪ و اجاره",
+   "desc": "راهنمای ملک در دامک هیلز با داده‌های DLD: قیمت هر فوت، بازده اجاره، اجاره از استودیو تا ویلا و پرفروش‌ترین پروژه‌های پیش‌فروش و آماده.",
+   "h1": "سرمایه‌گذاری، خرید و اجاره در <em>دامک هیلز</em>",
+   "intro": "جامعه‌ای دربسته با زمین گلف ساخت دامک، دور باشگاه گلف بین‌المللی ترامپ، کنار جاده‌ی القدره و شیخ محمد بن زاید. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است.",
+   "about": "آپارتمان در کارسون، گلف گرینز و برج‌های جدید دامک دیستریکت، و ویلا و تاون‌هاوس دور زمین گلف و پارک‌ها. مناسب خانواده‌هایی که فضای بیشتر با قیمتی پایین‌تر از دبی هیلز می‌خواهند و سرمایه‌گذارانی که با بودجه‌ی کمتر دنبال بازده اجاره‌اند.",
+   "faq": [
+    [
+     "خارجی‌ها می‌توانند در دامک هیلز ملک بخرند؟",
+     "بله. دامک هیلز منطقه‌ی فری‌هولد برای همه‌ی ملیت‌هاست و ملک به نام خودتان در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره در دامک هیلز چقدر است؟",
+     "میانه‌ی قراردادهای جدید ثبت‌شده در نوامبر ۲۰۲۶: استودیو حدود ۴۱ هزار، یک‌خوابه ۶۷ هزار، دوخوابه ۱۱۸ هزار و ویلا ۲۰۹ هزار درهم در سال."
+    ],
+    [
+     "دامک هیلز برای سرمایه‌گذاری مناسب است؟",
+     "برای درآمد اجاره یکی از قوی‌ترین جوامع گلف است: بازده ناخالص حدود ۶٫۹٪ با میانه‌ی قیمت حدود ۱٫۲۷ میلیون درهم. قیمت هر فوت در سه سال حدود ۱۰٫۶٪ بالا رفته، کندتر از مناطق مرکزی."
+    ],
+    [
+     "دامک هیلز یا دبی هیلز؟",
+     "دبی هیلز مرکزی‌تر است و قیمت هر فوتش حدود ۶۰٪ بیشتر؛ دامک هیلز قیمت ورود پایین‌تر و بازده اجاره‌ی بالاتری دارد، با فاصله‌ی بیشتر تا داون‌تاون."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "داماك هيلز",
+   "short": "داماك هيلز",
+   "title": "عقارات داماك هيلز: الأسعار والعائد 6.9% والإيجارات",
+   "desc": "دليل العقارات في داماك هيلز من بيانات دائرة الأراضي: سعر القدم، العائد الإيجاري، الإيجارات من الاستوديو إلى الفيلا وأكثر المشاريع مبيعاً.",
+   "h1": "الاستثمار والشراء والإيجار في <em>داماك هيلز</em>",
+   "intro": "مجتمع غولف مسوّر من داماك حول نادي ترامب الدولي للغولف، قرب شارع القدرة وشارع الشيخ محمد بن زايد. الأسعار والإيجارات وأكثر المشاريع مبيعاً في هذه الصفحة من الصفقات المسجلة لدى دائرة الأراضي والأملاك في دبي.",
+   "about": "شقق في كارسون وجولف جرينز وأبراج داماك ديستريكت الجديدة، وفلل وتاون هاوس حول ملعب الغولف والحدائق. يناسب العائلات التي تريد مساحة بسعر أقل من دبي هيلز، والمستثمرين الباحثين عن عائد إيجاري بميزانية أصغر.",
+   "faq": [
+    [
+     "هل يمكن للأجانب الشراء في داماك هيلز؟",
+     "نعم. داماك هيلز منطقة تملك حر لجميع الجنسيات، ويُسجل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم الإيجار في داماك هيلز؟",
+     "بلغ وسيط العقود الجديدة المسجلة في نوفمبر 2026 نحو 41 ألف درهم سنوياً للاستوديو، و67 ألفاً لغرفة نوم، و118 ألفاً لغرفتين، و209 آلاف للفيلا."
+    ],
+    [
+     "هل داماك هيلز استثمار جيد؟",
+     "للدخل الإيجاري هو من أقوى مجتمعات الغولف: عائد إجمالي يقارب 6.9% بوسيط سعر نحو 1.27 مليون درهم. ارتفع سعر القدم نحو 10.6% خلال ثلاث سنوات، أبطأ من المناطق المركزية."
+    ],
+    [
+     "داماك هيلز أم دبي هيلز؟",
+     "دبي هيلز أكثر مركزية وأغلى بنحو 60% للقدم؛ بينما يقدم داماك هيلز سعر دخول أقل وعائداً إيجارياً أعلى، مع مسافة أطول إلى داون تاون."
+    ]
+   ]
+  }
+ }
+}

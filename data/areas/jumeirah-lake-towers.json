@@ -1,0 +1,305 @@
+{
+ "slug": "jumeirah-lake-towers",
+ "image": "/img/areas/jumeirah-lake-towers-hq.webp",
+ "asOf": "2026-12-29",
+ "kpiSrc": "pm",
+ "kpi": {
+  "yield": "7.0%",
+  "psf": "AED 1,396",
+  "growth3y": "+25.1%",
+  "deals12m": "1,340"
+ },
+ "priceBars": [
+  [
+   "2023-11",
+   1116
+  ],
+  [
+   "2026-11",
+   1396
+  ]
+ ],
+ "offplan": [
+  {
+   "n": "Diamondz by Danube",
+   "dev": "Danube Properties",
+   "c": 27,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "1.20M – 4.05M",
+   "f": "2,666"
+  },
+  {
+   "n": "Golf Views Seven City",
+   "dev": "Seven Tides",
+   "c": 24,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "0.42M – 1.58M",
+   "f": "1,168"
+  },
+  {
+   "n": "Viewz 2 by Danube",
+   "dev": "Danube Properties",
+   "c": 21,
+   "beds": [
+    0,
+    4
+   ],
+   "p": "0.98M – 8.54M",
+   "f": "2,414"
+  },
+  {
+   "n": "Upper House East",
+   "dev": "Ellington Properties",
+   "c": 20,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "0.90M – 3.70M",
+   "f": "1,814"
+  }
+ ],
+ "ready": [
+  {
+   "n": "MBL Residence",
+   "c": 15,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "1.23M – 3.30M",
+   "f": "1,908"
+  },
+  {
+   "n": "Me Do Re Tower",
+   "c": 14,
+   "beds": [
+    0,
+    3
+   ],
+   "p": "0.93M – 4.60M",
+   "f": "2,095"
+  },
+  {
+   "n": "New Dubai Gate 1",
+   "c": 14,
+   "beds": [
+    1,
+    3
+   ],
+   "p": "0.60M – 1.40M",
+   "f": "1,335"
+  },
+  {
+   "n": "Lakeside Residence",
+   "c": 12,
+   "beds": [
+    1,
+    2
+   ],
+   "p": "0.95M – 1.95M",
+   "f": "1,509"
+  }
+ ],
+ "topPeriod": {
+  "from": "2026-07-20",
+  "to": "2026-12-28"
+ },
+ "rents": [
+  [
+   "studio",
+   55000,
+   56657,
+   1747
+  ],
+  [
+   "1br",
+   75530,
+   79552,
+   4416
+  ],
+  [
+   "2br",
+   120331,
+   121664,
+   2309
+  ],
+  [
+   "3br",
+   140000,
+   149033,
+   510
+  ]
+ ],
+ "rentMonth": "2026-11",
+ "facts": {
+  "median": "AED 1.50M",
+  "districts": {
+   "en": "Cluster R, Upper House, Diamondz, Cluster Z",
+   "fa": "کلاستر R، آپر هاوس، دایموندز، کلاستر Z",
+   "ar": "الكلستر R، أبر هاوس، دايموندز، الكلستر Z"
+  }
+ },
+ "guide": {
+  "eb": {
+   "en": "Investment guide · DLD data to Dec 2026",
+   "fa": "راهنمای سرمایه‌گذاری · داده‌های DLD تا دسامبر ۲۰۲۶",
+   "ar": "دليل الاستثمار · بيانات الدائرة حتى ديسمبر 2026"
+  },
+  "h": {
+   "en": "Is JLT a good investment?",
+   "fa": "آیا JLT برای سرمایه‌گذاری مناسب است؟",
+   "ar": "هل أبراج بحيرات جميرا استثمار جيد؟"
+  },
+  "lead": {
+   "en": "Jumeirah Lake Towers is one of Dubai's strongest rental markets: about 9,000 leases were registered in the last 12 months, and 1,340 homes were sold at a median of about AED 1.5M.",
+   "fa": "جمیرا لیک تاورز یکی از قوی‌ترین بازارهای اجاره‌ی دبی است: در ۱۲ ماه گذشته حدود ۹ هزار قرارداد اجاره ثبت شده و ۱٬۳۴۰ واحد با میانه‌ی حدود ۱٫۵ میلیون درهم فروخته شده.",
+   "ar": "أبراج بحيرات جميرا من أقوى أسواق الإيجار في دبي: سُجل نحو 9,000 عقد إيجار خلال الأشهر الـ12 الماضية، وبيع 1,340 منزلاً بوسيط يقارب 1.5 مليون درهم."
+  },
+  "points": {
+   "en": [
+    [
+     "Rental demand all year",
+     "One-bedroom flats are the most rented unit, with about 4,400 leases in 12 months. Two metro stations and the DMCC free zone keep tenants coming."
+    ],
+    [
+     "Yield",
+     "The gross rental yield is about 7.0%, one of the higher figures among established Dubai communities."
+    ],
+    [
+     "Entry price",
+     "The median sale price is about AED 1.5M; studios rent for about AED 55,000 a year."
+    ],
+    [
+     "New towers",
+     "Over a third of the latest 500 sales were off-plan, led by Danube's Diamondz and Viewz and Ellington's Upper House."
+    ]
+   ],
+   "fa": [
+    [
+     "تقاضای اجاره در تمام سال",
+     "یک‌خوابه پراجاره‌ترین واحد است، با حدود ۴٬۴۰۰ قرارداد در ۱۲ ماه. دو ایستگاه مترو و منطقه‌ی آزاد DMCC مستأجر را دائم می‌آورند."
+    ],
+    [
+     "بازده",
+     "بازده ناخالص اجاره حدود ۷٫۰٪ است، از بالاترین‌ها بین جوامع جاافتاده‌ی دبی."
+    ],
+    [
+     "قیمت ورود",
+     "میانه‌ی قیمت فروش حدود ۱٫۵ میلیون درهم است؛ اجاره‌ی استودیو حدود ۵۵ هزار درهم در سال."
+    ],
+    [
+     "برج‌های جدید",
+     "بیش از یک‌سوم ۵۰۰ معامله‌ی اخیر پیش‌فروش بوده، با پیشتازی دایموندز و ویوز دانوب و آپر هاوس الینگتون."
+    ]
+   ],
+   "ar": [
+    [
+     "طلب إيجاري طوال العام",
+     "شقق الغرفة الواحدة هي الأكثر تأجيراً، بنحو 4,400 عقد خلال 12 شهراً. محطتا مترو ومنطقة DMCC الحرة تضمنان تدفق المستأجرين."
+    ],
+    [
+     "العائد",
+     "العائد الإيجاري الإجمالي نحو 7.0%، من الأعلى بين مجتمعات دبي الراسخة."
+    ],
+    [
+     "سعر الدخول",
+     "وسيط سعر البيع نحو 1.5 مليون درهم؛ ويؤجر الاستوديو بنحو 55 ألف درهم سنوياً."
+    ],
+    [
+     "أبراج جديدة",
+     "أكثر من ثلث آخر 500 صفقة كانت على الخارطة، تتقدمها دايموندز وفيوز من دانوب وأبر هاوس من إلينغتون."
+    ]
+   ]
+  }
+ },
+ "text": {
+  "en": {
+   "name": "Jumeirah Lake Towers (JLT)",
+   "short": "JLT",
+   "title": "JLT Property: Prices, 7.0% Yield & Rents",
+   "desc": "JLT (Jumeirah Lake Towers) property guide from DLD data: price per sq ft, rental yield, rents by bedroom and the best-selling off-plan and ready towers.",
+   "h1": "Invest, buy & rent in <em>JLT</em>",
+   "intro": "Jumeirah Lake Towers, around 80 towers set in clusters around man-made lakes on Sheikh Zayed Road, opposite Dubai Marina and inside the DMCC free zone. Prices, rents and top projects on this page come from transactions registered with the Dubai Land Department (DLD).",
+   "about": "Mostly apartments, from studios to three-bedrooms, with offices in the same clusters, two metro stations and lakeside cafés. It suits investors who want steady rental demand at a lower price than Dubai Marina, and tenants who work in DMCC, Media City or the Marina.",
+   "faq": [
+    [
+     "Can foreigners buy property in JLT?",
+     "Yes. Jumeirah Lake Towers is a freehold area open to all nationalities, and the property is registered in your own name with the Dubai Land Department."
+    ],
+    [
+     "How much is rent in JLT?",
+     "New leases registered in November 2026 had a median of about AED 55,000 a year for a studio, AED 75,500 for a one-bedroom, AED 120,000 for a two-bedroom and AED 140,000 for a three-bedroom."
+    ],
+    [
+     "Is JLT a good investment?",
+     "For rental income, yes: a gross yield of about 7.0% and some of the deepest tenant demand in Dubai. Prices per sq ft are up about 25% in three years."
+    ],
+    [
+     "JLT or Dubai Marina?",
+     "Dubai Marina is next door and costs about 25% more per sq ft. JLT gives a higher rental yield and a lower entry price with the same metro line and beaches nearby."
+    ]
+   ]
+  },
+  "fa": {
+   "name": "جمیرا لیک تاورز (JLT)",
+   "short": "JLT",
+   "title": "ملک در JLT: قیمت، بازده ۷٪ و اجاره",
+   "desc": "راهنمای ملک در JLT (جمیرا لیک تاورز) با داده‌های DLD: قیمت هر فوت، بازده اجاره، اجاره به تفکیک تعداد خواب و پرفروش‌ترین برج‌های پیش‌فروش و آماده.",
+   "h1": "سرمایه‌گذاری، خرید و اجاره در <em>JLT</em>",
+   "intro": "جمیرا لیک تاورز، حدود ۸۰ برج در کلاسترهایی دور دریاچه‌های مصنوعی روی شیخ زاید رود، روبه‌روی دبی مارینا و داخل منطقه‌ی آزاد DMCC. قیمت، اجاره و پروژه‌های پرفروش این صفحه از معاملات ثبت‌شده در اداره‌ی اراضی دبی (DLD) است.",
+   "about": "بیشتر آپارتمان، از استودیو تا سه‌خوابه، با دفاتر در همان کلاسترها، دو ایستگاه مترو و کافه‌های کنار دریاچه. مناسب سرمایه‌گذارانی که تقاضای اجاره‌ی پایدار با قیمتی پایین‌تر از دبی مارینا می‌خواهند و مستأجرانی که در DMCC، مدیا سیتی یا مارینا کار می‌کنند.",
+   "faq": [
+    [
+     "خارجی‌ها می‌توانند در JLT ملک بخرند؟",
+     "بله. جمیرا لیک تاورز منطقه‌ی فری‌هولد برای همه‌ی ملیت‌هاست و ملک به نام خودتان در اداره‌ی اراضی دبی ثبت می‌شود."
+    ],
+    [
+     "اجاره در JLT چقدر است؟",
+     "میانه‌ی قراردادهای جدید ثبت‌شده در نوامبر ۲۰۲۶: استودیو حدود ۵۵ هزار، یک‌خوابه ۷۵٬۵۰۰، دوخوابه ۱۲۰ هزار و سه‌خوابه ۱۴۰ هزار درهم در سال."
+    ],
+    [
+     "JLT برای سرمایه‌گذاری مناسب است؟",
+     "برای درآمد اجاره بله: بازده ناخالص حدود ۷٫۰٪ و یکی از عمیق‌ترین تقاضاهای اجاره در دبی. قیمت هر فوت در سه سال حدود ۲۵٪ بالا رفته."
+    ],
+    [
+     "JLT یا دبی مارینا؟",
+     "دبی مارینا همسایه است و قیمت هر فوتش حدود ۲۵٪ بیشتر. JLT بازده اجاره‌ی بالاتر و قیمت ورود پایین‌تری دارد، با همان خط مترو و ساحل نزدیک."
+    ]
+   ]
+  },
+  "ar": {
+   "name": "أبراج بحيرات جميرا (JLT)",
+   "short": "JLT",
+   "title": "عقارات أبراج بحيرات جميرا: الأسعار والعائد 7% والإيجارات",
+   "desc": "دليل العقارات في أبراج بحيرات جميرا من بيانات دائرة الأراضي: سعر القدم، العائد الإيجاري، الإيجارات حسب الغرف وأكثر الأبراج مبيعاً.",
+   "h1": "الاستثمار والشراء والإيجار في <em>أبراج بحيرات جميرا</em>",
+   "intro": "أبراج بحيرات جميرا، نحو 80 برجاً في مجموعات حول بحيرات صناعية على شارع الشيخ زايد، مقابل دبي مارينا وداخل منطقة DMCC الحرة. الأسعار والإيجارات وأكثر المشاريع مبيعاً في هذه الصفحة من الصفقات المسجلة لدى دائرة الأراضي والأملاك في دبي.",
+   "about": "شقق في الغالب، من الاستوديو إلى ثلاث غرف، مع مكاتب في المجموعات نفسها ومحطتي مترو ومقاهٍ على البحيرة. يناسب المستثمرين الذين يريدون طلباً إيجارياً ثابتاً بسعر أقل من دبي مارينا، والمستأجرين العاملين في DMCC أو مدينة دبي للإعلام أو المارينا.",
+   "faq": [
+    [
+     "هل يمكن للأجانب الشراء في أبراج بحيرات جميرا؟",
+     "نعم. أبراج بحيرات جميرا منطقة تملك حر لجميع الجنسيات، ويُسجل العقار باسمك لدى دائرة الأراضي والأملاك في دبي."
+    ],
+    [
+     "كم الإيجار في أبراج بحيرات جميرا؟",
+     "بلغ وسيط العقود الجديدة المسجلة في نوفمبر 2026 نحو 55 ألف درهم سنوياً للاستوديو، و75,500 لغرفة نوم، و120 ألفاً لغرفتين، و140 ألفاً لثلاث غرف."
+    ],
+    [
+     "هل أبراج بحيرات جميرا استثمار جيد؟",
+     "للدخل الإيجاري نعم: عائد إجمالي يقارب 7.0% ومن أعمق طلبات الإيجار في دبي. ارتفع سعر القدم نحو 25% خلال ثلاث سنوات."
+    ],
+    [
+     "أبراج بحيرات جميرا أم دبي مارينا؟",
+     "دبي مارينا مجاورة وأغلى بنحو 25% للقدم. تقدم أبراج بحيرات جميرا عائداً إيجارياً أعلى وسعر دخول أقل مع خط المترو نفسه والشواطئ القريبة."
+    ]
+   ]
+  }
+ }
+}
