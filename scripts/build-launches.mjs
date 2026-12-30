@@ -146,7 +146,8 @@ function intakeBadge(d, l) {
 }
 
 function page(d, l) {
-  const u = UI[l], n = tr(d.name, l);
+  // optional per-launch text overrides (e.g. residential wording): d.ui = { en: {...}, fa: {...}, ar: {...} }
+  const u = { ...UI[l], ...((d.ui || {})[l] || {}) }, n = tr(d.name, l);
   const url = `${SITE}${PFX[l]}/launches/${d.slug}/`;
   const alt = LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${SITE}${PFX[x]}/launches/${d.slug}/">`).join('\n') +
     `\n<link rel="alternate" hreflang="x-default" href="${SITE}/launches/${d.slug}/">`;
@@ -172,7 +173,7 @@ function page(d, l) {
   const budgets = d.budgets.map(b => budgetLabel(b, l));
   const sizes = [...d.sizes.map(s => tr(s, l)), u.notSure];
   // English labels travel with the lead so AmirReza's alert is always readable
-  const EN = { use: UI.en.use, timing: UI.en.timing, budget: d.budgets.map(b => budgetLabel(b, 'en')), size: [...d.sizes.map(s => tr(s, 'en')), UI.en.notSure], language: ['English', 'Farsi', 'Arabic'] };
+  const EN = { use: ((d.ui || {}).en || {}).use || UI.en.use, timing: UI.en.timing, budget: d.budgets.map(b => budgetLabel(b, 'en')), size: [...d.sizes.map(s => tr(s, 'en')), UI.en.notSure], language: ['English', 'Farsi', 'Arabic'] };
 
   return `<!DOCTYPE html>
 <html lang="${l}" dir="${DIR[l]}">

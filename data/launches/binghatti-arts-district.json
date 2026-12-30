@@ -1,0 +1,639 @@
+{
+ "slug": "binghatti-arts-district",
+ "order": 0,
+ "leadSource": "launch-binghatti-arts-district",
+ "campaignEnd": "2027-03-31T23:59:59+04:00",
+ "image": "/img/binghatti-arts-district/hero.webp",
+ "cardImage": "/img/binghatti-arts-district/hero.webp",
+ "projectName": "The Arts District by Binghatti",
+ "name": {
+  "en": "The Arts District by Binghatti",
+  "fa": "آرتس دیستریکت بن‌غاطی",
+  "ar": "آرتس ديستريكت من بن غاطي"
+ },
+ "short": {
+  "en": "The Arts District",
+  "fa": "آرتس دیستریکت",
+  "ar": "آرتس ديستريكت"
+ },
+ "cardMeta": {
+  "en": "Apartments and shops · Phase 3 · handover Q4 2028",
+  "fa": "آپارتمان و مغازه · فاز ۳ · تحویل فصل چهارم ۲۰۲۸",
+  "ar": "شقق ومحلات · المرحلة 3 · التسليم الربع الرابع 2028"
+ },
+ "title": {
+  "en": "Binghatti The Arts District: Prices, Payment Plan & Shops",
+  "fa": "آرتس دیستریکت بن‌غاطی: قیمت، طرح پرداخت و مغازه",
+  "ar": "آرتس ديستريكت من بن غاطي: الأسعار وخطة السداد والمحلات"
+ },
+ "desc": {
+  "en": "The Arts District by Binghatti near Silicon Oasis: Phase 3 studios from AED 540K, shops from AED 691,950, 60/40 plan, handover Q4 2028.",
+  "fa": "آرتس دیستریکت بن‌غاطی کنار سیلیکون اوسیس: فاز ۳: استودیو از ۵۴۰ هزار و مغازه از ۶۹۱٬۹۵۰ درهم، پرداخت ۶۰/۴۰، تحویل فصل چهارم ۲۰۲۸.",
+  "ar": "آرتس ديستريكت من بن غاطي قرب واحة السيليكون: المرحلة 3: استوديو من 540 ألف ومحلات من 691,950 درهماً، خطة 60/40، التسليم الربع الرابع 2028."
+ },
+ "sub": {
+  "en": "by Binghatti · Al Rowaiyah, next to Dubai Silicon Oasis and Academic City",
+  "fa": "سازنده: بن‌غاطی · الرویه، کنار سیلیکون اوسیس و آکادمیک سیتی",
+  "ar": "المطوّر: بن غاطي · الرويّة، بجوار واحة دبي للسيليكون والمدينة الأكاديمية"
+ },
+ "intro": {
+  "en": "The Arts District is Binghatti’s new mixed-use community built around art: plazas and walkways with sculptures, green spaces, retail and apartments in one district. It sits in Al Rowaiyah, next to Dubai Silicon Oasis and Dubai International Academic City, an area where the planned Metro Blue Line will arrive.",
+  "fa": "آرتس دیستریکت پروژه‌ی جدید بن‌غاطی است؛ یک جامعه‌ی چندمنظوره که با محوریت هنر طراحی شده: میدان‌ها و پیاده‌روهایی با مجسمه و آثار هنری، فضای سبز، مغازه‌ها و آپارتمان‌ها، همه در یک محله. پروژه در منطقه‌ی الرویه، کنار سیلیکون اوسیس و آکادمیک سیتی دبی است؛ جایی که خط آبی مترو هم به آن می‌رسد.",
+  "ar": "آرتس ديستريكت هو مجتمع بن غاطي الجديد متعدد الاستخدامات المصمم حول الفن: ساحات وممرات بمنحوتات، ومساحات خضراء، ومحلات وشقق في حي واحد. يقع في الرويّة بجوار واحة دبي للسيليكون ومدينة دبي الأكاديمية العالمية، حيث سيصل الخط الأزرق للمترو."
+ },
+ "kpi": [
+  [
+   "AED 540K",
+   {
+    "en": "Studios from · Phase 3",
+    "fa": "شروع استودیو · فاز ۳",
+    "ar": "الاستوديو من · المرحلة 3"
+   }
+  ],
+  [
+   "60/40",
+   {
+    "en": "Payment plan",
+    "fa": "طرح پرداخت",
+    "ar": "خطة السداد"
+   }
+  ],
+  [
+   "Up to 7%",
+   {
+    "en": "Early-booking discount",
+    "fa": "تخفیف رزرو زودهنگام",
+    "ar": "خصم الحجز المبكر"
+   }
+  ],
+  [
+   "Q4 2028",
+   {
+    "en": "Handover",
+    "fa": "تحویل",
+    "ar": "التسليم"
+   }
+  ]
+ ],
+ "kpiSrc": {
+  "en": "Source: Binghatti Phase 3 prices and availability, December 2026, and developer brochure.",
+  "fa": "منبع: قیمت و موجودی فاز ۳ بن‌غاطی، دسامبر ۲۰۲۶، و بروشور سازنده.",
+  "ar": "المصدر: أسعار وتوفر المرحلة 3 من بن غاطي، ديسمبر 2026، وكتيّب المطوّر."
+ },
+ "status": [
+  {
+   "en": "Phase 1 sold out · Phase 2 almost sold out · Phase 3 open for EOI and reservation",
+   "fa": "فاز ۱ فروخته شد · فاز ۲ تقریباً فروخته شد · فاز ۳ در مرحله‌ی EOI و رزرو",
+   "ar": "المرحلة 1 بيعت · المرحلة 2 شبه مباعة · المرحلة 3 مفتوحة لتسجيل الاهتمام والحجز"
+  },
+  {
+   "en": "Phase 1 sold out in about two days, with more applicants than units, and Phase 2 is almost sold out. Phase 3 is now open for EOI and reservation, with apartments and retail shops, at the prices below. Early reservations can receive an early-booking discount of up to 7%, which steps down to 6% and then 5%.",
+   "fa": "فاز ۱ در حدود دو روز فروخته شد و متقاضی‌هایش از تعداد واحدها بیشتر بود؛ فاز ۲ هم تقریباً فروخته شده است. فاز ۳ با آپارتمان و مغازه، با قیمت‌های پایین، حالا در مرحله‌ی EOI و رزرو است. رزروهای زودهنگام می‌توانند تا ۷٪ تخفیف بگیرند که بعد به ۶٪ و ۵٪ کاهش پیدا می‌کند.",
+   "ar": "بيعت المرحلة 1 في نحو يومين وكان عدد المتقدمين أكبر من عدد الوحدات، والمرحلة 2 شبه مباعة. المرحلة 3 مفتوحة الآن لتسجيل الاهتمام والحجز، بشقق ومحلات تجارية، بالأسعار أدناه. يمكن للحجوزات المبكرة الحصول على خصم حتى 7% ينخفض بعدها إلى 6% ثم 5%."
+  }
+ ],
+ "gallery": [
+  [
+   "hero",
+   {
+    "en": "The Arts District at dawn",
+    "fa": "آرتس دیستریکت هنگام طلوع",
+    "ar": "آرتس ديستريكت عند الفجر"
+   }
+  ],
+  [
+   "plaza",
+   {
+    "en": "Art plaza with sculptures and retail",
+    "fa": "میدان هنری با مجسمه‌ها و مغازه‌ها",
+    "ar": "ساحة فنية بمنحوتات ومحلات"
+   }
+  ],
+  [
+   "location",
+   {
+    "en": "Location and driving times",
+    "fa": "موقعیت و زمان رانندگی",
+    "ar": "الموقع وأوقات القيادة"
+   }
+  ]
+ ],
+ "unitsH": {
+  "en": "Phase 3 prices: apartments and shops",
+  "fa": "قیمت‌های فاز ۳: آپارتمان و مغازه",
+  "ar": "أسعار المرحلة 3: شقق ومحلات"
+ },
+ "unitsLead": {
+  "en": "“From” prices for apartments, the apartment price after the 7% early-booking discount, and the available retail shops. Apartment prices change with floor, view and availability.",
+  "fa": "قیمت‌های «از» آپارتمان‌ها، قیمت آپارتمان بعد از ۷٪ تخفیف رزرو زودهنگام و مغازه‌های موجود. قیمت آپارتمان با طبقه، ویو و موجودی تغییر می‌کند.",
+  "ar": "أسعار «تبدأ من» للشقق، وسعر الشقة بعد خصم الحجز المبكر 7%، والمحلات المتاحة. تتغير أسعار الشقق بحسب الطابق والإطلالة والتوفر."
+ },
+ "unitCols": [
+  {
+   "en": "Unit type",
+   "fa": "نوع واحد",
+   "ar": "نوع الوحدة"
+  },
+  {
+   "en": "Size (sq ft)",
+   "fa": "متراژ (فوت مربع)",
+   "ar": "المساحة (قدم مربع)"
+  },
+  {
+   "en": "Price (AED)",
+   "fa": "قیمت (درهم)",
+   "ar": "السعر (درهم)"
+  },
+  {
+   "en": "With 7% off (AED)",
+   "fa": "با ۷٪ تخفیف (درهم)",
+   "ar": "بعد خصم 7% (درهم)"
+  },
+  {
+   "en": "AED / sq ft",
+   "fa": "درهم / فوت",
+   "ar": "درهم / قدم"
+  }
+ ],
+ "units": [
+  [
+   {
+    "en": "Studio · from",
+    "fa": "استودیو · از",
+    "ar": "استوديو · من"
+   },
+   "370",
+   "540,000",
+   "502,200",
+   "1,459"
+  ],
+  [
+   {
+    "en": "One bedroom · from",
+    "fa": "یک‌خوابه · از",
+    "ar": "غرفة نوم واحدة · من"
+   },
+   "756",
+   "875,000",
+   "813,750",
+   "1,157"
+  ],
+  [
+   {
+    "en": "Two bedrooms · from",
+    "fa": "دوخوابه · از",
+    "ar": "غرفتا نوم · من"
+   },
+   "1,240",
+   "1,425,000",
+   "1,325,250",
+   "1,149"
+  ],
+  [
+   {
+    "en": "Retail shop",
+    "fa": "مغازه",
+    "ar": "محل تجاري"
+   },
+   "325",
+   "691,950",
+   "—",
+   "2,129"
+  ],
+  [
+   {
+    "en": "Retail shop",
+    "fa": "مغازه",
+    "ar": "محل تجاري"
+   },
+   "537",
+   "1,145,000",
+   "—",
+   "2,132"
+  ],
+  [
+   {
+    "en": "Retail shop",
+    "fa": "مغازه",
+    "ar": "محل تجاري"
+   },
+   "996",
+   "2,000,000",
+   "—",
+   "2,008"
+  ]
+ ],
+ "unitsNote": {
+  "en": "Phase 3 prices, December 2026; all units hand over in Q4 2028. The 7% early-booking discount on apartments applies to the first reservations and steps down to 6% and then 5%. Retail shops are shown at their listed prices. AED per sq ft for apartments is calculated on the starting price.",
+  "fa": "قیمت‌های فاز ۳، دسامبر ۲۰۲۶؛ تحویل همه‌ی واحدها فصل چهارم ۲۰۲۸. تخفیف ۷٪ آپارتمان‌ها فقط برای اولین رزروهاست و بعد به ۶٪ و ۵٪ کاهش پیدا می‌کند. مغازه‌ها با قیمت اعلام‌شده‌شان آمده‌اند. قیمت هر فوت آپارتمان بر اساس قیمت شروع حساب شده است.",
+  "ar": "أسعار المرحلة 3، ديسمبر 2026؛ تسليم جميع الوحدات في الربع الرابع 2028. خصم 7% على الشقق للحجوزات الأولى ثم ينخفض إلى 6% و5%. المحلات معروضة بأسعارها المعلنة. سعر القدم للشقق محسوب على السعر الابتدائي."
+ },
+ "plans": [
+  [
+   "plan-units",
+   {
+    "en": "Studio 370 sq ft · one bedroom 756 sq ft · two bedrooms 1,240 sq ft",
+    "fa": "استودیو ۳۷۰ فوت · یک‌خوابه ۷۵۶ فوت · دوخوابه ۱٬۲۴۰ فوت",
+    "ar": "استوديو 370 قدماً · غرفة 756 قدماً · غرفتان 1,240 قدماً"
+   }
+  ]
+ ],
+ "priceH": {
+  "en": "Key facts",
+  "fa": "مشخصات کلیدی",
+  "ar": "حقائق رئيسية"
+ },
+ "facts": [
+  [
+   {
+    "en": "Developer",
+    "fa": "سازنده",
+    "ar": "المطوّر"
+   },
+   "Binghatti"
+  ],
+  [
+   {
+    "en": "Location",
+    "fa": "موقعیت",
+    "ar": "الموقع"
+   },
+   {
+    "en": "Al Rowaiyah, next to Dubai Silicon Oasis and Academic City",
+    "fa": "الرویه، کنار سیلیکون اوسیس و آکادمیک سیتی",
+    "ar": "الرويّة، بجوار واحة دبي للسيليكون والمدينة الأكاديمية"
+   }
+  ],
+  [
+   {
+    "en": "Unit types",
+    "fa": "نوع واحدها",
+    "ar": "أنواع الوحدات"
+   },
+   {
+    "en": "Studios, one and two bedrooms; retail shops in Phase 3",
+    "fa": "استودیو، یک و دوخوابه؛ مغازه در فاز ۳",
+    "ar": "استوديو وغرفة وغرفتان؛ محلات في المرحلة 3"
+   }
+  ],
+  [
+   {
+    "en": "Payment plan",
+    "fa": "طرح پرداخت",
+    "ar": "خطة السداد"
+   },
+   {
+    "en": "60% during construction, 40% on completion",
+    "fa": "۶۰٪ در دوران ساخت، ۴۰٪ هنگام تکمیل",
+    "ar": "60% أثناء البناء و40% عند الإنجاز"
+   }
+  ],
+  [
+   {
+    "en": "Handover",
+    "fa": "تحویل",
+    "ar": "التسليم"
+   },
+   {
+    "en": "Q4 2028",
+    "fa": "فصل چهارم ۲۰۲۸",
+    "ar": "الربع الرابع 2028"
+   }
+  ],
+  [
+   {
+    "en": "Rental yield nearby",
+    "fa": "بازده اجاره در اطراف",
+    "ar": "العائد الإيجاري القريب"
+   },
+   {
+    "en": "8.2% average gross yield for apartments in Dubai Silicon Oasis (Bayut, H1 2026)",
+    "fa": "میانگین بازده ناخالص ۸٫۲٪ برای آپارتمان در سیلیکون اوسیس (Bayut، نیمه‌ی اول ۲۰۲۶)",
+    "ar": "متوسط عائد إجمالي 8.2% للشقق في واحة دبي للسيليكون (بيوت، النصف الأول 2026)"
+   }
+  ]
+ ],
+ "factsNote": {
+  "en": "Around the project: a AED 12.8 billion development plan for Dubai Silicon Oasis announced in January 2026 with about 70,000 new jobs expected by 2036; more than 38,500 students at Academic City; and the Metro Blue Line (30 km, 14 stations) with a target opening of 9 September 2029, about 2.5 km from the community. Sources: Dubai Media Office, RTA, Gulf News. Metro dates are RTA targets and may change.",
+  "fa": "اطراف پروژه: طرح توسعه‌ی ۱۲٫۸ میلیارد درهمی سیلیکون اوسیس (اعلام ژانویه‌ی ۲۰۲۶) با پیش‌بینی حدود ۷۰ هزار شغل جدید تا ۲۰۳۶؛ بیش از ۳۸٬۵۰۰ دانشجو در آکادمیک سیتی؛ و خط آبی مترو (۳۰ کیلومتر، ۱۴ ایستگاه) با هدف افتتاح ۹ سپتامبر ۲۰۲۹، حدود ۲٫۵ کیلومتر از پروژه. منابع: Dubai Media Office، RTA، Gulf News. تاریخ‌های مترو هدف رسمی RTA است و ممکن است تغییر کند.",
+  "ar": "حول المشروع: خطة تطوير لواحة دبي للسيليكون بقيمة 12.8 مليار درهم أُعلنت في يناير 2026 مع توقع نحو 70 ألف وظيفة جديدة بحلول 2036؛ وأكثر من 38,500 طالب في المدينة الأكاديمية؛ والخط الأزرق للمترو (30 كم، 14 محطة) بموعد افتتاح مستهدف في 9 سبتمبر 2029، على بعد نحو 2.5 كم من المجتمع. المصادر: المكتب الإعلامي لحكومة دبي، هيئة الطرق والمواصلات، جلف نيوز. مواعيد المترو أهداف رسمية وقد تتغير."
+ },
+ "payH": {
+  "en": "Payment plan · 60/40",
+  "fa": "طرح پرداخت · ۶۰/۴۰",
+  "ar": "خطة السداد · 60/40"
+ },
+ "pay": [
+  [
+   {
+    "en": "Phase 3 plan",
+    "fa": "طرح فاز ۳",
+    "ar": "خطة المرحلة 3"
+   },
+   [
+    [
+     "60%",
+     {
+      "en": "During construction: down payment, monthly and periodic instalments",
+      "fa": "در دوران ساخت: پیش‌پرداخت، اقساط ماهانه و چند قسط دوره‌ای",
+      "ar": "أثناء البناء: دفعة أولى وأقساط شهرية ودورية"
+     }
+    ],
+    [
+     "40%",
+     {
+      "en": "On completion",
+      "fa": "هنگام تکمیل پروژه",
+      "ar": "عند الإنجاز"
+     }
+    ]
+   ]
+  ]
+ ],
+ "payNote": {
+  "en": "The 4% Dubai Land Department fee and the Oqood registration fee are paid at booking. Instalment dates for your unit are set out in the developer’s offer and the sale agreement (SPA).",
+  "fa": "۴٪ هزینه‌ی انتقال اداره‌ی اراضی دبی و هزینه‌ی ثبت اوقود هنگام رزرو پرداخت می‌شود. تاریخ اقساط واحد شما در پیشنهاد سازنده و قرارداد خرید (SPA) مشخص می‌شود.",
+  "ar": "تُدفع رسوم دائرة الأراضي والأملاك 4% ورسوم تسجيل أوقود عند الحجز. تُحدد مواعيد أقساط وحدتك في عرض المطوّر وعقد البيع."
+ },
+ "amenH": {
+  "en": "In and around the district",
+  "fa": "داخل و اطراف محله",
+  "ar": "داخل الحي وحوله"
+ },
+ "amen": [
+  [
+   {
+    "en": "Art plazas",
+    "fa": "میدان‌های هنری",
+    "ar": "ساحات فنية"
+   },
+   {
+    "en": "Squares and walkways with sculptures and public art.",
+    "fa": "میدان‌ها و پیاده‌روهایی با مجسمه و آثار هنری.",
+    "ar": "ساحات وممرات بمنحوتات وفن عام."
+   }
+  ],
+  [
+   {
+    "en": "Retail and green space",
+    "fa": "مغازه و فضای سبز",
+    "ar": "محلات ومساحات خضراء"
+   },
+   {
+    "en": "Shops and landscaped areas inside the community.",
+    "fa": "مغازه‌ها و فضای سبز داخل مجموعه.",
+    "ar": "محلات ومساحات منسقة داخل المجتمع."
+   }
+  ],
+  [
+   {
+    "en": "Universities and schools",
+    "fa": "دانشگاه و مدرسه",
+    "ar": "جامعات ومدارس"
+   },
+   {
+    "en": "27 universities and 15 schools nearby.",
+    "fa": "۲۷ دانشگاه و ۱۵ مدرسه در اطراف.",
+    "ar": "27 جامعة و15 مدرسة في المحيط."
+   }
+  ],
+  [
+   {
+    "en": "Hospital and shopping",
+    "fa": "بیمارستان و خرید",
+    "ar": "مستشفى وتسوق"
+   },
+   {
+    "en": "Fakeeh University Hospital, a lake park and Silicon Central mall nearby.",
+    "fa": "بیمارستان دانشگاهی فقیه، پارک دریاچه و مرکز خرید سیلیکون سنترال در نزدیکی.",
+    "ar": "مستشفى فقيه الجامعي وحديقة البحيرة ومركز سيليكون سنترال قريباً."
+   }
+  ]
+ ],
+ "locH": {
+  "en": "Driving times",
+  "fa": "زمان رانندگی",
+  "ar": "أوقات القيادة"
+ },
+ "loc": [
+  [
+   {
+    "en": "Meydan",
+    "fa": "میدان",
+    "ar": "ميدان"
+   },
+   10
+  ],
+  [
+   {
+    "en": "Dubai Creek Harbour",
+    "fa": "دبی کریک هاربر",
+    "ar": "دبي كريك هاربر"
+   },
+   14
+  ],
+  [
+   {
+    "en": "DXB airport",
+    "fa": "فرودگاه دبی",
+    "ar": "مطار دبي"
+   },
+   15
+  ],
+  [
+   {
+    "en": "Downtown Dubai",
+    "fa": "داون‌تاون دبی",
+    "ar": "وسط مدينة دبي"
+   },
+   17
+  ],
+  [
+   {
+    "en": "Museum of the Future",
+    "fa": "موزه‌ی آینده",
+    "ar": "متحف المستقبل"
+   },
+   20
+  ],
+  [
+   {
+    "en": "Palm Jumeirah",
+    "fa": "پالم جمیرا",
+    "ar": "نخلة جميرا"
+   },
+   35
+  ]
+ ],
+ "bench": null,
+ "faq": [
+  [
+   {
+    "en": "Where is The Arts District by Binghatti?",
+    "fa": "آرتس دیستریکت بن‌غاطی کجاست؟",
+    "ar": "أين يقع آرتس ديستريكت من بن غاطي؟"
+   },
+   {
+    "en": "In Al Rowaiyah, next to Dubai Silicon Oasis and Dubai International Academic City, about 15 minutes from DXB airport and 17 minutes from Downtown Dubai by car (developer estimates).",
+    "fa": "در منطقه‌ی الرویه، کنار سیلیکون اوسیس و آکادمیک سیتی دبی؛ حدود ۱۵ دقیقه تا فرودگاه دبی و ۱۷ دقیقه تا داون‌تاون با ماشین (برآورد سازنده).",
+    "ar": "في الرويّة بجوار واحة دبي للسيليكون ومدينة دبي الأكاديمية العالمية، على بعد نحو 15 دقيقة من مطار دبي و17 دقيقة من وسط المدينة بالسيارة (تقديرات المطوّر)."
+   }
+  ],
+  [
+   {
+    "en": "How much are the apartments?",
+    "fa": "قیمت آپارتمان‌ها چقدر است؟",
+    "ar": "كم أسعار الشقق؟"
+   },
+   {
+    "en": "Phase 3 prices start from AED 540,000 for a studio, AED 875,000 for one bedroom and AED 1,425,000 for two bedrooms. With the 7% early-booking discount these become AED 502,200, AED 813,750 and AED 1,325,250.",
+    "fa": "قیمت فاز ۳ از ۵۴۰٬۰۰۰ درهم برای استودیو، ۸۷۵٬۰۰۰ درهم برای یک‌خوابه و ۱٬۴۲۵٬۰۰۰ درهم برای دوخوابه شروع می‌شود. با ۷٪ تخفیف رزرو زودهنگام این مبالغ ۵۰۲٬۲۰۰، ۸۱۳٬۷۵۰ و ۱٬۳۲۵٬۲۵۰ درهم می‌شود.",
+    "ar": "تبدأ أسعار المرحلة 3 من 540,000 درهم للاستوديو و875,000 لغرفة النوم و1,425,000 لغرفتي النوم. ومع خصم الحجز المبكر 7% تصبح 502,200 و813,750 و1,325,250 درهماً."
+   }
+  ],
+  [
+   {
+    "en": "Are there shops for sale?",
+    "fa": "مغازه هم برای فروش دارد؟",
+    "ar": "هل توجد محلات للبيع؟"
+   },
+   {
+    "en": "Yes. Phase 3 has retail shops of 325 sq ft for AED 691,950, 537 sq ft for AED 1,145,000 and 996 sq ft for AED 2,000,000, all handing over in Q4 2028.",
+    "fa": "بله. فاز ۳ مغازه‌های ۳۲۵ فوتی به قیمت ۶۹۱٬۹۵۰ درهم، ۵۳۷ فوتی به قیمت ۱٬۱۴۵٬۰۰۰ درهم و ۹۹۶ فوتی به قیمت ۲٬۰۰۰٬۰۰۰ درهم دارد؛ تحویل همه فصل چهارم ۲۰۲۸.",
+    "ar": "نعم. تضم المرحلة 3 محلات بمساحة 325 قدماً بسعر 691,950 درهماً، و537 قدماً بسعر 1,145,000 درهم، و996 قدماً بسعر 2,000,000 درهم، وجميعها تُسلَّم في الربع الرابع 2028."
+   }
+  ],
+  [
+   {
+    "en": "What is the payment plan?",
+    "fa": "طرح پرداخت چیست؟",
+    "ar": "ما خطة السداد؟"
+   },
+   {
+    "en": "60% during construction and 40% on completion. The 4% DLD fee is paid at booking.",
+    "fa": "۶۰٪ در دوران ساخت و ۴۰٪ هنگام تکمیل. هزینه‌ی ۴٪ DLD هنگام رزرو پرداخت می‌شود.",
+    "ar": "60% أثناء البناء و40% عند الإنجاز. تُدفع رسوم الدائرة 4% عند الحجز."
+   }
+  ],
+  [
+   {
+    "en": "When is the handover?",
+    "fa": "تحویل کی است؟",
+    "ar": "متى التسليم؟"
+   },
+   {
+    "en": "Handover is planned for Q4 2028 for both apartments and shops.",
+    "fa": "تحویل آپارتمان‌ها و مغازه‌ها برای فصل چهارم ۲۰۲۸ برنامه‌ریزی شده است.",
+    "ar": "التسليم مخطط في الربع الرابع 2028 للشقق والمحلات."
+   }
+  ]
+ ],
+ "srcList": {
+  "en": "Binghatti Phase 3 prices and availability (December 2026) and developer brochure · Bayut (Dubai Silicon Oasis yields, H1 2026) · Dubai Media Office, RTA, Gulf News (area and Metro facts)",
+  "fa": "قیمت و موجودی فاز ۳ بن‌غاطی (دسامبر ۲۰۲۶) و بروشور سازنده · Bayut (بازده سیلیکون اوسیس، نیمه‌ی اول ۲۰۲۶) · Dubai Media Office، RTA، Gulf News (اطلاعات منطقه و مترو)",
+  "ar": "أسعار وتوفر المرحلة 3 من بن غاطي (ديسمبر 2026) وكتيّب المطوّر · بيوت (عوائد واحة السيليكون، النصف الأول 2026) · المكتب الإعلامي لحكومة دبي، هيئة الطرق والمواصلات، جلف نيوز (حقائق المنطقة والمترو)"
+ },
+ "budgets": [
+  [
+   0,
+   0.6
+  ],
+  [
+   0.6,
+   1
+  ],
+  [
+   1,
+   1.5
+  ],
+  [
+   1.5,
+   2
+  ],
+  [
+   2,
+   0
+  ]
+ ],
+ "sizes": [
+  {
+   "en": "Studio · 370 sq ft",
+   "fa": "استودیو · ۳۷۰ فوت",
+   "ar": "استوديو · 370 قدماً"
+  },
+  {
+   "en": "One bedroom · 756 sq ft",
+   "fa": "یک‌خوابه · ۷۵۶ فوت",
+   "ar": "غرفة نوم · 756 قدماً"
+  },
+  {
+   "en": "Two bedrooms · 1,240 sq ft",
+   "fa": "دوخوابه · ۱٬۲۴۰ فوت",
+   "ar": "غرفتا نوم · 1,240 قدماً"
+  },
+  {
+   "en": "Retail shop · 325 sq ft",
+   "fa": "مغازه · ۳۲۵ فوت",
+   "ar": "محل · 325 قدماً"
+  },
+  {
+   "en": "Retail shop · 537 sq ft",
+   "fa": "مغازه · ۵۳۷ فوت",
+   "ar": "محل · 537 قدماً"
+  },
+  {
+   "en": "Retail shop · 996 sq ft",
+   "fa": "مغازه · ۹۹۶ فوت",
+   "ar": "محل · 996 قدماً"
+  }
+ ],
+ "calc": null,
+ "intakeDeadline": null,
+ "ui": {
+  "en": {
+   "unitsEb": "Units",
+   "formEb": "Phase 3 · EOI and reservation open",
+   "formH": "Tell AmirReza what you are looking for",
+   "formLead": "Send your brief and AmirReza replies personally with the Phase 3 units and shops available now and the EOI and reservation steps. Sending this form does not reserve a unit.",
+   "fUse": "Purpose",
+   "fSize": "Unit type",
+   "use": [
+    "To live in",
+    "Investment (rental)",
+    "Both"
+   ],
+   "priv": "Your details are used to reply to this request. Nothing is paid on this form and no unit is held by sending it; any booking follows the developer’s confirmation and terms.",
+   "closedH": "Requests for this project have closed"
+  },
+  "fa": {
+   "unitsEb": "واحدها",
+   "formEb": "فاز ۳ · EOI و رزرو باز است",
+   "formH": "به امیررضا بگویید دنبال چه واحدی هستید",
+   "formLead": "درخواستتان را بفرستید تا امیررضا شخصاً واحدها و مغازه‌های موجود فاز ۳ و مراحل EOI و رزرو را برایتان بفرستد. ارسال این فرم واحدی را رزرو نمی‌کند.",
+   "fUse": "هدف خرید",
+   "fSize": "نوع واحد",
+   "use": [
+    "برای سکونت",
+    "سرمایه‌گذاری (اجاره)",
+    "هر دو"
+   ],
+   "priv": "اطلاعات شما فقط برای پاسخ به همین درخواست استفاده می‌شود. در این فرم پرداختی انجام نمی‌شود و با ارسال آن واحدی نگه داشته نمی‌شود؛ هر رزروی پس از تأیید و طبق شرایط سازنده انجام می‌شود.",
+   "closedH": "ثبت درخواست برای این پروژه بسته شده است"
+  },
+  "ar": {
+   "unitsEb": "الوحدات",
+   "formEb": "المرحلة 3 · تسجيل الاهتمام والحجز مفتوح",
+   "formH": "أخبر أمير رضا بما تبحث عنه",
+   "formLead": "أرسل طلبك وسيرد أمير رضا شخصياً بوحدات ومحلات المرحلة 3 المتاحة الآن وخطوات تسجيل الاهتمام والحجز. إرسال هذا النموذج لا يحجز وحدة.",
+   "fUse": "الغرض",
+   "fSize": "نوع الوحدة",
+   "use": [
+    "للسكن",
+    "استثمار (تأجير)",
+    "كلاهما"
+   ],
+   "priv": "تُستخدم بياناتك للرد على هذا الطلب فقط. لا يتم أي دفع في هذا النموذج ولا تُحجز أي وحدة بإرساله؛ أي حجز يتم بعد تأكيد المطوّر ووفق شروطه.",
+   "closedH": "انتهى استقبال الطلبات لهذا المشروع"
+  }
+ }
+}
