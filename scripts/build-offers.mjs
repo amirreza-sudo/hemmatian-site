@@ -246,7 +246,7 @@ const after = (h, k, from = 0) => { const i = h.indexOf(k, from); return i < 0 ?
 for (const l of LANGS) {
   const t = T[l], href = `${PFX[l]}/launches/${d.slug}/`, dir = l === 'en' ? '' : `${l}/`, end = JSON.stringify(d.offerEnd);
   inject(`${dir}index.html`, 'launch', h => { const s = h.indexOf('id="launches"'); return s < 0 ? -1 : after(h, '</style>', s); },
-    `<style>${BCSS}</style><div class="lc-wrap" style="margin-bottom:48px"><div id="offer2080-on"${ENDED ? ' hidden' : ''}>${banner(l, href, 'h3')}</div><p id="offer2080-off" class="lc-sub" style="margin:0"${ENDED ? '' : ' hidden'}><a class="lc-go" href="${href}">${t.homeEv}</a></p></div><script>if(Date.now()>Date.parse(${end})){document.getElementById('offer2080-on').remove();document.getElementById('offer2080-off').hidden=false}</script>`);
+    `<style>${BCSS}</style><div class="lc-wrap" style="margin-bottom:48px">${ENDED ? '' : `<div id="offer2080-on">${banner(l, href, 'h3')}</div>`}<p id="offer2080-off" class="lc-sub" style="margin:0"${ENDED ? '' : ' hidden'}><a class="lc-go" href="${href}">${t.homeEv}</a></p></div>${ENDED ? '' : `<script>if(Date.now()>Date.parse(${end})){document.getElementById('offer2080-on').remove();document.getElementById('offer2080-off').hidden=false}</script>`}`);
   inject(`${dir}index.html`, 'calc', h => after(h, '<div id="paycalc"></div>'), `<p class="pcx-lead" style="margin-top:18px"><a href="${href}" style="color:#fff">${t.calcL}</a></p>`);
 }
 // Small 20/80 box on the most visited guide and area pages (EN + FA only: the offer page has no Arabic version).
