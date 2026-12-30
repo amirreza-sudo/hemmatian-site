@@ -30,6 +30,22 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
+// does /<lang>/<dir>/<slug>/ get built? guides: only the languages in data/guides/<slug>.json; launches: data/launches/*.json are
+// built in every language, offer pages (build-offers.mjs) only in English and Farsi; areas and Abu Dhabi pages exist in every language
+function hasLangCopy(dir, slug, lang) {
+  if (!slug) return true;
+  if (dir === 'guides') {
+    const f = path.join(ROOT, 'data', 'guides', `${slug}.json`);
+    if (!fs.existsSync(f)) return true;
+    try { return !!JSON.parse(fs.readFileSync(f, 'utf8')).text?.[lang]; } catch { return true; }
+  }
+  if (dir === 'launches') {
+    if (fs.existsSync(path.join(ROOT, 'data', 'launches', `${slug}.json`))) return true;
+    return lang === 'fa';
+  }
+  return true;
+}
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://dxbpropertyexpert.com';
 const LANGS = ['fa', 'ar'];
@@ -223,7 +239,9 @@ for (const lang of LANGS) {
     .replace(/(id="lbl">)EN/, `$1${lang.toUpperCase()}`);
 
   // internal links to pages that are built in every language go to this language's copy
-  body = body.replace(/href="\/(guides|areas|launches|abu-dhabi)\//g, (m, dir) => `href="/${lang}/${dir}/`);
+  // (a guide or launch that has no copy in this language keeps its English link, so it never points to a missing page)
+  body = body.replace(/href="\/(guides|areas|launches|abu-dhabi)\/([^"\/#?]*)/g, (m, dir, slug) =>
+    hasLangCopy(dir, slug, lang) ? `href="/${lang}/${dir}/${slug}` : m);
   fs.mkdirSync(path.join(ROOT, lang), { recursive: true });
   fs.writeFileSync(path.join(ROOT, lang, 'index.html'), h + body);
   total += missing.size;
