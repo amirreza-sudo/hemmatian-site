@@ -2697,7 +2697,7 @@ if(e.key==='ArrowRight')asLbNav(1);
 </div>
 <div class="pc-field">
 <label class="pc-lbl" for="pc-price">Asking Price</label>
-<div class="pc-pu"><input class="pc-inp" id="pc-price" type="number" placeholder="e.g. 1850000" oninput="pcPriceEq()"><select class="pc-sel" id="pc-cur" aria-label="Price currency" onchange="pcPriceEq()"><option value="AED">AED</option><option value="USD">USD</option></select></div>
+<div class="pc-pu"><input class="pc-inp" id="pc-price" type="number" placeholder="e.g. 1850000" oninput="pcPriceEq()"><select class="pc-sel" id="pc-cur" aria-label="Price currency" onchange="pcPriceEq()"><option value="AED">AED</option><option value="USD">USD</option><option value="EUR">EUR</option></select></div>
 <small class="pc-fx" id="pc-eq" aria-live="polite"></small>
 </div>
 </div>
@@ -3062,6 +3062,8 @@ if(window.SITE_LANG&&window.SITE_LANG!=='en')applyLang(window.SITE_LANG);
 function tog(id,btn){document.getElementById(id).classList.toggle('open');btn.classList.toggle('open')}
 // CALCULATOR — AED/USD: 3.65 fixed peg (20yr stable)
 const AED_USD=1/3.65, AED_TMN=81300; // open market, bonbast.com — updated 2027-01-01
+// USD per 1 EUR, European Central Bank reference rate; refreshed on every deploy by scripts/update-eur.mjs
+const EUR_USD=1.0585, EUR_DATE='2026-12-31';
 const PLANS=[
 {k:'80_20',l:'80/20',c:60,h:20},{k:'75_25',l:'75/25',c:55,h:25},
 {k:'70_30',l:'70/30',c:50,h:30},{k:'65_35',l:'65/35',c:45,h:35},
@@ -3150,17 +3152,17 @@ const b=document.getElementById('lf-budget')?.value;
 const g=document.getElementById('lf-goal')?.value;
 return !!(n&&e&&p&&b&&g);
 }
-// Price Checker in two currencies: the visitor types AED or USD, the check always runs in AED,
-// and every amount is also shown in dollar and Toman (rates: AED_USD / AED_TMN above).
-function pcFx(aed){return PayCalc.fxText(aed,AED_USD,AED_TMN,(document.documentElement.lang||'en').slice(0,2));}
-function pcPriceAed(){var n=parseFloat(document.getElementById('pc-price').value);return Math.round(document.getElementById('pc-cur').value==='USD'?n/AED_USD:n);}
+// Price Checker currencies: the visitor types AED, USD or EUR, the check always runs in AED,
+// and every amount is also shown in dollar, euro and Toman (rates: AED_USD / EUR_USD / AED_TMN above).
+function pcFx(aed){return PayCalc.fxText(aed,AED_USD,AED_TMN,(document.documentElement.lang||'en').slice(0,2),EUR_USD);}
+function pcPriceAed(){var n=parseFloat(document.getElementById('pc-price').value),c=document.getElementById('pc-cur').value;return Math.round(c==='USD'?n/AED_USD:c==='EUR'?n*EUR_USD/AED_USD:n);}
 function pcPriceEq(){
 var a=pcPriceAed(),q=document.getElementById('pc-eq');
 if(!(a>0)){q.innerHTML='';return;}
-var x=pcFx(a);
-q.innerHTML='<span dir="ltr">≈ '+(document.getElementById('pc-cur').value==='USD'?x.aed:x.usd)+'</span><span dir="auto">'+x.toman+'</span>';
+var x=pcFx(a),c=document.getElementById('pc-cur').value;
+q.innerHTML='<span dir="ltr">≈ '+[c!=='AED'&&x.aed,c!=='USD'&&x.usd,c!=='EUR'&&x.eur].filter(Boolean).join(' · ')+'</span><span dir="auto">'+x.toman+'</span>';
 }
-function pcFxSub(aed){var x=pcFx(aed);return '<small class="pc-fx"><span dir="ltr">≈ '+x.usd+'</span><span dir="auto">'+x.toman+'</span></small>';}
+function pcFxSub(aed){var x=pcFx(aed);return '<small class="pc-fx"><span dir="ltr">≈ '+x.usd+' · '+x.eur+'</span><span dir="auto">'+x.toman+'</span></small>';}
 function runPriceCheck(){
 const _warn = document.getElementById('pc-warn');
 if(!isRegistered()){
