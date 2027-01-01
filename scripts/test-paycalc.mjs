@@ -26,6 +26,11 @@ eq('ref: biggest payment = handover 1,000,000', [r.biggest.kind, aed(r.biggest.f
 eq('ref: booking and handover flagged', r.years.map(y => [y.year, y.booking, y.handover]), [[2027, true, false], [2028, false, false], [2029, false, false], [2030, false, false], [2031, false, true]]);
 eq('ref: next payment from Dec 2026 = booking Jan 2027', [r.next.kind, P.monthStr(r.next.when.v)], ['booking', '2027-01']);
 
+// 1b) AED -> USD / Toman text (1 USD = 3.65 AED)
+eq('fx: AED 365 = $100', P.fxText(365, 1 / 3.65, 81300, 'en').usd, '$100');
+eq('fx: AED 2M', P.fxText(2000000, 1 / 3.65, 81300, 'en'), { aed: 'AED 2,000,000', usd: '$547,945', toman: '162.6B Toman' });
+eq('fx: Farsi units', [P.fxText(100000, 1 / 3.65, 81300, 'fa').toman, P.fxText(1900, 1 / 3.65, 81300, 'fa').toman], ['8.13 میلیارد تومان', '154 میلیون تومان']);
+
 // 2) Same plan via "even split between two dates"
 r = run({ ...base, method: 'even', lastDate: '2031-01', instPct: '', count: '' });
 eq('even: 8 instalments of 5%', [r.rows.filter(x => x.kind === 'inst').length, r.rows.find(x => x.kind === 'inst').pct], [8, 5]);

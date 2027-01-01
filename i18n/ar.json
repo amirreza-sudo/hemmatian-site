@@ -236,6 +236,8 @@
 "Ready / Completed": "جاهز / مكتمل",
 "Pre-sale / Off-plan": "على الخارطة / قيد الإنشاء",
 "Asking Price (AED)": "السعر المطلوب (درهم)",
+"Asking Price": "السعر المطلوب",
+"Price currency": "عملة السعر",
 "* Villas/townhouses: Floor Level is not asked (floors don't apply), and both Plot Size and Built-up Area are asked — Plot Size drives the price/sqft comparison (Dubai's convention for villas/townhouses), Built-up Area is kept for your record so the two never get mixed up. Apartments/penthouses/duplexes: only Built-up Area applies. All fields required. Verdict cross-referenced against Property Monitor, DXB Interact, Bayut and Property Finder benchmark data.": "* الفلل والتاون هاوس: لا يُطلب الطابق، ويُطلب كلٌّ من مساحة الأرض والمساحة المبنية — تعتمد مقارنة سعر القدم المربعة على مساحة الأرض (العرف في دبي للفلل والتاون هاوس)، وتُحفظ المساحة المبنية للعلم فقط. الشقق والبنتهاوس والدوبلكس: المساحة المبنية فقط. جميع الحقول مطلوبة. تتم مقارنة النتيجة ببيانات Property Monitor وDXB Interact وBayut وProperty Finder.",
 "Analyse Price — 4-Source Check": "حلّل السعر — مقارنة بـ 4 مصادر",
 "Initialising search...": "جارٍ بدء البحث...",
@@ -486,7 +488,7 @@
 "Contract F → NOC → 4% DLD → Title deed": "العقد F → عدم ممانعة → 4% → سند الملكية",
 "Registration fees (Dubai DLD 4% total, Abu Dhabi DARI estimate), VAT on commercial property and running costs.": "رسوم التسجيل (دائرة دبي 4% إجمالاً، وتقدير داري في أبوظبي)، والضريبة على العقار التجاري، والتكاليف الجارية.",
 "Booking, the sale agreement and the DLD registration fee, Oqood registration, instalments and handover.": "الحجز واتفاقية البيع ورسوم تسجيل الدائرة، وتسجيل أوقود والأقساط والتسليم.",
-"DLD registration (2% buyer + 2% seller), Abu Dhabi’s DARI estimate, VAT, broker and running costs.": "تسجيل الدائرة (2% المشتري + 2% البائع)، وتقدير داري في أبوظبي، والضريبة، والوساطة والتكاليف الجارية.",
+"DLD registration (4%, paid by the buyer), Abu Dhabi’s DARI estimate, VAT, broker and running costs.": "تسجيل الدائرة (4% يدفعها المشتري)، وتقدير داري في أبوظبي، والضريبة، والوساطة والتكاليف الجارية.",
 "The AED 2M Golden Residency reference, Dubai’s Golden Visa and Taskeen routes, and Abu Dhabi’s investor route.": "مرجع المليوني درهم للإقامة الذهبية، ومسارا الإقامة الذهبية وتسكين في دبي، ومسار المستثمر في أبوظبي.",
 "DLD total · 2%+2%": "الدائرة إجمالاً · 2%+2%",
 "The AED 2 million figure is the UAE Golden Residency reference for property investors (ICP), not an automatic approval. Abu Dhabi applies it through its own Residents Office route, with its own documents. Taskeen is a Dubai-only service.": "رقم المليوني درهم هو مرجع الإقامة الذهبية في الإمارات للمستثمرين العقاريين (الهيئة الاتحادية للهوية والجنسية)، وليس موافقة تلقائية. وتطبقه أبوظبي عبر مسار مكتب الإقامة الخاص بها وبمستنداتها. وتسكين خدمة خاصة بدبي فقط.",
@@ -610,8 +612,8 @@
 "$1 (متوقع)"
 ],
 [
-"^\\* 1 AED = 0\\.2740 USD \\(fixed peg\\) · 1 AED ≈ ([\\d,]+) Toman \\(bonbast\\.com — updated ([\\d-]+)\\)\\. Dubai DLD registration = 4% of the sale value in total \\(2% buyer \\+ 2% seller\\)\\. Trustee office and title deed fees are extra\\.$",
-"* الدرهم = 0.2740 دولار (سعر صرف ثابت) · الدرهم ≈ $1 تومان (bonbast.com — آخر تحديث $2). رسوم تسجيل دائرة دبي 4% من قيمة البيع إجمالاً (2% المشتري + 2% البائع)، ورسوم مكتب الأمين وسند الملكية إضافية."
+"^\\* 1 AED = 0\\.2740 USD \\(fixed peg\\) · 1 AED ≈ ([\\d,]+) Toman \\(bonbast\\.com — updated ([\\d-]+)\\)\\. Dubai DLD registration = 4% of the sale value, paid by the buyer\\. Trustee office and title deed fees are extra\\.$",
+"* الدرهم = 0.2740 دولار (سعر صرف ثابت) · الدرهم ≈ $1 تومان (bonbast.com — آخر تحديث $2). رسوم تسجيل دائرة دبي 4% من قيمة البيع يدفعها المشتري، ورسوم مكتب الأمين وسند الملكية إضافية."
 ],
 [
 "^([+-]?\\d+)% vs market avg$",
