@@ -118,7 +118,7 @@ Use this for general questions. For anything with a number that could be outdate
 
 ## Buying — Transaction Rules
 *Fees and thresholds below are stable enough to state directly; if a visitor is about to act on a large transaction, note that DLD's own portal (dubailand.gov.ae) and the ICP/GDRFA portal are the authoritative source for any final confirmation.*
-- DLD (Dubai Land Department) transfer fee: 4% of property value
+- DLD (Dubai Land Department) transfer fee: 4% of property value, paid in full by the buyer (the person the title is registered to), for resale and off-plan alike
 - Off-plan: Oqood registration, SPA (Sale and Purchase Agreement) governs terms
 - Ready property: NOC (No Objection Certificate) from developer required before transfer, then Title Deed issued same day at DLD
 - Mortgage LTV: expats up to 75%, UAE nationals up to 80%
