@@ -83,7 +83,7 @@
     {
      "id": "checklist",
      "h": "Ask for these in writing",
-     "html": "<ul class=\"chk\"><li>The date and amount of every payment in the 20%</li><li>The expected handover date, and what happens if it moves</li><li>Who pays the DLD fee, and how much</li><li>The escrow account and the DLD project registration</li><li>The resale conditions and the NOC cost</li><li>What happens if you pay late or cancel</li></ul>"
+     "html": "<ul class=\"chk\"><li>The date and amount of every payment in the 20%</li><li>The expected handover date, and what happens if it moves</li><li>Whether the developer covers any of the 4% DLD fee you pay as the buyer</li><li>The escrow account and the DLD project registration</li><li>The resale conditions and the NOC cost</li><li>What happens if you pay late or cancel</li></ul>"
     }
    ],
    "ctaH": "Which homes offer a 20/80 plan now?",
@@ -143,7 +143,7 @@
     {
      "id": "checklist",
      "h": "این‌ها را کتبی بگیرید",
-     "html": "<ul class=\"chk\"><li>تاریخ و مبلغ هر پرداخت در بخش ۲۰٪</li><li>تاریخ پیش‌بینی‌شده‌ی تحویل و تکلیف تأخیر</li><li>اینکه هزینه‌ی DLD را چه کسی و چقدر می‌پردازد</li><li>حساب امانی و ثبت پروژه در DLD</li><li>شرایط فروش مجدد و هزینه‌ی NOC</li><li>نتیجه‌ی تأخیر در پرداخت یا انصراف</li></ul>"
+     "html": "<ul class=\"chk\"><li>تاریخ و مبلغ هر پرداخت در بخش ۲۰٪</li><li>تاریخ پیش‌بینی‌شده‌ی تحویل و تکلیف تأخیر</li><li>اینکه سازنده بخشی از هزینه‌ی ۴٪ DLD را که با شماست پوشش می‌دهد یا نه</li><li>حساب امانی و ثبت پروژه در DLD</li><li>شرایط فروش مجدد و هزینه‌ی NOC</li><li>نتیجه‌ی تأخیر در پرداخت یا انصراف</li></ul>"
     }
    ],
    "ctaH": "الان کدام خانه‌ها طرح ۲۰/۸۰ دارند؟",

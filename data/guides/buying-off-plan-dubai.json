@@ -101,7 +101,7 @@
     {
      "id": "resale",
      "h": "Selling before handover",
-     "html": "<p>You can usually sell (assign) an off-plan unit before handover if the developer agrees and your contract allows it.</p><ol><li><b>Minimum paid:</b> many developers allow resale only after a set share of the price is paid; the share is in your SPA or the developer’s policy.</li><li><b>Developer NOC:</b> the developer issues a No Objection Certificate, usually for a fee it sets, and confirms you have no unpaid instalments.</li><li><b>New registration:</b> the sale is registered with DLD in the new buyer’s name, and the DLD registration fee is charged again on the resale. Agree in writing who pays it.</li><li><b>The rest of the plan:</b> the new buyer takes over the remaining instalments and the handover payment.</li></ol><p class=\"note\">Do not plan on selling before handover unless the contract, the developer’s rules and the market all allow it.</p>"
+     "html": "<p>You can usually sell (assign) an off-plan unit before handover if the developer agrees and your contract allows it.</p><ol><li><b>Minimum paid:</b> many developers allow resale only after a set share of the price is paid; the share is in your SPA or the developer’s policy.</li><li><b>Developer NOC:</b> the developer issues a No Objection Certificate, usually for a fee it sets, and confirms you have no unpaid instalments.</li><li><b>New registration:</b> the sale is registered with DLD in the new buyer’s name, and the DLD registration fee is charged again on the resale. The new buyer pays it.</li><li><b>The rest of the plan:</b> the new buyer takes over the remaining instalments and the handover payment.</li></ol><p class=\"note\">Do not plan on selling before handover unless the contract, the developer’s rules and the market all allow it.</p>"
     },
     {
      "id": "compare",
@@ -116,7 +116,7 @@
     {
      "id": "checklist",
      "h": "Buyer checklist",
-     "html": "<ul class=\"chk\"><li>Official price list and payment plan received, with dates</li><li>Project DLD registration and escrow account confirmed</li><li>SPA read: handover date, delay terms, cancellation, specification</li><li>Your share of the DLD registration fee paid and Oqood registration completed</li><li>Instalment schedule in your calendar (see the <a href=\"/#calc\">payment calculator</a>)</li><li>Resale rules (NOC, minimum paid) understood</li></ul>"
+     "html": "<ul class=\"chk\"><li>Official price list and payment plan received, with dates</li><li>Project DLD registration and escrow account confirmed</li><li>SPA read: handover date, delay terms, cancellation, specification</li><li>The 4% DLD registration fee paid and Oqood registration completed</li><li>Instalment schedule in your calendar (see the <a href=\"/#calc\">payment calculator</a>)</li><li>Resale rules (NOC, minimum paid) understood</li></ul>"
     }
    ],
    "ctaH": "Talk it through with AmirReza",
@@ -167,7 +167,7 @@
     {
      "id": "resale",
      "h": "فروش پیش از تحویل",
-     "html": "<p>معمولاً اگر سازنده موافقت کند و قراردادتان اجازه بدهد، می‌توانید واحد پیش‌فروش را پیش از تحویل بفروشید (واگذار کنید).</p><ol><li><b>حداقل پرداخت:</b> خیلی از سازنده‌ها فقط بعد از پرداخت درصد مشخصی از قیمت اجازه‌ی فروش می‌دهند؛ این درصد در قرارداد یا سیاست سازنده آمده است.</li><li><b>NOC سازنده:</b> سازنده گواهی عدم ممانعت صادر می‌کند، معمولاً با هزینه‌ای که خودش تعیین می‌کند، و تأیید می‌کند قسط عقب‌افتاده ندارید.</li><li><b>ثبت جدید:</b> معامله به نام خریدار جدید در DLD ثبت می‌شود و هزینه‌ی ثبت DLD دوباره روی قیمت فروش مجدد گرفته می‌شود. کتبی توافق کنید چه کسی می‌پردازد.</li><li><b>باقی طرح پرداخت:</b> خریدار جدید اقساط باقی‌مانده و پرداخت تحویل را به عهده می‌گیرد.</li></ol><p class=\"note\">روی فروش پیش از تحویل حساب نکنید، مگر اینکه قرارداد، قوانین سازنده و بازار همه اجازه بدهند.</p>"
+     "html": "<p>معمولاً اگر سازنده موافقت کند و قراردادتان اجازه بدهد، می‌توانید واحد پیش‌فروش را پیش از تحویل بفروشید (واگذار کنید).</p><ol><li><b>حداقل پرداخت:</b> خیلی از سازنده‌ها فقط بعد از پرداخت درصد مشخصی از قیمت اجازه‌ی فروش می‌دهند؛ این درصد در قرارداد یا سیاست سازنده آمده است.</li><li><b>NOC سازنده:</b> سازنده گواهی عدم ممانعت صادر می‌کند، معمولاً با هزینه‌ای که خودش تعیین می‌کند، و تأیید می‌کند قسط عقب‌افتاده ندارید.</li><li><b>ثبت جدید:</b> معامله به نام خریدار جدید در DLD ثبت می‌شود و هزینه‌ی ثبت DLD دوباره روی قیمت فروش مجدد گرفته می‌شود و با خریدار جدید است.</li><li><b>باقی طرح پرداخت:</b> خریدار جدید اقساط باقی‌مانده و پرداخت تحویل را به عهده می‌گیرد.</li></ol><p class=\"note\">روی فروش پیش از تحویل حساب نکنید، مگر اینکه قرارداد، قوانین سازنده و بازار همه اجازه بدهند.</p>"
     },
     {
      "id": "compare",
@@ -182,7 +182,7 @@
     {
      "id": "checklist",
      "h": "چک‌لیست خریدار",
-     "html": "<ul class=\"chk\"><li>لیست قیمت رسمی و طرح پرداخت با تاریخ گرفته شده</li><li>ثبت پروژه در DLD و حساب امانی تأیید شده</li><li>قرارداد خوانده شده: تاریخ تحویل، شرایط تأخیر، فسخ، مشخصات</li><li>سهم شما از هزینه‌ی ثبت DLD پرداخت و ثبت اوقود انجام شده</li><li>برنامه‌ی اقساط در تقویم شما (با <a href=\"/#calc\">ماشین‌حساب پرداخت</a>)</li><li>قوانین فروش مجدد (NOC، حداقل پرداخت) روشن است</li></ul>"
+     "html": "<ul class=\"chk\"><li>لیست قیمت رسمی و طرح پرداخت با تاریخ گرفته شده</li><li>ثبت پروژه در DLD و حساب امانی تأیید شده</li><li>قرارداد خوانده شده: تاریخ تحویل، شرایط تأخیر، فسخ، مشخصات</li><li>۴٪ هزینه‌ی ثبت DLD پرداخت و ثبت اوقود انجام شده</li><li>برنامه‌ی اقساط در تقویم شما (با <a href=\"/#calc\">ماشین‌حساب پرداخت</a>)</li><li>قوانین فروش مجدد (NOC، حداقل پرداخت) روشن است</li></ul>"
     }
    ],
    "ctaH": "با امیررضا صحبت کنید",
@@ -233,7 +233,7 @@
     {
      "id": "resale",
      "h": "البيع قبل التسليم",
-     "html": "<p>يمكنك عادة بيع (التنازل عن) وحدة على الخارطة قبل التسليم إذا وافق المطور وسمح عقدك بذلك.</p><ol><li><b>الحد الأدنى المدفوع:</b> كثير من المطورين يسمحون بإعادة البيع فقط بعد دفع نسبة محددة من السعر؛ النسبة في عقدك أو سياسة المطور.</li><li><b>شهادة عدم ممانعة من المطور:</b> يصدرها المطور عادة برسم يحدده، ويؤكد عدم وجود أقساط متأخرة.</li><li><b>تسجيل جديد:</b> يُسجل البيع لدى الدائرة باسم المشتري الجديد، وتُحتسب رسوم تسجيل الدائرة مجدداً على سعر إعادة البيع. اتفقا كتابياً على من يدفعها.</li><li><b>بقية الخطة:</b> يتولى المشتري الجديد الأقساط المتبقية ودفعة التسليم.</li></ol><p class=\"note\">لا تعتمد على البيع قبل التسليم ما لم يسمح به العقد وقواعد المطور والسوق معاً.</p>"
+     "html": "<p>يمكنك عادة بيع (التنازل عن) وحدة على الخارطة قبل التسليم إذا وافق المطور وسمح عقدك بذلك.</p><ol><li><b>الحد الأدنى المدفوع:</b> كثير من المطورين يسمحون بإعادة البيع فقط بعد دفع نسبة محددة من السعر؛ النسبة في عقدك أو سياسة المطور.</li><li><b>شهادة عدم ممانعة من المطور:</b> يصدرها المطور عادة برسم يحدده، ويؤكد عدم وجود أقساط متأخرة.</li><li><b>تسجيل جديد:</b> يُسجل البيع لدى الدائرة باسم المشتري الجديد، وتُحتسب رسوم تسجيل الدائرة مجدداً على سعر إعادة البيع، ويدفعها المشتري الجديد.</li><li><b>بقية الخطة:</b> يتولى المشتري الجديد الأقساط المتبقية ودفعة التسليم.</li></ol><p class=\"note\">لا تعتمد على البيع قبل التسليم ما لم يسمح به العقد وقواعد المطور والسوق معاً.</p>"
     },
     {
      "id": "compare",
@@ -248,7 +248,7 @@
     {
      "id": "checklist",
      "h": "قائمة تحقق المشتري",
-     "html": "<ul class=\"chk\"><li>استلمت قائمة الأسعار الرسمية وخطة السداد بالتواريخ</li><li>تأكدت من تسجيل المشروع وحساب الضمان</li><li>قرأت الاتفاقية: موعد التسليم وشروط التأخير والفسخ والمواصفات</li><li>دُفعت حصتك من رسوم تسجيل الدائرة وأُنجز تسجيل أوقود</li><li>جدول الأقساط في تقويمك (مع <a href=\"/#calc\">حاسبة الدفعات</a>)</li><li>فهمت شروط إعادة البيع (عدم الممانعة والحد الأدنى المدفوع)</li></ul>"
+     "html": "<ul class=\"chk\"><li>استلمت قائمة الأسعار الرسمية وخطة السداد بالتواريخ</li><li>تأكدت من تسجيل المشروع وحساب الضمان</li><li>قرأت الاتفاقية: موعد التسليم وشروط التأخير والفسخ والمواصفات</li><li>دُفعت رسوم تسجيل الدائرة 4% وأُنجز تسجيل أوقود</li><li>جدول الأقساط في تقويمك (مع <a href=\"/#calc\">حاسبة الدفعات</a>)</li><li>فهمت شروط إعادة البيع (عدم الممانعة والحد الأدنى المدفوع)</li></ul>"
     }
    ],
    "ctaH": "ناقش خطتك مع أمير رضا",
