@@ -68,7 +68,7 @@
     {
      "id": "fees",
      "h": "DLD fee and registration",
-     "html": "<p>DLD lists 2% of the sale value for the purchaser and 2% for the seller on an off-plan sale. Some developers ask the buyer for all 4%, and some cover part or all of it for certain units. Ask for the exact share in writing.</p><p>Your purchase is first registered in Oqood, DLD’s off-plan register. Oqood is the initial registration. The final title deed comes after completion.</p>"
+     "html": "<p>The buyer pays the DLD registration fee: 4% of the sale value. Some developers cover part or all of it for certain units; if yours does, get it in writing.</p><p>Your purchase is first registered in Oqood, DLD’s off-plan register. Oqood is the initial registration. The final title deed comes after completion.</p>"
     },
     {
      "id": "resale",
@@ -128,7 +128,7 @@
     {
      "id": "fees",
      "h": "هزینه‌ی DLD و ثبت",
-     "html": "<p>اداره‌ی اراضی دبی (DLD) برای فروش پیش‌فروش، ۲٪ ارزش معامله را برای خریدار و ۲٪ را برای فروشنده اعلام کرده است. بعضی سازنده‌ها هر ۴٪ را از خریدار می‌گیرند و بعضی در واحدهای مشخص، بخشی یا همه‌ی آن را پوشش می‌دهند. سهم دقیق خودتان را کتبی بگیرید.</p><p>خرید شما اول در اوقود (Oqood)، سامانه‌ی ثبت پیش‌فروش، ثبت می‌شود. این ثبت اولیه است و سند نهایی مالکیت پس از تکمیل ساخت صادر می‌شود.</p>"
+     "html": "<p>هزینه‌ی ثبت اداره‌ی اراضی دبی (DLD)، یعنی ۴٪ ارزش معامله، با خریدار است. بعضی سازنده‌ها در واحدهای مشخص، بخشی یا همه‌ی آن را پوشش می‌دهند؛ اگر سازنده‌ی شما چنین کاری می‌کند، کتبی بگیرید.</p><p>خرید شما اول در اوقود (Oqood)، سامانه‌ی ثبت پیش‌فروش، ثبت می‌شود. این ثبت اولیه است و سند نهایی مالکیت پس از تکمیل ساخت صادر می‌شود.</p>"
     },
     {
      "id": "resale",

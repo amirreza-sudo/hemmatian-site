@@ -142,7 +142,7 @@
     {
      "id": "purchase",
      "h": "Costs when you buy",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How much</th><th scope=\"col\">Notes</th></tr></thead><tbody><tr><td>DLD registration fee (Dubai)</td><td>4% of the sale value in total</td><td>DLD lists 2% for the buyer and 2% for the seller, for resale and for initial (off-plan) sales. Contracts and developers can allocate it differently.</td></tr><tr><td>Off-plan initial registration (Oqood)</td><td>AED 540 per unit</td><td>As listed in DLD’s FAQ.</td></tr><tr><td>Trustee office and title deed fees</td><td>Set by the Trustee office and DLD</td><td>Ask for the current amounts when you book the transfer.</td></tr><tr><td>Broker fee</td><td>Agreed in writing</td><td>For a buyer, in Contract B with the broker.</td></tr><tr><td>Mortgage costs</td><td>Set by the bank and DLD</td><td>Bank fees, valuation and DLD registration of the mortgage (a mortgage is not valid unless registered).</td></tr><tr><td>VAT</td><td>Commercial: 5%. Residential: generally exempt</td><td>See below.</td></tr></tbody></table></div>"
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How much</th><th scope=\"col\">Notes</th></tr></thead><tbody><tr><td>DLD registration fee (Dubai)</td><td>4% of the sale value</td><td>Paid by the buyer, in whose name the property is registered, for resale and off-plan alike.</td></tr><tr><td>Off-plan initial registration (Oqood)</td><td>AED 540 per unit</td><td>As listed in DLD’s FAQ.</td></tr><tr><td>Trustee office and title deed fees</td><td>Set by the Trustee office and DLD</td><td>Ask for the current amounts when you book the transfer.</td></tr><tr><td>Broker fee</td><td>Agreed in writing</td><td>For a buyer, in Contract B with the broker.</td></tr><tr><td>Mortgage costs</td><td>Set by the bank and DLD</td><td>Bank fees, valuation and DLD registration of the mortgage (a mortgage is not valid unless registered).</td></tr><tr><td>VAT</td><td>Commercial: 5%. Residential: generally exempt</td><td>See below.</td></tr></tbody></table></div>"
     },
     {
      "id": "vat",
@@ -196,7 +196,7 @@
      "/guides/buying-off-plan-dubai/"
     ]
    ],
-   "answer": "On top of the price, budget for the Dubai Land Department registration fee (4% in total, normally 2% buyer and 2% seller unless agreed otherwise), Trustee and title deed fees, the broker fee and any mortgage costs. The UAE has no personal income tax, so an individual’s rental income is not taxed in the UAE, but your home country may tax it."
+   "answer": "On top of the price, budget for the Dubai Land Department registration fee (4% of the sale value, paid by the buyer), Trustee and title deed fees, the broker fee and any mortgage costs. The UAE has no personal income tax, so an individual’s rental income is not taxed in the UAE, but your home country may tax it."
   },
   "fa": {
    "title": "هزینه‌های خرید و مالکیت ملک در دبی: DLD، مالیات و کارمزد",
@@ -208,7 +208,7 @@
     {
      "id": "purchase",
      "h": "هزینه‌های زمان خرید",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">هزینه</th><th scope=\"col\">مقدار</th><th scope=\"col\">توضیح</th></tr></thead><tbody><tr><td>هزینه‌ی ثبت DLD (دبی)</td><td>جمعاً ۴٪ ارزش معامله</td><td>DLD برای فروش مجدد و فروش اولیه (پیش‌فروش)، ۲٪ برای خریدار و ۲٪ برای فروشنده اعلام کرده است. قرارداد و سازنده می‌توانند تقسیم دیگری تعیین کنند.</td></tr><tr><td>ثبت اولیه‌ی پیش‌فروش (اوقود)</td><td>۵۴۰ درهم برای هر واحد</td><td>طبق پرسش‌های متداول DLD.</td></tr><tr><td>هزینه‌های دفتر ثبت و سند</td><td>توسط دفتر ثبت و DLD تعیین می‌شود</td><td>مبلغ فعلی را هنگام گرفتن وقت انتقال بپرسید.</td></tr><tr><td>کمیسیون مشاور</td><td>طبق توافق کتبی</td><td>برای خریدار، در قرارداد B با مشاور.</td></tr><tr><td>هزینه‌های وام</td><td>توسط بانک و DLD تعیین می‌شود</td><td>کارمزد بانک، ارزیابی و ثبت رهن در DLD (رهن ثبت‌نشده معتبر نیست).</td></tr><tr><td>مالیات بر ارزش افزوده</td><td>تجاری: ۵٪. مسکونی: معمولاً معاف</td><td>پایین را ببینید.</td></tr></tbody></table></div>"
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">هزینه</th><th scope=\"col\">مقدار</th><th scope=\"col\">توضیح</th></tr></thead><tbody><tr><td>هزینه‌ی ثبت DLD (دبی)</td><td>۴٪ ارزش معامله</td><td>با خریدار است، یعنی کسی که سند به نامش ثبت می‌شود؛ چه ملک دست‌دوم باشد و چه پیش‌فروش.</td></tr><tr><td>ثبت اولیه‌ی پیش‌فروش (اوقود)</td><td>۵۴۰ درهم برای هر واحد</td><td>طبق پرسش‌های متداول DLD.</td></tr><tr><td>هزینه‌های دفتر ثبت و سند</td><td>توسط دفتر ثبت و DLD تعیین می‌شود</td><td>مبلغ فعلی را هنگام گرفتن وقت انتقال بپرسید.</td></tr><tr><td>کمیسیون مشاور</td><td>طبق توافق کتبی</td><td>برای خریدار، در قرارداد B با مشاور.</td></tr><tr><td>هزینه‌های وام</td><td>توسط بانک و DLD تعیین می‌شود</td><td>کارمزد بانک، ارزیابی و ثبت رهن در DLD (رهن ثبت‌نشده معتبر نیست).</td></tr><tr><td>مالیات بر ارزش افزوده</td><td>تجاری: ۵٪. مسکونی: معمولاً معاف</td><td>پایین را ببینید.</td></tr></tbody></table></div>"
     },
     {
      "id": "vat",
@@ -262,11 +262,11 @@
      "/guides/buying-off-plan-dubai/"
     ]
    ],
-   "answer": "جدا از قیمت، هزینه‌ی ثبت اداره‌ی اراضی دبی (در مجموع ۴٪، معمولاً ۲٪ خریدار و ۲٪ فروشنده مگر توافق دیگری شود)، هزینه‌ی دفتر امین و سند، کمیسیون و هزینه‌های وام را در نظر بگیرید. امارات مالیات بر درآمد شخصی ندارد، پس درآمد اجاره‌ی یک فرد در امارات مالیات ندارد، ولی کشور محل اقامت شما ممکن است از آن مالیات بگیرد."
+   "answer": "جدا از قیمت، هزینه‌ی ثبت اداره‌ی اراضی دبی (۴٪ ارزش معامله، با خریدار)، هزینه‌ی دفتر امین و سند، کمیسیون و هزینه‌های وام را در نظر بگیرید. امارات مالیات بر درآمد شخصی ندارد، پس درآمد اجاره‌ی یک فرد در امارات مالیات ندارد، ولی کشور محل اقامت شما ممکن است از آن مالیات بگیرد."
   },
   "ar": {
    "title": "تكاليف شراء العقار وتملكه في دبي: رسوم الدائرة والضريبة والرسوم",
-   "desc": "تكاليف شراء العقار وتملكه بعد السعر: رسوم تسجيل الدائرة (4% إجمالاً، 2% المشتري + 2% البائع)، تقدير داري في أبوظبي، الضريبة، الوساطة والتكاليف الجارية.",
+   "desc": "تكاليف شراء العقار وتملكه بعد السعر: رسوم تسجيل الدائرة (4% يدفعها المشتري)، تقدير داري في أبوظبي، الضريبة، الوساطة والتكاليف الجارية.",
    "h1": "تكاليف العقار في دبي: ما تدفعه بعد السعر",
    "short": "تكاليف الشراء والتملك",
    "intro": "السعر هو الرقم الأكبر لكنه ليس الوحيد. تعرض هذه الصفحة تكاليف شراء العقار وتملكه في دبي ومن يحدد كلاً منها، مع المصدر الرسمي وتاريخ المراجعة. المبالغ التي لم نؤكدها من مصدر رسمي موصوفة لا مقدّرة.",
@@ -274,7 +274,7 @@
     {
      "id": "purchase",
      "h": "تكاليف عند الشراء",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">التكلفة</th><th scope=\"col\">المقدار</th><th scope=\"col\">ملاحظات</th></tr></thead><tbody><tr><td>رسوم تسجيل الدائرة (دبي)</td><td>4% من قيمة البيع إجمالاً</td><td>تذكر الدائرة 2% على المشتري و2% على البائع، في إعادة البيع وفي البيع الأولي (على المخطط). ويمكن للعقود والمطورين توزيعها بشكل مختلف.</td></tr><tr><td>التسجيل المبدئي على المخطط (أوقود)</td><td>540 درهماً للوحدة</td><td>كما في الأسئلة الشائعة للدائرة.</td></tr><tr><td>رسوم أمين التسجيل وسند الملكية</td><td>يحددها مكتب الأمين والدائرة</td><td>اسأل عن المبالغ الحالية عند حجز موعد النقل.</td></tr><tr><td>عمولة الوسيط</td><td>باتفاق مكتوب</td><td>للمشتري، في العقد B مع الوسيط.</td></tr><tr><td>تكاليف الرهن</td><td>يحددها البنك والدائرة</td><td>رسوم البنك والتقييم وتسجيل الرهن لدى الدائرة (لا يصح الرهن ما لم يُسجَّل).</td></tr><tr><td>ضريبة القيمة المضافة</td><td>التجاري: 5%. السكني: معفى عموماً</td><td>انظر أدناه.</td></tr></tbody></table></div>"
+     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">التكلفة</th><th scope=\"col\">المقدار</th><th scope=\"col\">ملاحظات</th></tr></thead><tbody><tr><td>رسوم تسجيل الدائرة (دبي)</td><td>4% من قيمة البيع</td><td>يدفعها المشتري الذي يُسجَّل العقار باسمه، في إعادة البيع وعلى المخطط على السواء.</td></tr><tr><td>التسجيل المبدئي على المخطط (أوقود)</td><td>540 درهماً للوحدة</td><td>كما في الأسئلة الشائعة للدائرة.</td></tr><tr><td>رسوم أمين التسجيل وسند الملكية</td><td>يحددها مكتب الأمين والدائرة</td><td>اسأل عن المبالغ الحالية عند حجز موعد النقل.</td></tr><tr><td>عمولة الوسيط</td><td>باتفاق مكتوب</td><td>للمشتري، في العقد B مع الوسيط.</td></tr><tr><td>تكاليف الرهن</td><td>يحددها البنك والدائرة</td><td>رسوم البنك والتقييم وتسجيل الرهن لدى الدائرة (لا يصح الرهن ما لم يُسجَّل).</td></tr><tr><td>ضريبة القيمة المضافة</td><td>التجاري: 5%. السكني: معفى عموماً</td><td>انظر أدناه.</td></tr></tbody></table></div>"
     },
     {
      "id": "vat",
@@ -328,7 +328,7 @@
      "/guides/buying-off-plan-dubai/"
     ]
    ],
-   "answer": "فوق السعر، احسب رسوم تسجيل دائرة الأراضي والأملاك (4% إجمالاً، عادة 2% على المشتري و2% على البائع ما لم يُتفق على غير ذلك)، ورسوم الأمين وسند الملكية، وعمولة الوسيط وتكاليف التمويل. لا توجد ضريبة دخل شخصية في الإمارات، فلا يُفرض على دخل الإيجار للفرد ضريبة في الإمارات، لكن بلد إقامتك قد يفرضها."
+   "answer": "فوق السعر، احسب رسوم تسجيل دائرة الأراضي والأملاك (4% من قيمة البيع يدفعها المشتري)، ورسوم الأمين وسند الملكية، وعمولة الوسيط وتكاليف التمويل. لا توجد ضريبة دخل شخصية في الإمارات، فلا يُفرض على دخل الإيجار للفرد ضريبة في الإمارات، لكن بلد إقامتك قد يفرضها."
   }
  },
  "crumb": "#guide"
