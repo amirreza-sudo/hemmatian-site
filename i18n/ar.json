@@ -236,6 +236,8 @@
 "Ready / Completed": "جاهز / مكتمل",
 "Pre-sale / Off-plan": "على الخارطة / قيد الإنشاء",
 "Asking Price (AED)": "السعر المطلوب (درهم)",
+"Asking Price": "السعر المطلوب",
+"Price currency": "عملة السعر",
 "* Villas/townhouses: Floor Level is not asked (floors don't apply), and both Plot Size and Built-up Area are asked — Plot Size drives the price/sqft comparison (Dubai's convention for villas/townhouses), Built-up Area is kept for your record so the two never get mixed up. Apartments/penthouses/duplexes: only Built-up Area applies. All fields required. Verdict cross-referenced against Property Monitor, DXB Interact, Bayut and Property Finder benchmark data.": "* الفلل والتاون هاوس: لا يُطلب الطابق، ويُطلب كلٌّ من مساحة الأرض والمساحة المبنية — تعتمد مقارنة سعر القدم المربعة على مساحة الأرض (العرف في دبي للفلل والتاون هاوس)، وتُحفظ المساحة المبنية للعلم فقط. الشقق والبنتهاوس والدوبلكس: المساحة المبنية فقط. جميع الحقول مطلوبة. تتم مقارنة النتيجة ببيانات Property Monitor وDXB Interact وBayut وProperty Finder.",
 "Analyse Price — 4-Source Check": "حلّل السعر — مقارنة بـ 4 مصادر",
 "Initialising search...": "جارٍ بدء البحث...",

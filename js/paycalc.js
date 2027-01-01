@@ -187,7 +187,20 @@
     };
   }
 
-  var API = { parseMonth: parseMonth, monthStr: monthStr, quickItems: quickItems, compute: compute, sortKey: sortKey };
+  /* ---------------- AED -> USD and Toman text (also used by the Price Checker) ---------------- */
+  // usdRate = USD per 1 AED, tmn = Toman per 1 AED; both come from index.html (AED_USD, AED_TMN)
+  var FXW = { en: ['B', 'M', 'Toman'], fa: ['میلیارد', 'میلیون', 'تومان'], ar: ['مليار', 'مليون', 'تومان'] };
+  function fxText(aed, usdRate, tmn, lang) {
+    var w = FXW[lang] || FXW.en, t = aed * tmn, a = Math.abs(t), sp = lang === 'fa' || lang === 'ar' ? ' ' : '';
+    var n = function (x, d) { return x.toLocaleString('en-US', { maximumFractionDigits: d }); };
+    return {
+      aed: 'AED ' + n(Math.round(aed), 0),
+      usd: '$' + n(Math.round(aed * usdRate), 0),
+      toman: (a >= 999.5e6 ? n(t / 1e9, 2) + sp + w[0] + ' ' : a >= 1e6 ? n(t / 1e6, a < 1e7 ? 1 : 0) + sp + w[1] + ' ' : n(Math.round(t), 0) + ' ') + w[2]
+    };
+  }
+
+  var API = { fxText: fxText, parseMonth: parseMonth, monthStr: monthStr, quickItems: quickItems, compute: compute, sortKey: sortKey };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   root.PayCalc = API;
 
@@ -205,7 +218,7 @@
   nDLD: 'Standard Dubai estimate: DLD lists 2% for the buyer and 2% for the seller (4% total) on its sale and initial-sale registration services.', nDARI: 'Standard Abu Dhabi estimate: 2% total on DARI, on the price or valuation, whichever is higher; 1% each by default. The legal range is 1–4%. On off-plan sales the developer states who pays.', nADGM: 'ADGM (AccessRP) follows its own fee schedule, basis and payer. No standard figure is used: enter it from the schedule that applies to your transaction.', nUnk: 'Standard estimate only — the registration system for this property is not confirmed.', needManual: 'Enter the AccessRP registration figure to include it.', exact: 'Exact developer schedule',
       quickHint: 'Enter the plan as the developer described it. Nothing is changed or added for you.',
       exactHint: 'Copy the schedule from the developer’s payment plan or your sale agreement, line by line.',
-      price: 'Property price (AED)', bookPct: 'Booking payment (%)', bookDate: 'Booking month', hoPct: 'Handover payment (%)', hoDate: 'Expected handover month', hoDateHint: 'Leave empty if not confirmed',
+      price: 'Property price', curL: 'Price currency', cAED: 'AED', cUSD: 'USD', sFirst: 'To pay at booking, incl. fees', sEach: 'Each instalment', fxNote: 'Amounts are due in AED. Dollar at 1 USD = {0} AED. Toman at the open-market rate, 1 AED ≈ {1} Toman{2}; it changes, so use it as a guide.', fxDate: ', updated {0}', bookPct: 'Booking payment (%)', bookDate: 'Booking month', hoPct: 'Handover payment (%)', hoDate: 'Expected handover month', hoDateHint: 'Leave empty if not confirmed',
       method: 'Instalments', mCount: 'I know the % and the number of instalments', mEven: 'Spread the rest evenly between two dates (estimate)',
       freq: 'Every', f1: 'month', f3: '3 months', f6: '6 months', f12: '12 months',
       first: 'First instalment month', instPct: 'Each instalment (%)', count: 'Number of instalments', last: 'Last instalment month',
@@ -249,7 +262,7 @@
   nDLD: 'برآورد استاندارد دبی: DLD در خدمات ثبت فروش و فروش اولیه، ۲٪ برای خریدار و ۲٪ برای فروشنده (جمعاً ۴٪) اعلام کرده است.', nDARI: 'برآورد استاندارد ابوظبی: جمعاً ۲٪ در DARI، بر اساس قیمت یا ارزش‌گذاری، هر کدام بیشتر باشد؛ به‌طور پیش‌فرض ۱٪ برای هر طرف. بازه‌ی قانونی ۱ تا ۴٪ است. در پیش‌فروش، سازنده مشخص می‌کند چه کسی می‌پردازد.', nADGM: 'ADGM (AccessRP) جدول هزینه، مبنا و پرداخت‌کننده‌ی خودش را دارد. هیچ عدد استانداردی استفاده نمی‌شود: عدد را از جدول مربوط به معامله‌ی خودتان وارد کنید.', nUnk: 'فقط برآورد استاندارد — سامانه‌ی ثبت این ملک تأیید نشده است.', needManual: 'برای حساب شدن، عدد ثبت AccessRP را وارد کنید.', exact: 'برنامه‌ی دقیق سازنده',
       quickHint: 'برنامه را همان‌طور که سازنده گفته وارد کنید. چیزی برایتان تغییر یا اضافه نمی‌شود.',
       exactHint: 'برنامه را خط به خط از طرح پرداخت سازنده یا قرارداد خریدتان وارد کنید.',
-      price: 'قیمت ملک (درهم)', bookPct: 'پرداخت رزرو (٪)', bookDate: 'ماه رزرو', hoPct: 'پرداخت تحویل (٪)', hoDate: 'ماه پیش‌بینی‌شده‌ی تحویل', hoDateHint: 'اگر قطعی نیست خالی بگذارید',
+      price: 'قیمت ملک', curL: 'واحد قیمت', cAED: 'درهم', cUSD: 'دلار', sFirst: 'پرداخت اول هنگام رزرو، با هزینه‌ها', sEach: 'مبلغ هر قسط', fxNote: 'مبلغ قرارداد به درهم است. دلار: هر ۱ دلار = {0} درهم. تومان با نرخ بازار آزاد: هر درهم ≈ {1} تومان{2}؛ این نرخ تغییر می‌کند، پس معادل تومانی تقریبی است.', fxDate: '، به‌روزرسانی {0}', bookPct: 'پرداخت رزرو (٪)', bookDate: 'ماه رزرو', hoPct: 'پرداخت تحویل (٪)', hoDate: 'ماه پیش‌بینی‌شده‌ی تحویل', hoDateHint: 'اگر قطعی نیست خالی بگذارید',
       method: 'اقساط', mCount: 'درصد و تعداد اقساط را می‌دانم', mEven: 'باقی‌مانده را بین دو تاریخ مساوی تقسیم کن (برآورد)',
       freq: 'هر', f1: 'ماه', f3: '۳ ماه', f6: '۶ ماه', f12: '۱۲ ماه',
       first: 'ماه اولین قسط', instPct: 'هر قسط (٪)', count: 'تعداد اقساط', last: 'ماه آخرین قسط',
@@ -293,7 +306,7 @@
   nDLD: 'تقدير معياري لدبي: تذكر الدائرة في خدمتي تسجيل البيع والبيع الأولي 2% على المشتري و2% على البائع (4% إجمالاً).', nDARI: 'تقدير معياري لأبوظبي: 2% إجمالاً عبر داري، على السعر أو التقييم أيهما أعلى؛ 1% على كل طرف افتراضياً. والنطاق القانوني 1–4%. في البيع على المخطط يحدد المطوّر من يدفع.', nADGM: 'لسوق أبوظبي العالمي (AccessRP) جدول رسوم وأساس ودافع خاص به. لا يُستخدم رقم معياري: أدخله من الجدول المنطبق على معاملتك.', nUnk: 'تقدير معياري فقط — نظام التسجيل لهذا العقار غير مؤكد.', needManual: 'أدخل رقم تسجيل AccessRP لاحتسابه.', exact: 'جدول المطوّر الدقيق',
       quickHint: 'أدخل الخطة كما وصفها المطوّر. لا يُغيَّر أو يُضاف شيء نيابة عنك.',
       exactHint: 'انسخ الجدول سطراً سطراً من خطة سداد المطوّر أو من اتفاقية البيع.',
-      price: 'سعر العقار (درهم)', bookPct: 'دفعة الحجز (%)', bookDate: 'شهر الحجز', hoPct: 'دفعة التسليم (%)', hoDate: 'شهر التسليم المتوقع', hoDateHint: 'اتركه فارغاً إن لم يتأكد',
+      price: 'سعر العقار', curL: 'عملة السعر', cAED: 'درهم', cUSD: 'دولار', sFirst: 'المطلوب عند الحجز، مع الرسوم', sEach: 'قيمة كل قسط', fxNote: 'المبالغ مستحقة بالدرهم. الدولار: 1 دولار = {0} درهم. التومان بسعر السوق الحرة: الدرهم ≈ {1} تومان{2}؛ وهو سعر متغير، لذا فالقيمة تقريبية.', fxDate: '، آخر تحديث {0}', bookPct: 'دفعة الحجز (%)', bookDate: 'شهر الحجز', hoPct: 'دفعة التسليم (%)', hoDate: 'شهر التسليم المتوقع', hoDateHint: 'اتركه فارغاً إن لم يتأكد',
       method: 'الأقساط', mCount: 'أعرف النسبة وعدد الأقساط', mEven: 'وزّع الباقي بالتساوي بين تاريخين (تقدير)',
       freq: 'كل', f1: 'شهر', f3: '3 أشهر', f6: '6 أشهر', f12: '12 شهراً',
       first: 'شهر القسط الأول', instPct: 'كل قسط (%)', count: 'عدد الأقساط', last: 'شهر القسط الأخير',
@@ -343,6 +356,11 @@
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fmt = function (f) { var a = Math.round(f / 100); return 'AED ' + a.toLocaleString('en-US'); };
   var fmtExact = function (f) { return 'AED ' + (f / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+  /* same amount in dollar and Toman, small, under the AED figure */
+  var hasFx = typeof AED_USD !== 'undefined' && typeof AED_TMN !== 'undefined' && AED_USD > 0 && AED_TMN > 0;
+  var fxOf = function (f) { return fxText(f / 100, AED_USD, AED_TMN, LANG); };
+  var fxSub = function (f) { if (!hasFx || !f) return ''; var x = fxOf(f); return '<small class="pcx-fx"><span dir="ltr">≈ ' + x.usd + '</span><span dir="auto">' + x.toman + '</span></small>'; };
+  var money2 = function (f) { return fmt(f) + fxSub(f); };
   var pctTxt = function (p) { return (Math.round(p * 10000) / 10000).toLocaleString('en-US', { maximumFractionDigits: 4 }) + '%'; };
   var fill = function (s, a) { return String(s).replace(/\{(\d)\}/g, function (_, i) { var v = a[+i]; return v == null ? '' : v; }); };
   var now = new Date(); var thisMonth = now.getFullYear() * 12 + now.getMonth();
@@ -358,7 +376,7 @@
     '<button type="button" role="tab" id="pcx-t-q" aria-selected="true" aria-controls="pcx-q">' + esc(T.quick) + '</button>' +
     '<button type="button" role="tab" id="pcx-t-x" aria-selected="false" aria-controls="pcx-x">' + esc(T.exact) + '</button></div>' +
     '<form id="pcx-form" novalidate>' +
-    '<div class="pcx-g">' + field('pcx-proj', T.project, sel('pcx-proj', [['', T.projNone]], '')) + field('pcx-price', T.price, inp('pcx-price', 'text', '2,000,000', ' inputmode="numeric" autocomplete="off"'), ' ') + '</div><p class="pcx-note" id="pcx-pnote" hidden></p>' +
+    '<div class="pcx-g">' + field('pcx-proj', T.project, sel('pcx-proj', [['', T.projNone]], '')) + field('pcx-price', T.price, '<div class="pcx-pu">' + inp('pcx-price', 'text', '2,000,000', ' inputmode="numeric" autocomplete="off"') + sel('pcx-cur', hasFx ? [['AED', T.cAED], ['USD', T.cUSD]] : [['AED', T.cAED]], 'AED').replace('<select', '<select aria-label="' + esc(T.curL) + '"') + '</div><small class="pcx-eq" id="pcx-eq" aria-live="polite"></small>') + '</div><p class="pcx-note" id="pcx-pnote" hidden></p>' +
     '<div id="pcx-q" role="tabpanel" aria-labelledby="pcx-t-q"><p class="pcx-hint">' + esc(T.quickHint) + '</p><div class="pcx-g">' +
       field('pcx-bp', T.bookPct, inp('pcx-bp', 'number', '10', NUM)) + field('pcx-bd', T.bookDate, inp('pcx-bd', 'month', defBook, ' placeholder="YYYY-MM"')) +
       field('pcx-hp', T.hoPct, inp('pcx-hp', 'number', '50', NUM)) + field('pcx-hd', T.hoDate, inp('pcx-hd', 'month', '', ' placeholder="YYYY-MM"'), T.hoDateHint) +
@@ -394,6 +412,22 @@
   function methodUI() { var ev = $('pcx-m-e').checked; el.querySelectorAll('.pcx-onc').forEach(function (d) { d.hidden = ev; }); el.querySelector('.pcx-one').hidden = !ev; }
   $('pcx-m-c').onchange = $('pcx-m-e').onchange = function () { methodUI(); run(); };
   $('pcx-vat').onchange = function () { $('pcx-vr').disabled = !this.checked; run(); };
+  /* the price can be typed in AED or USD; the engine always works in AED */
+  var priceTyped = false;
+  function priceAed() { var n = num($('pcx-price').value); return hasFx && $('pcx-cur').value === 'USD' ? Math.round(n / AED_USD * 100) / 100 : n; }
+  function priceEq() {
+    var a = priceAed(), q = $('pcx-eq');
+    if (!hasFx || !(a > 0) || !isFinite(a)) { q.innerHTML = ''; return; }
+    var x = fxText(a, AED_USD, AED_TMN, LANG);
+    q.innerHTML = '<span dir="ltr">≈ ' + ($('pcx-cur').value === 'USD' ? x.aed : x.usd) + '</span> · <span dir="auto">' + x.toman + '</span>';
+  }
+  $('pcx-price').addEventListener('input', function () { priceTyped = true; });
+  // a price the visitor typed keeps its number when the currency changes; the example or project price is converted
+  $('pcx-cur').addEventListener('change', function () {
+    if (priceTyped) return;
+    var n = num($('pcx-price').value); if (!(n > 0)) return;
+    $('pcx-price').value = Math.round(this.value === 'USD' ? n * AED_USD : n / AED_USD).toLocaleString('en-US');
+  });
   $('pcx-price').addEventListener('blur', function () { var n = num(this.value); if (n > 0) this.value = n.toLocaleString('en-US', { maximumFractionDigits: 2 }); });
 
   /* exact rows */
@@ -466,13 +500,13 @@
 
   var last = null;
   function run() {
-    feeOptions();
+    feeOptions(); priceEq();
     var msgs = { errors: [], warnings: [] };
     var items = mode === 'quick' ? quickItems({
       bookingPct: $('pcx-bp').value, bookingDate: $('pcx-bd').value, handoverPct: $('pcx-hp').value, handoverDate: $('pcx-hd').value,
       method: $('pcx-m-e').checked ? 'even' : 'count', freq: $('pcx-fq').value, firstDate: $('pcx-fd').value, instPct: $('pcx-ip').value, count: $('pcx-ic').value, lastDate: $('pcx-ld').value
     }, msgs) : readExact(msgs);
-    var res = compute({ mode: mode, price: $('pcx-price').value, items: items, today: thisMonth,
+    var res = compute({ mode: mode, price: priceAed(), items: items, today: thisMonth,
       fees: { regPct: $('pcx-dld').value, buyerSharePct: $('pcx-sh').value, regWhen: $('pcx-dw').value, otherAed: $('pcx-oth').value, vatPct: $('pcx-vat').checked ? $('pcx-vr').value : 0 } }, msgs);
     if ($('pcx-rg').value === 'adgm' && $('pcx-dld').value === '' && $('pcx-dw').value !== 'none') res.warnings.push(['needManual']);
     last = res; render(res);
@@ -493,31 +527,39 @@
     if (r.errors.length) h += '<div class="pcx-err" role="alert"><ul>' + r.errors.map(function (m) { return '<li>' + esc(msgLine(m, T.e)) + '</li>'; }).join('') + '</ul></div>';
     if (r.warnings && r.warnings.length) h += '<div class="pcx-warn"><ul>' + r.warnings.map(function (m) { return '<li>' + esc(msgLine(m, T.w)) + '</li>'; }).join('') + '</ul></div>';
     if (!r.priceF || r.errors.length) { o.innerHTML = h; return; }
-    var t = r.totals;
+    var t = r.totals, all = r.rows.concat(r.tbd);
+    var bk = all.filter(function (x) { return x.kind === 'booking'; })[0], bkF = bk ? bk.fils + bk.fee + bk.vat : 0;
+    var ins = all.filter(function (x) { return x.kind === 'inst'; }), same = ins.length > 1 && ins.every(function (x) { return x.fils === ins[0].fils; });
     h += '<div class="pcx-sum">' +
-      card(T.sTotal, fmt(r.priceF)) + card(T.sSched, fmt(t.scheduled) + ' · ' + pctTxt(t.pctSum)) +
-      (t.unallocated ? card(T.sUnal, fmt(t.unallocated), 'w') : '') +
-      card(T.regTotalC, fmt(t.regTotal)) + card(T.regBuyerC, fmt(t.regBuyer)) + (t.other ? card(T.sFees, fmt(t.other)) : '') + (t.vat ? card(T.sVat, fmt(t.vat)) : '') + card(T.sCash, fmt(t.cash), 'b') +
-      (r.biggest ? card(T.sBig, fmt(r.biggest.fils) + ' — ' + stripTags(itemTxt(r.biggest)) + ', ' + whenTxt(r.biggest)) : '') +
-      (r.next ? card(T.sNext, fmt(r.next.fils) + ' — ' + whenTxt(r.next)) : '') +
-      (r.paidToDate ? card(T.sPaid, fmt(r.paidToDate)) : '') +
+      card(T.sTotal, fmt(r.priceF), '', r.priceF) +
+      (bk ? card(T.sFirst, fmt(bkF), 'b', bkF) : '') +
+      (same ? card(T.sEach, fmt(ins[0].fils) + ' × ' + ins.length, '', ins[0].fils) : '') +
+      card(T.sSched, fmt(t.scheduled) + ' · ' + pctTxt(t.pctSum), '', t.scheduled) +
+      (t.unallocated ? card(T.sUnal, fmt(t.unallocated), 'w', t.unallocated) : '') +
+      card(T.regTotalC, fmt(t.regTotal), '', t.regTotal) + card(T.regBuyerC, fmt(t.regBuyer), '', t.regBuyer) + (t.other ? card(T.sFees, fmt(t.other), '', t.other) : '') + (t.vat ? card(T.sVat, fmt(t.vat), '', t.vat) : '') + card(T.sCash, fmt(t.cash), 'b', t.cash) +
+      (r.biggest ? card(T.sBig, fmt(r.biggest.fils) + ' — ' + stripTags(itemTxt(r.biggest)) + ', ' + whenTxt(r.biggest), '', r.biggest.fils) : '') +
+      (r.next ? card(T.sNext, fmt(r.next.fils) + ' — ' + whenTxt(r.next), '', r.next.fils) : '') +
+      (r.paidToDate ? card(T.sPaid, fmt(r.paidToDate), '', r.paidToDate) : '') +
       '</div>';
     h += '<h3 class="pcx-h">' + esc(T.byYear) + '</h3><div class="pcx-scroll"><table class="pcx-t"><thead><tr><th scope="col">' + esc(T.year) + '</th><th scope="col">' + esc(T.payments) + '</th><th scope="col">' + esc(T.principal) + '</th><th scope="col">' + esc(T.feesVat) + '</th><th scope="col">' + esc(T.cash) + '</th><th scope="col">' + esc(T.paidBy) + '</th><th scope="col">' + esc(T.balance) + '</th></tr></thead><tbody>' +
       r.years.map(function (Y) {
         var marks = [Y.booking ? T.booking : '', Y.handover ? T.handover : '', Y.post ? T.post : ''].filter(Boolean).join(' · ');
-        return '<tr><th scope="row">' + Y.year + '</th><td>' + Y.count + (marks ? ' <em>(' + esc(marks) + ')</em>' : '') + '</td><td class="n">' + fmt(Y.principal) + '</td><td class="n">' + fmt(Y.fees + Y.vat) + '</td><td class="n"><b>' + fmt(Y.cash) + '</b></td><td class="n">' + fmt(Y.paidByEnd) + '</td><td class="n">' + fmt(Y.balanceAfter) + '</td></tr>';
+        return '<tr><th scope="row">' + Y.year + '</th><td>' + Y.count + (marks ? ' <em>(' + esc(marks) + ')</em>' : '') + '</td><td class="n">' + money2(Y.principal) + '</td><td class="n">' + money2(Y.fees + Y.vat) + '</td><td class="n"><b>' + fmt(Y.cash) + '</b>' + fxSub(Y.cash) + '</td><td class="n">' + money2(Y.paidByEnd) + '</td><td class="n">' + money2(Y.balanceAfter) + '</td></tr>';
       }).join('') + '</tbody></table></div>';
-    if (r.tbd.length) h += '<h3 class="pcx-h">' + esc(T.tbdH) + '</h3><p class="pcx-note">' + esc(T.tbdNote) + '</p><ul class="pcx-tbd">' + r.tbd.map(function (x) { return '<li>' + itemTxt(x) + ': <b>' + fmt(x.fils) + '</b> (' + pctTxt(x.pct) + ')' + (x.fee || x.vat ? ' + ' + esc(T.feesVat) + ' ' + fmt(x.fee + x.vat) : '') + '</li>'; }).join('') + '</ul>';
+    if (r.tbd.length) h += '<h3 class="pcx-h">' + esc(T.tbdH) + '</h3><p class="pcx-note">' + esc(T.tbdNote) + '</p><ul class="pcx-tbd">' + r.tbd.map(function (x) { return '<li>' + itemTxt(x) + ': <b>' + fmt(x.fils) + '</b> (' + pctTxt(x.pct) + ')' + fxSub(x.fils) + (x.fee || x.vat ? ' + ' + esc(T.feesVat) + ' ' + money2(x.fee + x.vat) : '') + '</li>'; }).join('') + '</ul>';
     h += '<details class="pcx-det"><summary>' + esc(T.sched) + '</summary><div class="pcx-scroll"><table class="pcx-t"><thead><tr><th scope="col">' + esc(T.date) + '</th><th scope="col">' + esc(T.item) + '</th><th scope="col">' + esc(T.share) + '</th><th scope="col">' + esc(T.amount) + '</th><th scope="col">' + esc(T.feeC) + '</th><th scope="col">' + esc(T.vatC) + '</th><th scope="col">' + esc(T.cumC) + '</th><th scope="col">' + esc(T.balC) + '</th></tr></thead><tbody>' +
-      r.rows.map(function (x) { return '<tr><td>' + esc(whenTxt(x)) + '</td><td>' + itemTxt(x) + '</td><td class="n">' + pctTxt(x.pct) + '</td><td class="n">' + fmtExact(x.fils) + '</td><td class="n">' + (x.fee ? fmt(x.fee) : '—') + '</td><td class="n">' + (x.vat ? fmt(x.vat) : '—') + '</td><td class="n">' + fmt(x.cum) + '</td><td class="n">' + fmt(x.balance) + '</td></tr>'; }).join('') +
+      r.rows.map(function (x) { return '<tr><td>' + esc(whenTxt(x)) + '</td><td>' + itemTxt(x) + '</td><td class="n">' + pctTxt(x.pct) + '</td><td class="n">' + fmtExact(x.fils) + fxSub(x.fils) + '</td><td class="n">' + (x.fee ? money2(x.fee) : '—') + '</td><td class="n">' + (x.vat ? money2(x.vat) : '—') + '</td><td class="n">' + money2(x.cum) + '</td><td class="n">' + money2(x.balance) + '</td></tr>'; }).join('') +
       '</tbody></table></div></details>';
     var rn = $('pcx-rnote'); h += rn && rn.textContent ? '<p class="pcx-note">' + esc(rn.textContent) + '</p>' : '';
-    if (typeof AED_USD !== 'undefined' && typeof AED_TMN !== 'undefined') { var tm = t.cash / 100 * AED_TMN; h += '<p class="pcx-note">≈ $' + Math.round(t.cash / 100 * AED_USD).toLocaleString('en-US') + ' · ≈ ' + (tm >= 1e9 ? (tm / 1e9).toFixed(2) + 'B' : Math.round(tm / 1e6).toLocaleString('en-US') + 'M') + ' Toman</p>'; }
+    if (hasFx) {
+      var cn = document.getElementById('cnote'), dm = cn && cn.textContent.match(/\d{4}-\d{2}-\d{2}/);   // date of the Toman rate, from the note under the calculator
+      h += '<p class="pcx-note">' + esc(fill(T.fxNote, [(1 / AED_USD).toFixed(2), AED_TMN.toLocaleString('en-US'), dm ? fill(T.fxDate, [dm[0]]) : ''])) + '</p>';
+    }
     h += '<p class="pcx-note">' + esc(T.illus) + '</p>';
     o.innerHTML = h;
   }
   function stripTags(s) { return s.replace(/<[^>]+>/g, ''); }
-  function card(k, v, cls) { return '<div class="pcx-c' + (cls ? ' pcx-c' + cls : '') + '"><span>' + esc(k) + '</span><b>' + esc(v) + '</b></div>'; }
+  function card(k, v, cls, f) { return '<div class="pcx-c' + (cls ? ' pcx-c' + cls : '') + '"><span>' + esc(k) + '</span><b>' + esc(v) + '</b>' + (f == null ? '' : fxSub(f)) + '</div>'; }
 
   $('pcx-form').addEventListener('submit', function (e) { e.preventDefault(); run(); });
   $('pcx-form').addEventListener('input', function () { clearTimeout(run.t); run.t = setTimeout(run, 250); });
@@ -525,8 +567,8 @@
   $('pcx-print').onclick = function () { document.body.classList.add('pcx-printing'); window.print(); setTimeout(function () { document.body.classList.remove('pcx-printing'); }, 500); };
   $('pcx-csv').onclick = function () {
     if (!last || !last.rows) return;
-    var lines = [[T.date, T.item, T.share, T.amount, T.feeC, T.vatC, T.cumC, T.balC].join(',')];
-    last.rows.concat(last.tbd).forEach(function (x) { lines.push(['"' + whenTxt(x) + '"', '"' + stripTags(itemTxt(x)).replace(/"/g, "'") + '"', x.pct.toFixed(4), (x.fils / 100).toFixed(2), ((x.fee || 0) / 100).toFixed(2), ((x.vat || 0) / 100).toFixed(2), x.cum != null ? (x.cum / 100).toFixed(2) : '', x.balance != null ? (x.balance / 100).toFixed(2) : ''].join(',')); });
+    var lines = [[T.date, T.item, T.share, T.amount, T.feeC, T.vatC, T.cumC, T.balC].concat(hasFx ? [T.amount + ' (USD)', T.amount + ' (Toman)'] : []).join(',')];
+    last.rows.concat(last.tbd).forEach(function (x) { lines.push(['"' + whenTxt(x) + '"', '"' + stripTags(itemTxt(x)).replace(/"/g, "'") + '"', x.pct.toFixed(4), (x.fils / 100).toFixed(2), ((x.fee || 0) / 100).toFixed(2), ((x.vat || 0) / 100).toFixed(2), x.cum != null ? (x.cum / 100).toFixed(2) : '', x.balance != null ? (x.balance / 100).toFixed(2) : ''].concat(hasFx ? [Math.round(x.fils / 100 * AED_USD), Math.round(x.fils / 100 * AED_TMN)] : []).join(',')); });
     var blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
     var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'payment-schedule.csv'; document.body.appendChild(a); a.click(); a.remove();
   };
@@ -557,6 +599,7 @@
     var p = PROJECTS.filter(function (x) { return x.slug === $('pcx-proj').value; })[0], n = $('pcx-pnote');
     fillPresetSelect($('pcx-proj').value || null);
     if (!p) { n.hidden = true; n.textContent = ''; run(); return; }
+    $('pcx-cur').value = 'AED'; priceTyped = false;
     $('pcx-price').value = Number(p.startPrice).toLocaleString('en-US');
     n.textContent = T.priceNote + ': ' + ((p.startPriceNote && (p.startPriceNote[LANG] || p.startPriceNote.en)) || '');
     n.hidden = false;

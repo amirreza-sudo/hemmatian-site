@@ -236,6 +236,8 @@
 "Ready / Completed": "آماده / تکمیل‌شده",
 "Pre-sale / Off-plan": "پیش‌فروش / در حال ساخت",
 "Asking Price (AED)": "قیمت درخواستی (درهم)",
+"Asking Price": "قیمت درخواستی",
+"Price currency": "واحد قیمت",
 "* Villas/townhouses: Floor Level is not asked (floors don't apply), and both Plot Size and Built-up Area are asked — Plot Size drives the price/sqft comparison (Dubai's convention for villas/townhouses), Built-up Area is kept for your record so the two never get mixed up. Apartments/penthouses/duplexes: only Built-up Area applies. All fields required. Verdict cross-referenced against Property Monitor, DXB Interact, Bayut and Property Finder benchmark data.": "* ویلا و تاون‌هاوس: طبقه پرسیده نمی‌شود، ولی هم متراژ زمین و هم متراژ بنا پرسیده می‌شود — مقایسه‌ی قیمت هر فوت مربع بر اساس متراژ زمین است (روال دبی برای ویلا و تاون‌هاوس) و متراژ بنا برای اطلاع شما نگه داشته می‌شود. آپارتمان، پنت‌هاوس و دوبلکس: فقط متراژ بنا. همه‌ی فیلدها لازم است. نتیجه با داده‌های Property Monitor، DXB Interact، Bayut و Property Finder مقایسه می‌شود.",
 "Analyse Price — 4-Source Check": "تحلیل قیمت — مقایسه با ۴ منبع",
 "Initialising search...": "در حال شروع جستجو...",
