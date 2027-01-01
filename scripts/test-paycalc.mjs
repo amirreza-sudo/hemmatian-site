@@ -28,7 +28,11 @@ eq('ref: next payment from Dec 2026 = booking Jan 2027', [r.next.kind, P.monthSt
 
 // 1b) AED -> USD / Toman text (1 USD = 3.65 AED)
 eq('fx: AED 365 = $100', P.fxText(365, 1 / 3.65, 81300, 'en').usd, '$100');
-eq('fx: AED 2M', P.fxText(2000000, 1 / 3.65, 81300, 'en'), { aed: 'AED 2,000,000', usd: '$547,945', toman: '162.6B Toman' });
+eq('fx: AED 2M', P.fxText(2000000, 1 / 3.65, 81300, 'en'), { aed: 'AED 2,000,000', usd: '$547,945', eur: '', toman: '162.6B Toman' });
+eq('fx: euro via ECB rate', P.fxText(2000000, 1 / 3.65, 81300, 'en', 1.0585).eur, '€517,662');
+const { applyEcb } = await import('./update-eur.mjs');
+const ecb = (t, r) => `<Cube time='${t}'><Cube currency='USD' rate='${r}'/></Cube>`, eurLine = "const EUR_USD=1.0585, EUR_DATE='2026-12-31';";
+eq('ecb: newer rate applied; older, absurd and broken data ignored', [applyEcb(eurLine, ecb('2027-01-04', '1.0601')), applyEcb(eurLine, ecb('2026-12-30', '1.06')), applyEcb(eurLine, ecb('2027-01-04', '10.6')), applyEcb(eurLine, 'x')], ["const EUR_USD=1.0601, EUR_DATE='2027-01-04';", null, null, null]);
 eq('fx: Farsi units', [P.fxText(100000, 1 / 3.65, 81300, 'fa').toman, P.fxText(1900, 1 / 3.65, 81300, 'fa').toman], ['8.13 میلیارد تومان', '154 میلیون تومان']);
 
 // 2) Same plan via "even split between two dates"
