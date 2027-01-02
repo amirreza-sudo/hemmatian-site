@@ -1,0 +1,148 @@
+{
+ "asOf": "2027-01-02",
+ "units": [
+  {
+   "ref": "OP-138",
+   "type": "Apartment",
+   "beds": "Studio",
+   "size": 440,
+   "price": 924500,
+   "zone": "growth",
+   "q": 2,
+   "y": 2027,
+   "ready": false
+  },
+  {
+   "ref": "OP-139",
+   "type": "Apartment",
+   "beds": "1",
+   "size": 663,
+   "price": 1241000,
+   "zone": "growth",
+   "q": 2,
+   "y": 2027,
+   "ready": false
+  },
+  {
+   "ref": "OP-211",
+   "type": "Apartment",
+   "beds": "1.5",
+   "size": 922,
+   "price": 1899350,
+   "zone": "sea",
+   "q": 4,
+   "y": 2028,
+   "ready": false
+  },
+  {
+   "ref": "OP-140",
+   "type": "Apartment",
+   "beds": "2",
+   "size": 1098,
+   "price": 1992000,
+   "zone": "growth",
+   "q": 2,
+   "y": 2027,
+   "ready": false
+  },
+  {
+   "ref": "OP-287",
+   "type": "Apartment",
+   "beds": "1",
+   "size": 964,
+   "price": 2733000,
+   "zone": "sea",
+   "q": 1,
+   "y": 2027,
+   "ready": false
+  },
+  {
+   "ref": "OP-213",
+   "type": "Apartment",
+   "beds": "2",
+   "size": 1554,
+   "price": 3407000,
+   "zone": "sea",
+   "q": 4,
+   "y": 2028,
+   "ready": false
+  },
+  {
+   "ref": "OP-212",
+   "type": "Apartment",
+   "beds": "3",
+   "size": 1624,
+   "price": 3560000,
+   "zone": "sea",
+   "q": 4,
+   "y": 2028,
+   "ready": false
+  },
+  {
+   "ref": "OP-160",
+   "type": "Apartment",
+   "beds": "1",
+   "size": 1168,
+   "price": 4188800,
+   "zone": "sea",
+   "q": 1,
+   "y": 2027,
+   "ready": false
+  },
+  {
+   "ref": "OP-214",
+   "type": "Apartment",
+   "beds": "4",
+   "size": 3173,
+   "price": 7489000,
+   "zone": "sea",
+   "q": 4,
+   "y": 2028,
+   "ready": false
+  },
+  {
+   "ref": "OP-161",
+   "type": "Apartment",
+   "beds": "2",
+   "size": 3464,
+   "price": 11255000,
+   "zone": "sea",
+   "q": 1,
+   "y": 2027,
+   "ready": false
+  },
+  {
+   "ref": "OP-291",
+   "type": "Penthouse",
+   "beds": "6",
+   "size": 8086,
+   "price": 34802000,
+   "zone": "sea",
+   "q": 1,
+   "y": 2027,
+   "ready": true
+  },
+  {
+   "ref": "OP-168",
+   "type": "Penthouse",
+   "beds": "5",
+   "size": 11323,
+   "price": 48630000,
+   "zone": "sea",
+   "q": 1,
+   "y": 2027,
+   "ready": true
+  },
+  {
+   "ref": "OP-285",
+   "type": "Apartment",
+   "beds": "4",
+   "size": 15202,
+   "price": 60808800,
+   "zone": "sea",
+   "q": 1,
+   "y": 2027,
+   "ready": false
+  }
+ ]
+}

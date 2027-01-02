@@ -72,6 +72,11 @@
      "html": "<ul><li><b>Your money stays free.</b> On a home of AED 2,000,000 you pay AED 400,000 at the start, plus AED 80,000 for DLD. The other AED 1,600,000 stays with you until handover.</li><li><b>You own a whole home with a fifth of the price paid.</b> Any change in value is on the full price. If this home went up 10%, that would be AED 200,000 on the AED 400,000 you paid. A fall works the same way, so location and developer matter most.</li><li><b>You have time to prepare the 80%:</b> from savings, from selling another asset or with a mortgage.</li><li><b>You can choose at the end:</b> sell before handover, or complete the payment and then rent the home out or live in it.</li></ul>"
     },
     {
+     "id": "homes",
+     "h": "What you can buy with a 20/80 plan",
+     "html": "<p>These examples use the real prices and instalments of homes on a 20/80 plan now. For each kind you see what life there is like, who it suits, what you pay first and what is left for handover.</p>{{UNITS2080}}<p>To see other homes and payment plans, use the <a href=\"/#buy\">buy search</a>.</p>"
+    },
+    {
      "id": "eighty",
      "h": "Plan the 80% first",
      "html": "<p>This is the part that decides whether the plan is right for you.</p><ul><li><b>Cash:</b> know where the money will come from and when you can use it.</li><li><b>Mortgage:</b> the bank decides near handover, based on your income and its own valuation. Approval today does not guarantee approval then.</li><li><b>Selling before handover:</b> you can sell with the developer’s NOC. The price and the time it takes depend on the market, so keep a second way to pay the 80%.</li></ul>"
@@ -141,6 +146,11 @@
      "id": "benefits",
      "h": "مزایا برای سرمایه‌گذار",
      "html": "<ul><li><b>پولتان آزاد می‌ماند.</b> برای خانه‌ی ۲٬۰۰۰٬۰۰۰ درهمی، اول ۴۰۰٬۰۰۰ درهم و ۸۰٬۰۰۰ درهم هزینه‌ی DLD می‌دهید. ۱٬۶۰۰٬۰۰۰ درهم دیگر تا زمان تحویل دست خودتان است.</li><li><b>با پرداخت یک‌پنجم قیمت، صاحب کل ملک هستید.</b> تغییر قیمت روی کل ارزش ملک حساب می‌شود. اگر همین خانه ۱۰٪ گران شود، یعنی ۲۰۰٬۰۰۰ درهم در برابر ۴۰۰٬۰۰۰ درهمی که پرداخته‌اید. افت قیمت هم همین‌طور حساب می‌شود؛ پس انتخاب لوکیشن و سازنده از همه مهم‌تر است.</li><li><b>برای آماده کردن ۸۰٪ وقت دارید:</b> از پس‌انداز، فروش یک دارایی دیگر یا وام.</li><li><b>آخر کار حق انتخاب دارید:</b> پیش از تحویل بفروشید، یا پرداخت را کامل کنید و خانه را اجاره بدهید یا در آن زندگی کنید.</li></ul>"
+    },
+    {
+     "id": "homes",
+     "h": "با طرح ۲۰/۸۰ چه خانه‌ای می‌شود خرید؟",
+     "html": "<p>این مثال‌ها از قیمت و اقساط واقعی خانه‌هایی است که الان طرح ۲۰/۸۰ دارند. برای هر مدل می‌بینید زندگی در آن چطور است، مناسب چه کسی است، اول چقدر می‌پردازید و چقدر برای زمان تحویل می‌ماند.</p>{{UNITS2080}}<p>برای دیدن خانه‌ها و طرح‌های پرداخت دیگر، <a href=\"/#buy\">جست‌وجوی خرید</a> را باز کنید.</p>"
     },
     {
      "id": "eighty",
@@ -213,6 +223,11 @@
      "id": "benefits",
      "h": "المزايا للمستثمر",
      "html": "<ul><li><b>تبقى أموالك متاحة لك.</b> لمنزل بقيمة 2,000,000 درهم تدفع في البداية 400,000 درهم و80,000 درهم رسوم الدائرة. ويبقى معك 1,600,000 درهم حتى التسليم.</li><li><b>تملك منزلاً كاملاً بعد دفع خُمس السعر.</b> أي تغير في القيمة يُحسب على كامل السعر. إذا ارتفع سعر هذا المنزل 10%، فذلك 200,000 درهم مقابل 400,000 درهم دفعتها. والانخفاض يُحسب بالطريقة نفسها، لذلك يبقى اختيار الموقع والمطور هو الأهم.</li><li><b>لديك وقت لتجهيز نسبة 80%:</b> من المدخرات أو بيع أصل آخر أو بتمويل عقاري.</li><li><b>لك حرية الاختيار في النهاية:</b> تبيع قبل التسليم، أو تكمل الدفع ثم تؤجر المنزل أو تسكنه.</li></ul>"
+    },
+    {
+     "id": "homes",
+     "h": "ماذا يمكنك أن تشتري بخطة 20/80؟",
+     "html": "<p>تستند هذه الأمثلة إلى الأسعار والدفعات الحقيقية لمنازل متاحة الآن بخطة 20/80. لكل نوع ترى كيف تكون الحياة فيه ولمن يناسب وكم تدفع أولاً وكم يبقى عند التسليم.</p>{{UNITS2080}}<p>لمشاهدة منازل وخطط سداد أخرى، استخدم <a href=\"/#buy\">بحث الشراء</a>.</p>"
     },
     {
      "id": "eighty",
