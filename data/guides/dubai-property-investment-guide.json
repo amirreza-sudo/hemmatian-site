@@ -171,15 +171,57 @@
     "ar": "مؤشر ValuStrat ‎−4.5% على أساس سنوي، سبتمبر 2026"
    },
    "checked": "2027-01-02"
+  },
+  {
+   "name": {
+    "en": "CBRE — UAE Real Estate Market Review Q3 2026",
+    "fa": "CBRE — مرور بازار املاک امارات، فصل سوم ۲۰۲۶",
+    "ar": "CBRE — مراجعة سوق العقارات في الإمارات، الربع الثالث 2026"
+   },
+   "url": "https://www.cbre.com/insights/figures/uae-real-estate-market-review-q3-2026",
+   "note": {
+    "en": "Office occupancy of about 95% in Dubai",
+    "fa": "اشغال حدود ۹۵٪ دفترهای اداری در دبی",
+    "ar": "إشغال المكاتب نحو 95% في دبي"
+   },
+   "checked": "2027-01-02"
+  },
+  {
+   "name": {
+    "en": "Emirates 24|7 — Engel & Völkers, Dubai retail rents, first half of 2026",
+    "fa": "Emirates 24|7 — گزارش Engel & Völkers از اجاره‌ی مغازه‌ها در دبی، نیمه‌ی اول ۲۰۲۶",
+    "ar": "الإمارات 24|7 — Engel & Völkers، إيجارات المحلات في دبي، النصف الأول 2026"
+   },
+   "url": "https://www.emirates247.com/business/dubai-retail-rents-rise-59-as-strong-demand-supports-prime-locations/5309",
+   "note": {
+    "en": "Average retail rents up 5.9% year on year",
+    "fa": "میانگین اجاره‌ی مغازه‌ها ۵٫۹٪ بیشتر از سال قبل",
+    "ar": "ارتفاع متوسط إيجارات المحلات 5.9% على أساس سنوي"
+   },
+   "checked": "2027-01-02"
+  },
+  {
+   "name": {
+    "en": "Federal Tax Authority — FAQ “How will real estate be treated?”",
+    "fa": "سازمان مالیات فدرال امارات — پرسش «با ملک چگونه رفتار می‌شود؟»",
+    "ar": "الهيئة الاتحادية للضرائب — سؤال «كيف تعامل العقارات؟»"
+   },
+   "url": "https://tax.gov.ae/en/faq.aspx?keyword=How+will+real+estate+be+treated%3F",
+   "note": {
+    "en": "Commercial property sales and leases: standard 5% VAT; residential generally exempt, first supply within 3 years of completion zero-rated (FAQ last updated 22 May 2024)",
+    "fa": "فروش و اجاره‌ی ملک تجاری: مالیات بر ارزش افزوده‌ی استاندارد ۵٪؛ ملک مسکونی معمولاً معاف و نخستین عرضه تا ۳ سال پس از تکمیل با نرخ صفر (به‌روزرسانی پرسش: ۲۲ مه ۲۰۲۴)",
+    "ar": "بيع وتأجير العقارات التجارية: ضريبة قيمة مضافة بالنسبة القياسية 5%؛ السكني معفى عموماً والتوريد الأول خلال 3 سنوات من الإنجاز بنسبة صفر (آخر تحديث للسؤال 22 مايو 2024)"
+   },
+   "checked": "2026-12-20"
   }
  ],
  "text": {
   "en": {
    "title": "Dubai Property Investment Guide 2027: Areas, Yields & Risks",
-   "desc": "Is buying property in Dubai a good investment? 2027 guide with DLD data, real deals, the best areas by yield, future supply and the main risks.",
+   "desc": "Is buying property in Dubai a good investment? 2027 guide with DLD data, what each budget buys, the best areas by yield, future supply and the main risks.",
    "h1": "Is buying property in Dubai a good investment? A 2027 guide",
    "short": "Dubai property investment guide",
-   "intro": "This guide brings together official market data, recent registered sales and the figures from our area pages, so you can judge Dubai as an investment on numbers rather than promises.",
+   "intro": "This guide brings together official market data, what each budget can buy today and the figures from our area pages, so you can judge Dubai as an investment on numbers rather than promises.",
    "answer": "For many foreign buyers it can be: freehold ownership is open to all nationalities, the UAE has no personal income tax, and established areas show gross rental yields of about 5–7.5%. The trade-offs are high purchase costs, a record supply pipeline in 2026–2027 and big differences between areas and projects.",
    "sections": [
     {
@@ -194,8 +236,13 @@
     },
     {
      "id": "deals",
-     "h": "Real deals: what different budgets bought",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">Budget</th><th scope=\"col\">Registered sales, mid to late 2026</th></tr></thead><tbody><tr><td>Under AED 1M</td><td>Studios and one-bedrooms in DAMAC Hills (Carson, Golf Vita) from about AED 0.45M; off-plan studios in Damac District from about AED 0.70M</td></tr><tr><td>AED 1–2M</td><td>One- and two-bedrooms in JLT (New Dubai Gate 1, Lakeside Residence) from about AED 0.60M; ready units on Palm Jumeirah (Seven Palm) from about AED 1.1M</td></tr><tr><td>AED 2–3M</td><td>Dubai Hills apartments: Golf Residences averaged about AED 2.39M with a gross yield near 7.0%; Park Heights about AED 2.94M at 6.2%</td></tr><tr><td>AED 5M and above</td><td>Villas in Dubai Hills (Maple averaged about AED 5.3M); off-plan units in Palm Beach Towers 2 on Palm Jumeirah from about AED 3.0M</td></tr></tbody></table></div><p>Prices are ranges or averages of sales registered with the Dubai Land Department (via Property Finder; Dubai Hills figures cover 12 months); see each area page for the period; the exact unit, floor and view change the price. A budget of AED 2M or more can also make you eligible to apply for the Golden Visa (see the <a href=\"/guides/property-investor-residence/\">residency guide</a>).</p>"
+     "h": "What you can buy with each budget",
+     "html": "<p>Every budget opens more than one door. This list comes from the properties on AmirReza’s files today, ready and off-plan together. Prices in brackets are in millions of dirhams.</p>{{BUDGET}}<p class=\"note\"><b>The locations:</b> “close to the centre” is usually 10–15 minutes by car from Downtown; growing neighbourhoods and villa communities are usually 20–40 minutes, depending on traffic.</p><p class=\"note\">Asking prices on {{BUDGET_DATE}}; availability, floor and view change the price. With off-plan you usually pay 10–20% up front and the rest in instalments. The 4% DLD registration fee applies to both ready and off-plan. From AED 2M you can also be eligible to apply for the Golden Visa (see the <a href=\"/guides/property-investor-residence/\">residency guide</a>).</p><div class=\"cta2\"><a class=\"p\" href=\"/#buy\">See the options for my budget</a></div>"
+    },
+    {
+     "id": "property-types",
+     "h": "Home, office or shop: which suits you?",
+     "html": "<p>At the same budget you can often choose between the three. Each one earns in its own way.</p><h3>Residential</h3><ul><li><b>The widest choice:</b> from a studio to a villa, and the largest group of tenants and future buyers.</li><li><b>Income:</b> about 5–7.5% gross a year in the main apartment areas.</li><li><b>Lower tax at purchase:</b> homes generally do not carry the 5% VAT that applies to commercial property.</li><li><b>Use and residency:</b> you can live in it, and residency through property is clearest with a home.</li><li><b>Keep in mind:</b> leases are usually yearly, so tenants change more often, and new supply is high in some areas.</li></ul><h3>Office</h3><ul><li><b>Strong demand:</b> offices in Dubai were about 95% occupied in the third quarter of 2026 (CBRE).</li><li><b>Steadier tenants:</b> companies spend money on fitting out their office, so they tend to stay longer.</li><li><b>Your own business:</b> you can use it yourself instead of paying rent.</li><li><b>Keep in mind:</b> 5% VAT on the price, possible fit-out costs, and longer empty periods if a tenant leaves.</li></ul><h3>Shop</h3><ul><li><b>Rising rents:</b> average shop rents rose 5.9% in the first half of 2026 compared with a year earlier (Engel &amp; Völkers).</li><li><b>Income tied to the neighbourhood:</b> a supermarket, pharmacy or café under busy homes serves daily needs and often stays for years.</li><li><b>Limited space:</b> each building has only a few shops, so a good position is hard to copy.</li><li><b>Keep in mind:</b> the exact position decides almost everything; 5% VAT applies, and finding a new tenant can take longer.</li></ul><p>In short: a home for easy resale, living or residency; an office for a company tenant or your own business; a shop if you have found a truly good position. Past figures are not a guarantee of future income.</p>"
     },
     {
      "id": "supply",
@@ -242,10 +289,10 @@
   },
   "fa": {
    "title": "راهنمای سرمایه‌گذاری در املاک دبی ۲۰۲۷: مناطق، بازده و ریسک‌ها",
-   "desc": "آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟ راهنمای ۲۰۲۷ با داده‌های DLD، معاملات واقعی، بهترین مناطق از نظر بازده، عرضه‌ی آینده و ریسک‌ها.",
+   "desc": "آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟ راهنمای ۲۰۲۷ با داده‌های DLD، خرید با هر بودجه، بهترین مناطق از نظر بازده، عرضه‌ی آینده و ریسک‌ها.",
    "h1": "آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟ راهنمای ۲۰۲۷",
    "short": "راهنمای سرمایه‌گذاری در املاک دبی",
-   "intro": "این راهنما داده‌های رسمی بازار، معاملات ثبت‌شده‌ی اخیر و ارقام صفحه‌های مناطق ما را کنار هم می‌گذارد تا دبی را با عدد بسنجید، نه با وعده.",
+   "intro": "این راهنما داده‌های رسمی بازار، گزینه‌های امروز برای هر بودجه و ارقام صفحه‌های مناطق ما را کنار هم می‌گذارد تا دبی را با عدد بسنجید، نه با وعده.",
    "answer": "برای خیلی از خریداران خارجی می‌تواند باشد: مالکیت آزاد (فری‌هولد) برای همه‌ی ملیت‌ها باز است، امارات مالیات بر درآمد شخصی ندارد و مناطق جاافتاده بازده ناخالص اجاره‌ی حدود ۵ تا ۷٫۵٪ دارند. در مقابل، هزینه‌های خرید بالاست، عرضه در ۲۰۲۶ و ۲۰۲۷ رکورد می‌زند و تفاوت مناطق و پروژه‌ها زیاد است.",
    "sections": [
     {
@@ -260,8 +307,13 @@
     },
     {
      "id": "deals",
-     "h": "معاملات واقعی: هر بودجه چه خریده",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">بودجه</th><th scope=\"col\">معاملات ثبت‌شده، میانه تا اواخر ۲۰۲۶</th></tr></thead><tbody><tr><td>زیر ۱ میلیون درهم</td><td>استودیو و یک‌خوابه در دامک هیلز (کارسون، گلف ویتا) از حدود ۰٫۴۵ میلیون درهم؛ استودیوی پیش‌فروش در دامک دیستریکت از حدود ۰٫۷۰ میلیون</td></tr><tr><td>۱ تا ۲ میلیون درهم</td><td>یک‌خوابه و دوخوابه در JLT (نیو دبی گیت ۱، لیک‌ساید رزیدنس) از حدود ۰٫۶۰ میلیون؛ واحد آماده در پالم جمیرا (سون پالم) از حدود ۱٫۱ میلیون</td></tr><tr><td>۲ تا ۳ میلیون درهم</td><td>آپارتمان در دبی هیلز: گلف رزیدنسز با میانگین حدود ۲٫۳۹ میلیون و بازده نزدیک ۷٫۰٪؛ پارک هایتس حدود ۲٫۹۴ میلیون با ۶٫۲٪</td></tr><tr><td>۵ میلیون درهم و بیشتر</td><td>ویلا در دبی هیلز (میپل با میانگین حدود ۵٫۳ میلیون)؛ واحدهای پیش‌فروش پالم بیچ تاورز ۲ در پالم جمیرا از حدود ۳٫۰ میلیون</td></tr></tbody></table></div><p>قیمت‌ها بازه یا میانگین معاملات ثبت‌شده در اداره‌ی اراضی دبی‌اند (از طریق Property Finder؛ ارقام دبی هیلز ۱۲ ماهه است)؛ دوره‌ی هر رقم در صفحه‌ی منطقه آمده؛ واحد، طبقه و ویو قیمت را تغییر می‌دهد. بودجه‌ی ۲ میلیون درهم یا بیشتر می‌تواند شما را برای درخواست گلدن ویزا هم واجد شرایط کند (<a href=\"/guides/property-investor-residence/\">راهنمای اقامت</a>).</p>"
+     "h": "با هر بودجه چه ملکی می‌توانید بخرید",
+     "html": "<p>با هر بودجه چند انتخاب متفاوت دارید. این فهرست از فایل‌های امروز امیررضا گرفته شده و ملک آماده و پیش‌فروش را با هم نشان می‌دهد. عددهای داخل پرانتز به میلیون درهم‌اند.</p>{{BUDGET}}<p class=\"note\"><b>درباره‌ی موقعیت‌ها:</b> «نزدیک مرکز شهر» یعنی معمولاً ۱۰ تا ۱۵ دقیقه با ماشین تا مرکز دبی؛ محله‌های رو به رشد و شهرک‌های ویلایی معمولاً ۲۰ تا ۴۰ دقیقه فاصله دارند و این زمان به ترافیک بستگی دارد.</p><p class=\"note\">قیمت‌ها قیمت پیشنهادی در تاریخ {{BUDGET_DATE}} هستند و با موجودی، طبقه و ویو تغییر می‌کنند. در پیش‌فروش معمولاً ۱۰ تا ۲۰٪ پیش‌پرداخت می‌دهید و بقیه را قسطی می‌پردازید. ۴٪ هزینه‌ی ثبت DLD هم برای ملک آماده است و هم برای پیش‌فروش. از ۲ میلیون درهم به بالا می‌توانید واجد شرایط درخواست گلدن ویزا هم باشید (<a href=\"/guides/property-investor-residence/\">راهنمای اقامت</a>).</p><div class=\"cta2\"><a class=\"p\" href=\"/#buy\">گزینه‌های بودجه‌ی من را نشان بده</a></div>"
+    },
+    {
+     "id": "property-types",
+     "h": "مسکونی، اداری یا تجاری: کدام برای شما بهتر است؟",
+     "html": "<p>با یک بودجه‌ی یکسان، خیلی وقت‌ها می‌توانید بین این سه انتخاب کنید. هر کدام به شکل خودش درآمد می‌سازد.</p><h3>ملک مسکونی</h3><ul><li><b>بیشترین انتخاب:</b> از استودیو تا ویلا، با بیشترین تعداد مستأجر و خریدار بعدی.</li><li><b>درآمد:</b> حدود ۵ تا ۷٫۵٪ بازده ناخالص سالانه در مناطق آپارتمانی اصلی.</li><li><b>مالیات کمتر هنگام خرید:</b> خانه معمولاً ۵٪ مالیات بر ارزش افزوده‌ی ملک تجاری را ندارد.</li><li><b>زندگی و اقامت:</b> خودتان می‌توانید در آن زندگی کنید و مسیر اقامت از راه ملک، با خانه روشن‌تر است.</li><li><b>در نظر بگیرید:</b> اجاره‌ها معمولاً یک‌ساله‌اند و مستأجر زودتر عوض می‌شود؛ در بعضی مناطق هم عرضه‌ی جدید زیاد است.</li></ul><h3>دفتر اداری</h3><ul><li><b>تقاضای قوی:</b> در فصل سوم ۲۰۲۶ حدود ۹۵٪ دفترهای دبی اجاره رفته بودند (CBRE).</li><li><b>مستأجر ماندگارتر:</b> شرکت‌ها برای آماده کردن دفترشان هزینه می‌کنند، پس معمولاً بیشتر می‌مانند.</li><li><b>کسب‌وکار خودتان:</b> می‌توانید به‌جای پرداخت اجاره، خودتان از آن استفاده کنید.</li><li><b>در نظر بگیرید:</b> ۵٪ مالیات بر ارزش افزوده روی قیمت، هزینه‌ی احتمالی آماده‌سازی دفتر، و زمان خالی ماندن طولانی‌تر اگر مستأجر برود.</li></ul><h3>مغازه و ملک تجاری</h3><ul><li><b>رشد اجاره:</b> میانگین اجاره‌ی مغازه‌ها در نیمه‌ی اول ۲۰۲۶ نسبت به یک سال قبل ۵٫۹٪ بالا رفت (Engel &amp; Völkers).</li><li><b>درآمد وابسته به محله:</b> سوپرمارکت، داروخانه یا کافه زیر ساختمان‌های پرجمعیت، نیاز هر روز مردم است و اغلب سال‌ها می‌ماند.</li><li><b>تعداد محدود:</b> هر ساختمان فقط چند مغازه دارد، پس جای خوب به‌سادگی تکرار نمی‌شود.</li><li><b>در نظر بگیرید:</b> جای دقیق مغازه تقریباً همه‌چیز را تعیین می‌کند؛ ۵٪ مالیات بر ارزش افزوده دارد و پیدا کردن مستأجر جدید ممکن است بیشتر طول بکشد.</li></ul><p>خلاصه اینکه خانه برای فروش راحت‌تر، زندگی یا اقامت مناسب است؛ دفتر برای اجاره به شرکت‌ها یا کسب‌وکار خودتان؛ و مغازه وقتی که جای واقعاً خوبی پیدا کرده‌اید. آمار گذشته تضمین درآمد آینده نیست.</p>"
     },
     {
      "id": "supply",
@@ -308,10 +360,10 @@
   },
   "ar": {
    "title": "دليل الاستثمار العقاري في دبي 2027: المناطق والعوائد والمخاطر",
-   "desc": "هل شراء عقار في دبي استثمار جيد؟ دليل 2027 ببيانات دائرة الأراضي وصفقات حقيقية وأفضل المناطق عائداً والمعروض القادم وأهم المخاطر.",
+   "desc": "هل شراء عقار في دبي استثمار جيد؟ دليل 2027 ببيانات دائرة الأراضي وما تشتريه كل ميزانية وأفضل المناطق عائداً والمعروض القادم وأهم المخاطر.",
    "h1": "هل شراء عقار في دبي استثمار جيد؟ دليل 2027",
    "short": "دليل الاستثمار العقاري في دبي",
-   "intro": "يجمع هذا الدليل بيانات السوق الرسمية والصفقات المسجلة حديثاً وأرقام صفحات المناطق لدينا، لتقيّم دبي كاستثمار بالأرقام لا بالوعود.",
+   "intro": "يجمع هذا الدليل بيانات السوق الرسمية وما يمكن شراؤه اليوم بكل ميزانية وأرقام صفحات المناطق لدينا، لتقيّم دبي كاستثمار بالأرقام لا بالوعود.",
    "answer": "لكثير من المشترين الأجانب قد يكون كذلك: التملك الحر متاح لجميع الجنسيات، ولا ضريبة دخل شخصية في الإمارات، وتسجل المناطق الراسخة عوائد إيجارية إجمالية بين 5 و7.5% تقريباً. في المقابل، تكاليف الشراء مرتفعة، والمعروض قياسي في 2026–2027، والفروق كبيرة بين المناطق والمشاريع.",
    "sections": [
     {
@@ -326,8 +378,13 @@
     },
     {
      "id": "deals",
-     "h": "صفقات حقيقية: ماذا اشترت كل ميزانية",
-     "html": "<div class=\"cmp\"><table><thead><tr><th scope=\"col\">الميزانية</th><th scope=\"col\">صفقات مسجلة، منتصف إلى أواخر 2026</th></tr></thead><tbody><tr><td>أقل من مليون درهم</td><td>استوديوهات وشقق غرفة واحدة في داماك هيلز (كارسون، جولف فيتا) من نحو 0.45 مليون درهم؛ استوديوهات على الخارطة في داماك ديستريكت من نحو 0.70 مليون</td></tr><tr><td>1–2 مليون درهم</td><td>شقق غرفة وغرفتين في أبراج بحيرات جميرا (نيو دبي جيت 1، ليكسايد ريزيدنس) من نحو 0.60 مليون؛ وحدات جاهزة في نخلة جميرا (سفن بالم) من نحو 1.1 مليون</td></tr><tr><td>2–3 ملايين درهم</td><td>شقق دبي هيلز: جولف ريزيدنسز بمتوسط نحو 2.39 مليون وعائد قرب 7.0%؛ بارك هايتس نحو 2.94 مليون بعائد 6.2%</td></tr><tr><td>5 ملايين درهم فأكثر</td><td>فلل دبي هيلز (مابل بمتوسط نحو 5.3 مليون)؛ وحدات على الخارطة في بالم بيتش تاورز 2 بنخلة جميرا من نحو 3.0 ملايين</td></tr></tbody></table></div><p>الأسعار نطاقات أو متوسطات لصفقات مسجلة لدى دائرة الأراضي والأملاك (عبر Property Finder؛ أرقام دبي هيلز تغطي 12 شهراً)؛ الفترة مذكورة في صفحة كل منطقة؛ الوحدة والطابق والإطلالة تغير السعر. ميزانية مليوني درهم فأكثر قد تؤهلك أيضاً لطلب الإقامة الذهبية (انظر <a href=\"/guides/property-investor-residence/\">دليل الإقامة</a>).</p>"
+     "h": "ماذا يمكنك أن تشتري بكل ميزانية",
+     "html": "<p>كل ميزانية تمنحك أكثر من خيار. هذه القائمة مأخوذة من العقارات المتوفرة لدى أمير رضا اليوم، الجاهزة وعلى الخارطة معاً. الأرقام بين القوسين بملايين الدراهم.</p>{{BUDGET}}<p class=\"note\"><b>عن المواقع:</b> «قرب وسط المدينة» يعني عادةً 10 إلى 15 دقيقة بالسيارة من وسط دبي؛ أما الأحياء النامية ومجمعات الفلل فتبعد عادةً 20 إلى 40 دقيقة حسب حركة المرور.</p><p class=\"note\">هذه أسعار معروضة بتاريخ {{BUDGET_DATE}}، وتتغير حسب التوفر والطابق والإطلالة. في الشراء على الخارطة تدفع عادةً 10–20% مقدماً والباقي على أقساط. رسوم التسجيل لدى دائرة الأراضي والأملاك (4%) تنطبق على الجاهز وعلى الخارطة. ومن مليوني درهم فأكثر قد تكون مؤهلاً لطلب الإقامة الذهبية (انظر <a href=\"/guides/property-investor-residence/\">دليل الإقامة</a>).</p><div class=\"cta2\"><a class=\"p\" href=\"/#buy\">اعرض خيارات ميزانيتي</a></div>"
+    },
+    {
+     "id": "property-types",
+     "h": "سكني أم مكتب أم محل تجاري: أيها يناسبك؟",
+     "html": "<p>بالميزانية نفسها يمكنك غالباً الاختيار بين الأنواع الثلاثة، ولكل منها طريقته في تحقيق الدخل.</p><h3>العقار السكني</h3><ul><li><b>أوسع خيار:</b> من الاستوديو إلى الفيلا، مع أكبر عدد من المستأجرين والمشترين لاحقاً.</li><li><b>الدخل:</b> عائد إجمالي يقارب 5–7.5% سنوياً في مناطق الشقق الرئيسية.</li><li><b>ضريبة أقل عند الشراء:</b> لا تخضع المنازل عموماً لضريبة القيمة المضافة 5% المطبقة على العقار التجاري.</li><li><b>السكن والإقامة:</b> يمكنك السكن فيه، ومسار الإقامة عبر العقار أوضح مع المنزل.</li><li><b>ضع في الحسبان:</b> عقود الإيجار سنوية عادةً فيتغير المستأجر أكثر، والمعروض الجديد كبير في بعض المناطق.</li></ul><h3>المكتب</h3><ul><li><b>طلب قوي:</b> بلغ إشغال مكاتب دبي نحو 95% في الربع الثالث من 2026 (CBRE).</li><li><b>مستأجر أكثر استقراراً:</b> تنفق الشركات على تجهيز مكاتبها، لذلك تميل إلى البقاء مدة أطول.</li><li><b>لعملك الخاص:</b> يمكنك استخدامه بنفسك بدلاً من دفع الإيجار.</li><li><b>ضع في الحسبان:</b> ضريبة 5% على السعر، وتكاليف تجهيز محتملة، وفترة شغور أطول إذا غادر المستأجر.</li></ul><h3>المحل التجاري</h3><ul><li><b>إيجارات صاعدة:</b> ارتفع متوسط إيجارات المحلات 5.9% في النصف الأول من 2026 مقارنةً بالعام السابق (Engel &amp; Völkers).</li><li><b>دخل مرتبط بالحي:</b> السوبرماركت أو الصيدلية أو المقهى أسفل المباني المأهولة يخدم حاجة يومية وغالباً يبقى سنوات.</li><li><b>عدد محدود:</b> في كل مبنى محلات قليلة، فالموقع الجيد يصعب تكراره.</li><li><b>ضع في الحسبان:</b> الموقع الدقيق يحدد كل شيء تقريباً؛ وتنطبق ضريبة 5%، وقد يستغرق إيجاد مستأجر جديد وقتاً أطول.</li></ul><p>باختصار: المنزل لسهولة إعادة البيع أو السكن أو الإقامة؛ والمكتب للتأجير للشركات أو لعملك؛ والمحل إذا وجدت موقعاً جيداً حقاً. الأرقام السابقة لا تضمن الدخل مستقبلاً.</p>"
     },
     {
      "id": "supply",
