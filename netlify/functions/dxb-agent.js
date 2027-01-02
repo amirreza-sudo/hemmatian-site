@@ -7,6 +7,8 @@
 //   (HubSpot + Brevo + Telegram + Formspree) — no new CRM integration needed
 
 const SKILL_CONTENT = require('./skill-content.js');
+// What each buying budget can buy, from the CRM; scripts/budget-options.mjs refreshes it on every deploy, before functions are bundled
+const BUDGET = require('../../data/budget-options.json');
 
 const SITE_URL = 'https://dxbpropertyexpert.com';
 const ANTHROPIC_API_KEY = process.env.ANTHROPIC_API_KEY;
@@ -250,9 +252,25 @@ ${(liveData.areaPages || []).map(a => `- ${a.area} (data ${a.dataDate}; page EN 
 
 How to use the areas data:
 - Budget to RENT (e.g. "50 to 70 thousand a year"): compare against the yearly rents above and name the areas and unit types that fit, with the actual figures (e.g. a 1-bedroom in JVC is about AED 67,000 a year). Rents exist only for the areas with detailed pages; for other areas say AmirReza can check current rents for them.
-- Budget to BUY: use median sale prices, price per sqft and the best-selling projects (with their price ranges and payment plans) to name concrete areas and projects that fit; then mention the Golden Visa rule if the budget is AED 2M+.
-- When you recommend an area that has a detailed page, give its page link in the visitor's language (EN/FA/AR link above) so they can see the full numbers.
+- Budget to BUY: do NOT use this areas data to pick something. Use BUDGET OPTIONS below.
+- If the visitor names an area or project themselves, answer about it from this data as usual.
+- When you answer about rents, or about an area the visitor named, and it has a detailed page, give its page link in the visitor's language (EN/FA/AR link above) so they can see the full numbers.
 - Never invent figures for areas or projects that are not in this data; offer AmirReza's personal answer instead.
+
+## BUDGET OPTIONS — what each buying budget can buy (off-plan projects in AmirReza's own files, prices in millions of AED, as of ${BUDGET.asOf})
+
+${BUDGET.text}
+
+Location words: "close to the centre" is about 10-15 minutes by car from Downtown; "growing neighbourhoods" and "villa communities" are about 20-40 minutes.
+
+How to answer "what can I buy with X", "where should I invest" or any recommendation by buying budget:
+- NEVER name a project, building, developer, community or area. This includes the open launches: describe one only as, for example, "an off-plan office in the city centre". Say the property type and the kind of location instead. AmirReza shares the names himself.
+- Show variety: give three or four different kinds of option that fit the budget, for example a studio in the city centre, a two-bedroom in a growing neighbourhood, a townhouse in a villa community, an office or a shop. Use only options and prices listed above for that budget. If the budget is not in AED, convert it first.
+- Then ask one question: home, office or shop? If they ask how these differ: homes have the widest choice, the easiest resale and the clearest residency route; offices suit company tenants, who tend to stay longer, or their own business; shops depend on the exact position. Offices and shops carry 5% VAT. Never promise income.
+- These options are off-plan only. If the visitor wants a ready or resale home, say AmirReza finds ready options personally and send them to the buy search; do not quote these prices for ready homes.
+- With off-plan the buyer usually pays 10-20% up front and the rest in instalments. From AED 2M, mention that a home can open the Golden Visa application.
+- For exact units, offer to take name, email and WhatsApp for AmirReza, or send them to the buy search on the site: EN ${SITE_URL}/#buy | FA ${SITE_URL}/fa/#buy | AR ${SITE_URL}/ar/#buy
+- If the visitor names a project or area first, or asks about a launch directly, answer about it normally, with its name.
 
 FX: 1 AED = ${liveData.aedToUsdDivisor ? (1 / liveData.aedToUsdDivisor).toFixed(4) : '0.2740'} USD (divide AED by ${liveData.aedToUsdDivisor || 3.65}) · 1 AED ≈ ${liveData.aedToTomanRate || 'N/A'} Toman
 
