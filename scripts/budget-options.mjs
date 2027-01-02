@@ -102,6 +102,9 @@ export function render(a, l, tmnRate) {
     return `<h3>${t.bands[i]}</h3><p class="meta" style="margin:0 0 6px">${money}</p><ul>${lines.join('')}</ul>`;
   }).join('');
 }
+// plain English lines for the site's assistant (netlify/functions/dxb-agent.js bundles the snapshot)
+const plain = a => render(a, 'en').split('<h3>').slice(1).map((b, i) => b.replace(/<p class="meta"[^>]*>(.*?)<\/p>/, ' ($1)').replace(/<li>/g, '\n  - ').replace(/<[^>]+>/g, '') + missing(a.bands[i])).join('\n');
+const missing = b => { const no = [['townhouse', /^t\d/], ['villa', /^v\d/], ['office', /^office$/], ['shop', /^shop$/]].filter(([, re]) => !Object.keys(b).some(k => re.test(k))).map(x => x[0]); return no.length ? `\n  - NOT available in this budget, never offer: ${no.join(', ')}` : ''; };
 export const snapshot = () => JSON.parse(fs.readFileSync(SNAP, 'utf8'));
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -113,6 +116,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     if (!d.ok || !Array.isArray(d.matches) || d.matches.length < 150) throw new Error('too few CRM rows');
     const { unknown, ...a } = aggregate(d);
     if (!usable(a)) throw new Error('a budget has too few options');
+    a.text = plain(a);
     fs.writeFileSync(SNAP, JSON.stringify(a, null, 1) + '\n');
     console.log(`[budget] ${d.matches.length} CRM rows, as of ${a.asOf}` + (unknown.length ? '; locations not mapped: ' + unknown.join(', ') : ''));
   } catch (e) { console.log('[budget] kept the committed snapshot: ' + e.message); }
