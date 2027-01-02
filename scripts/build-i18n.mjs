@@ -31,7 +31,7 @@ import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
 // does /<lang>/<dir>/<slug>/ get built? guides: only the languages in data/guides/<slug>.json; launches: data/launches/*.json are
-// built in every language, offer pages (build-offers.mjs) only in English and Farsi; areas and Abu Dhabi pages exist in every language
+// built in every language; areas and Abu Dhabi pages exist in every language
 function hasLangCopy(dir, slug, lang) {
   if (!slug) return true;
   if (dir === 'guides') {

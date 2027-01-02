@@ -2,7 +2,7 @@
 # index.html stays the only file to edit; see scripts/build-i18n.mjs.
 [build]
   publish = "."
-  command = "node scripts/update-eur.mjs && node scripts/build-i18n.mjs && node scripts/build-areas.mjs && node scripts/build-launches.mjs && node scripts/budget-options.mjs && node scripts/build-guides.mjs && node scripts/build-abudhabi.mjs && node scripts/build-offers.mjs"
+  command = "node scripts/update-eur.mjs && node scripts/build-i18n.mjs && node scripts/build-areas.mjs && node scripts/build-launches.mjs && node scripts/budget-options.mjs && node scripts/build-guides.mjs && node scripts/build-abudhabi.mjs"
   functions = "netlify/functions"
 
 # Image folders that Google found in the page's scripts and reported as 404 (Search Console, Dec 2026).
@@ -15,6 +15,17 @@
 [[redirects]]
   from = "/img/palm-jebel-ali-frond-j/"
   to = "/#launches"
+  status = 301
+
+# The 20/80 offer ended on 29 December 2026. Old links (posts, Google) go to the general payment plan guide.
+[[redirects]]
+  from = "/launches/20-80-offer/*"
+  to = "/guides/20-80-payment-plan-dubai/"
+  status = 301
+
+[[redirects]]
+  from = "/fa/launches/20-80-offer/*"
+  to = "/fa/guides/20-80-payment-plan-dubai/"
   status = 301
 
 # NFC business card: the contact file opens "Add to contacts" on phones.

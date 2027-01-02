@@ -1,9 +1,8 @@
 {
  "slug": "20-80-payment-plan-dubai",
  "crumb": "#guide",
- "ctaHref": "/launches/20-80-offer/#interest",
  "published": "2026-12-25",
- "reviewed": "2026-12-29",
+ "reviewed": "2027-01-02",
  "image": "/dubai-islands.jpg",
  "sources": [
   {
@@ -37,20 +36,22 @@
   {
    "name": {
     "en": "Dubai Land Department — Golden Visa for investors",
-    "fa": "اداره‌ی اراضی دبی — گلدن ویزای سرمایه‌گذار"
+    "fa": "اداره‌ی اراضی دبی — گلدن ویزای سرمایه‌گذار",
+    "ar": "دائرة الأراضي والأملاك — الإقامة الذهبية للمستثمر"
    },
    "url": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
    "note": {
     "en": "Property value of at least AED 2 million, owned by the applicant; medical test; applicant inside the UAE",
-    "fa": "ارزش ملک حداقل ۲ میلیون درهم به نام متقاضی؛ آزمایش پزشکی؛ حضور متقاضی در امارات"
+    "fa": "ارزش ملک حداقل ۲ میلیون درهم به نام متقاضی؛ آزمایش پزشکی؛ حضور متقاضی در امارات",
+    "ar": "عقار بقيمة لا تقل عن مليوني درهم باسم مقدم الطلب؛ فحص طبي؛ وجود مقدم الطلب داخل الإمارات"
    },
    "checked": "2026-12-25"
   }
  ],
  "text": {
   "en": {
-   "title": "20/80 Payment Plan in Dubai: How It Works and What to Check",
-   "desc": "How a 20/80 off-plan payment plan works in Dubai: when each part is due, funding the 80% at handover, the DLD fee, Oqood, resale and a buyer checklist.",
+   "title": "20/80 Payment Plan in Dubai: How It Works and Its Benefits",
+   "desc": "How a 20/80 off-plan payment plan works in Dubai: what you pay and when, Oqood, selling before handover with an NOC, investor benefits and a checklist.",
    "h1": "The 20/80 payment plan in Dubai, explained",
    "short": "20/80 payment plan",
    "intro": "With a 20/80 plan you pay 20% of the price before handover and 80% when the home is handed over. It keeps payments low while the building goes up, and leaves one large payment at the end. This guide shows how it works, who it suits and what to ask for in writing. A 20/80 plan is something a developer may offer on selected projects for a limited time; it is not a standard Dubai rule, and terms differ from project to project.",
@@ -61,9 +62,19 @@
      "html": "<p>The numbers below are a made-up example, not a price for any project.</p><div class=\"cmp\"><table><thead><tr><th>When</th><th>Share</th><th>On a home of AED 2,000,000</th></tr></thead><tbody><tr><td>Before handover</td><td>20%</td><td>AED 400,000</td></tr><tr><td>On handover</td><td>80%</td><td>AED 1,600,000</td></tr></tbody></table></div><p>The 20% may be one payment or several. If you need two or three months to complete it, ask for that before you book. The dates that count are the ones in your sale agreement.</p><p>Try your own figures in the <a href=\"/#calc\">payment calculator</a>.</p>"
     },
     {
+     "id": "steps",
+     "h": "What happens at each step",
+     "html": "<ol><li><b>You pay 20%,</b> plus the 4% DLD registration fee.</li><li><b>The home is registered in your name.</b> For a home under construction this is the Oqood registration at the Dubai Land Department. The final title deed is issued after completion.</li><li><b>You can sell before handover.</b> The developer issues the NOC for the sale, and the new buyer takes over the 80%.</li><li><b>You pay 80% at handover</b> and receive the home.</li></ol>"
+    },
+    {
+     "id": "benefits",
+     "h": "Benefits for investors",
+     "html": "<ul><li><b>Your money stays free.</b> On a home of AED 2,000,000 you pay AED 400,000 at the start, plus AED 80,000 for DLD. The other AED 1,600,000 stays with you until handover.</li><li><b>You own a whole home with a fifth of the price paid.</b> Any change in value is on the full price. If this home went up 10%, that would be AED 200,000 on the AED 400,000 you paid. A fall works the same way, so location and developer matter most.</li><li><b>You have time to prepare the 80%:</b> from savings, from selling another asset or with a mortgage.</li><li><b>You can choose at the end:</b> sell before handover, or complete the payment and then rent the home out or live in it.</li></ul>"
+    },
+    {
      "id": "eighty",
      "h": "Plan the 80% first",
-     "html": "<p>This is the part that decides whether the plan is right for you.</p><ul><li><b>Cash:</b> know where the money will come from and when you can use it.</li><li><b>Mortgage:</b> the bank decides near handover, based on your income and its own valuation. Approval today does not guarantee approval then.</li><li><b>Selling before handover:</b> do not rely on it. The developer’s rules, your contract and the market all affect whether you can.</li></ul>"
+     "html": "<p>This is the part that decides whether the plan is right for you.</p><ul><li><b>Cash:</b> know where the money will come from and when you can use it.</li><li><b>Mortgage:</b> the bank decides near handover, based on your income and its own valuation. Approval today does not guarantee approval then.</li><li><b>Selling before handover:</b> you can sell with the developer’s NOC. The price and the time it takes depend on the market, so keep a second way to pay the 80%.</li></ul>"
     },
     {
      "id": "fees",
@@ -72,13 +83,13 @@
     },
     {
      "id": "resale",
-     "h": "Resale and residency",
-     "html": "<p>DLD’s guidance refers to a no-objection certificate (NOC) from the developer for off-plan resale. Many contracts also set a minimum paid share first. Read that clause before you sign.</p><p>Property worth AED 2 million or more can make you eligible to apply for the Golden Visa. The authorities decide on each application, and buying does not guarantee a visa. See the <a href=\"/guides/property-investor-residence/\">residence guide</a>.</p>"
+     "h": "Selling before handover, and residency",
+     "html": "<p>You can sell your home before handover. The developer issues a no-objection certificate (NOC), and the sale is then registered in the new buyer’s name. Your contract shows the NOC fee and the share that must be paid before you sell.</p><p>Property worth AED 2 million or more can make you eligible to apply for the Golden Visa. The authorities decide on each application, and buying does not guarantee a visa. See the <a href=\"/guides/property-investor-residence/\">residence guide</a>.</p>"
     },
     {
      "id": "fit",
      "h": "Who it suits",
-     "html": "<h3>It may suit you if</h3><ul><li>you want lower payments during construction</li><li>you have a clear source for the 80%</li><li>you plan to live in the home or keep it after handover</li></ul><h3>Think twice if</h3><ul><li>you are counting on a mortgage you have not checked</li><li>you must sell before handover</li><li>you need a home now</li></ul>"
+     "html": "<h3>It may suit you if</h3><ul><li>you want lower payments during construction</li><li>you have a clear source for the 80%</li><li>you plan to live in the home or keep it after handover</li></ul><h3>Think twice if</h3><ul><li>you are counting on a mortgage you have not checked</li><li>you must sell by a fixed date</li><li>you need a home now</li></ul>"
     },
     {
      "id": "checklist",
@@ -86,10 +97,10 @@
      "html": "<ul class=\"chk\"><li>The date and amount of every payment in the 20%</li><li>The expected handover date, and what happens if it moves</li><li>Whether the developer covers any of the 4% DLD fee you pay as the buyer</li><li>The escrow account and the DLD project registration</li><li>The resale conditions and the NOC cost</li><li>What happens if you pay late or cancel</li></ul>"
     }
    ],
-   "ctaH": "Which homes offer a 20/80 plan now?",
-   "ctaP": "Plans change often and apply to selected homes. Fill in the short form with your budget and the type of home you want. AmirReza calls you with the townhouses, villas and apartments available now. No payment is taken on this site.",
-   "ctaBtn": "Ask for current options",
-   "waText": "Hello AmirReza, I would like to know which homes offer a 20/80 payment plan now.",
+   "ctaH": "Talk it through with AmirReza",
+   "ctaP": "Send your budget and plans; AmirReza replies personally. No payment is taken through this site.",
+   "ctaBtn": "Free consultation",
+   "waText": "Hello AmirReza, I have a question about payment plans in Dubai.",
    "related": [
     [
      "Buying off-plan",
@@ -106,11 +117,12 @@
      "Golden Visa and Taskeen",
      "/guides/property-investor-residence/"
     ]
-   ]
+   ],
+   "answer": "You pay 20% at the start and the purchase is registered in your name. You pay the other 80% when the home is handed over. In between, you can also sell: the developer issues the no-objection certificate (NOC) for the sale."
   },
   "fa": {
-   "title": "طرح پرداخت ۲۰/۸۰ در دبی: چطور کار می‌کند و چه باید پرسید",
-   "desc": "طرح پرداخت ۲۰/۸۰ در خرید پیش‌فروش دبی: زمان هر پرداخت، تأمین ۸۰٪ هنگام تحویل، هزینه‌ی DLD، ثبت اوقود، فروش مجدد و چک‌لیست خریدار.",
+   "title": "طرح پرداخت ۲۰/۸۰ در دبی یعنی چه؟ شرایط و مزایا",
+   "desc": "طرح پرداخت ۲۰/۸۰ در دبی: زمان هر پرداخت، ثبت ملک به نام شما، فروش پیش از تحویل با NOC، مزایا برای سرمایه‌گذار و چک‌لیست خریدار.",
    "h1": "طرح پرداخت ۲۰/۸۰ در دبی به زبان ساده",
    "short": "طرح پرداخت ۲۰/۸۰",
    "intro": "در طرح ۲۰/۸۰، ۲۰٪ قیمت را پیش از تحویل و ۸۰٪ را هنگام تحویل خانه می‌پردازید. فشار پرداخت در دوران ساخت کم است، ولی یک پرداخت بزرگ برای آخر کار می‌ماند. اینجا می‌بینید این طرح چطور کار می‌کند، برای چه کسی مناسب است و چه چیزهایی را باید کتبی بگیرید. طرح ۲۰/۸۰ را بعضی سازنده‌ها برای پروژه‌های مشخص و برای مدت محدود پیشنهاد می‌دهند؛ قاعده‌ی ثابت بازار دبی نیست و شرایطش از پروژه‌ای به پروژه‌ی دیگر فرق می‌کند.",
@@ -121,9 +133,19 @@
      "html": "<p>ارقام زیر فقط مثال است و قیمت هیچ پروژه‌ای نیست.</p><div class=\"cmp\"><table><thead><tr><th>زمان</th><th>سهم</th><th>برای خانه‌ی ۲٬۰۰۰٬۰۰۰ درهمی</th></tr></thead><tbody><tr><td>پیش از تحویل</td><td>۲۰٪</td><td>۴۰۰٬۰۰۰ درهم</td></tr><tr><td>هنگام تحویل</td><td>۸۰٪</td><td>۱٬۶۰۰٬۰۰۰ درهم</td></tr></tbody></table></div><p>۲۰٪ می‌تواند یک پرداخت یا چند پرداخت باشد. اگر برای کامل کردنش دو یا سه ماه فرصت لازم دارید، پیش از رزرو مطرح کنید. تاریخ‌های معتبر همان‌هایی است که در قرارداد شما نوشته می‌شود.</p><p>اعداد خودتان را در <a href=\"/#calc\">ماشین‌حساب پرداخت</a> امتحان کنید.</p>"
     },
     {
+     "id": "steps",
+     "h": "مرحله به مرحله چه اتفاقی می‌افتد",
+     "html": "<ol><li><b>۲۰٪ را می‌پردازید،</b> به‌علاوه‌ی ۴٪ هزینه‌ی ثبت DLD.</li><li><b>ملک به نام شما ثبت می‌شود.</b> برای خانه‌ی در حال ساخت، این همان سند اولیه یا اوقود (Oqood) در اداره‌ی اراضی دبی است. سند نهایی مالکیت پس از تکمیل ساخت صادر می‌شود.</li><li><b>پیش از تحویل اجازه‌ی فروش دارید.</b> سازنده NOC فروش را صادر می‌کند و خریدار جدید پرداخت ۸۰٪ را به عهده می‌گیرد.</li><li><b>۸۰٪ را هنگام تحویل می‌پردازید</b> و خانه را تحویل می‌گیرید.</li></ol>"
+    },
+    {
+     "id": "benefits",
+     "h": "مزایا برای سرمایه‌گذار",
+     "html": "<ul><li><b>پولتان آزاد می‌ماند.</b> برای خانه‌ی ۲٬۰۰۰٬۰۰۰ درهمی، اول ۴۰۰٬۰۰۰ درهم و ۸۰٬۰۰۰ درهم هزینه‌ی DLD می‌دهید. ۱٬۶۰۰٬۰۰۰ درهم دیگر تا زمان تحویل دست خودتان است.</li><li><b>با پرداخت یک‌پنجم قیمت، صاحب کل ملک هستید.</b> تغییر قیمت روی کل ارزش ملک حساب می‌شود. اگر همین خانه ۱۰٪ گران شود، یعنی ۲۰۰٬۰۰۰ درهم در برابر ۴۰۰٬۰۰۰ درهمی که پرداخته‌اید. افت قیمت هم همین‌طور حساب می‌شود؛ پس انتخاب لوکیشن و سازنده از همه مهم‌تر است.</li><li><b>برای آماده کردن ۸۰٪ وقت دارید:</b> از پس‌انداز، فروش یک دارایی دیگر یا وام.</li><li><b>آخر کار حق انتخاب دارید:</b> پیش از تحویل بفروشید، یا پرداخت را کامل کنید و خانه را اجاره بدهید یا در آن زندگی کنید.</li></ul>"
+    },
+    {
      "id": "eighty",
      "h": "اول برای ۸۰٪ برنامه بریزید",
-     "html": "<p>همین بخش مشخص می‌کند این طرح به درد شما می‌خورد یا نه.</p><ul><li><b>نقدی:</b> بدانید پول از کجا می‌آید و کی در دسترس است.</li><li><b>وام:</b> بانک نزدیک زمان تحویل، با توجه به درآمد شما و ارزیابی خودش تصمیم می‌گیرد. تأیید امروز، تأیید آن روز را تضمین نمی‌کند.</li><li><b>فروش پیش از تحویل:</b> روی آن حساب نکنید. قوانین سازنده، قرارداد شما و وضعیت بازار در آن اثر دارند.</li></ul>"
+     "html": "<p>همین بخش مشخص می‌کند این طرح به درد شما می‌خورد یا نه.</p><ul><li><b>نقدی:</b> بدانید پول از کجا می‌آید و کی در دسترس است.</li><li><b>وام:</b> بانک نزدیک زمان تحویل، با توجه به درآمد شما و ارزیابی خودش تصمیم می‌گیرد. تأیید امروز، تأیید آن روز را تضمین نمی‌کند.</li><li><b>فروش پیش از تحویل:</b> با NOC سازنده می‌توانید بفروشید. قیمت و زمان فروش به بازار بستگی دارد؛ پس برای ۸۰٪ یک راه دوم هم داشته باشید.</li></ul>"
     },
     {
      "id": "fees",
@@ -132,13 +154,13 @@
     },
     {
      "id": "resale",
-     "h": "فروش مجدد و اقامت",
-     "html": "<p>طبق راهنمای DLD، فروش مجدد پیش‌فروش به گواهی عدم اعتراض (NOC) سازنده نیاز دارد. در بسیاری از قراردادها باید اول درصد مشخصی هم پرداخت شده باشد. این بند را پیش از امضا بخوانید.</p><p>ملک به ارزش ۲ میلیون درهم یا بیشتر می‌تواند شما را واجد شرایط درخواست گلدن ویزا کند. تصمیم با مراجع رسمی است و خرید ملک ویزا را تضمین نمی‌کند. <a href=\"/guides/property-investor-residence/\">راهنمای اقامت</a> را ببینید.</p>"
+     "h": "فروش پیش از تحویل و اقامت",
+     "html": "<p>می‌توانید خانه را پیش از تحویل بفروشید. سازنده گواهی عدم اعتراض (NOC) را صادر می‌کند و بعد معامله به نام خریدار جدید ثبت می‌شود. هزینه‌ی NOC و درصدی که باید پیش از فروش پرداخت شده باشد، در قرارداد شما نوشته شده است.</p><p>ملک به ارزش ۲ میلیون درهم یا بیشتر می‌تواند شما را واجد شرایط درخواست گلدن ویزا کند. تصمیم با مراجع رسمی است و خرید ملک ویزا را تضمین نمی‌کند. <a href=\"/guides/property-investor-residence/\">راهنمای اقامت</a> را ببینید.</p>"
     },
     {
      "id": "fit",
      "h": "برای چه کسی مناسب است",
-     "html": "<h3>احتمالاً مناسب شماست اگر</h3><ul><li>می‌خواهید در دوران ساخت کمتر بپردازید</li><li>منبع پرداخت ۸۰٪ برایتان روشن است</li><li>می‌خواهید در خانه زندگی کنید یا پس از تحویل نگهش دارید</li></ul><h3>بیشتر فکر کنید اگر</h3><ul><li>روی وامی حساب کرده‌اید که شرایطش را نپرسیده‌اید</li><li>باید پیش از تحویل بفروشید</li><li>همین حالا خانه لازم دارید</li></ul>"
+     "html": "<h3>احتمالاً مناسب شماست اگر</h3><ul><li>می‌خواهید در دوران ساخت کمتر بپردازید</li><li>منبع پرداخت ۸۰٪ برایتان روشن است</li><li>می‌خواهید در خانه زندگی کنید یا پس از تحویل نگهش دارید</li></ul><h3>بیشتر فکر کنید اگر</h3><ul><li>روی وامی حساب کرده‌اید که شرایطش را نپرسیده‌اید</li><li>باید تا تاریخ مشخصی حتماً بفروشید</li><li>همین حالا خانه لازم دارید</li></ul>"
     },
     {
      "id": "checklist",
@@ -146,10 +168,10 @@
      "html": "<ul class=\"chk\"><li>تاریخ و مبلغ هر پرداخت در بخش ۲۰٪</li><li>تاریخ پیش‌بینی‌شده‌ی تحویل و تکلیف تأخیر</li><li>اینکه سازنده بخشی از هزینه‌ی ۴٪ DLD را که با شماست پوشش می‌دهد یا نه</li><li>حساب امانی و ثبت پروژه در DLD</li><li>شرایط فروش مجدد و هزینه‌ی NOC</li><li>نتیجه‌ی تأخیر در پرداخت یا انصراف</li></ul>"
     }
    ],
-   "ctaH": "الان کدام خانه‌ها طرح ۲۰/۸۰ دارند؟",
-   "ctaP": "این طرح‌ها زود عوض می‌شوند و فقط برای واحدهای منتخب هستند. فرم کوتاه را با بودجه و نوع خانه پر کنید. امیررضا با شما تماس می‌گیرد و تاون‌هاوس‌ها، ویلاها و آپارتمان‌های موجود را معرفی می‌کند. در این سایت پولی دریافت نمی‌شود.",
-   "ctaBtn": "دریافت گزینه‌های امروز",
-   "waText": "سلام امیررضا، می‌خواهم بدانم الان کدام خانه‌ها طرح پرداخت ۲۰/۸۰ دارند.",
+   "ctaH": "با امیررضا صحبت کنید",
+   "ctaP": "بودجه و برنامه‌تان را بفرستید؛ امیررضا شخصاً پاسخ می‌دهد. از طریق این سایت هیچ پرداختی گرفته نمی‌شود.",
+   "ctaBtn": "مشاوره‌ی رایگان",
+   "waText": "سلام امیررضا، درباره‌ی طرح‌های پرداخت در دبی سؤال دارم.",
    "related": [
     [
      "خرید پیش‌فروش",
@@ -164,6 +186,78 @@
     [
      "اقامت از طریق خرید ملک",
      "گلدن ویزا و تسکین",
+     "/guides/property-investor-residence/"
+    ]
+   ],
+   "answer": "۲۰٪ را اول می‌پردازید و خرید به نام شما ثبت می‌شود. ۸۰٪ را هنگام تحویل خانه می‌دهید. در این فاصله اجازه‌ی فروش هم دارید و سازنده گواهی عدم اعتراض (NOC) فروش را صادر می‌کند."
+  },
+  "ar": {
+   "title": "خطة السداد 20/80 في دبي: كيف تعمل وما مزاياها",
+   "desc": "خطة السداد 20/80 للشراء على المخطط في دبي: موعد كل دفعة، التسجيل في أوقود، البيع قبل التسليم بشهادة عدم ممانعة، مزاياها للمستثمر وقائمة تحقق للمشتري.",
+   "h1": "خطة السداد 20/80 في دبي ببساطة",
+   "short": "خطة السداد 20/80",
+   "intro": "في خطة 20/80 تدفع 20% من السعر قبل التسليم و80% عند تسليم المنزل. تبقى الدفعات منخفضة خلال البناء، وتبقى دفعة كبيرة واحدة في النهاية. يوضح هذا الدليل كيف تعمل الخطة ولمن تناسب وما الذي تطلبه كتابياً. يقدم بعض المطورين هذه الخطة على مشاريع محددة ولفترة محدودة؛ فهي ليست قاعدة ثابتة في سوق دبي، وتختلف شروطها من مشروع إلى آخر.",
+   "answer": "تدفع 20% في البداية ويُسجَّل الشراء باسمك، ثم تدفع 80% عند تسليم المنزل. وخلال هذه المدة يمكنك البيع أيضاً، إذ يصدر المطور شهادة عدم الممانعة (NOC) للبيع.",
+   "sections": [
+    {
+     "id": "how",
+     "h": "كيف يُقسَّم المبلغ",
+     "html": "<p>الأرقام التالية مثال فقط وليست سعر أي مشروع.</p><div class=\"cmp\"><table><thead><tr><th>الموعد</th><th>النسبة</th><th>لمنزل بقيمة 2,000,000 درهم</th></tr></thead><tbody><tr><td>قبل التسليم</td><td>20%</td><td>400,000 درهم</td></tr><tr><td>عند التسليم</td><td>80%</td><td>1,600,000 درهم</td></tr></tbody></table></div><p>قد تكون نسبة 20% دفعة واحدة أو عدة دفعات. إذا احتجت إلى شهرين أو ثلاثة لإكمالها، فاطلب ذلك قبل الحجز. المواعيد المعتمدة هي المكتوبة في عقد البيع.</p><p>جرّب أرقامك في <a href=\"/#calc\">حاسبة السداد</a>.</p>"
+    },
+    {
+     "id": "steps",
+     "h": "ماذا يحدث في كل خطوة",
+     "html": "<ol><li><b>تدفع 20%</b> إضافة إلى رسوم التسجيل 4% لدى دائرة الأراضي والأملاك.</li><li><b>يُسجَّل العقار باسمك.</b> للمنزل قيد الإنشاء يكون ذلك بالتسجيل المبدئي في أوقود (Oqood) لدى الدائرة، ويصدر سند الملكية النهائي بعد اكتمال البناء.</li><li><b>يمكنك البيع قبل التسليم.</b> يصدر المطور شهادة عدم الممانعة للبيع، ويتولى المشتري الجديد دفع نسبة 80%.</li><li><b>تدفع 80% عند التسليم</b> وتستلم المنزل.</li></ol>"
+    },
+    {
+     "id": "benefits",
+     "h": "المزايا للمستثمر",
+     "html": "<ul><li><b>تبقى أموالك متاحة لك.</b> لمنزل بقيمة 2,000,000 درهم تدفع في البداية 400,000 درهم و80,000 درهم رسوم الدائرة. ويبقى معك 1,600,000 درهم حتى التسليم.</li><li><b>تملك منزلاً كاملاً بعد دفع خُمس السعر.</b> أي تغير في القيمة يُحسب على كامل السعر. إذا ارتفع سعر هذا المنزل 10%، فذلك 200,000 درهم مقابل 400,000 درهم دفعتها. والانخفاض يُحسب بالطريقة نفسها، لذلك يبقى اختيار الموقع والمطور هو الأهم.</li><li><b>لديك وقت لتجهيز نسبة 80%:</b> من المدخرات أو بيع أصل آخر أو بتمويل عقاري.</li><li><b>لك حرية الاختيار في النهاية:</b> تبيع قبل التسليم، أو تكمل الدفع ثم تؤجر المنزل أو تسكنه.</li></ul>"
+    },
+    {
+     "id": "eighty",
+     "h": "خطط لنسبة 80% أولاً",
+     "html": "<p>هذا الجزء هو الذي يحدد هل تناسبك الخطة.</p><ul><li><b>نقداً:</b> اعرف من أين سيأتي المبلغ ومتى يكون متاحاً.</li><li><b>تمويل عقاري:</b> يقرر البنك قرب موعد التسليم بناءً على دخلك وتقييمه للعقار. الموافقة اليوم لا تضمن الموافقة حينها.</li><li><b>البيع قبل التسليم:</b> يمكنك البيع بشهادة عدم الممانعة من المطور. يعتمد السعر ومدة البيع على السوق، فاحتفظ بطريقة ثانية لدفع 80%.</li></ul>"
+    },
+    {
+     "id": "fees",
+     "h": "رسوم الدائرة والتسجيل",
+     "html": "<p>يدفع المشتري رسوم التسجيل لدى دائرة الأراضي والأملاك: 4% من قيمة البيع. يغطي بعض المطورين جزءاً منها أو كلها لوحدات معينة؛ إذا كان ذلك في عرضك فاحصل عليه كتابياً.</p><p>يُسجَّل شراؤك أولاً في أوقود، سجل البيع على المخطط. هذا تسجيل مبدئي، ويصدر سند الملكية النهائي بعد الاكتمال.</p>"
+    },
+    {
+     "id": "resale",
+     "h": "البيع قبل التسليم والإقامة",
+     "html": "<p>يمكنك بيع منزلك قبل التسليم. يصدر المطور شهادة عدم الممانعة (NOC)، ثم يُسجَّل البيع باسم المشتري الجديد. يوضح عقدك رسوم الشهادة والنسبة التي يجب دفعها قبل البيع.</p><p>قد يجعلك عقار بقيمة مليوني درهم أو أكثر مؤهلاً لتقديم طلب الإقامة الذهبية. القرار للجهات الرسمية، والشراء لا يضمن الإقامة. راجع <a href=\"/guides/property-investor-residence/\">دليل الإقامة</a>.</p>"
+    },
+    {
+     "id": "fit",
+     "h": "لمن تناسب",
+     "html": "<h3>قد تناسبك إذا</h3><ul><li>كنت تريد دفعات أقل خلال البناء</li><li>كان لديك مصدر واضح لنسبة 80%</li><li>كنت تنوي السكن في المنزل أو الاحتفاظ به بعد التسليم</li></ul><h3>فكّر مرة أخرى إذا</h3><ul><li>كنت تعتمد على تمويل لم تتحقق من شروطه</li><li>كان عليك البيع قبل تاريخ محدد</li><li>كنت تحتاج إلى منزل الآن</li></ul>"
+    },
+    {
+     "id": "checklist",
+     "h": "اطلب هذه الأمور كتابياً",
+     "html": "<ul class=\"chk\"><li>تاريخ ومبلغ كل دفعة ضمن نسبة 20%</li><li>موعد التسليم المتوقع وما يحدث إذا تغيّر</li><li>هل يغطي المطور جزءاً من رسوم 4% التي تدفعها كمشترٍ</li><li>حساب الضمان وتسجيل المشروع لدى الدائرة</li><li>شروط إعادة البيع وتكلفة شهادة عدم الممانعة</li><li>ما يحدث عند التأخر في الدفع أو الإلغاء</li></ul>"
+    }
+   ],
+   "ctaH": "ناقش خطتك مع أمير رضا",
+   "ctaP": "أرسل ميزانيتك وخططك وسيرد أمير رضا شخصياً. لا يتم أي دفع عبر هذا الموقع.",
+   "ctaBtn": "استشارة مجانية",
+   "waText": "مرحباً أمير رضا، لدي سؤال عن خطط السداد في دبي.",
+   "related": [
+    [
+     "الشراء على المخطط",
+     "الحجز والعقد وأوقود والتسليم",
+     "/guides/buying-off-plan-dubai/"
+    ],
+    [
+     "تكاليف الشراء والتملك",
+     "رسوم الدائرة والضريبة والتكاليف الجارية",
+     "/guides/dubai-property-purchase-costs/"
+    ],
+    [
+     "الإقامة عبر تملك العقار",
+     "الإقامة الذهبية وتسكين",
      "/guides/property-investor-residence/"
     ]
    ]
