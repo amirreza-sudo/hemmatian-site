@@ -60,6 +60,8 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const fmtDate = (iso, l) => new Date(iso + 'T12:00:00Z').toLocaleDateString({ en: 'en-GB', fa: 'fa-IR', ar: 'ar-AE' }[l], { day: 'numeric', month: 'long', year: 'numeric', ...(l === 'fa' ? { calendar: 'gregory' } : {}) });
 
 // {{BUDGET}} / {{BUDGET_DATE}} in a guide: price ranges from the CRM snapshot (scripts/budget-options.mjs)
+// In Farsi/Arabic a signed number such as +31.4% would show as 31.4%+ : keep it left-to-right (text only, never inside tags)
+const ltrSigned = (h, l) => l === 'en' ? h : h.replace(/<[^>]+>|(?<![\p{L}\d])[+−-]\d[\d.,]*\d?%?/gu, m => m[0] === '<' ? m : `<bdi dir="ltr">${m}</bdi>`);
 const TMN = +(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/AED_TMN=(\d+)/) || [])[1];
 const budget = (s, l) => s.includes('{{BUDGET') ? s.replace('{{BUDGET}}', () => budgetHtml(budgetSnap(), l, TMN)).replace('{{BUDGET_DATE}}', () => fmtDate(budgetSnap().asOf, l)) : s;
 
@@ -110,7 +112,7 @@ ${alt}
 </div></header>
 <main>
 ${secs.map(s => `<section id="${s.id}"><div class="w art"><h2>${esc(s.h)}</h2>
-${loc(s.html)}
+${ltrSigned(loc(s.html), l)}
 </div></section>`).join('\n')}
 <section id="next"><div class="w art">
   <h2>${esc(t.ctaH)}</h2>
