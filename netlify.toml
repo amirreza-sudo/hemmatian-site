@@ -17,6 +17,23 @@
   to = "/#launches"
   status = 301
 
+# 20/80 offer ended 29 Dec 2026: old links (Instagram, WhatsApp, Google) go to the launches section.
+# Temporary (302), because a new offer may use the same address; a built page takes priority over these rules.
+[[redirects]]
+  from = "/launches/20-80-offer/*"
+  to = "/#launches"
+  status = 302
+
+[[redirects]]
+  from = "/fa/launches/20-80-offer/*"
+  to = "/fa/#launches"
+  status = 302
+
+[[redirects]]
+  from = "/ar/launches/20-80-offer/*"
+  to = "/ar/#launches"
+  status = 302
+
 # NFC business card: the contact file opens "Add to contacts" on phones.
 [[headers]]
   for = "/card/*.vcf"

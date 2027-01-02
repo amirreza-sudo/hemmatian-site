@@ -13,6 +13,10 @@ const WA = 'https://wa.me/971542347774';
 const LANGS = ['en', 'fa'];
 const PFX = { en: '', fa: '/fa' };
 const d = { slug: '20-80-offer', leadSource: 'launch-20-80-offer', offerEnd: '2026-12-29T23:59:59+04:00' };
+// Offer ended 29 Dec 2026 and was not extended (AmirReza, 2 Jan 2027): no page, no links, no boxes are built.
+// Old links to the page are redirected in netlify.toml. For a new offer: update the texts and offerEnd, then set ACTIVE to true.
+const ACTIVE = false;
+if (!ACTIVE) { console.log(`[offers] ${d.slug}: off, nothing built`); process.exit(0); }
 const PREVIEW = ['deploy-preview', 'branch-deploy'].includes(process.env.CONTEXT) || process.env.OFFERS_PREVIEW === '1';
 
 const areas = fs.readFileSync(path.join(ROOT, 'scripts', 'build-areas.mjs'), 'utf8').match(/const CSS = `([\s\S]*?)`;/)[1];
