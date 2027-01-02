@@ -103,7 +103,8 @@ export function render(a, l, tmnRate) {
   }).join('');
 }
 // plain English lines for the site's assistant (netlify/functions/dxb-agent.js bundles the snapshot)
-const plain = a => render(a, 'en').split('<h3>').slice(1).map(b => b.replace(/<p class="meta"[^>]*>(.*?)<\/p>/, ' ($1)').replace(/<li>/g, '\n  - ').replace(/<[^>]+>/g, '')).join('\n');
+const plain = a => render(a, 'en').split('<h3>').slice(1).map((b, i) => b.replace(/<p class="meta"[^>]*>(.*?)<\/p>/, ' ($1)').replace(/<li>/g, '\n  - ').replace(/<[^>]+>/g, '') + missing(a.bands[i])).join('\n');
+const missing = b => { const no = [['townhouse', /^t\d/], ['villa', /^v\d/], ['office', /^office$/], ['shop', /^shop$/]].filter(([, re]) => !Object.keys(b).some(k => re.test(k))).map(x => x[0]); return no.length ? `\n  - NOT available in this budget, never offer: ${no.join(', ')}` : ''; };
 export const snapshot = () => JSON.parse(fs.readFileSync(SNAP, 'utf8'));
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
