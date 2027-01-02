@@ -2,6 +2,7 @@
 //   node scripts/budget-options.mjs   runs on every Netlify deploy, before build-guides.mjs
 // Reads the public ?action=match endpoint of the site's Apps Script (location, type, bedrooms, size and price only)
 // and keeps just price ranges per budget, property type and kind of location in data/budget-options.json.
+// Source (AmirReza, 2 Jan 2027): only the off-plan projects in the CRM's Inventory. Never resale, ready or rental rows.
 // Rule (AmirReza, 2 Jan 2027): never name a project or community here; describe the kind of location instead.
 // If the CRM cannot be reached or looks wrong, the committed snapshot and its own date stay. Never fails the deploy.
 import fs from 'node:fs';
@@ -41,8 +42,9 @@ const KIND_ORDER = ['a0', 'a12', 'a1', 'a2', 'a3', 'a4', 'pent', 't2', 't3', 't4
 export function aggregate(d) {
   const unknown = new Set(), bands = BANDS.map(() => ({}));
   for (const m of d.matches) {
+    if (m.src !== 'inventory' || m.status !== 'Off-Plan') continue;
     const p = +m.price, loc = String(m.location || '');
-    if (!(p >= 350000) || (m.size > 150 && p / m.size < 600)) continue;   // typing errors, e.g. a 3-bedroom at AED 300,000
+    if (!(p >= 350000) || (m.size > 150 && p / m.size < 600)) continue;   // typing errors
     let z = zoneOf(loc);
     if (!z) { unknown.add(loc); continue; }
     if (z === 'skip') continue;
@@ -54,7 +56,7 @@ export function aggregate(d) {
   }
   return { asOf: d.asOf, bands, unknown: [...unknown] };
 }
-export const usable = a => /^\d{4}-\d{2}-\d{2}$/.test(a.asOf || '') && a.bands.every(b => Object.keys(b).length >= 3);
+export const usable = a => /^\d{4}-\d{2}-\d{2}$/.test(a.asOf || '') && a.bands.every(b => Object.keys(b).length >= 2);
 
 const T = {
   en: {
