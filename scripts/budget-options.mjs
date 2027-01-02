@@ -24,7 +24,7 @@ const ZONES = [
   ['growth', /jvc|jvt|jumeirah village|arjan|majan|motor city|city of arabia|science park|production city|falcon city|dubai ?land|academic city|furjan|dubai south|emaar south|expo city|lake towers|jlt|jebel ali/i],
 ];
 const ZONE_ORDER = ['centre', 'near', 'sea', 'growth', 'green'];
-const zoneOf = loc => (ZONES.find(([, re]) => re.test(loc)) || [null])[0];
+export const zoneOf = loc => (ZONES.find(([, re]) => re.test(loc)) || [null])[0];
 
 function kindOf(m, top) {
   if (m.type === 'Office') return 'office';

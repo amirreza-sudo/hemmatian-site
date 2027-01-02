@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { render as budgetHtml, snapshot as budgetSnap } from './budget-options.mjs';
+import { render as unitsHtml, snapshot as unitsSnap } from './units-2080.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://dxbpropertyexpert.com';
@@ -62,13 +63,15 @@ const fmtDate = (iso, l) => new Date(iso + 'T12:00:00Z').toLocaleDateString({ en
 // {{BUDGET}} / {{BUDGET_DATE}} in a guide: price ranges from the CRM snapshot (scripts/budget-options.mjs)
 const TMN = +(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/AED_TMN=(\d+)/) || [])[1];
 const budget = (s, l) => s.includes('{{BUDGET') ? s.replace('{{BUDGET}}', () => budgetHtml(budgetSnap(), l, TMN)).replace('{{BUDGET_DATE}}', () => fmtDate(budgetSnap().asOf, l)) : s;
+// {{UNITS2080}}: homes with a 20/80 plan from the CRM snapshot (scripts/units-2080.mjs)
+const units = (s, l) => s.replace('{{UNITS2080}}', () => unitsHtml(unitsSnap(), l, TMN, WA, fmtDate));
 
 function page(d, l, langs) {
   const u = UI[l], t = d.text[l];
   const url = `${SITE}${PFX[l]}/guides/${d.slug}/`;
   const alt = langs.map(x => `<link rel="alternate" hreflang="${x}" href="${SITE}${PFX[x]}/guides/${d.slug}/">`).join('\n') +
     `\n<link rel="alternate" hreflang="x-default" href="${SITE}/guides/${d.slug}/">`;
-  const loc = s => budget(s, l).replace(/href="\/(?!fa\/|ar\/)(guides|areas|launches)\//g, `href="${PFX[l]}/$1/`).replace(/href="\/#/g, `href="${PFX[l]}/#`);
+  const loc = s => units(budget(s, l), l).replace(/href="\/(?!fa\/|ar\/)(guides|areas|launches)\//g, `href="${PFX[l]}/$1/`).replace(/href="\/#/g, `href="${PFX[l]}/#`);
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: u.home, item: `${SITE}${PFX[l]}/` },
