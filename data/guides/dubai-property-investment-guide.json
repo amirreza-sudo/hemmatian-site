@@ -2,7 +2,7 @@
  "slug": "dubai-property-investment-guide",
  "image": "/img/areas/downtown-dubai-hq.webp",
  "published": "2026-12-29",
- "reviewed": "2026-12-29",
+ "reviewed": "2027-01-02",
  "sources": [
   {
    "name": {
@@ -157,6 +157,20 @@
     "ar": "لا ضريبة دخل شخصية في الإمارات"
    },
    "checked": "2026-12-29"
+  },
+  {
+   "name": {
+    "en": "Global Property Guide — UAE price history (ValuStrat)",
+    "fa": "Global Property Guide — تاریخچه‌ی قیمت امارات (ValuStrat)",
+    "ar": "Global Property Guide — تاريخ أسعار الإمارات (ValuStrat)"
+   },
+   "url": "https://www.globalpropertyguide.com/middle-east/united-arab-emirates/price-history",
+   "note": {
+    "en": "ValuStrat index −4.5% year on year, September 2026",
+    "fa": "شاخص ValuStrat منفی ۴٫۵٪ نسبت به سال قبل، سپتامبر ۲۰۲۶",
+    "ar": "مؤشر ValuStrat ‎−4.5% على أساس سنوي، سبتمبر 2026"
+   },
+   "checked": "2027-01-02"
   }
  ],
  "text": {
@@ -201,7 +215,7 @@
     {
      "id": "faq",
      "h": "Common questions",
-     "html": "<h3>Is buying property in Dubai a good investment?</h3><p>It can be, if the area and project fit your goal: mid-market apartments for rental income, prime areas for long-term value. Compare the yield after costs and the supply coming to that area.</p><h3>What is the best area to invest in Dubai?</h3><p>For rental yield, JVC, JLT and Meydan were around 7–7.5% gross; for value growth, Palm Jumeirah, JVC and Dubai South rose about 29–31% in three years. There is no single best area: it depends on budget and goal.</p><h3>Can foreigners buy property in Dubai?</h3><p>Yes, in designated freehold areas, in their own name, registered with the Dubai Land Department.</p><h3>Will Dubai property prices fall in 2027?</h3><p>Nobody can promise either way. Supply is rising, which can slow prices in areas with many handovers, while population growth continues. We show the data and the risks; we do not forecast prices.</p>"
+     "html": "<h3>How much money do you need to buy property in Dubai?</h3><p>Prices start from about AED 400,000 (about USD 110,000).</p><ul><li><b>Off-plan, from the developer:</b> you usually pay 10–20% up front and the rest in instalments. There is no agency commission.</li><li><b>Resale, from an owner:</b> you usually pay the full price at transfer, plus an agency commission of about 2% and the trustee office fee. Some projects have post-handover instalments; in those cases we check the project’s value with you before you buy.</li></ul><p>In both cases the buyer also pays the 4% Dubai Land Department registration fee.</p><h3>Is buying property in Dubai a good investment?</h3><p>It can be, if the area and project fit your goal: mid-market apartments for rental income, prime areas for long-term value. Compare the yield after costs and the supply coming to that area.</p><h3>What is the best area to invest in Dubai?</h3><p>For rental yield, JVC, JLT and Meydan were around 7–7.5% gross; for value growth, Palm Jumeirah, JVC and Dubai South rose about 29–31% in three years. There is no single best area: it depends on budget and goal.</p><h3>Can foreigners buy property in Dubai?</h3><p>Yes, in designated freehold areas, in their own name, registered with the Dubai Land Department.</p><h3>Are Dubai property prices going down?</h3><p>Not across 2026 as a whole. The median price per square foot rose 2.4% compared with 2025, while the number of sales fell 26% (DLD transaction data, 1 January to 28 December 2026). The year was uneven, though: ValuStrat’s home-value index was 4.5% lower in September 2026 than a year earlier. Areas differ, so compare recent sales in the building you want.</p><h3>What are the disadvantages of buying property in Dubai?</h3><p>The main risk is choosing the wrong location or the wrong developer. Some areas have a lot of new supply, which can make a home slower to sell, reduce your profit and, in some projects, lead to a loss. Off-plan payments go into a project escrow account regulated by the Dubai Land Department, which protects buyers’ money. As in most countries, you also pay buying costs and yearly service charges.</p><h3>Do you pay tax on property in Dubai?</h3><p>The UAE has no personal income tax, so individuals pay none on rent from a home held as a personal investment. You do pay the one-time 4% registration fee and yearly service charges. Your home country may still tax the income.</p>"
     }
    ],
    "ctaH": "Get a plan for your budget",
@@ -267,7 +281,7 @@
     {
      "id": "faq",
      "h": "سؤال‌های رایج",
-     "html": "<h3>آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟</h3><p>می‌تواند باشد، اگر منطقه و پروژه با هدفتان جور باشد: آپارتمان متوسط برای درآمد اجاره، مناطق لوکس برای ارزش بلندمدت. بازده بعد از هزینه‌ها و عرضه‌ای که به آن منطقه می‌آید را مقایسه کنید.</p><h3>بهترین منطقه برای سرمایه‌گذاری در دبی کجاست؟</h3><p>از نظر بازده اجاره، جی‌وی‌سی، JLT و میدان حدود ۷ تا ۷٫۵٪ ناخالص بوده‌اند؛ از نظر رشد ارزش، پالم جمیرا، جی‌وی‌سی و دبی ساوث در سه سال حدود ۲۹ تا ۳۱٪ رشد کرده‌اند. یک «بهترین منطقه» وجود ندارد: به بودجه و هدف شما بستگی دارد.</p><h3>خارجی‌ها می‌توانند در دبی ملک بخرند؟</h3><p>بله، در مناطق فری‌هولد تعیین‌شده، به نام خودشان و با ثبت در اداره‌ی اراضی دبی.</p><h3>آیا قیمت ملک در دبی در ۲۰۲۷ پایین می‌آید؟</h3><p>هیچ‌کس نمی‌تواند در این باره قول بدهد. عرضه در حال افزایش است که می‌تواند قیمت را در مناطق پرتحویل کند کند، در حالی که رشد جمعیت ادامه دارد. ما داده و ریسک‌ها را نشان می‌دهیم؛ پیش‌بینی قیمت نمی‌کنیم.</p>"
+     "html": "<h3>با حداقل چه مبلغی می‌شود در دبی خانه خرید؟</h3><p>از حدود ۴۰۰ هزار درهم (حدود ۱۱۰ هزار دلار یا ۳۲٫۵ میلیارد تومان با نرخ ۱ ژانویه ۲۰۲۷). لازم نیست همه‌ی این پول را یک‌جا داشته باشید:</p><ul><li><b>پیش‌فروش، مستقیم از سازنده:</b> ۱۰ تا ۲۰٪ پیش‌پرداخت می‌دهید (برای خانه‌ی ۴۰۰ هزار درهمی، ۴۰ تا ۸۰ هزار درهم یا حدود ۱۱ تا ۲۲ هزار دلار) و بقیه را قسطی می‌پردازید. درصد پیش‌پرداخت به سازنده بستگی دارد.</li><li><b>خرید از مالک:</b> معمولاً باید کل مبلغ را نقد بپردازید. بعضی پروژه‌ها اقساط بعد از تحویل دارند؛ در این موارد، ارزش پروژه را پیش از خرید با هم بررسی می‌کنیم.</li></ul><p>۴٪ هزینه‌ی ثبت اداره‌ی زمین (DLD) هم در پیش‌فروش و هم در ملک آماده با خریدار است. در پیش‌فروش کمیسیون نمی‌دهید. در خرید از مالک، معمولاً ۲٪ کمیسیون مشاور املاک و هزینه‌ی دفتر ثبت هم اضافه می‌شود.</p><h3>آیا خرید ملک در دبی سرمایه‌گذاری خوبی است؟</h3><p>می‌تواند باشد، اگر منطقه و پروژه با هدفتان جور باشد: آپارتمان متوسط برای درآمد اجاره، مناطق لوکس برای ارزش بلندمدت. بازده بعد از هزینه‌ها و عرضه‌ای که به آن منطقه می‌آید را مقایسه کنید.</p><h3>بهترین منطقه برای سرمایه‌گذاری در دبی کجاست؟</h3><p>از نظر بازده اجاره، جی‌وی‌سی، JLT و میدان حدود ۷ تا ۷٫۵٪ ناخالص بوده‌اند؛ از نظر رشد ارزش، پالم جمیرا، جی‌وی‌سی و دبی ساوث در سه سال حدود ۲۹ تا ۳۱٪ رشد کرده‌اند. یک «بهترین منطقه» وجود ندارد: به بودجه و هدف شما بستگی دارد.</p><h3>خارجی‌ها می‌توانند در دبی ملک بخرند؟</h3><p>بله، در مناطق فری‌هولد تعیین‌شده، به نام خودشان و با ثبت در اداره‌ی اراضی دبی.</p><h3>آیا قیمت ملک در دبی دارد پایین می‌آید؟</h3><p>در کل سال ۲۰۲۶ نه. میانه‌ی قیمت هر فوت‌مربع نسبت به ۲۰۲۵ حدود ۲٫۴٪ بالا رفت، در حالی که تعداد معاملات ۲۶٪ کم شد (داده‌ی معاملات DLD، ۱ ژانویه تا ۲۸ دسامبر ۲۰۲۶). البته روند سال یکدست نبود: شاخص ارزش خانه‌ی ValuStrat در سپتامبر ۲۰۲۶ نسبت به یک سال قبل ۴٫۵٪ پایین‌تر بود. مناطق با هم فرق دارند، پس معاملات اخیر همان ساختمان موردنظرتان را مقایسه کنید.</p><h3>خرید ملک در دبی چه معایبی دارد؟</h3><p>ریسک اصلی، انتخاب لوکیشن یا سازنده‌ی نادرست است. در بعضی مناطق عرضه‌ی جدید زیاد است؛ این می‌تواند فروش ملک را کندتر و سود شما را کمتر کند و در بعضی پروژه‌ها به ضرر برسد. پرداخت‌های پیش‌فروش به حساب امانی (اسکرو) پروژه زیر نظر اداره‌ی زمین دبی می‌رود که از پول خریدار محافظت می‌کند. مثل بیشتر کشورها، هزینه‌های خرید و شارژ سالانه هم دارید.</p><h3>برای ملک در دبی مالیات می‌دهید؟</h3><p>امارات مالیات بر درآمد شخصی ندارد، پس اشخاص برای اجاره‌ی خانه‌ای که سرمایه‌گذاری شخصی‌شان است مالیات نمی‌دهند. هزینه‌ی ثبت ۴٪ را یک بار و شارژ ساختمان را هر سال می‌پردازید. ممکن است کشور محل اقامت شما از این درآمد مالیات بگیرد.</p>"
     }
    ],
    "ctaH": "برای بودجه‌تان برنامه بگیرید",
@@ -333,7 +347,7 @@
     {
      "id": "faq",
      "h": "أسئلة شائعة",
-     "html": "<h3>هل شراء عقار في دبي استثمار جيد؟</h3><p>قد يكون، إذا ناسبت المنطقة والمشروع هدفك: شقق متوسطة للدخل الإيجاري، ومناطق فاخرة للقيمة طويلة الأمد. قارن العائد بعد التكاليف والمعروض القادم إلى المنطقة.</p><h3>ما أفضل منطقة للاستثمار في دبي؟</h3><p>للعائد الإيجاري، سجلت قرية جميرا الدائرية وأبراج بحيرات جميرا وميدان نحو 7–7.5% إجمالياً؛ ولنمو القيمة، ارتفعت نخلة جميرا وقرية جميرا الدائرية ودبي الجنوب نحو 29–31% خلال ثلاث سنوات. لا توجد منطقة واحدة هي الأفضل: يعتمد ذلك على الميزانية والهدف.</p><h3>هل يمكن للأجانب شراء عقار في دبي؟</h3><p>نعم، في مناطق التملك الحر المحددة، بأسمائهم، مع التسجيل لدى دائرة الأراضي والأملاك.</p><h3>هل ستنخفض أسعار العقارات في دبي عام 2027؟</h3><p>لا يمكن لأحد أن يعد بذلك أو بعكسه. المعروض يرتفع، ما قد يبطئ الأسعار في المناطق كثيرة التسليمات، بينما يستمر نمو السكان. نعرض البيانات والمخاطر؛ ولا نتوقع الأسعار.</p>"
+     "html": "<h3>كم يلزم من المال لشراء عقار في دبي؟</h3><p>تبدأ الأسعار من نحو 400,000 درهم (نحو 110,000 دولار).</p><ul><li><b>على المخطط، من المطوّر:</b> تدفع عادةً 10–20% مقدماً والباقي على أقساط، ولا توجد عمولة وساطة.</li><li><b>إعادة البيع، من المالك:</b> تدفع عادةً كامل السعر عند نقل الملكية، إضافة إلى عمولة وساطة نحو 2% ورسوم مكتب الأمين. وتتيح بعض المشاريع أقساطاً بعد التسليم؛ وفي هذه الحالة نراجع معك قيمة المشروع قبل الشراء.</li></ul><p>وفي الحالتين يدفع المشتري أيضاً رسوم التسجيل لدى دائرة الأراضي والأملاك بنسبة 4%.</p><h3>هل شراء عقار في دبي استثمار جيد؟</h3><p>قد يكون، إذا ناسبت المنطقة والمشروع هدفك: شقق متوسطة للدخل الإيجاري، ومناطق فاخرة للقيمة طويلة الأمد. قارن العائد بعد التكاليف والمعروض القادم إلى المنطقة.</p><h3>ما أفضل منطقة للاستثمار في دبي؟</h3><p>للعائد الإيجاري، سجلت قرية جميرا الدائرية وأبراج بحيرات جميرا وميدان نحو 7–7.5% إجمالياً؛ ولنمو القيمة، ارتفعت نخلة جميرا وقرية جميرا الدائرية ودبي الجنوب نحو 29–31% خلال ثلاث سنوات. لا توجد منطقة واحدة هي الأفضل: يعتمد ذلك على الميزانية والهدف.</p><h3>هل يمكن للأجانب شراء عقار في دبي؟</h3><p>نعم، في مناطق التملك الحر المحددة، بأسمائهم، مع التسجيل لدى دائرة الأراضي والأملاك.</p><h3>هل تنخفض أسعار العقارات في دبي؟</h3><p>ليس على مستوى عام 2026 ككل. ارتفع وسيط سعر القدم المربعة 2.4% مقارنةً بعام 2025، بينما انخفض عدد المبيعات 26% (بيانات معاملات دائرة الأراضي والأملاك، من 1 يناير إلى 28 ديسمبر 2026). لكن العام لم يكن متساوياً: كان مؤشر ValuStrat لقيم المنازل في سبتمبر 2026 أقل بنسبة 4.5% من العام السابق. وتختلف المناطق، لذا قارن المبيعات الأخيرة في المبنى الذي تريده.</p><h3>ما عيوب شراء عقار في دبي؟</h3><p>الخطر الأساسي هو اختيار الموقع الخطأ أو المطوّر الخطأ. في بعض المناطق معروض جديد كبير قد يبطئ بيع العقار ويقلل ربحك، وقد يؤدي في بعض المشاريع إلى خسارة. تُودع دفعات الشراء على المخطط في حساب ضمان خاص بالمشروع تنظمه دائرة الأراضي والأملاك لحماية أموال المشترين. وكما في معظم الدول، هناك تكاليف شراء ورسوم خدمات سنوية.</p><h3>هل تُدفع ضريبة على العقار في دبي؟</h3><p>لا توجد ضريبة دخل شخصية في الإمارات، لذا لا يدفع الأفراد ضريبة على إيجار منزل يملكونه كاستثمار شخصي. وتدفع رسوم التسجيل 4% مرة واحدة ورسوم الخدمات سنوياً. وقد يفرض بلد إقامتك ضريبة على هذا الدخل.</p>"
     }
    ],
    "ctaH": "احصل على خطة لميزانيتك",
