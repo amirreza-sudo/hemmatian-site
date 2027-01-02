@@ -1,7 +1,6 @@
 {
  "slug": "20-80-payment-plan-dubai",
  "crumb": "#guide",
- "ctaHref": "/launches/20-80-offer/#interest",
  "published": "2026-12-25",
  "reviewed": "2026-12-29",
  "image": "/dubai-islands.jpg",
@@ -86,10 +85,10 @@
      "html": "<ul class=\"chk\"><li>The date and amount of every payment in the 20%</li><li>The expected handover date, and what happens if it moves</li><li>Whether the developer covers any of the 4% DLD fee you pay as the buyer</li><li>The escrow account and the DLD project registration</li><li>The resale conditions and the NOC cost</li><li>What happens if you pay late or cancel</li></ul>"
     }
    ],
-   "ctaH": "Which homes offer a 20/80 plan now?",
-   "ctaP": "Plans change often and apply to selected homes. Fill in the short form with your budget and the type of home you want. AmirReza calls you with the townhouses, villas and apartments available now. No payment is taken on this site.",
-   "ctaBtn": "Ask for current options",
-   "waText": "Hello AmirReza, I would like to know which homes offer a 20/80 payment plan now.",
+   "ctaH": "Talk it through with AmirReza",
+   "ctaP": "Send your budget and plans; AmirReza replies personally. No payment is taken through this site.",
+   "ctaBtn": "Free consultation",
+   "waText": "Hello AmirReza, I have a question about payment plans in Dubai.",
    "related": [
     [
      "Buying off-plan",
@@ -146,10 +145,10 @@
      "html": "<ul class=\"chk\"><li>تاریخ و مبلغ هر پرداخت در بخش ۲۰٪</li><li>تاریخ پیش‌بینی‌شده‌ی تحویل و تکلیف تأخیر</li><li>اینکه سازنده بخشی از هزینه‌ی ۴٪ DLD را که با شماست پوشش می‌دهد یا نه</li><li>حساب امانی و ثبت پروژه در DLD</li><li>شرایط فروش مجدد و هزینه‌ی NOC</li><li>نتیجه‌ی تأخیر در پرداخت یا انصراف</li></ul>"
     }
    ],
-   "ctaH": "الان کدام خانه‌ها طرح ۲۰/۸۰ دارند؟",
-   "ctaP": "این طرح‌ها زود عوض می‌شوند و فقط برای واحدهای منتخب هستند. فرم کوتاه را با بودجه و نوع خانه پر کنید. امیررضا با شما تماس می‌گیرد و تاون‌هاوس‌ها، ویلاها و آپارتمان‌های موجود را معرفی می‌کند. در این سایت پولی دریافت نمی‌شود.",
-   "ctaBtn": "دریافت گزینه‌های امروز",
-   "waText": "سلام امیررضا، می‌خواهم بدانم الان کدام خانه‌ها طرح پرداخت ۲۰/۸۰ دارند.",
+   "ctaH": "با امیررضا صحبت کنید",
+   "ctaP": "بودجه و برنامه‌تان را بفرستید؛ امیررضا شخصاً پاسخ می‌دهد. از طریق این سایت هیچ پرداختی گرفته نمی‌شود.",
+   "ctaBtn": "مشاوره‌ی رایگان",
+   "waText": "سلام امیررضا، درباره‌ی طرح‌های پرداخت در دبی سؤال دارم.",
    "related": [
     [
      "خرید پیش‌فروش",
